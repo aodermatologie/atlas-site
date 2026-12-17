@@ -15,15 +15,23 @@ export type IdModule = (typeof MODULES)[number]['id'];
 export const MEDIA = String(import.meta.env.PUBLIC_MEDIA_URL ?? '/medias').replace(/\/$/, '');
 
 export const estPubliee = (f: CollectionEntry<'fiches'>) => f.data.statut !== 'a-rediger';
+/** La version détaillée n'est montrée qu'une fois relue ; un brouillon reste dans le dépôt sans page. */
+export const estProPubliee = (f: CollectionEntry<'fichesPro'>) => f.data.statut === 'relue';
+
+/** Identifiants des pathologies qui ont une page : fiche courte publiée, ou version détaillée relue. */
+export async function idsAvecPage(): Promise<Set<string>> {
+  const [fiches, pros] = await Promise.all([getCollection('fiches', estPubliee), getCollection('fichesPro', estProPubliee)]);
+  return new Set([...fiches, ...pros].map((f) => f.id));
+}
 
 const parTitre = (a: { titre: string }, b: { titre: string }) => a.titre.localeCompare(b.titre, 'fr');
 
 export type ElementListe = { id: string; titre: string; href: string | null; famille: string };
 
 export async function listePathologies(): Promise<ElementListe[]> {
-  const fiches = await getCollection('fiches');
+  const [fiches, avecPage] = await Promise.all([getCollection('fiches'), idsAvecPage()]);
   return fiches
-    .map((f) => ({ id: f.id, titre: f.data.titre, href: estPubliee(f) ? `/pathologies/${f.id}` : null, famille: f.data.famille }))
+    .map((f) => ({ id: f.id, titre: f.data.titre, href: avecPage.has(f.id) ? `/pathologies/${f.id}` : null, famille: f.data.famille }))
     .sort(parTitre);
 }
 
@@ -56,7 +64,7 @@ export function sourcePhoto(p: CollectionEntry<'photos'>): string | undefined {
 }
 
 export async function photosAffichees(filtre?: (p: CollectionEntry<'photos'>) => boolean): Promise<PhotoAffichee[]> {
-  const [photos, fiches] = await Promise.all([getCollection('photos'), getCollection('fiches')]);
+  const [photos, fiches, avecPage] = await Promise.all([getCollection('photos'), getCollection('fiches'), idsAvecPage()]);
   const fichesParId = new Map(fiches.map((f) => [f.id, f]));
   return photos.filter((p) => (filtre ? filtre(p) : true)).map((p) => {
     const fiche = fichesParId.get(p.data.pathologie.id);
@@ -66,7 +74,7 @@ export async function photosAffichees(filtre?: (p: CollectionEntry<'photos'>) =>
       id: p.id,
       pathologie: fiche?.data.titre ?? p.data.pathologie.id,
       pathologieId: p.data.pathologie.id,
-      hrefFiche: fiche && estPubliee(fiche) ? `/pathologies/${fiche.id}` : undefined,
+      hrefFiche: fiche && avecPage.has(fiche.id) ? `/pathologies/${fiche.id}` : undefined,
       localisation: p.data.localisation,
       lesions: p.data.lesions,
       legende: verrouillee ? '' : p.data.legende,

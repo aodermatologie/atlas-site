@@ -9,7 +9,10 @@ export const FAMILLES = {
   infections: 'Infections et infestations',
   tumeurs: 'Tumeurs cutanées',
   bulleuses: 'Maladies bulleuses auto-immunes',
+  genodermatoses: 'Génodermatoses',
   autres: 'Auto-immunité, pigmentation et phanères',
+  therapeutiques: 'Toxicités des traitements',
+  semiologie: 'Sémiologie et situations cliniques',
 } as const;
 
 export const LOCALISATIONS = ['Cuir chevelu', 'Visage', 'Tronc', 'Membres', 'Mains', 'Pieds', 'Ongles', 'Plis', 'Muqueuses', 'Organes génitaux'] as const;
@@ -22,19 +25,29 @@ const source = z.object({
   url: z.url().optional(),
 });
 
+// Même modèle pour la version courte (fiches/) et la version détaillée (fiches-pro/).
+const modeleFiche = z.object({
+  titre: z.string(),
+  famille: z.enum(Object.keys(FAMILLES) as [keyof typeof FAMILLES, ...(keyof typeof FAMILLES)[]]),
+  // a-rediger : listée « à venir », sans page · brouillon : publiée avec un bandeau « en relecture » · relue : publiée
+  statut: z.enum(['a-rediger', 'brouillon', 'relue']).default('a-rediger'),
+  chapo: z.string().default(''),
+  essentiel: z.array(z.string()).max(6).default([]),
+  sources: z.array(source).default([]),
+  relecture: z.object({ par: z.string(), le: z.coerce.date() }).optional(),
+  misAJour: z.coerce.date().optional(),
+});
+
 const fiches = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/fiches' }),
-  schema: z.object({
-    titre: z.string(),
-    famille: z.enum(Object.keys(FAMILLES) as [keyof typeof FAMILLES, ...(keyof typeof FAMILLES)[]]),
-    // a-rediger : listée « à venir », sans page · brouillon : publiée avec un bandeau « en relecture » · relue : publiée
-    statut: z.enum(['a-rediger', 'brouillon', 'relue']).default('a-rediger'),
-    chapo: z.string().default(''),
-    essentiel: z.array(z.string()).max(6).default([]),
-    sources: z.array(source).default([]),
-    relecture: z.object({ par: z.string(), le: z.coerce.date() }).optional(),
-    misAJour: z.coerce.date().optional(),
-  }),
+  schema: modeleFiche,
+});
+
+// Version détaillée (« pro ») : même identifiant que la fiche courte. Elle n'est affichée qu'au statut « relue » ;
+// « brouillon » reste dans le dépôt sans page, le temps de la relecture.
+const fichesPro = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro' }),
+  schema: modeleFiche,
 });
 
 const referenceDatee = z.object({ reference: z.string().min(3), date: z.coerce.date() });
@@ -104,4 +117,4 @@ const rubriques = defineCollection({
   }),
 });
 
-export const collections = { fiches, photos, structures, rubriques };
+export const collections = { fiches, fichesPro, photos, structures, rubriques };

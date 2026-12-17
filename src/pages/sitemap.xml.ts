@@ -1,10 +1,10 @@
 // Plan du site pour les moteurs de recherche : pages fixes, fiches publiées, rubriques de dermoscopie.
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { estPubliee } from '../lib/site';
+import { idsAvecPage } from '../lib/site';
 
 export const GET: APIRoute = async ({ site }) => {
-  const fiches = await getCollection('fiches', estPubliee);
+  const fiches = [...(await idsAvecPage())].sort().map((id) => ({ id }));
   const rubriques = await getCollection('rubriques');
   const chemins = [
     '/', '/pathologies/', '/atlas/', '/dermoscopie/', '/lupus/', '/mentions-legales/', '/confidentialite/',

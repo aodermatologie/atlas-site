@@ -1,32 +1,44 @@
 ---
-// Fiche d'une pathologie. Seules les fiches « brouillon » et « relue » ont une page.
+// Fiche d'une pathologie. Une page existe dès que la fiche courte est publiée (« brouillon » ou « relue »)
+// ou que sa version détaillée (src/content/fiches-pro/) est « relue ». Quand les deux existent, un sélecteur
+// passe de l'une à l'autre ; « #detaillee » dans l'adresse ouvre directement la version détaillée.
 // Sections repliables fermées par défaut (<details>), « Tout déplier / Tout replier » en tête.
-// Les photos s'insèrent à l'endroit de la ligne « [[photos]] » de la fiche (en général dans « Clinique »),
+// Les photos s'insèrent à l'endroit de la ligne « [[photos]] » de chaque version (en général dans « Clinique »),
 // sinon dans une section « Photos » en fin de fiche.
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import Page from '../../layouts/Page.astro';
 import ListePathologies from '../../islands/ListePathologies';
 import PhotosFiche from '../../islands/PhotosFiche';
 import { Essentiel } from '../../kit/Contenus';
 import { FilAriane } from '../../kit/Navigation';
-import { estPubliee, listePathologies, photosAffichees } from '../../lib/site';
+import { estProPubliee, estPubliee, idsAvecPage, listePathologies, photosAffichees } from '../../lib/site';
 
 export async function getStaticPaths() {
-  const fiches = await getCollection('fiches', estPubliee);
-  return fiches.map((fiche) => ({ params: { slug: fiche.id }, props: { fiche } }));
+  const [fiches, avecPage] = await Promise.all([getCollection('fiches'), idsAvecPage()]);
+  return fiches.filter((f) => avecPage.has(f.id)).map((fiche) => ({ params: { slug: fiche.id }, props: { fiche } }));
 }
 
 const { fiche } = Astro.props;
-const d = fiche.data;
+const entreePro = await getEntry('fichesPro', fiche.id);
+const courte = estPubliee(fiche) ? fiche : undefined;
+const pro = entreePro && estProPubliee(entreePro) ? entreePro : undefined;
+// L'en-tête (chapô, essentiel) vient de la fiche courte si elle est publiée, sinon de la version détaillée.
+const d = (courte ?? pro ?? fiche).data;
 const elements = await listePathologies();
 const photos = await photosAffichees((p) => p.data.pathologie.id === fiche.id);
 
-// Le HTML de la fiche est coupé à l'emplacement des photos ; l'îlot interactif est inséré entre les deux morceaux.
+// Le HTML de chaque version est coupé à l'emplacement des photos ; l'îlot interactif est inséré entre les deux morceaux.
 const nbPhotos = photos.length === 1 ? '1 photo' : `${photos.length} photos`;
-const html = (fiche.rendered?.html ?? '').replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '');
-const [avant, ...reste] = html.split(/<div data-aod-photos=""><\/div>/);
-const apres = reste.join('');
-const photosDansLeTexte = reste.length > 0;
+type Version = { id: string; libelle: string; data: CollectionEntry<'fiches'>['data']; avant: string; apres: string; photosDansLeTexte: boolean };
+function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> | CollectionEntry<'fichesPro'>): Version {
+  const html = (entree.rendered?.html ?? '').replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '');
+  const [avant, ...reste] = html.split(/<div data-aod-photos=""><\/div>/);
+  return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
+}
+const versions: Version[] = [
+  ...(courte ? [version('courte', 'Version courte', courte)] : []),
+  ...(pro ? [version('detaillee', 'Version détaillée', pro)] : []),
+];
 const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(x);
 ---
 <Page titre={d.titre} description={d.chapo || undefined} actif="pathologies">
@@ -38,12 +50,15 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
     <article class="aod-colonne-principale">
       <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
-        {d.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
+        {courte?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
         <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
         {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
           {d.misAJour ? <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span> : <span />}
           <div class="aod-actions-fiche">
+            {versions.length > 1 && versions.map((v, i) => (
+              <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-version={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.libelle}</button>
+            ))}
             <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="ouvrir">Tout déplier</button>
             <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="fermer">Tout replier</button>
           </div>
@@ -52,60 +67,82 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
 
       {d.essentiel.length > 0 && <Essentiel points={d.essentiel} />}
 
-      <div class="aod-fiche">
-        <Fragment set:html={avant} />
-        {photosDansLeTexte && photos.length > 0 && <div class="aod-photos-dans-texte"><PhotosFiche client:idle photos={photos} /></div>}
-        <Fragment set:html={apres} />
+      {versions.map((v, i) => (
+        <div class="aod-fiche" data-contenu={v.id} hidden={i > 0}>
+          <Fragment set:html={v.avant} />
+          {v.photosDansLeTexte && photos.length > 0 && <div class="aod-photos-dans-texte"><PhotosFiche client:idle photos={photos} /></div>}
+          <Fragment set:html={v.apres} />
 
-        {!photosDansLeTexte && photos.length > 0 && (
-          <details class="aod-section">
-            <summary class="aod-section__bouton">
-              <span class="aod-section__textes">
-                <h2 class="aod-section__titre">Photos</h2>
-                <span class="aod-section__sous-titre">{nbPhotos}</span>
-              </span>
-              <svg class="aod-section__chevron" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </summary>
-            <div class="aod-section__contenu">
-              <PhotosFiche client:idle photos={photos} />
-            </div>
-          </details>
-        )}
+          {!v.photosDansLeTexte && photos.length > 0 && (
+            <details class="aod-section">
+              <summary class="aod-section__bouton">
+                <span class="aod-section__textes">
+                  <h2 class="aod-section__titre">Photos</h2>
+                  <span class="aod-section__sous-titre">{nbPhotos}</span>
+                </span>
+                <svg class="aod-section__chevron" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="aod-section__contenu">
+                <PhotosFiche client:idle photos={photos} />
+              </div>
+            </details>
+          )}
 
-        {(d.sources.length > 0 || d.relecture) && (
-          <details class="aod-section">
-            <summary class="aod-section__bouton">
-              <span class="aod-section__textes">
-                <h2 class="aod-section__titre">Sources</h2>
-                {d.relecture && <span class="aod-section__sous-titre">Relue par {d.relecture.par} le {dateLongue(d.relecture.le)}</span>}
-              </span>
-              <svg class="aod-section__chevron" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </summary>
-            <div class="aod-section__contenu">
-              <ol class="aod-sources-fiche">
-                {d.sources.map((s) => (
-                  <li>
-                    {s.url ? <a href={s.url} rel="noopener" target="_blank">{s.titre}</a> : <span>{s.titre}</span>}
-                    <small>{s.organisme}{s.annee ? `, ${s.annee}` : ''}</small>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </details>
-        )}
-      </div>
+          {(v.data.sources.length > 0 || v.data.relecture) && (
+            <details class="aod-section">
+              <summary class="aod-section__bouton">
+                <span class="aod-section__textes">
+                  <h2 class="aod-section__titre">Sources</h2>
+                  {v.data.relecture && <span class="aod-section__sous-titre">Relue par {v.data.relecture.par} le {dateLongue(v.data.relecture.le)}</span>}
+                </span>
+                <svg class="aod-section__chevron" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="aod-section__contenu">
+                <ol class="aod-sources-fiche">
+                  {v.data.sources.map((s) => (
+                    <li>
+                      {s.url ? <a href={s.url} rel="noopener" target="_blank">{s.titre}</a> : <span>{s.titre}</span>}
+                      <small>{s.organisme}{s.annee ? `, ${s.annee}` : ''}</small>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </details>
+          )}
+        </div>
+      ))}
     </article>
   </div>
 </Page>
 
+<style is:global>
+  .aod-fiche[hidden] { display: none; }
+</style>
+
 <script>
+  const contenus = () => document.querySelectorAll<HTMLElement>('.aod-fiche[data-contenu]');
+  const boutonsVersion = document.querySelectorAll<HTMLButtonElement>('[data-version]');
+  function montrer(id: string) {
+    boutonsVersion.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.version === id)));
+    contenus().forEach((c) => { c.hidden = c.dataset.contenu !== id; });
+  }
+  boutonsVersion.forEach((bouton) =>
+    bouton.addEventListener('click', () => {
+      const id = bouton.dataset.version ?? 'courte';
+      montrer(id);
+      history.replaceState(null, '', id === 'detaillee' ? '#detaillee' : location.pathname);
+    }),
+  );
+  if (location.hash === '#detaillee' && boutonsVersion.length) montrer('detaillee');
+
   document.querySelectorAll<HTMLButtonElement>('[data-tout]').forEach((bouton) =>
     bouton.addEventListener('click', () => {
       const ouvrir = bouton.dataset.tout === 'ouvrir';
-      document.querySelectorAll<HTMLDetailsElement>('.aod-fiche details.aod-section').forEach((d) => { d.open = ouvrir; });
+      document.querySelectorAll<HTMLDetailsElement>('.aod-fiche:not([hidden]) details.aod-section').forEach((d) => { d.open = ouvrir; });
     }),
   );
-  // Lien direct vers une section (#clinique…) : on l'ouvre.
-  const cible = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+  // Lien direct vers une section (#clinique…) : on l'ouvre dans la version affichée.
+  const ancre = location.hash && location.hash !== '#detaillee' ? decodeURIComponent(location.hash.slice(1)) : '';
+  const cible = ancre ? document.querySelector<HTMLElement>(`.aod-fiche:not([hidden]) [id="${CSS.escape(ancre)}"]`) : null;
   cible?.closest('details')?.setAttribute('open', '');
 </script>
