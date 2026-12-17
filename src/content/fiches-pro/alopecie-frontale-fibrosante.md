@@ -2,7 +2,7 @@
 titre: Alopécie frontale fibrosante
 famille: autres
 statut: brouillon
-chapo: Alopécie cicatricielle primitive lymphocytaire, variante du lichen plan pilaire, qui fait reculer en bande la lisière frontotemporale et efface les sourcils, surtout chez la femme ménopausée. Devenue la plus fréquente des alopécies cicatricielles en consultation spécialisée, elle détruit définitivement les follicules : l'enjeu est de la reconnaître tôt et de la stabiliser.
+chapo: "Alopécie cicatricielle primitive lymphocytaire, variante du lichen plan pilaire, qui fait reculer en bande la lisière frontotemporale et efface les sourcils, surtout chez la femme ménopausée. Devenue la plus fréquente des alopécies cicatricielles en consultation spécialisée, elle détruit définitivement les follicules : l'enjeu est de la reconnaître tôt et de la stabiliser."
 essentiel: []
 sources:
   - titre: "Statement from the frontal fibrosing alopecia international expert alliance: SOFFIA 2024"
