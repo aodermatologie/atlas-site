@@ -1,5 +1,5 @@
 ---
-titre: "Syndrome VEXAS"
+titre: "VEXAS (syndrome)"
 famille: inflammatoires
 statut: brouillon
 chapo: "Le syndrome VEXAS (Vacuoles, E1 enzyme, X-linked, Autoinflammatory, Somatic) est un syndrome auto-inflammatoire acquis de l'adulte lié à des variants somatiques d'UBA1, gène du chromosome X."

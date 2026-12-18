@@ -1,5 +1,5 @@
 ---
-titre: Syndrome de prédisposition tumorale BAP1
+titre: "BAP1 (syndrome de prédisposition tumorale)"
 famille: genodermatoses
 statut: brouillon
 chapo: "Le syndrome de prédisposition tumorale BAP1 (BAP1-TPDS) est une prédisposition autosomique dominante aux mélanomes uvéal et cutané, au mésothéliome pleural et péritonéal et au carcinome rénal à cellules claires, due à un variant constitutionnel pathogène du gène suppresseur de tumeur BAP1. Le dermatologue est souvent le premier à l'évoquer, devant des tumeurs mélanocytaires BAP1-inactivées (BAPomes) multiples, des onychopapillomes multiples ou l'association d'un mélanome cutané à un mélanome uvéal, un mésothéliome ou un cancer du rein ; l'enjeu est d'orienter vers la génétique et d'organiser une surveillance pluridisciplinaire du porteur et de ses apparentés."

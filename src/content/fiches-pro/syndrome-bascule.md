@@ -1,5 +1,5 @@
 ---
-titre: Syndrome BASCULE
+titre: "BASCULE (syndrome)"
 famille: autres
 statut: brouillon
 chapo: "Le syndrome BASCULE (Bier anaemic spots, cyanosis and urticaria-like eruption) est une dermatose vasomotrice bénigne, décrite en 2016 à Montpellier, qui associe en position debout des taches anémiques de Bier, une cyanose déclive et des papules urticariennes rouge-orangé des membres inférieurs, réversibles en quelques minutes en décubitus. Son diagnostic est clinique, par l'épreuve d'orthostatisme au cabinet ; l'enjeu est d'éviter des explorations inutiles chez le nourrisson et de rechercher, chez l'adolescent, une intolérance orthostatique ou un syndrome de tachycardie posturale (POTS) associés."

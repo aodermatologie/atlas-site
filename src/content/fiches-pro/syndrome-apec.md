@@ -1,5 +1,5 @@
 ---
-titre: Syndrome APEC (exanthème périflexural asymétrique de l'enfant)
+titre: "APEC (syndrome)"
 famille: infections
 statut: brouillon
 chapo: "Éruption paravirale bénigne du jeune enfant, aussi appelée exanthème latéro-thoracique unilatéral : elle débute d'un seul côté, près de l'aisselle, s'étend de façon centrifuge et guérit seule en 3 à 6 semaines. L'enjeu est de la reconnaître pour éviter les examens et traitements inutiles, et de ne pas méconnaître un diagnostic différentiel sérieux."
