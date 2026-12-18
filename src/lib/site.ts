@@ -15,10 +15,10 @@ export type IdModule = (typeof MODULES)[number]['id'];
 export const MEDIA = String(import.meta.env.PUBLIC_MEDIA_URL ?? '/medias').replace(/\/$/, '');
 
 export const estPubliee = (f: CollectionEntry<'fiches'>) => f.data.statut !== 'a-rediger';
-/** La version détaillée n'est montrée qu'une fois relue ; un brouillon reste dans le dépôt sans page. */
-export const estProPubliee = (f: CollectionEntry<'fichesPro'>) => f.data.statut === 'relue';
+/** Version détaillée : publiée dès le brouillon (bandeau « En relecture »), comme la fiche courte. */
+export const estProPubliee = (f: CollectionEntry<'fichesPro'>) => f.data.statut !== 'a-rediger';
 
-/** Identifiants des pathologies qui ont une page : fiche courte publiée, ou version détaillée relue. */
+/** Identifiants des pathologies qui ont une page : fiche courte ou version détaillée publiée. */
 export async function idsAvecPage(): Promise<Set<string>> {
   const [fiches, pros] = await Promise.all([getCollection('fiches', estPubliee), getCollection('fichesPro', estProPubliee)]);
   return new Set([...fiches, ...pros].map((f) => f.id));

@@ -1,6 +1,6 @@
 ---
-// Fiche d'une pathologie. Une page existe dès que la fiche courte est publiée (« brouillon » ou « relue »)
-// ou que sa version détaillée (src/content/fiches-pro/) est « relue ». Quand les deux existent, un sélecteur
+// Fiche d'une pathologie. Une page existe dès que la fiche courte ou sa version détaillée (src/content/fiches-pro/)
+// est publiée (« brouillon », avec le bandeau « En relecture », ou « relue »). Quand les deux existent, un sélecteur
 // passe de l'une à l'autre ; « #detaillee » dans l'adresse ouvre directement la version détaillée.
 // Sections repliables fermées par défaut (<details>), « Tout déplier / Tout replier » en tête.
 // Les photos s'insèrent à l'endroit de la ligne « [[photos]] » de chaque version (en général dans « Clinique »),
@@ -50,7 +50,7 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
     <article class="aod-colonne-principale">
       <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
-        {courte?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
+        {versions[0]?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
         <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
         {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
@@ -69,6 +69,7 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
 
       {versions.map((v, i) => (
         <div class="aod-fiche" data-contenu={v.id} hidden={i > 0}>
+          {i > 0 && v.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
           <Fragment set:html={v.avant} />
           {v.photosDansLeTexte && photos.length > 0 && <div class="aod-photos-dans-texte"><PhotosFiche client:idle photos={photos} /></div>}
           <Fragment set:html={v.apres} />

@@ -43,8 +43,8 @@ const fiches = defineCollection({
   schema: modeleFiche,
 });
 
-// Version détaillée (« pro ») : même identifiant que la fiche courte. Elle n'est affichée qu'au statut « relue » ;
-// « brouillon » reste dans le dépôt sans page, le temps de la relecture.
+// Version détaillée (« pro ») : même identifiant que la fiche courte, mêmes statuts
+// (« brouillon » est publiée avec le bandeau « En relecture »).
 const fichesPro = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro' }),
   schema: modeleFiche,
