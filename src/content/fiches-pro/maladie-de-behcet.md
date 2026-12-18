@@ -380,7 +380,7 @@ Les traitements locaux soulagent les poussées d'aphtes et de lésions cutanées
 
 ### Ulcères génitaux
 
-- Dermocorticoïdes de classe forte ou très forte (classes I ou II dans la nomenclature française) sur l'ulcère [1].
+- Dermocorticoïdes d'activité très forte ou forte (classe I ou II de la nomenclature française) sur l'ulcère [1].
 - Lidocaïne gel pour les ulcères génitaux très douloureux [1].
 - Pimécrolimus crème deux fois par jour pendant 7 jours : cicatrisation en 7 jours ou moins chez 18 patients sur 45 contre 4 sur 45 sous placebo, durée moyenne de cicatrisation 10,7 contre 20,7 jours (essai randomisé chez 90 patients sous colchicine) ; utilisation hors AMM [49].
 - Sucralfate : réduction de la douleur et de la durée de cicatrisation des ulcères génitaux [47].
