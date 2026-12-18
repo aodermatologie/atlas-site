@@ -31,7 +31,11 @@ const photos = await photosAffichees((p) => p.data.pathologie.id === fiche.id);
 const nbPhotos = photos.length === 1 ? '1 photo' : `${photos.length} photos`;
 type Version = { id: string; libelle: string; data: CollectionEntry<'fiches'>['data']; avant: string; apres: string; photosDansLeTexte: boolean };
 function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> | CollectionEntry<'fichesPro'>): Version {
-  const html = (entree.rendered?.html ?? '').replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '');
+  const html = (entree.rendered?.html ?? '')
+    .replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '')
+    // Chaque tableau dans un cadre arrondi qui défile horizontalement (.aod-tableau) : la page garde sa largeur.
+    .replace(/<table>/g, '<div class="aod-tableau" tabindex="0" role="region" aria-label="Tableau, défilable horizontalement"><table>')
+    .replace(/<\/table>/g, '</table></div>');
   const [avant, ...reste] = html.split(/<div data-aod-photos=""><\/div>/);
   return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
 }

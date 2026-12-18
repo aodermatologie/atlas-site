@@ -53,6 +53,8 @@ details.aod-section[open] > summary .aod-section__chevron { transform: rotate(18
 
 @media (max-width: 760px) {
   .aod-deux-colonnes { flex-direction: column; gap: 20px; }
+  /* En colonne, sans cette largeur, un contenu large (tableau) étirait la fiche au-delà de l'écran. */
+  .aod-colonne-principale { width: 100%; }
   .aod-colonne-laterale { position: static; flex: 0 0 auto; width: 100%; padding: 14px; }
   .aod-liste-patho--repliee { display: none; }
   .aod-bouton-liste { display: inline-flex; }
@@ -129,4 +131,22 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 @media (max-width: 760px) {
   .aod-lupus-attente__titre { font-size: var(--aod-t-titre-2-mobile); }
   .aod-lupus-attente__loup { zoom: .72; }
+}
+
+/* Tableaux des fiches : cadre aux bords arrondis qui défile horizontalement à l'intérieur ;
+   la page garde sa largeur (plus de dézoom sur téléphone). La première colonne reste visible pendant le défilement. */
+.aod-tableau { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; border: 1px solid var(--aod-bordure); border-radius: 14px; background: var(--aod-surface); }
+.aod-tableau table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; font-size: 15px; line-height: 1.45; }
+.aod-tableau th, .aod-tableau td { min-width: 9rem; max-width: 22rem; padding: 10px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--aod-bordure); }
+.aod-tableau th { background: var(--aod-surface-beige); font-weight: 600; }
+.aod-tableau tr:last-child td { border-bottom: 0; }
+.aod-tableau th + th, .aod-tableau td + td { border-left: 1px solid var(--aod-bordure); }
+.aod-tableau th:first-child, .aod-tableau td:first-child { position: sticky; left: 0; z-index: 1; min-width: 7.5rem; max-width: 12rem; }
+.aod-tableau td:first-child { background: var(--aod-surface); font-weight: 600; }
+/* Les longues adresses des références ne doivent pas non plus élargir la page. */
+.aod-section__contenu a { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .aod-tableau table { font-size: 14px; }
+  .aod-tableau th, .aod-tableau td { min-width: 8rem; padding: 9px 11px; }
+  .aod-tableau th:first-child, .aod-tableau td:first-child { min-width: 6.5rem; max-width: 8.5rem; }
 }
