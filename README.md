@@ -100,6 +100,7 @@ Mise en forme :
 - Il y a trois encadrés : `> [!ALERTE]`, `> [!PRECAUTION]` et `> [!RETENIR]`.
 - Une ligne `[[photos]]` place les photos de la pathologie à cet endroit, en général dans « Clinique ». Le nombre de photos s'ajoute au sous-titre de la section (« … · 3 photos »). Sans cette ligne, les photos vont dans une section « Photos » en fin de fiche.
 - Pas d'image dans le Markdown : les photos passent toutes par `photos.yaml`.
+- Un schéma est un SVG écrit dans le Markdown, sur une seule ligne, dans `<figure class="aod-schema"><div class="aod-schema__cadre">…</div></figure>`, avec les couleurs du site (`var(--aod-…)`).
 
 Si une fiche ne respecte pas le modèle, la construction s'arrête et dit pourquoi, par exemple une famille inconnue ou une photo sans consentement.
 

@@ -143,6 +143,12 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-tableau th + th, .aod-tableau td + td { border-left: 1px solid var(--aod-bordure); }
 .aod-tableau th:first-child, .aod-tableau td:first-child { position: sticky; left: 0; z-index: 1; min-width: 7.5rem; max-width: 12rem; }
 .aod-tableau td:first-child { background: var(--aod-surface); font-weight: 600; }
+/* Schémas des fiches (SVG dans le Markdown, aux couleurs du site) : même cadre que les tableaux ;
+   sur téléphone, le schéma garde une taille lisible et défile dans son cadre. */
+.aod-schema { margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
+.aod-schema__cadre { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; border: 1px solid var(--aod-bordure); border-radius: 14px; background: var(--aod-surface); }
+.aod-schema svg { display: block; width: 100%; min-width: 680px; height: auto; font-family: var(--aod-font-texte); }
+.aod-schema figcaption { font-size: var(--aod-t-legende); color: var(--aod-texte-3); }
 /* Les longues adresses des références ne doivent pas non plus élargir la page. */
 .aod-section__contenu a { overflow-wrap: anywhere; }
 @media (max-width: 600px) {
