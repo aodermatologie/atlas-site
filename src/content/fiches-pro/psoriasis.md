@@ -467,7 +467,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Méthotrexate
 
 > [!RESUME]
-> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Surveillance : hémogramme, transaminases, créatinine \[24\].
+> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Cotrimoxazole : déconseillé jusqu'à 20 mg par semaine, contre-indiqué au-delà \[77\]. Surveillance : hémogramme, transaminases, créatinine \[24\].
 
 > [!FICHE] [Méthotrexate](/pathologies/methotrexate)
 
@@ -838,7 +838,7 @@ Les recommandations françaises 2025 couvrent le projet de grossesse, la grosses
 - **France Psoriasis** : association de patients créée en 1983, reconnue d'utilité publique depuis 1999 \[75\]. Site francepsoriasis.org ; ligne d'écoute au 01 42 39 02 55 \[76\].
 - **Éducation thérapeutique** : associations et programmes d'éducation aident le patient à approfondir ses connaissances et à trouver des réponses au quotidien \[76\].
 
-## Références | 76 références
+## Références | 77 références
 
 1. Hawkes JE, Chan TC, Krueger JG. Psoriasis pathogenesis and the development of novel targeted immune therapies. J Allergy Clin Immunol. 2017;140(3):645-53. doi:10.1016/j.jaci.2017.07.004. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5600287/)
 2. Richard MA, Corgibet F, Beylot-Barry M, Barbaud A, Bodemer C, Chaussade V, et al. Sex- and age-adjusted prevalence estimates of five chronic inflammatory skin diseases in France: results of the « OBJECTIFS PEAU » study. J Eur Acad Dermatol Venereol. 2018;32(11):1967-71. doi:10.1111/jdv.14959. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29569785/)
@@ -916,3 +916,4 @@ Les recommandations françaises 2025 couvrent le projet de grossesse, la grosses
 74. Halioua B, Sid-Mohand D, Roussel ME, Maury-le-Breton A, de Fontaubert A, Stalder JF. Extent of misconceptions, negative prejudices and discriminatory behaviour to psoriasis patients in France. J Eur Acad Dermatol Venereol. 2016;30(4):650-4. doi:10.1111/jdv.13095. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25827464/)
 75. AP-HP. Associations : France Psoriasis. [Lien](https://www.aphp.fr/associations/france-psoriasis)
 76. Charles B. Vivre avec un psoriasis. Rev Prat. [Lien](https://www.larevuedupraticien.fr/article/vivre-avec-un-psoriasis)
+77. ANSM. Thésaurus des interactions médicamenteuses, septembre 2023 (dernière version, plus mise à jour). Méthotrexate + triméthoprime. [PDF](https://ansm.sante.fr/uploads/2023/09/15/20230915-thesaurus-interactions-medicamenteuses-septembre-2023.pdf)
