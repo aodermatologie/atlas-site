@@ -249,58 +249,43 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo-ald small { font-size: 13px; font-weight: 400; color: var(--aod-texte-3); }
 
 /* La feuille : une feuille de papier (blanche, même en mode sombre) ; à l'impression, une page A4.
-   Modèle classique par défaut ; .aod-ordo--bizone (case ALD) : modèle Cerfa 14465*01. */
+   Deux modèles de même présentation : ordonnance simple (deux cadres, prescripteur et patient) ;
+   .aod-ordo--bizone (case ALD) : Cerfa 14465*01. Cadres et titres en Times, prescriptions dans la police du site. */
 .aod-ordo {
-  --ordo-encre: #1B1B1F; --ordo-gris: #6B6B73; --ordo-trait: #B9B9C2; --ordo-accent: #1F5F66; --ordo-filigrane: #E3ECEC;
-  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 20px; padding: 22px 20px 24px;
+  --ordo-encre: #1B1B1F; --ordo-gris: #6B6B73; --ordo-trait: #B9B9C2;
+  display: flex; flex-direction: column; gap: 12px; padding: 22px 20px 24px;
   border: 1px solid var(--aod-bordure); border-radius: 6px; background: #fff; color: var(--ordo-encre);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); font-size: 15px; line-height: 1.45;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); font-family: "Times New Roman", Times, serif; font-size: 15px; line-height: 1.45;
 }
-.aod-ordo > :not(.aod-ordo__filigrane) { position: relative; }
-.aod-ordo:not(.aod-ordo--bizone) .aod-ordo__bizone, .aod-ordo--bizone .aod-ordo__classique, .aod-ordo--bizone .aod-ordo__filigrane { display: none !important; }
+.aod-ordo:not(.aod-ordo--bizone) .aod-ordo__bizone, .aod-ordo--bizone .aod-ordo__classique { display: none !important; }
 .aod-ordo input[type="text"] {
-  border: 0; border-bottom: 1px dashed var(--ordo-trait); background: transparent; color: inherit; font: inherit; padding: 1px 2px; min-width: 0;
+  border: 0; border-bottom: 1px dashed var(--ordo-trait); background: transparent; color: inherit; padding: 1px 2px; min-width: 0;
+  font-family: var(--aod-font-texte); font-size: 15px;
 }
 .aod-ordo input[type="text"]:focus { outline: none; border-bottom: 1px solid var(--aod-action); }
-
-/* Classique */
-.aod-ordo__filigrane { position: absolute; left: 50%; top: 52%; width: 34%; max-width: 190px; transform: translate(-50%, -50%); color: var(--ordo-filigrane); pointer-events: none; }
-.aod-ordo__tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 24px; }
-.aod-ordo__prescripteur { display: flex; flex-direction: column; gap: 6px; flex: 0 1 260px; }
-.aod-ordo__titre { font-size: 26px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ordo-accent); }
-.aod-ordo__etiquette { font-size: 12px; font-weight: 700; color: var(--ordo-accent); }
-.aod-ordo__tampon { height: 96px; border: 1.5px solid var(--ordo-accent); border-radius: 4px; opacity: 0.6; }
-.aod-ordo__patient { display: flex; flex-direction: column; gap: 8px; flex: 1 1 220px; max-width: 320px; padding-top: 40px; }
-.aod-ordo__patient label { display: flex; align-items: baseline; gap: 6px; font-size: 13px; color: var(--ordo-accent); }
-.aod-ordo__patient input { flex: 1 1 auto; font-size: 15px; color: var(--ordo-encre); }
-@media (max-width: 600px) { .aod-ordo__patient { padding-top: 0; } }
-.aod-ordo__pied { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
-.aod-ordo__nombre {
-  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; min-width: 74px;
-  border: 1px solid var(--ordo-trait); border-radius: 4px; font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ordo-gris);
-}
-.aod-ordo__nombre b { font-size: 20px; color: var(--ordo-encre); letter-spacing: 0; }
-.aod-ordo__date-signature { display: flex; flex-direction: column; gap: 8px; min-width: 210px; font-size: 13px; color: var(--ordo-accent); }
-.aod-ordo__date-signature label { display: flex; align-items: baseline; gap: 6px; }
-.aod-ordo__date-signature input { flex: 1 1 auto; font-size: 15px; color: var(--ordo-encre); }
-.aod-ordo__date-signature > span { padding-bottom: 46px; }
+.aod-ordo__simple-titre { text-align: center; font-size: 28px; color: #7A7A7A; line-height: 1.15; }
+.aod-ordo__cadre--champs { align-items: stretch; gap: 6px; text-align: left; }
+.aod-ordo__cadre--champs .aod-ordo__cadre-titre { text-align: center; }
+.aod-ordo__cadre--champs label { display: flex; align-items: baseline; gap: 6px; font-size: 13px; }
+.aod-ordo__cadre--champs input { flex: 1 1 auto; }
+.aod-ordo__date { align-self: flex-end; }
+.aod-ordo__date input { width: 170px; }
+.aod-ordo__signature { align-self: flex-end; min-width: 170px; padding-bottom: 40px; font-size: 13px; color: var(--ordo-gris); text-align: center; }
 
 /* Lignes de prescription */
 .aod-ordo__corps { display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto; }
-.aod-ordo__lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.aod-ordo__lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-family: var(--aod-font-texte); }
 .aod-ordo__rubrique { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ordo-gris); }
 .aod-ordo__ligne { display: flex; align-items: flex-start; gap: 10px; }
 .aod-ordo__ligne::before { content: "–"; color: var(--ordo-gris); }
 .aod-ordo__ligne:has(.aod-ordo__case)::before { content: none; }
-.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--ordo-accent); flex: 0 0 auto; }
+.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
 .aod-ordo__texte { display: flex; flex-direction: column; gap: 2px; }
 .aod-ordo__note { font-size: 13px; color: var(--ordo-gris); }
 .aod-ordo__ligne--off .aod-ordo__texte > span:first-child { color: var(--ordo-gris); text-decoration: line-through; }
 .aod-ordo__valeur { font-weight: 700; }
 
-/* Bizone (Cerfa 14465*01) */
-.aod-ordo--bizone { gap: 12px; font-family: "Times New Roman", Times, serif; }
-.aod-ordo--bizone .aod-ordo__ligne, .aod-ordo--bizone input[type="text"] { font-family: var(--aod-font-texte); }
+/* Cadres, zones et mentions (les deux modèles ; bizone : Cerfa 14465*01) */
 .aod-ordo__cerfa { display: flex; flex-direction: column; gap: 10px; }
 .aod-ordo__cerfa-haut { display: flex; align-items: flex-start; gap: 14px; }
 .aod-ordo__cerfa-num { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; white-space: nowrap; }
@@ -323,9 +308,6 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo__cases > span { width: 11px; border-left: 1px solid #8A8A8A; }
 .aod-ordo__cases > span:last-child { border-right: 1px solid #8A8A8A; }
 .aod-ordo__zone-titre { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; border-top: 2px solid #000; border-bottom: 2px solid #000; text-align: center; font-size: 13px; }
-.aod-ordo__date-bizone { align-self: flex-end; }
-.aod-ordo__date-bizone input { width: 170px; }
-.aod-ordo__signature-bizone { align-self: flex-end; min-width: 170px; padding-bottom: 40px; font-size: 13px; color: var(--ordo-gris); text-align: center; }
 .aod-ordo__cerfa-bas { display: flex; flex-direction: column; gap: 10px; }
 .aod-ordo__zone-vide { min-height: 120px; }
 .aod-ordo__fraude { margin: 0; padding-top: 6px; border-top: 1px solid #000; max-width: 100%; font-size: 11px; }
@@ -339,11 +321,9 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   .aod-ordo-page { max-width: none; }
   .aod-ordo {
     min-height: 276mm; padding: 4mm 6mm; border: 0; border-radius: 0; box-shadow: none; font-size: 11.5pt;
-    print-color-adjust: exact; -webkit-print-color-adjust: exact;
   }
-  .aod-ordo__tete { flex-wrap: nowrap; }
-  .aod-ordo__filigrane { width: 60mm; max-width: none; }
   .aod-ordo__cadres { flex-wrap: nowrap; }
+  .aod-ordo__corps { flex: 1 1 auto; }
   .aod-ordo--bizone .aod-ordo__corps { flex: 1.1 1 0; }
   .aod-ordo--bizone .aod-ordo__cerfa-bas { flex: 1 1 0; }
   .aod-ordo__zone-vide { flex: 1 1 auto; }
