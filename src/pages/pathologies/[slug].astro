@@ -142,18 +142,29 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
   function montrer(id: string) {
     boutonsVersion.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.version === id)));
     const fiches = contenus();
-    // Une seule fiche avec résumés : on change de mode ; sinon, on montre l'une des deux fiches.
-    if (fiches.length === 1 && fiches[0].dataset.mode) fiches[0].dataset.mode = id;
-    else fiches.forEach((c) => { c.hidden = c.dataset.contenu !== id; });
+    // Une seule fiche avec résumés : toutes ses sections passent en concis ou en précis ;
+    // sinon, on montre l'une des deux fiches.
+    if (fiches.length === 1 && fiches[0].dataset.mode) {
+      fiches[0].dataset.mode = id;
+      fiches[0].querySelectorAll<HTMLElement>('.aod-section[data-niveau], .aod-bloc[data-niveau]').forEach((c) => regler(c, id === 'detaillee' ? 'precis' : 'concis'));
+    } else fiches.forEach((c) => { c.hidden = c.dataset.contenu !== id; });
   }
-  // « Voir le détail » : déplie le texte complet d'une seule section ou d'un seul bloc, en version courte.
-  document.querySelectorAll<HTMLButtonElement>('.aod-voir-detail').forEach((bouton) =>
+  // Sélecteur « Concis | Précis » d'une section ou d'un bloc : résumé seul, ou résumé puis texte complet.
+  function selecteur(conteneur: HTMLElement) {
+    return conteneur.classList.contains('aod-bloc')
+      ? conteneur.querySelector(':scope > .aod-bloc__tete > .aod-niveau')
+      : conteneur.querySelector(':scope > .aod-section__contenu > .aod-niveau');
+  }
+  function regler(conteneur: HTMLElement, niveau: string) {
+    conteneur.dataset.niveau = niveau;
+    selecteur(conteneur)?.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.niveau === niveau)));
+  }
+  document.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((bouton) =>
     bouton.addEventListener('click', () => {
-      const parent = bouton.parentElement;
-      const cible = parent?.classList.contains('aod-bloc') ? parent : bouton.closest('.aod-section');
-      const ouvert = cible?.classList.toggle('aod-deplie') ?? false;
-      bouton.setAttribute('aria-expanded', String(ouvert));
-      bouton.textContent = ouvert ? 'Masquer le détail' : 'Voir le détail';
+      const groupe = bouton.parentElement;
+      const tete = groupe?.parentElement;
+      const conteneur = tete?.classList.contains('aod-bloc__tete') ? tete.parentElement : groupe?.closest<HTMLElement>('.aod-section');
+      if (conteneur) regler(conteneur, bouton.dataset.niveau ?? 'concis');
     }),
   );
   boutonsVersion.forEach((bouton) =>

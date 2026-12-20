@@ -161,15 +161,37 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 /* Spécificité plus forte que « .aod-section__contenu ul { margin: 0 } », pour garder l'espace après un tableau. */
 .aod-section__contenu .aod-resume > * + *, .aod-section__contenu .aod-detail > * + *, .aod-section__contenu .aod-bloc > * + * { margin-top: 14px; }
 .aod-resume__etiquette { display: none; font-size: var(--aod-t-etiquette); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aod-texte-3); }
-.aod-bloc > h3 { margin: 0; }
-.aod-voir-detail { align-self: flex-start; padding-left: 0; }
-.aod-fiche[data-mode="courte"] .aod-detail { display: none; }
-.aod-fiche[data-mode="courte"] .aod-section.aod-deplie > .aod-section__contenu > .aod-detail,
-.aod-fiche[data-mode="courte"] .aod-bloc.aod-deplie > .aod-detail { display: block; }
-.aod-fiche[data-mode="detaillee"] .aod-voir-detail { display: none; }
-.aod-fiche[data-mode="detaillee"] .aod-resume {
+.aod-bloc > h3, .aod-bloc__tete > h3 { margin: 0; }
+.aod-bloc__tete { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+
+/* Sélecteur « Concis | Précis » : petit rectangle ; liseré rose néon sur « Précis » quand il est choisi. */
+.aod-niveau {
+  display: flex; width: fit-content; flex: 0 0 auto; gap: 2px; padding: 2px;
+  border: 1px solid var(--aod-bordure); border-radius: 8px; background: var(--aod-surface);
+}
+/* À droite, même quand un titre long fait passer le sélecteur à la ligne. */
+.aod-section__contenu > .aod-niveau, .aod-bloc__tete > .aod-niveau { margin-left: auto; }
+.aod-niveau__choix {
+  min-height: 32px; padding: 0 12px; border: 1.5px solid transparent; border-radius: 6px;
+  background: transparent; color: var(--aod-texte-2); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.aod-niveau__choix:hover { color: var(--aod-texte); }
+.aod-niveau__choix[aria-pressed="true"] { background: var(--aod-surface-beige); color: var(--aod-texte); }
+.aod-niveau__choix[data-niveau="precis"][aria-pressed="true"] {
+  background: transparent; border-color: #FF2E97;
+  box-shadow: 0 0 6px rgba(255, 46, 151, 0.55), inset 0 0 4px rgba(255, 46, 151, 0.2);
+}
+.aod-niveau__choix:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
+
+/* Concis : le résumé seul. Précis : le résumé en encadré « En bref », puis le texte complet. */
+.aod-section[data-niveau="concis"] > .aod-section__contenu > .aod-detail,
+.aod-bloc[data-niveau="concis"] > .aod-detail { display: none; }
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume,
+.aod-bloc[data-niveau="precis"] > .aod-resume {
   display: flex; flex-direction: column; gap: 6px; padding: 14px 16px;
   border-radius: var(--aod-r-photo); background: var(--aod-surface-beige);
 }
-.aod-fiche[data-mode="detaillee"] .aod-resume > * + * { margin-top: 0; }
-.aod-fiche[data-mode="detaillee"] .aod-resume__etiquette { display: block; }
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > * + *,
+.aod-bloc[data-niveau="precis"] > .aod-resume > * + * { margin-top: 0; }
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > .aod-resume__etiquette,
+.aod-bloc[data-niveau="precis"] > .aod-resume > .aod-resume__etiquette { display: block; }
