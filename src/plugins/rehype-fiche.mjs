@@ -87,7 +87,7 @@ function lireResume(node) {
   ]);
 }
 
-// Sélecteur à deux icônes, à côté du titre : joystick = Concis, manette complète = Précis (images dans public/icones/).
+// Sélecteur à deux icônes, à côté du titre : joystick = Concis, manette = Précis (images dans public/icones/).
 const choixIcone = (niveau, nom, presse) =>
   el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: niveau, ariaPressed: String(presse), ariaLabel: nom, title: nom },
     [el('span', { className: ['aod-niveau__icone'], ariaHidden: 'true' }, [])]);
