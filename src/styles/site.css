@@ -329,6 +329,7 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   .aod-ordo__zone-vide { flex: 1 1 auto; }
   .aod-ordo__case, .aod-ordo__note, .aod-ordo__ligne--off { display: none !important; }
   .aod-ordo__ligne:has(.aod-ordo__case)::before { content: "–"; }
-  .aod-ordo input[type="text"] { border-bottom-color: #C8C8D0; outline: none; box-shadow: none; }
+  .aod-ordo__libelle { display: none; }
+  .aod-ordo input[type="text"] { border-bottom: 0; outline: none; box-shadow: none; }
   .aod-ordo input[type="text"]::placeholder { color: transparent; }
 }

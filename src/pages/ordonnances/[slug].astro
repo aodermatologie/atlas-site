@@ -61,7 +61,8 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
       </div>
     </div>
 
-    <!-- Deux modèles : ordonnance simple (deux cadres, prescripteur et patient), ou bizone (case ALD, Cerfa 14465*01). -->
+    <!-- Deux modèles : ordonnance simple (deux cadres, prescripteur et patient), ou bizone (case ALD, Cerfa 14465*01).
+         Les libellés des champs (.aod-ordo__libelle) et les traits de saisie ne s'impriment pas : seules les valeurs saisies. -->
     <section class="aod-ordo" aria-label="Ordonnance" data-ordo>
       <div class="aod-ordo__classique aod-ordo__cerfa">
         <div class="aod-ordo__simple-titre">Ordonnance</div>
@@ -73,9 +74,9 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
           </div>
           <div class="aod-ordo__cadre aod-ordo__cadre--champs">
             <span class="aod-ordo__cadre-titre">Identification du patient</span>
-            <label>Nom <input type="text" data-patient="nom" aria-label="Nom du patient" /></label>
-            <label>Prénom <input type="text" data-patient="prenom" aria-label="Prénom du patient" /></label>
-            <label>Né(e) le <input type="text" data-patient="naissance" aria-label="Date de naissance" placeholder="jj/mm/aaaa" /></label>
+            <label><span class="aod-ordo__libelle">Nom</span> <input type="text" data-patient="nom" aria-label="Nom du patient" /></label>
+            <label><span class="aod-ordo__libelle">Prénom</span> <input type="text" data-patient="prenom" aria-label="Prénom du patient" /></label>
+            <label><span class="aod-ordo__libelle">Né(e) le</span> <input type="text" data-patient="naissance" aria-label="Date de naissance" placeholder="jj/mm/aaaa" /></label>
           </div>
         </div>
         <div class="aod-ordo__zone-titre"><b>Prescriptions</b></div>
@@ -136,7 +137,7 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
             </li>
           ))}
         </ul>
-        <div class="aod-ordo__signature">Signature</div>
+        <div class="aod-ordo__signature"><span class="aod-ordo__libelle">Signature</span></div>
       </div>
 
       <div class="aod-ordo__bizone aod-ordo__cerfa-bas">
