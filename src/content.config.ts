@@ -13,6 +13,8 @@ export const FAMILLES = {
   autres: 'Auto-immunité, pigmentation et phanères',
   therapeutiques: 'Toxicités des traitements',
   semiologie: 'Sémiologie et situations cliniques',
+  // Fiches transversales d'un médicament, communes à plusieurs pathologies (essai : méthotrexate).
+  medicaments: 'Médicaments',
 } as const;
 
 export const LOCALISATIONS = ['Cuir chevelu', 'Visage', 'Tronc', 'Membres', 'Mains', 'Pieds', 'Ongles', 'Plis', 'Muqueuses', 'Organes génitaux'] as const;

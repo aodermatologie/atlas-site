@@ -156,3 +156,20 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   .aod-tableau th, .aod-tableau td { min-width: 8rem; padding: 9px 11px; }
   .aod-tableau th:first-child, .aod-tableau td:first-child { min-width: 6.5rem; max-width: 8.5rem; }
 }
+
+/* Version courte intégrée (« > [!RESUME] » dans une fiche détaillée, voir rehype-fiche.mjs) */
+/* Spécificité plus forte que « .aod-section__contenu ul { margin: 0 } », pour garder l'espace après un tableau. */
+.aod-section__contenu .aod-resume > * + *, .aod-section__contenu .aod-detail > * + *, .aod-section__contenu .aod-bloc > * + * { margin-top: 14px; }
+.aod-resume__etiquette { display: none; font-size: var(--aod-t-etiquette); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aod-texte-3); }
+.aod-bloc > h3 { margin: 0; }
+.aod-voir-detail { align-self: flex-start; padding-left: 0; }
+.aod-fiche[data-mode="courte"] .aod-detail { display: none; }
+.aod-fiche[data-mode="courte"] .aod-section.aod-deplie > .aod-section__contenu > .aod-detail,
+.aod-fiche[data-mode="courte"] .aod-bloc.aod-deplie > .aod-detail { display: block; }
+.aod-fiche[data-mode="detaillee"] .aod-voir-detail { display: none; }
+.aod-fiche[data-mode="detaillee"] .aod-resume {
+  display: flex; flex-direction: column; gap: 6px; padding: 14px 16px;
+  border-radius: var(--aod-r-photo); background: var(--aod-surface-beige);
+}
+.aod-fiche[data-mode="detaillee"] .aod-resume > * + * { margin-top: 0; }
+.aod-fiche[data-mode="detaillee"] .aod-resume__etiquette { display: block; }

@@ -53,6 +53,104 @@ function marquerPhotos(section) {
   sousTitre.children.push(el('span', { dataAodNbPhotos: '' }));
 }
 
+// 4. Version courte intégrée à la version détaillée. Un « > [!RESUME] … » placé juste après un titre « ## »
+//    résume la section ; placé juste après un titre « ### », il résume ce bloc (un médicament, par exemple).
+//    La page affiche alors, en « Version courte », les résumés seuls, chacun avec un bouton « Voir le détail »
+//    qui déplie le texte complet de cette section ou de ce bloc ; en « Version détaillée », tout le texte,
+//    chaque résumé devenant un encadré « En bref ». Une section sans résumé s'affiche en entier dans les deux versions.
+const RESUME = /^\s*\[!RESUME\]\s*/;
+
+function estElement(node, tagName) {
+  return node?.type === 'element' && (!tagName || node.tagName === tagName);
+}
+
+function estVide(node) {
+  return node.type === 'text' && !node.value.trim();
+}
+
+function prochainElement(liste, depuis) {
+  for (let i = depuis; i < liste.length; i++) if (!estVide(liste[i])) return i;
+  return -1;
+}
+
+function lireResume(node) {
+  if (!estElement(node, 'blockquote')) return null;
+  const enfants = node.children.filter((c) => !estVide(c));
+  const premier = enfants[0];
+  const debut = premier?.tagName === 'p' ? premier.children[0] : null;
+  if (!(debut?.type === 'text' && RESUME.test(debut.value))) return null;
+  debut.value = debut.value.replace(RESUME, '');
+  if (!texte(premier).trim()) enfants.shift();
+  return el('div', { className: ['aod-resume'] }, [
+    el('span', { className: ['aod-resume__etiquette'] }, [txt('En bref')]),
+    ...enfants,
+  ]);
+}
+
+const boutonDetail = () =>
+  el('button', { type: 'button', className: ['aod-voir-detail', 'aod-btn', 'aod-btn--discret', 'aod-btn--compact'], ariaExpanded: 'false' }, [txt('Voir le détail')]);
+
+function structurerResumes(section) {
+  const contenu = section.children[1].children;
+  let i = prochainElement(contenu, 0);
+  const resumeSection = i >= 0 ? lireResume(contenu[i]) : null;
+  if (resumeSection) i += 1;
+  const reste = contenu.slice(resumeSection ? i : 0);
+
+  // Découpe : morceaux de texte de la section, et blocs « ### + résumé » jusqu'au titre « ### » suivant.
+  const morceaux = [];
+  let bloc = null;
+  for (let k = 0; k < reste.length; k++) {
+    const n = reste[k];
+    if (estElement(n, 'h3')) {
+      const j = prochainElement(reste, k + 1);
+      const resumeBloc = j >= 0 ? lireResume(reste[j]) : null;
+      if (resumeBloc) {
+        bloc = { titre: n, resume: resumeBloc, detail: [] };
+        morceaux.push(bloc);
+        k = j;
+        continue;
+      }
+      bloc = null;
+    }
+    // Les photos restent visibles dans les deux versions : elles ne vont jamais dans un détail repliable.
+    if (estElement(n, 'div') && n.properties?.dataAodPhotos !== undefined) {
+      morceaux.push({ visible: n });
+      bloc = null;
+      continue;
+    }
+    if (bloc) bloc.detail.push(n);
+    else if (Array.isArray(morceaux.at(-1))) morceaux.at(-1).push(n);
+    else morceaux.push([n]);
+  }
+  if (!resumeSection && !morceaux.some((m) => m.titre)) return;
+
+  const sortie = [];
+  const aDuTexte = (noeuds) => noeuds.some((n) => !estVide(n));
+  if (resumeSection) {
+    sortie.push(resumeSection);
+    if (morceaux.some((m) => Array.isArray(m) && aDuTexte(m))) sortie.push(boutonDetail());
+  }
+  for (const m of morceaux) {
+    if (m.visible) {
+      sortie.push(m.visible);
+    } else if (Array.isArray(m)) {
+      if (!aDuTexte(m)) continue;
+      // Sans résumé de section, le texte de la section reste toujours visible.
+      if (resumeSection) sortie.push(el('div', { className: ['aod-detail'] }, m));
+      else sortie.push(...m);
+    } else {
+      sortie.push(el('div', { className: ['aod-bloc'] }, [
+        m.titre,
+        m.resume,
+        ...(aDuTexte(m.detail) ? [boutonDetail(), el('div', { className: ['aod-detail'] }, m.detail)] : []),
+      ]));
+    }
+  }
+  section.children[1].children = sortie;
+  section.properties.className = [...section.properties.className, 'aod-section--resumee'];
+}
+
 export default function rehypeFiche() {
   return (arbre) => {
     const sortie = [];
@@ -81,6 +179,7 @@ export default function rehypeFiche() {
       if (section) section.children[1].children.push(node);
       else sortie.push(node);
     }
+    for (const n of sortie) if (estElement(n, 'details')) structurerResumes(n);
     arbre.children = sortie;
   };
 }

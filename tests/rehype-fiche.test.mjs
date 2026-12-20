@@ -52,3 +52,55 @@ test('« [[photos]] » marque l’emplacement des photos et le sous-titre de la 
   const sousTitre = section.children[0].children[0].children[1];
   assert.equal(sousTitre.children[1].properties.dataAodNbPhotos, '');
 });
+
+const resume = (texteResume) => el('blockquote', [t('\n'), el('p', [t(`[!RESUME]\n${texteResume}`)]), t('\n')]);
+const classes = (n) => n.properties?.className ?? [];
+
+test('« > [!RESUME] » après un titre de section : résumé, bouton, puis détail repliable', () => {
+  const arbre = { type: 'root', children: [el('h2', [t('Traitement')]), resume('Méthotrexate en référence.'), el('p', [t('Texte complet.')]), el('ul', [])] };
+  rehypeFiche()(arbre);
+  const section = arbre.children[0];
+  assert.ok(classes(section).includes('aod-section--resumee'));
+  const [r, bouton, detail] = section.children[1].children;
+  assert.deepEqual(classes(r), ['aod-resume']);
+  assert.equal(r.children[0].children[0].value, 'En bref');
+  assert.equal(r.children[1].children[0].value, 'Méthotrexate en référence.');
+  assert.equal(bouton.tagName, 'button');
+  assert.ok(classes(bouton).includes('aod-voir-detail'));
+  assert.deepEqual(classes(detail), ['aod-detail']);
+  assert.equal(detail.children.length, 2);
+});
+
+test('« > [!RESUME] » après un titre « ### » : un bloc avec son propre détail', () => {
+  const arbre = { type: 'root', children: [
+    el('h2', [t('Systémiques')]), el('p', [t('Intro.')]),
+    el('h3', [t('Méthotrexate')]), resume('15 mg par semaine.'), el('p', [t('Détail MTX.')]),
+    el('h3', [t('Ciclosporine')]), el('p', [t('Sans résumé.')]),
+  ] };
+  rehypeFiche()(arbre);
+  const contenu = arbre.children[0].children[1].children;
+  assert.equal(contenu[0].children[0].value, 'Intro.', 'sans résumé de section, le texte reste visible');
+  const bloc = contenu[1];
+  assert.deepEqual(classes(bloc), ['aod-bloc']);
+  assert.equal(bloc.children[0].tagName, 'h3');
+  assert.deepEqual(classes(bloc.children[1]), ['aod-resume']);
+  assert.ok(classes(bloc.children[2]).includes('aod-voir-detail'));
+  assert.equal(bloc.children[3].children[0].children[0].value, 'Détail MTX.');
+  assert.equal(contenu[2].tagName, 'h3', 'un « ### » sans résumé ferme le bloc');
+  assert.equal(contenu[3].children[0].value, 'Sans résumé.');
+});
+
+test('les photos restent visibles dans une section résumée', () => {
+  const arbre = { type: 'root', children: [el('h2', [t('Clinique')]), resume('Plaques.'), el('p', [t('a')]), el('p', [t('[[photos]]')]), el('p', [t('b')])] };
+  rehypeFiche()(arbre);
+  const contenu = arbre.children[0].children[1].children;
+  const photos = contenu.find((n) => n.properties?.dataAodPhotos !== undefined);
+  assert.ok(photos, 'le marqueur des photos est un enfant direct du contenu de la section');
+});
+
+test('une section sans aucun résumé ne change pas', () => {
+  const arbre = { type: 'root', children: [el('h2', [t('Références')]), el('ol', [])] };
+  rehypeFiche()(arbre);
+  assert.equal(arbre.children[0].children[1].children[0].tagName, 'ol');
+  assert.ok(!classes(arbre.children[0]).includes('aod-section--resumee'));
+});

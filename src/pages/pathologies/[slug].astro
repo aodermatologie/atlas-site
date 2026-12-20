@@ -2,6 +2,8 @@
 // Fiche d'une pathologie. Une page existe dès que la fiche courte ou sa version détaillée (src/content/fiches-pro/)
 // est publiée (« brouillon », avec le bandeau « En relecture », ou « relue »). Quand les deux existent, un sélecteur
 // passe de l'une à l'autre ; « #detaillee » dans l'adresse ouvre directement la version détaillée.
+// Si la version détaillée contient des résumés par section (« > [!RESUME] »), le sélecteur bascule plutôt
+// entre ses résumés et son texte complet (voir src/plugins/rehype-fiche.mjs).
 // Sections repliables fermées par défaut (<details>), « Tout déplier / Tout replier » en tête.
 // Les photos s'insèrent à l'endroit de la ligne « [[photos]] » de chaque version (en général dans « Clinique »),
 // sinon dans une section « Photos » en fin de fiche.
@@ -39,10 +41,19 @@ function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> 
   const [avant, ...reste] = html.split(/<div data-aod-photos=""><\/div>/);
   return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
 }
-const versions: Version[] = [
-  ...(courte ? [version('courte', 'Version courte', courte)] : []),
-  ...(pro ? [version('detaillee', 'Version détaillée', pro)] : []),
-];
+// Version courte intégrée : quand la version détaillée contient des résumés (« > [!RESUME] », voir rehype-fiche.mjs),
+// une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Version courte ») et le texte complet.
+// Elle remplace alors la fiche courte séparée, s'il y en a une.
+const avecResumes = !!pro && (pro.rendered?.html ?? '').includes('class="aod-resume"');
+const versions: Version[] = avecResumes
+  ? [version('detaillee', 'Version détaillée', pro!)]
+  : [
+      ...(courte ? [version('courte', 'Version courte', courte)] : []),
+      ...(pro ? [version('detaillee', 'Version détaillée', pro)] : []),
+    ];
+const modes = avecResumes
+  ? [{ id: 'courte', libelle: 'Version courte' }, { id: 'detaillee', libelle: 'Version détaillée' }]
+  : versions.map((v) => ({ id: v.id, libelle: v.libelle }));
 const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(x);
 ---
 <Page titre={d.titre} description={d.chapo || undefined} actif="pathologies">
@@ -60,7 +71,7 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
           {d.misAJour ? <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span> : <span />}
           <div class="aod-actions-fiche">
-            {versions.length > 1 && versions.map((v, i) => (
+            {modes.length > 1 && modes.map((v, i) => (
               <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-version={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.libelle}</button>
             ))}
             <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="ouvrir">Tout déplier</button>
@@ -72,7 +83,7 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       {d.essentiel.length > 0 && <Essentiel points={d.essentiel} />}
 
       {versions.map((v, i) => (
-        <div class="aod-fiche" data-contenu={v.id} hidden={i > 0}>
+        <div class="aod-fiche" data-contenu={v.id} data-mode={avecResumes ? 'courte' : undefined} hidden={i > 0}>
           {i > 0 && v.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
           <Fragment set:html={v.avant} />
           {v.photosDansLeTexte && photos.length > 0 && <div class="aod-photos-dans-texte"><PhotosFiche client:idle photos={photos} /></div>}
@@ -124,13 +135,27 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
   .aod-fiche[hidden] { display: none; }
 </style>
 
+
 <script>
   const contenus = () => document.querySelectorAll<HTMLElement>('.aod-fiche[data-contenu]');
   const boutonsVersion = document.querySelectorAll<HTMLButtonElement>('[data-version]');
   function montrer(id: string) {
     boutonsVersion.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.version === id)));
-    contenus().forEach((c) => { c.hidden = c.dataset.contenu !== id; });
+    const fiches = contenus();
+    // Une seule fiche avec résumés : on change de mode ; sinon, on montre l'une des deux fiches.
+    if (fiches.length === 1 && fiches[0].dataset.mode) fiches[0].dataset.mode = id;
+    else fiches.forEach((c) => { c.hidden = c.dataset.contenu !== id; });
   }
+  // « Voir le détail » : déplie le texte complet d'une seule section ou d'un seul bloc, en version courte.
+  document.querySelectorAll<HTMLButtonElement>('.aod-voir-detail').forEach((bouton) =>
+    bouton.addEventListener('click', () => {
+      const parent = bouton.parentElement;
+      const cible = parent?.classList.contains('aod-bloc') ? parent : bouton.closest('.aod-section');
+      const ouvert = cible?.classList.toggle('aod-deplie') ?? false;
+      bouton.setAttribute('aria-expanded', String(ouvert));
+      bouton.textContent = ouvert ? 'Masquer le détail' : 'Voir le détail';
+    }),
+  );
   boutonsVersion.forEach((bouton) =>
     bouton.addEventListener('click', () => {
       const id = bouton.dataset.version ?? 'courte';
