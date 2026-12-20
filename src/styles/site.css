@@ -267,9 +267,11 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo__cadre--champs { align-items: stretch; gap: 6px; text-align: left; }
 .aod-ordo__cadre--champs .aod-ordo__cadre-titre { text-align: center; }
 .aod-ordo__cadre--champs label { display: flex; align-items: baseline; gap: 6px; font-size: 13px; }
-.aod-ordo__cadre--champs input { flex: 1 1 auto; }
-.aod-ordo__date { align-self: flex-end; }
-.aod-ordo__date input { width: 170px; }
+.aod-ordo__cadre--champs input { flex: 1 1 auto; text-align: center; }
+.aod-ordo__date { position: relative; align-self: flex-end; }
+.aod-ordo__date input { width: 170px; min-width: 60px; padding-left: 0; padding-right: 0; }
+/* Sert à mesurer la date (largeur du champ, pour coller la virgule) ; placé à gauche pour ne pas déborder de la page. */
+.aod-ordo__mesure { position: absolute; left: 0; top: 0; visibility: hidden; white-space: pre; font-family: var(--aod-font-texte); font-size: 15px; }
 .aod-ordo__signature { align-self: flex-end; min-width: 170px; padding-bottom: 40px; font-size: 13px; color: var(--ordo-gris); text-align: center; }
 
 /* Lignes de prescription */
@@ -301,8 +303,8 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo__cadre-titre { font-size: 15px; }
 .aod-ordo__cadre i { font-size: 11px; }
 .aod-ordo__cadre > .aod-ordo__cases { margin-top: auto; }
-.aod-ordo__cadre--patient { align-self: center; width: min(100%, 470px); flex: 0 0 auto; }
-.aod-ordo__cadre--patient input[type="text"] { width: 90%; margin: 4px 0 6px; text-align: center; }
+.aod-ordo__cadre--patient { align-self: center; width: fit-content; max-width: 100%; flex: 0 0 auto; }
+.aod-ordo__cadre--patient input[type="text"] { width: 100%; margin: 4px 0 6px; text-align: center; }
 .aod-ordo__immat { display: flex; gap: 10px; }
 .aod-ordo__cases { display: inline-flex; height: 7px; border-bottom: 1px solid #8A8A8A; }
 .aod-ordo__cases > span { width: 11px; border-left: 1px solid #8A8A8A; }
@@ -329,7 +331,7 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   .aod-ordo__zone-vide { flex: 1 1 auto; }
   .aod-ordo__case, .aod-ordo__note, .aod-ordo__ligne--off { display: none !important; }
   .aod-ordo__ligne:has(.aod-ordo__case)::before { content: "–"; }
-  .aod-ordo__libelle { display: none; }
+  .aod-ordo__libelle, .aod-ordo__mesure { display: none; }
   .aod-ordo input[type="text"] { border-bottom: 0; outline: none; box-shadow: none; }
   .aod-ordo input[type="text"]::placeholder { color: transparent; }
 }
