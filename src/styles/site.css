@@ -291,7 +291,7 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo__cerfa { display: flex; flex-direction: column; gap: 10px; }
 .aod-ordo__cerfa-haut { display: flex; align-items: flex-start; gap: 14px; }
 .aod-ordo__cerfa-num { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; white-space: nowrap; }
-/* Logo cerfa : ellipse et mot placés comme sur le modèle (dessin vectoriel, centrage identique à l'écran et à l'impression) */
+/* Logo cerfa (public/icones/cerfa.png, fourni par Thomas) */
 .aod-ordo__cerfa-logo { display: block; width: 66px; height: auto; }
 .aod-ordo__cerfa-titre { display: flex; flex-direction: column; align-items: center; flex: 1 1 auto; text-align: center; }
 .aod-ordo__cerfa-titre span { font-size: 26px; color: #7A7A7A; line-height: 1.15; }
@@ -347,7 +347,7 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   .aod-ordo--bizone .aod-ordo__cerfa, .aod-ordo--bizone .aod-ordo__cerfa-haut, .aod-ordo--bizone .aod-ordo__cerfa-num,
   .aod-ordo--bizone .aod-ordo__cerfa-titre, .aod-ordo--bizone .aod-ordo__cadres, .aod-ordo--bizone .aod-ordo__cerfa-bas { display: contents; }
   .aod-ordo--bizone .aod-ordo__zone-vide { display: none; }
-  .aod-ordo--bizone .aod-ordo__cerfa-logo { position: absolute; left: 11.16mm; top: 5.58mm; width: 16.57mm; height: 6.6mm; }
+  .aod-ordo--bizone .aod-ordo__cerfa-logo { position: absolute; left: 11.16mm; top: 4.76mm; width: 16.57mm; height: auto; }
   .aod-ordo--bizone .aod-ordo__cerfa-n { position: absolute; left: 19.6mm; top: 13.8mm; transform: translateX(-50%); font-size: 9.57pt; line-height: 1; white-space: nowrap; }
   .aod-ordo--bizone .aod-ordo__cerfa-titre > span { position: absolute; left: 105mm; top: 4.42mm; transform: translateX(-50%); font-size: 22.1pt; line-height: 1; color: #707070; white-space: nowrap; }
   .aod-ordo--bizone .aod-ordo__cerfa-titre > small { position: absolute; left: 105.9mm; top: 13.17mm; transform: translateX(-50%); font-size: 8.89pt; line-height: 1; white-space: nowrap; }
