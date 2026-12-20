@@ -165,7 +165,7 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-bloc__tete { display: flex; align-items: center; gap: 12px; }
 .aod-bloc__tete > h3 { flex: 1 1 auto; min-width: 0; }
 
-/* Sélecteur « Concis | Précis » : deux petites icônes à côté du titre (épée, diamant), fond gris le jour ;
+/* Sélecteur « Concis | Précis » : deux petites icônes à côté du titre (joystick, manette complète), fond gris le jour ;
    liseré rose néon sur « Précis » choisi. Celui d'une section n'apparaît que quand elle est ouverte. */
 :root { --aod-niveau-fond: #E4E4E7; --aod-niveau-bord: #D4D4D8; --aod-niveau-actif: #FFFFFF; --aod-niveau-ombre: 0 1px 2px rgba(0, 0, 0, 0.12); }
 :root[data-theme="dark"] { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
@@ -191,7 +191,7 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   border: 1.5px solid transparent; border-radius: 6px; background: transparent; color: var(--aod-texte-3); cursor: pointer;
 }
 .aod-niveau__icone {
-  width: 18px; height: 18px; background: currentColor;
+  width: 20px; height: 20px; background: currentColor;
   -webkit-mask: var(--aod-icone) center / contain no-repeat; mask: var(--aod-icone) center / contain no-repeat;
 }
 .aod-niveau__choix[data-niveau="concis"] { --aod-icone: url("/icones/niveau-concis.svg"); }
