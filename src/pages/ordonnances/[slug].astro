@@ -1,0 +1,135 @@
+---
+// Une ordonnance type, imprimable. À l'écran : réglages (dose, jour, durée), lignes à cocher, aide et sources.
+// À l'impression : la feuille seule, sans en-tête du site ni lignes décochées.
+// Rien de ce qui est saisi (patient, réglages) n'est enregistré ni envoyé : tout reste dans la page.
+import Page from '../../layouts/Page.astro';
+import { FilAriane } from '../../kit/Navigation';
+import { ORDONNANCES, type Ordonnance } from '../../data/ordonnances';
+
+export function getStaticPaths() {
+  return ORDONNANCES.map((o) => ({ params: { slug: o.slug }, props: { o } }));
+}
+
+const { o } = Astro.props as { o: Ordonnance };
+const VIDE = '………';
+const FLECHE = '<svg class="aod-fiche-liee__fleche" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const valeurInitiale: Record<string, string> = {};
+for (const r of o.reglages) {
+  const opt = r.options.find((x) => x.valeur === r.defaut);
+  if (r.id === 'dose') {
+    valeurInitiale.dose = opt?.valeur ?? VIDE;
+    valeurInitiale['dose-lettres'] = opt?.lettres ?? VIDE;
+  } else if (r.id === 'jour') {
+    valeurInitiale.jour = opt?.valeur ?? VIDE;
+    valeurInitiale.lendemain = VIDE;
+  } else valeurInitiale[r.id] = opt?.valeur ?? VIDE;
+}
+// Texte d'une ligne découpé en morceaux : texte simple, ou valeur d'un réglage ({jour}, {dose}…).
+const morceaux = (texte: string) =>
+  texte.split(/\{([a-z-]+)\}/).map((m, i) => (i % 2 ? { valeur: m } : { texte: m }));
+const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(x));
+---
+<Page titre={`Ordonnance : ${o.titre}`} description={`Ordonnance type pré-remplie : ${o.titre.toLowerCase()}.`} actif="pathologies">
+  <article class="aod-ordo-page">
+    <div class="aod-ordo-ecran">
+      <FilAriane niveaux={[{ libelle: 'Ordonnances', href: '/ordonnances/' }, { libelle: o.medicament.nom, href: `/ordonnances/#${o.medicament.id}` }, { libelle: o.bouton }]} />
+      <h1 class="aod-titre-1" style="margin:0">Ordonnance : {o.titre}</h1>
+      <p class="aod-ordo-ecran__aide">{o.aide}</p>
+      <p class="aod-ordo-ecran__avertissement">Modèle pré-rempli, à vérifier et adapter au patient, puis à signer. Ce que vous saisissez n'est ni enregistré ni envoyé.</p>
+      {o.reglages.length > 0 && (
+        <div class="aod-ordo-reglages">
+          {o.reglages.map((r) => (
+            <label class="aod-ordo-reglage">
+              <span>{r.libelle}</span>
+              <select class="aod-input" data-reglage={r.id}>
+                {!r.defaut && <option value="">À choisir</option>}
+                {r.options.map((x) => (
+                  <option value={x.valeur} data-lettres={x.lettres} selected={x.valeur === r.defaut}>
+                    {r.id === 'dose' ? `${x.valeur} mg` : x.valeur}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+        </div>
+      )}
+      <div class="aod-ordo-actions">
+        <button type="button" class="aod-btn" data-imprimer>Imprimer ou enregistrer en PDF</button>
+        <a class="aod-fiche-liee__lien" href={`/pathologies/${o.medicament.id}`}>Voir la fiche {o.medicament.nom}<Fragment set:html={FLECHE} /></a>
+      </div>
+    </div>
+
+    <section class="aod-ordo" aria-label="Ordonnance">
+      <div class="aod-ordo__entete">
+        <div class="aod-ordo__prescripteur">Identification du prescripteur</div>
+        <label class="aod-ordo__date">Le <input type="text" data-date aria-label="Date de l'ordonnance" /></label>
+      </div>
+      <div class="aod-ordo__patient">
+        <label>Patient : <input type="text" aria-label="Nom et prénom du patient" placeholder="nom et prénom" /></label>
+        <label>Né(e) le <input type="text" aria-label="Date de naissance" placeholder="jj/mm/aaaa" class="aod-ordo__court" /></label>
+      </div>
+      <ul class="aod-ordo__lignes">
+        {o.lignes.map((l) => l.rubrique ? (
+          <li class="aod-ordo__rubrique">{l.texte}</li>
+        ) : (
+          <li class={`aod-ordo__ligne${l.optionnelle === 'decochee' ? ' aod-ordo__ligne--off' : ''}`}>
+            {l.optionnelle && (
+              <input type="checkbox" class="aod-ordo__case" checked={l.optionnelle === 'cochee'} aria-label={`Inclure : ${l.texte}`} />
+            )}
+            <span class="aod-ordo__texte">
+              <span>{morceaux(l.texte).map((m) => 'valeur' in m
+                ? <span class="aod-ordo__valeur" data-valeur={m.valeur}>{valeurInitiale[m.valeur] ?? VIDE}</span>
+                : m.texte)}</span>
+              {l.note && <span class="aod-ordo__note">{l.note}</span>}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <div class="aod-ordo__signature">Signature</div>
+    </section>
+
+    <div class="aod-ordo-ecran aod-ordo-sources">
+      <h2 class="aod-titre-3" style="margin:0">Sources</h2>
+      <p class="aod-compteur" style="margin:0">Numérotées comme dans la fiche {o.medicament.nom}. Mise à jour : {dateLongue(o.misAJour)}.</p>
+      <ol>
+        {o.sources.map((s) => <li value={s.numero}><a href={s.href} rel="noopener" target="_blank">{s.texte}</a></li>)}
+      </ol>
+    </div>
+  </article>
+</Page>
+
+<script>
+  import { JOURS } from '../../data/ordonnances';
+  const VIDE = '………';
+  const ecrire = (nom: string, valeur: string) =>
+    document.querySelectorAll<HTMLElement>(`[data-valeur="${nom}"]`).forEach((s) => { s.textContent = valeur || VIDE; });
+
+  document.querySelectorAll<HTMLSelectElement>('[data-reglage]').forEach((select) => {
+    const appliquer = () => {
+      const choix = select.selectedOptions[0];
+      if (select.dataset.reglage === 'dose') {
+        ecrire('dose', select.value);
+        ecrire('dose-lettres', choix?.dataset.lettres ?? '');
+      } else if (select.dataset.reglage === 'jour') {
+        ecrire('jour', select.value);
+        const i = JOURS.indexOf(select.value);
+        ecrire('lendemain', i >= 0 ? JOURS[(i + 1) % 7] : '');
+      } else ecrire(select.dataset.reglage ?? '', select.value);
+    };
+    select.addEventListener('change', appliquer);
+    appliquer();
+  });
+
+  // Ligne décochée : grisée à l'écran, absente à l'impression.
+  document.querySelectorAll<HTMLInputElement>('.aod-ordo__case').forEach((c) =>
+    c.addEventListener('change', () => c.closest('.aod-ordo__ligne')?.classList.toggle('aod-ordo__ligne--off', !c.checked)),
+  );
+
+  const date = document.querySelector<HTMLInputElement>('[data-date]');
+  if (date && !date.value) date.value = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date());
+
+  document.querySelector('[data-imprimer]')?.addEventListener('click', () => {
+    (document.activeElement as HTMLElement | null)?.blur();
+    window.print();
+  });
+</script>

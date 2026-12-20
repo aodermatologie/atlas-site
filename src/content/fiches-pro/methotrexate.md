@@ -57,6 +57,8 @@ misAJour: 2026-12-20
 > [!RESUME]
 > Une seule prise par semaine, toujours le même jour \[1, 7\]. Le RCP commence à 7,5 mg après une dose test ; les recommandations du psoriasis commencent plutôt à 15 mg, avec 20 mg si besoin et rarement 25 \[2, 5\]. Voie sous-cutanée de préférence, acide folique 5 mg une fois par semaine 24 heures après, et dose divisée par deux si la clairance de la créatinine est entre 30 et 59 mL/min \[1, 2, 5\].
 
+> [!ORDONNANCE] [Ordonnance de méthotrexate](/ordonnances/methotrexate/)
+
 ### Rythme
 
 - **Hebdomadaire, jamais quotidien** : dans les maladies inflammatoires, le méthotrexate se prend une fois par semaine. Les schémas quotidiens ne concernent que certains cancers \[8\].
@@ -107,6 +109,8 @@ misAJour: 2026-12-20
 > [!RESUME]
 > Hémogramme, transaminases, bilirubine, albumine, créatinine et radiographie thoracique ; tuberculose et hépatites virales selon le contexte \[1\]. Évaluer le risque de fibrose hépatique chez les patients à risque (FIB-4, score de fibrose NAFLD ou APRI) \[4\]. Éliminer une grossesse, organiser la contraception et mettre les vaccins à jour \[1, 4, 6\].
 
+> [!ORDONNANCE] [Ordonnance du bilan initial](/ordonnances/methotrexate-bilan-initial/)
+
 - **Biologie (RCP)** : hémogramme avec plaquettes, enzymes hépatiques, bilirubine, albuminémie, fonction rénale \[1\].
 - **Imagerie** : radiographie thoracique \[1\].
 - **Infections** : tuberculose et hépatites virales si cela se justifie cliniquement \[1\]. Dans le psoriasis, les recommandations françaises demandent une sérologie VIH avant tout traitement systémique \[4\].
@@ -119,6 +123,8 @@ misAJour: 2026-12-20
 
 > [!RESUME]
 > Hémogramme, transaminases et créatinine, rapprochés les premiers mois puis au moins tous les 3 mois, et plus souvent après une hausse de dose ou chez le sujet âgé \[1, 2, 5\]. Réduire ou arrêter devant des leucocytes < 3 G/L, des neutrophiles < 1 G/L, des plaquettes < 100 G/L ou des transaminases à plus de 2 à 3 fois la valeur de départ \[5\]. Une toux sèche avec essoufflement ou fièvre fait rechercher une atteinte pulmonaire, qui impose l'arrêt \[1\].
+
+> [!ORDONNANCE] [Ordonnance de surveillance](/ordonnances/methotrexate-surveillance/)
 
 ### Calendrier
 

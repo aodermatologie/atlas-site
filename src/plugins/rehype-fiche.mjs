@@ -87,28 +87,40 @@ function lireResume(node) {
   ]);
 }
 
-// 5. Bouton vers une fiche liée : « > [!FICHE] [Méthotrexate](/pathologies/methotrexate) » devient
-//    « Voir la fiche Méthotrexate ». Dans un bloc ou une section résumés, il reste visible en concis comme en précis.
-const FICHE = /^\s*\[!FICHE\]\s*/;
-const FLECHE = el('svg', { className: ['aod-fiche-liee__fleche'], width: 16, height: 16, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', ariaHidden: 'true' },
-  [el('path', { d: 'M5 12h14M13 6l6 6-6 6' })]);
+// 5. Boutons de lien :
+//    « > [!FICHE] [Méthotrexate](/pathologies/methotrexate) » devient « Voir la fiche Méthotrexate → » ;
+//    « > [!ORDONNANCE] [Ordonnance du bilan initial](/ordonnances/…) » devient un bouton avec une icône d'ordonnance.
+//    Des boutons qui se suivent sont posés sur une même ligne. Dans un bloc ou une section résumés, ils restent
+//    visibles en concis comme en précis (sous le résumé du bloc, ou à leur place dans la section).
+const BOUTON_LIEN = /^\s*\[!(FICHE|ORDONNANCE)\]\s*/;
+const icone = (classe, d) => el('svg', { className: [classe], width: 16, height: 16, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', ariaHidden: 'true' },
+  [el('path', { d })]);
+const FLECHE = icone('aod-fiche-liee__fleche', 'M5 12h14M13 6l6 6-6 6');
+const FEUILLE = icone('aod-fiche-liee__feuille', 'M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4');
 
-function ficheLiee(node) {
-  if (!estElement(node, 'blockquote')) return node;
+function boutonLien(node) {
+  if (!estElement(node, 'blockquote')) return null;
   const premier = node.children.find((c) => !estVide(c));
   const debut = premier?.tagName === 'p' ? premier.children[0] : null;
-  if (!(debut?.type === 'text' && FICHE.test(debut.value))) return node;
+  const m = debut?.type === 'text' && debut.value.match(BOUTON_LIEN);
+  if (!m) return null;
   const lien = premier.children.find((c) => estElement(c, 'a'));
-  if (!lien) return node;
-  return el('p', { className: ['aod-fiche-liee'] }, [
-    el('a', { className: ['aod-fiche-liee__lien'], href: lien.properties.href }, [
-      txt(`Voir la fiche ${texte(lien).trim()}`),
-      FLECHE,
-    ]),
-  ]);
+  if (!lien) return null;
+  const nom = texte(lien).trim();
+  return m[1] === 'FICHE'
+    ? el('a', { className: ['aod-fiche-liee__lien'], href: lien.properties.href }, [txt(`Voir la fiche ${nom}`), FLECHE])
+    : el('a', { className: ['aod-fiche-liee__lien', 'aod-fiche-liee__lien--ordonnance'], href: lien.properties.href }, [FEUILLE, txt(nom)]);
 }
 
-const estFicheLiee = (node) => estElement(node, 'p') && node.properties?.className?.includes('aod-fiche-liee');
+const estLiens = (node) => estElement(node, 'div') && node.properties?.className?.includes('aod-liens');
+
+// Ajoute le bouton à la rangée de boutons qui précède, ou en commence une.
+function poserBouton(liste, bouton) {
+  let i = liste.length - 1;
+  while (i >= 0 && estVide(liste[i])) i--;
+  if (i >= 0 && estLiens(liste[i])) liste[i].children.push(bouton);
+  else liste.push(el('div', { className: ['aod-liens'] }, [bouton]));
+}
 
 // Sélecteur à deux icônes, à côté du titre : joystick = Concis, manette = Précis (images dans public/icones/).
 const choixIcone = (niveau, nom, presse) =>
@@ -149,8 +161,8 @@ function structurerResumes(section) {
       bloc = null;
       continue;
     }
-    // Les boutons vers une fiche liée restent visibles aussi : sous le résumé du bloc, ou à leur place dans la section.
-    if (estFicheLiee(n)) {
+    // Les boutons de lien restent visibles aussi : sous le résumé du bloc, ou à leur place dans la section.
+    if (estLiens(n)) {
       if (bloc) bloc.liens.push(n);
       else morceaux.push({ visible: n });
       continue;
@@ -198,7 +210,12 @@ export default function rehypeFiche() {
     const sortie = [];
     let section = null;
     for (const brut of arbre.children) {
-      const node = ficheLiee(encadre(brut));
+      const bouton = boutonLien(brut);
+      if (bouton) {
+        poserBouton(section ? section.children[1].children : sortie, bouton);
+        continue;
+      }
+      const node = encadre(brut);
       if (node.type === 'element' && node.tagName === 'h2') {
         const [titre, sousTitre] = texte(node).split('|').map((s) => s.trim());
         const id = node.properties?.id;

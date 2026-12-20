@@ -471,6 +471,8 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 
 > [!FICHE] [Méthotrexate](/pathologies/methotrexate)
 
+> [!ORDONNANCE] [Ordonnances](/ordonnances/#methotrexate)
+
 - **AMM dans le psoriasis** : adulte seulement, formes modérées à sévères relevant d’un traitement systémique (Metoject) \[50\].
 - **Posologie** : 15 mg une fois par semaine en général ; 20 mg si la réponse est insuffisante. Monter à 25 mg ne profite qu'à un petit sous-groupe, et on ne va pas au-delà \[24\].
 - **Voie** : sous-cutanée préférée, pour la sécurité et une meilleure biodisponibilité ; à proposer après une réponse insuffisante par voie orale, ou d'emblée si le besoin est important \[24\].

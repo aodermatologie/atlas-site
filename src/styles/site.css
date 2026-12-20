@@ -217,8 +217,8 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > .aod-resume__etiquette,
 .aod-bloc[data-niveau="precis"] > .aod-resume > .aod-resume__etiquette { display: block; }
 
-/* Bouton vers une fiche liée (« > [!FICHE] [Nom](/chemin) », voir rehype-fiche.mjs) */
-.aod-section__contenu p.aod-fiche-liee { margin-top: 14px; }
+/* Boutons de lien (« > [!FICHE] … », « > [!ORDONNANCE] … », voir rehype-fiche.mjs), sur une même ligne */
+.aod-liens { display: flex; flex-wrap: wrap; gap: 8px; }
 .aod-fiche-liee__lien {
   display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px;
   border: 1px solid var(--aod-action-clair-bordure); border-radius: 999px; background: var(--aod-action-clair);
@@ -226,3 +226,61 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 }
 .aod-fiche-liee__lien:hover { border-color: var(--aod-action); }
 .aod-fiche-liee__lien:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
+.aod-fiche-liee__lien--ordonnance { background: transparent; }
+
+/* ============ Ordonnances types (/ordonnances/) ============ */
+.aod-ordo-liste, .aod-ordo-page { max-width: 720px; display: flex; flex-direction: column; gap: 20px; }
+.aod-ordo-liste__groupe { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 80px; }
+.aod-ordo-ecran { display: flex; flex-direction: column; gap: 12px; }
+.aod-ordo-ecran__aide { margin: 0; color: var(--aod-texte-2); }
+.aod-ordo-ecran__avertissement { margin: 0; font-size: var(--aod-t-legende); color: var(--aod-texte-3); }
+.aod-ordo-reglages { display: flex; flex-wrap: wrap; gap: 12px; }
+.aod-ordo-reglage { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; color: var(--aod-texte-2); }
+.aod-ordo-reglage select { min-width: 140px; }
+.aod-ordo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.aod-ordo-sources ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-size: var(--aod-t-legende); }
+
+/* La feuille : à l'écran une carte, à l'impression une page A4 */
+.aod-ordo {
+  display: flex; flex-direction: column; gap: 22px; padding: 24px 22px 28px;
+  border: 1px solid var(--aod-bordure); border-radius: 12px; background: var(--aod-surface); color: var(--aod-texte);
+}
+.aod-ordo__entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.aod-ordo__prescripteur {
+  min-width: 200px; min-height: 84px; padding: 8px 10px; border: 1px dashed var(--aod-bordure); border-radius: 8px;
+  font-size: 12px; color: var(--aod-texte-3);
+}
+.aod-ordo input[type="text"] {
+  border: 0; border-bottom: 1px dotted var(--aod-texte-3); background: transparent; color: inherit; font: inherit; padding: 2px 0; min-width: 0;
+}
+.aod-ordo__date input { width: 150px; }
+.aod-ordo__patient { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.aod-ordo__patient label { display: flex; align-items: baseline; gap: 6px; flex: 1 1 220px; }
+.aod-ordo__patient input { flex: 1 1 auto; }
+.aod-ordo__court { max-width: 110px; }
+.aod-ordo__lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.aod-ordo__rubrique { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aod-texte-3); }
+.aod-ordo__ligne { display: flex; align-items: flex-start; gap: 10px; }
+.aod-ordo__ligne::before { content: "–"; color: var(--aod-texte-3); }
+.aod-ordo__ligne:has(.aod-ordo__case)::before { content: none; }
+.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
+.aod-ordo__texte { display: flex; flex-direction: column; gap: 2px; }
+.aod-ordo__note { font-size: 13px; color: var(--aod-texte-3); }
+.aod-ordo__ligne--off .aod-ordo__texte > span:first-child { color: var(--aod-texte-3); text-decoration: line-through; }
+.aod-ordo__valeur { font-weight: 700; }
+.aod-ordo__signature { align-self: flex-end; min-width: 180px; min-height: 70px; padding-top: 6px; border-top: 1px solid var(--aod-bordure); font-size: 12px; color: var(--aod-texte-3); text-align: center; }
+
+@media print {
+  @page { size: A4; margin: 16mm; }
+  .aod-entete, .aod-barre, .aod-pied, .aod-lien-evitement, .aod-ordo-ecran { display: none !important; }
+  html, body, .aod-page { background: #fff !important; color: #000 !important; }
+  .aod-page { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .aod-ordo-page { max-width: none; }
+  .aod-ordo { border: 0; padding: 0; background: #fff; color: #000; font-size: 12pt; }
+  .aod-ordo__prescripteur { color: transparent; border-color: transparent; }
+  .aod-ordo__case, .aod-ordo__note, .aod-ordo__ligne--off { display: none !important; }
+  .aod-ordo__ligne:has(.aod-ordo__case)::before { content: "–"; }
+  .aod-ordo input[type="text"] { color: #000; outline: none; box-shadow: none; }
+  .aod-ordo input[type="text"]::placeholder { color: transparent; }
+  .aod-ordo__signature { border-top-color: #999; color: #666; }
+}

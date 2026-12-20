@@ -123,23 +123,28 @@ test('une section sans aucun résumé ne change pas', () => {
   assert.ok(!classes(arbre.children[0]).includes('aod-section--resumee'));
 });
 
-test('« > [!FICHE] » : bouton vers la fiche liée, visible sous le résumé du bloc', () => {
-  const fiche = () => el('blockquote', [t('\n'), el('p', [t('[!FICHE] '), { type: 'element', tagName: 'a', properties: { href: '/pathologies/methotrexate' }, children: [t('Méthotrexate')] }]), t('\n')]);
+test('« > [!FICHE] » et « > [!ORDONNANCE] » : boutons sur une même ligne, visibles sous le résumé du bloc', () => {
+  const lien = (type, nom, href) => el('blockquote', [t('\n'), el('p', [t(`[!${type}] `), { type: 'element', tagName: 'a', properties: { href }, children: [t(nom)] }]), t('\n')]);
   const arbre = { type: 'root', children: [
     el('h2', [t('Systémiques')]),
-    el('h3', [t('Méthotrexate')]), resume('15 mg par semaine.'), fiche(), el('p', [t('Détail MTX.')]),
-    el('h2', [t('Autre')]), fiche(),
+    el('h3', [t('Méthotrexate')]), resume('15 mg par semaine.'),
+    lien('FICHE', 'Méthotrexate', '/pathologies/methotrexate'), t('\n'), lien('ORDONNANCE', 'Ordonnances', '/ordonnances/#methotrexate'),
+    el('p', [t('Détail MTX.')]),
+    el('h2', [t('Autre')]), lien('FICHE', 'Méthotrexate', '/pathologies/methotrexate'),
   ] };
   rehypeFiche()(arbre);
-  const [tete, r, bouton, detail] = arbre.children[0].children[1].children[0].children;
+  const [tete, r, liens, detail] = arbre.children[0].children[1].children[0].children;
   assert.deepEqual(classes(tete), ['aod-bloc__tete']);
   assert.deepEqual(classes(r), ['aod-resume']);
-  assert.deepEqual(classes(bouton), ['aod-fiche-liee'], 'hors du détail repliable');
-  const lien = bouton.children[0];
-  assert.equal(lien.properties.href, '/pathologies/methotrexate');
-  assert.equal(lien.children[0].value, 'Voir la fiche Méthotrexate');
+  assert.deepEqual(classes(liens), ['aod-liens'], 'hors du détail repliable');
+  assert.equal(liens.children.length, 2, 'deux boutons qui se suivent : une seule rangée');
+  const [fiche, ordo] = liens.children;
+  assert.equal(fiche.properties.href, '/pathologies/methotrexate');
+  assert.equal(fiche.children[0].value, 'Voir la fiche Méthotrexate');
+  assert.deepEqual(classes(ordo), ['aod-fiche-liee__lien', 'aod-fiche-liee__lien--ordonnance']);
+  assert.equal(ordo.children[1].value, 'Ordonnances');
   assert.deepEqual(classes(detail), ['aod-detail']);
-  assert.equal(detail.children.length, 1);
+  assert.deepEqual(detail.children.filter((n) => n.type === 'element').map((n) => n.tagName), ['p']);
   const seul = arbre.children[1].children[1].children[0];
-  assert.deepEqual(classes(seul), ['aod-fiche-liee'], 'aussi dans une section sans résumé');
+  assert.deepEqual(classes(seul), ['aod-liens'], 'aussi dans une section sans résumé');
 });
