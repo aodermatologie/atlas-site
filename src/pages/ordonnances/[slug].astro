@@ -27,6 +27,8 @@ for (const r of o.reglages) {
 // Texte d'une ligne découpé en morceaux : texte simple, ou valeur d'un réglage ({jour}, {dose}…).
 const morceaux = (texte: string) =>
   texte.split(/\{([a-z-]+)\}/).map((m, i) => (i % 2 ? { valeur: m } : { texte: m }));
+// Peigne de cases du Cerfa : un trait par case ; trait haut au début de chaque groupe de chiffres et en fin de peigne.
+const peigne = (groupes: number[]) => groupes.flatMap((n) => Array.from({ length: n }, (_, i) => i === 0));
 const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(x));
 ---
 <Page titre={`Ordonnance : ${o.titre}`} description={`Ordonnance type pré-remplie : ${o.titre.toLowerCase()}.`} actif="pathologies">
@@ -70,7 +72,7 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
           <div class="aod-ordo__cadre">
             <span class="aod-ordo__cadre-titre">Identification du prescripteur</span>
             <i>(nom, prénom et identifiant RPPS)</i>
-            <span class="aod-ordo__cases">{Array.from({ length: 11 }, () => <span />)}</span>
+            <span class="aod-ordo__cases">{peigne([11]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
           </div>
           <div class="aod-ordo__cadre aod-ordo__cadre--champs">
             <span class="aod-ordo__cadre-titre">Identification du patient</span>
@@ -84,35 +86,35 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
 
       <div class="aod-ordo__bizone aod-ordo__cerfa">
         <div class="aod-ordo__cerfa-haut">
-          <div class="aod-ordo__cerfa-num"><span class="aod-ordo__cerfa-logo">cerfa</span><b>n° 14465*01</b></div>
+          <div class="aod-ordo__cerfa-num"><span class="aod-ordo__cerfa-logo">cerfa</span><b class="aod-ordo__cerfa-n">n° 14465*01</b></div>
           <div class="aod-ordo__cerfa-titre">
             <span>Ordonnance bizone</span>
             <small>Articles L. 322-3, 3° et 4°, L. 324-1 et R. 161-45 du Code de la sécurité sociale.</small>
           </div>
         </div>
         <div class="aod-ordo__cadres">
-          <div class="aod-ordo__cadre">
+          <div class="aod-ordo__cadre aod-ordo__cadre--prescripteur">
             <span class="aod-ordo__cadre-titre">Identification du prescripteur</span>
             <i>(nom, prénom et identifiant)</i>
-            <span class="aod-ordo__cases">{Array.from({ length: 11 }, () => <span />)}</span>
+            <span class="aod-ordo__cases">{peigne([11]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
           </div>
-          <div class="aod-ordo__cadre">
+          <div class="aod-ordo__cadre aod-ordo__cadre--structure">
             <span class="aod-ordo__cadre-titre">Identification de la structure</span>
             <i>(raison sociale du cabinet, de l'établissement et n° AM, FINESS ou SIRET)</i>
-            <span class="aod-ordo__cases">{Array.from({ length: 14 }, () => <span />)}</span>
+            <span class="aod-ordo__cases aod-ordo__cases--hautes">{peigne([14]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
           </div>
         </div>
         <div class="aod-ordo__cadre aod-ordo__cadre--patient">
           <span class="aod-ordo__cadre-titre">Identification du patient</span>
           <i>(nom de famille (de naissance) suivi du nom d'usage<br />(facultatif et s'il y a lieu)) (à compléter par le prescripteur)</i>
           <input type="text" data-patient="bizone" aria-label="Nom et prénom du patient" />
-          <i>n° d'immatriculation (à compléter par l'assuré(e))</i>
+          <i class="aod-ordo__immat-titre">n° d'immatriculation (à compléter par l'assuré(e))</i>
           <span class="aod-ordo__immat">
-            <span class="aod-ordo__cases">{Array.from({ length: 13 }, () => <span />)}</span>
-            <span class="aod-ordo__cases">{Array.from({ length: 2 }, () => <span />)}</span>
+            <span class="aod-ordo__cases">{peigne([1, 2, 2, 2, 3, 3]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+            <span class="aod-ordo__cases">{peigne([2]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
           </span>
         </div>
-        <div class="aod-ordo__zone-titre">
+        <div class="aod-ordo__zone-titre aod-ordo__zone-titre--ald">
           <b>Prescriptions relatives au traitement de l'affection de longue durée reconnue (liste ou hors liste)</b>
           <span>(AFFECTION EXONÉRANTE)</span>
         </div>
@@ -141,7 +143,7 @@ const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 
       </div>
 
       <div class="aod-ordo__bizone aod-ordo__cerfa-bas">
-        <div class="aod-ordo__zone-titre">
+        <div class="aod-ordo__zone-titre aod-ordo__zone-titre--intercurrentes">
           <b>Prescriptions SANS RAPPORT avec l'affection de longue durée</b>
           <span>(MALADIES INTERCURRENTES)</span>
         </div>
