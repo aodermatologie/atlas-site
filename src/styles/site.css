@@ -177,6 +177,15 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond);
 }
 details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
+.aod-niveau { position: relative; }
+/* Bulle « Concis » / « Précis » au toucher (pas de survol sur téléphone), retirée par le script. */
+.aod-niveau__bulle {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 5; padding: 4px 10px; border-radius: 6px;
+  background: var(--aod-texte); color: var(--aod-fond); font-size: 12px; font-weight: 600; white-space: nowrap;
+  pointer-events: none; animation: aod-bulle 1.2s ease forwards;
+}
+@keyframes aod-bulle { 0% { opacity: 0; transform: translateY(-3px); } 12%, 75% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .aod-niveau__bulle { animation: none; } }
 .aod-niveau__choix {
   display: grid; place-items: center; width: 34px; height: 30px; padding: 0;
   border: 1.5px solid transparent; border-radius: 6px; background: transparent; color: var(--aod-texte-3); cursor: pointer;

@@ -168,6 +168,16 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       const tete = groupe?.parentElement;
       const conteneur = tete?.classList.contains('aod-bloc__tete') ? tete.parentElement : groupe?.closest<HTMLElement>('.aod-section');
       if (conteneur) regler(conteneur, bouton.dataset.niveau ?? 'concis');
+      // Pas de survol sur téléphone : une bulle donne le nom du niveau choisi pendant un court instant.
+      if (groupe) {
+        groupe.querySelector('.aod-niveau__bulle')?.remove();
+        const bulle = document.createElement('span');
+        bulle.className = 'aod-niveau__bulle';
+        bulle.setAttribute('aria-hidden', 'true');
+        bulle.textContent = bouton.getAttribute('aria-label') ?? '';
+        groupe.append(bulle);
+        setTimeout(() => bulle.remove(), 1200);
+      }
     }),
   );
   boutonsVersion.forEach((bouton) =>
