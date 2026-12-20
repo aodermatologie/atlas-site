@@ -87,10 +87,14 @@ function lireResume(node) {
   ]);
 }
 
+// Sélecteur à deux icônes, à côté du titre : épée = Concis, diamant = Précis (images dans public/icones/).
+const choixIcone = (niveau, nom, presse) =>
+  el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: niveau, ariaPressed: String(presse), ariaLabel: nom, title: nom },
+    [el('span', { className: ['aod-niveau__icone'], ariaHidden: 'true' }, [])]);
 const choixNiveau = () =>
   el('div', { className: ['aod-niveau'], role: 'group', ariaLabel: 'Niveau de détail' }, [
-    el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: 'concis', ariaPressed: 'true' }, [txt('Concis')]),
-    el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: 'precis', ariaPressed: 'false' }, [txt('Précis')]),
+    choixIcone('concis', 'Concis', true),
+    choixIcone('precis', 'Précis', false),
   ]);
 
 function structurerResumes(section) {
@@ -132,7 +136,8 @@ function structurerResumes(section) {
   const aDuTexte = (noeuds) => noeuds.some((n) => !estVide(n));
   if (resumeSection) {
     if (morceaux.some((m) => Array.isArray(m) && aDuTexte(m))) {
-      sortie.push(choixNiveau());
+      // Dans la ligne du titre, entre le titre et le chevron.
+      section.children[0].children.splice(1, 0, choixNiveau());
       section.properties.dataNiveau = 'concis';
     }
     sortie.push(resumeSection);

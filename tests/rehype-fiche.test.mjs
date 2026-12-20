@@ -62,10 +62,14 @@ test('« > [!RESUME] » après un titre de section : sélecteur Concis | Précis
   const section = arbre.children[0];
   assert.ok(classes(section).includes('aod-section--resumee'));
   assert.equal(section.properties.dataNiveau, 'concis', 'concis par défaut');
-  const [choix, r, detail] = section.children[1].children;
-  assert.deepEqual(classes(choix), ['aod-niveau']);
-  assert.deepEqual(choix.children.map((b) => b.children[0].value), ['Concis', 'Précis']);
+  const [textes, choix, chevron] = section.children[0].children;
+  assert.deepEqual(classes(textes), ['aod-section__textes']);
+  assert.deepEqual(classes(chevron), ['aod-section__chevron']);
+  assert.deepEqual(classes(choix), ['aod-niveau'], 'sélecteur dans la ligne du titre, avant le chevron');
+  assert.deepEqual(choix.children.map((b) => b.properties.ariaLabel), ['Concis', 'Précis']);
+  assert.deepEqual(choix.children.map((b) => b.properties.dataNiveau), ['concis', 'precis']);
   assert.deepEqual(choix.children.map((b) => b.properties.ariaPressed), ['true', 'false']);
+  const [r, detail] = section.children[1].children;
   assert.deepEqual(classes(r), ['aod-resume']);
   assert.equal(r.children[0].children[0].value, 'En bref');
   assert.equal(r.children[1].children[0].value, 'Méthotrexate en référence.');

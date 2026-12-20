@@ -153,14 +153,17 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
   function selecteur(conteneur: HTMLElement) {
     return conteneur.classList.contains('aod-bloc')
       ? conteneur.querySelector(':scope > .aod-bloc__tete > .aod-niveau')
-      : conteneur.querySelector(':scope > .aod-section__contenu > .aod-niveau');
+      : conteneur.querySelector(':scope > summary > .aod-niveau');
   }
   function regler(conteneur: HTMLElement, niveau: string) {
     conteneur.dataset.niveau = niveau;
     selecteur(conteneur)?.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.niveau === niveau)));
   }
   document.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((bouton) =>
-    bouton.addEventListener('click', () => {
+    bouton.addEventListener('click', (e) => {
+      // Le sélecteur d'une section est dans la ligne du titre : le clic ne doit pas replier la section.
+      e.preventDefault();
+      e.stopPropagation();
       const groupe = bouton.parentElement;
       const tete = groupe?.parentElement;
       const conteneur = tete?.classList.contains('aod-bloc__tete') ? tete.parentElement : groupe?.closest<HTMLElement>('.aod-section');
