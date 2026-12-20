@@ -24,6 +24,7 @@ export interface Ligne {
   rubrique?: boolean; // intertitre (« Biologie », « Imagerie »)
   optionnelle?: 'cochee' | 'decochee'; // ligne à cocher : une ligne décochée n'est pas imprimée
   note?: string; // aide affichée à l'écran seulement
+  compte?: false; // ligne qui n'est pas une prescription (durée, rythme) : hors du nombre de lignes prescrites
 }
 
 export interface Ordonnance {
@@ -102,7 +103,7 @@ export const ORDONNANCES: Ordonnance[] = [
     lignes: [
       { texte: 'Méthotrexate {dose} mg, solution injectable en stylo prérempli : une injection sous-cutanée de {dose} mg ({dose-lettres}) une fois par semaine, chaque {jour}. Jamais tous les jours.' },
       { texte: 'Acide folique 5 mg, comprimé : un comprimé une fois par semaine, chaque {lendemain}, 24 heures après le méthotrexate.' },
-      { texte: 'Traitement pour {duree}.' },
+      { texte: 'Traitement pour {duree}.', compte: false },
     ],
     sources: [SOURCES_MTX.rcp, SOURCES_MTX.rcpStylo, SOURCES_MTX.euroguiderm, SOURCES_MTX.ansm],
     misAJour: '2026-12-20',
@@ -118,7 +119,7 @@ export const ORDONNANCES: Ordonnance[] = [
       { texte: 'Hémogramme avec plaquettes' },
       { texte: 'ASAT, ALAT' },
       { texte: 'Créatininémie avec estimation du débit de filtration glomérulaire' },
-      { texte: 'À faire 2 semaines après le début, puis toutes les 4 semaines pendant 2 mois, puis tous les 3 mois, pendant {duree}.' },
+      { texte: 'À faire 2 semaines après le début, puis toutes les 4 semaines pendant 2 mois, puis tous les 3 mois, pendant {duree}.', compte: false },
     ],
     sources: [SOURCES_MTX.rcp, SOURCES_MTX.rcpStylo, SOURCES_MTX.euroguiderm],
     misAJour: '2026-12-20',

@@ -240,47 +240,115 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-ordo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .aod-ordo-sources ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-size: var(--aod-t-legende); }
 
-/* La feuille : à l'écran une carte, à l'impression une page A4 */
+.aod-ordo-ald {
+  display: flex; align-items: flex-start; gap: 10px; flex: 1 1 100%; padding: 10px 12px;
+  border: 1px solid var(--aod-bordure); border-radius: 8px; font-weight: 700; cursor: pointer;
+}
+.aod-ordo-ald input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
+.aod-ordo-ald span { display: flex; flex-direction: column; gap: 2px; }
+.aod-ordo-ald small { font-size: 13px; font-weight: 400; color: var(--aod-texte-3); }
+
+/* La feuille : une feuille de papier (blanche, même en mode sombre) ; à l'impression, une page A4.
+   Modèle classique par défaut ; .aod-ordo--bizone (case ALD) : modèle Cerfa 14465*01. */
 .aod-ordo {
-  display: flex; flex-direction: column; gap: 22px; padding: 24px 22px 28px;
-  border: 1px solid var(--aod-bordure); border-radius: 12px; background: var(--aod-surface); color: var(--aod-texte);
+  --ordo-encre: #1B1B1F; --ordo-gris: #6B6B73; --ordo-trait: #B9B9C2; --ordo-accent: #1F5F66; --ordo-filigrane: #E3ECEC;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 20px; padding: 22px 20px 24px;
+  border: 1px solid var(--aod-bordure); border-radius: 6px; background: #fff; color: var(--ordo-encre);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); font-size: 15px; line-height: 1.45;
 }
-.aod-ordo__entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
-.aod-ordo__prescripteur {
-  min-width: 200px; min-height: 84px; padding: 8px 10px; border: 1px dashed var(--aod-bordure); border-radius: 8px;
-  font-size: 12px; color: var(--aod-texte-3);
-}
+.aod-ordo > :not(.aod-ordo__filigrane) { position: relative; }
+.aod-ordo:not(.aod-ordo--bizone) .aod-ordo__bizone, .aod-ordo--bizone .aod-ordo__classique, .aod-ordo--bizone .aod-ordo__filigrane { display: none !important; }
 .aod-ordo input[type="text"] {
-  border: 0; border-bottom: 1px dotted var(--aod-texte-3); background: transparent; color: inherit; font: inherit; padding: 2px 0; min-width: 0;
+  border: 0; border-bottom: 1px dashed var(--ordo-trait); background: transparent; color: inherit; font: inherit; padding: 1px 2px; min-width: 0;
 }
-.aod-ordo__date input { width: 150px; }
-.aod-ordo__patient { display: flex; flex-wrap: wrap; gap: 10px 20px; }
-.aod-ordo__patient label { display: flex; align-items: baseline; gap: 6px; flex: 1 1 220px; }
-.aod-ordo__patient input { flex: 1 1 auto; }
-.aod-ordo__court { max-width: 110px; }
+.aod-ordo input[type="text"]:focus { outline: none; border-bottom: 1px solid var(--aod-action); }
+
+/* Classique */
+.aod-ordo__filigrane { position: absolute; left: 50%; top: 52%; width: 34%; max-width: 190px; transform: translate(-50%, -50%); color: var(--ordo-filigrane); pointer-events: none; }
+.aod-ordo__tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 24px; }
+.aod-ordo__prescripteur { display: flex; flex-direction: column; gap: 6px; flex: 0 1 260px; }
+.aod-ordo__titre { font-size: 26px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ordo-accent); }
+.aod-ordo__etiquette { font-size: 12px; font-weight: 700; color: var(--ordo-accent); }
+.aod-ordo__tampon { height: 96px; border: 1.5px solid var(--ordo-accent); border-radius: 4px; opacity: 0.6; }
+.aod-ordo__patient { display: flex; flex-direction: column; gap: 8px; flex: 1 1 220px; max-width: 320px; padding-top: 40px; }
+.aod-ordo__patient label { display: flex; align-items: baseline; gap: 6px; font-size: 13px; color: var(--ordo-accent); }
+.aod-ordo__patient input { flex: 1 1 auto; font-size: 15px; color: var(--ordo-encre); }
+@media (max-width: 600px) { .aod-ordo__patient { padding-top: 0; } }
+.aod-ordo__pied { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.aod-ordo__nombre {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; min-width: 74px;
+  border: 1px solid var(--ordo-trait); border-radius: 4px; font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ordo-gris);
+}
+.aod-ordo__nombre b { font-size: 20px; color: var(--ordo-encre); letter-spacing: 0; }
+.aod-ordo__date-signature { display: flex; flex-direction: column; gap: 8px; min-width: 210px; font-size: 13px; color: var(--ordo-accent); }
+.aod-ordo__date-signature label { display: flex; align-items: baseline; gap: 6px; }
+.aod-ordo__date-signature input { flex: 1 1 auto; font-size: 15px; color: var(--ordo-encre); }
+.aod-ordo__date-signature > span { padding-bottom: 46px; }
+
+/* Lignes de prescription */
+.aod-ordo__corps { display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto; }
 .aod-ordo__lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-.aod-ordo__rubrique { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aod-texte-3); }
+.aod-ordo__rubrique { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ordo-gris); }
 .aod-ordo__ligne { display: flex; align-items: flex-start; gap: 10px; }
-.aod-ordo__ligne::before { content: "–"; color: var(--aod-texte-3); }
+.aod-ordo__ligne::before { content: "–"; color: var(--ordo-gris); }
 .aod-ordo__ligne:has(.aod-ordo__case)::before { content: none; }
-.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
+.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--ordo-accent); flex: 0 0 auto; }
 .aod-ordo__texte { display: flex; flex-direction: column; gap: 2px; }
-.aod-ordo__note { font-size: 13px; color: var(--aod-texte-3); }
-.aod-ordo__ligne--off .aod-ordo__texte > span:first-child { color: var(--aod-texte-3); text-decoration: line-through; }
+.aod-ordo__note { font-size: 13px; color: var(--ordo-gris); }
+.aod-ordo__ligne--off .aod-ordo__texte > span:first-child { color: var(--ordo-gris); text-decoration: line-through; }
 .aod-ordo__valeur { font-weight: 700; }
-.aod-ordo__signature { align-self: flex-end; min-width: 180px; min-height: 70px; padding-top: 6px; border-top: 1px solid var(--aod-bordure); font-size: 12px; color: var(--aod-texte-3); text-align: center; }
+
+/* Bizone (Cerfa 14465*01) */
+.aod-ordo--bizone { gap: 12px; font-family: "Times New Roman", Times, serif; }
+.aod-ordo--bizone .aod-ordo__ligne, .aod-ordo--bizone input[type="text"] { font-family: var(--aod-font-texte); }
+.aod-ordo__cerfa { display: flex; flex-direction: column; gap: 10px; }
+.aod-ordo__cerfa-haut { display: flex; align-items: flex-start; gap: 14px; }
+.aod-ordo__cerfa-num { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; white-space: nowrap; }
+.aod-ordo__cerfa-logo { padding: 3px 14px 5px; border-radius: 50%; background: #000; color: #fff; font-style: italic; font-size: 18px; line-height: 1; }
+.aod-ordo__cerfa-titre { display: flex; flex-direction: column; align-items: center; flex: 1 1 auto; text-align: center; }
+.aod-ordo__cerfa-titre span { font-size: 26px; color: #7A7A7A; line-height: 1.15; }
+.aod-ordo__cerfa-titre small { font-size: 11px; }
+.aod-ordo__cadres { display: flex; flex-wrap: wrap; gap: 10px; }
+.aod-ordo__cadre {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1 1 240px; min-height: 92px; padding: 4px 8px 6px;
+  border: 1px solid #000; text-align: center;
+}
+.aod-ordo__cadre-titre { font-size: 15px; }
+.aod-ordo__cadre i { font-size: 11px; }
+.aod-ordo__cadre > .aod-ordo__cases { margin-top: auto; }
+.aod-ordo__cadre--patient { align-self: center; width: min(100%, 470px); flex: 0 0 auto; }
+.aod-ordo__cadre--patient input[type="text"] { width: 90%; margin: 4px 0 6px; text-align: center; }
+.aod-ordo__immat { display: flex; gap: 10px; }
+.aod-ordo__cases { display: inline-flex; height: 7px; border-bottom: 1px solid #8A8A8A; }
+.aod-ordo__cases > span { width: 11px; border-left: 1px solid #8A8A8A; }
+.aod-ordo__cases > span:last-child { border-right: 1px solid #8A8A8A; }
+.aod-ordo__zone-titre { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; border-top: 2px solid #000; border-bottom: 2px solid #000; text-align: center; font-size: 13px; }
+.aod-ordo__date-bizone { align-self: flex-end; }
+.aod-ordo__date-bizone input { width: 170px; }
+.aod-ordo__signature-bizone { align-self: flex-end; min-width: 170px; padding-bottom: 40px; font-size: 13px; color: var(--ordo-gris); text-align: center; }
+.aod-ordo__cerfa-bas { display: flex; flex-direction: column; gap: 10px; }
+.aod-ordo__zone-vide { min-height: 120px; }
+.aod-ordo__fraude { margin: 0; padding-top: 6px; border-top: 1px solid #000; max-width: 100%; font-size: 11px; }
+.aod-ordo__cerfa-ref { align-self: flex-end; font-size: 13px; }
 
 @media print {
-  @page { size: A4; margin: 16mm; }
+  @page { size: A4; margin: 10mm; }
   .aod-entete, .aod-barre, .aod-pied, .aod-lien-evitement, .aod-ordo-ecran { display: none !important; }
   html, body, .aod-page { background: #fff !important; color: #000 !important; }
   .aod-page { padding: 0 !important; margin: 0 !important; max-width: none !important; }
   .aod-ordo-page { max-width: none; }
-  .aod-ordo { border: 0; padding: 0; background: #fff; color: #000; font-size: 12pt; }
-  .aod-ordo__prescripteur { color: transparent; border-color: transparent; }
+  .aod-ordo {
+    min-height: 276mm; padding: 4mm 6mm; border: 0; border-radius: 0; box-shadow: none; font-size: 11.5pt;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact;
+  }
+  .aod-ordo__tete { flex-wrap: nowrap; }
+  .aod-ordo__filigrane { width: 60mm; max-width: none; }
+  .aod-ordo__cadres { flex-wrap: nowrap; }
+  .aod-ordo--bizone .aod-ordo__corps { flex: 1.1 1 0; }
+  .aod-ordo--bizone .aod-ordo__cerfa-bas { flex: 1 1 0; }
+  .aod-ordo__zone-vide { flex: 1 1 auto; }
   .aod-ordo__case, .aod-ordo__note, .aod-ordo__ligne--off { display: none !important; }
   .aod-ordo__ligne:has(.aod-ordo__case)::before { content: "–"; }
-  .aod-ordo input[type="text"] { color: #000; outline: none; box-shadow: none; }
+  .aod-ordo input[type="text"] { border-bottom-color: #C8C8D0; outline: none; box-shadow: none; }
   .aod-ordo input[type="text"]::placeholder { color: transparent; }
-  .aod-ordo__signature { border-top-color: #999; color: #666; }
 }
