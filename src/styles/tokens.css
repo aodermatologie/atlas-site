@@ -121,7 +121,7 @@
   --aod-sur-alerte: #1F1915; /* Texte du bandeau Signe d’alerte */
   --aod-precaution: #E0A84A; /* Précaution */
   --aod-retenir: #6FB7BC; /* À retenir, réussite */
-  --aod-accent: #EC8E9C; /* « ouvert » du nom */
+  --aod-accent: #F784B5; /* « ouvert » du nom */
   --aod-photo-cadre: #2E2E2C; /* Cadre gris neutre des photos */
   --aod-photo-verrou: #3A3A38; /* Fond d’une photo verrouillée */
   --aod-photo-verrou-bordure: #6E6E6B; /* Bordure pointillée d’une photo verrouillée */
@@ -133,10 +133,10 @@
   --aod-loup-n3: #CBBFB2; /* Loup neutre : reflets */
   --aod-loup-n4: #E0D6CA; /* Loup neutre : museau */
   --aod-loup-n5: #1F1915; /* Loup neutre : yeux et truffe */
-  --aod-logo-cornee: #F7D3CC; /* Logo : couche cornée */
-  --aod-logo-epiderme: #EC8E9C; /* Logo : épiderme */
-  --aod-logo-derme: #D08A50; /* Logo : derme */
-  --aod-logo-hypoderme: #A7805C; /* Logo : hypoderme */
+  --aod-logo-cornee: #FCD0E3; /* Logo : couche cornée */
+  --aod-logo-epiderme: #F784B5; /* Logo : épiderme */
+  --aod-logo-derme: #E6A46F; /* Logo : derme */
+  --aod-logo-hypoderme: #EFCFA6; /* Logo : hypoderme */
   --aod-ombre-1: 0 1px 2px rgba(0,0,0,.14), 0 4px 12px rgba(0,0,0,.14); /* Survol des cartes, barre du bas */
   --aod-ombre-2: 0 12px 32px rgba(0,0,0,.34), 0 2px 6px rgba(0,0,0,.14); /* Menus, suggestions */
   --aod-voile: rgba(0,0,0,.6); /* Fond derrière le volet mobile */
@@ -167,7 +167,7 @@
     --aod-sur-alerte: #1F1915; /* Texte du bandeau Signe d’alerte */
     --aod-precaution: #E0A84A; /* Précaution */
     --aod-retenir: #6FB7BC; /* À retenir, réussite */
-    --aod-accent: #EC8E9C; /* « ouvert » du nom */
+    --aod-accent: #F784B5; /* « ouvert » du nom */
     --aod-photo-cadre: #2E2E2C; /* Cadre gris neutre des photos */
     --aod-photo-verrou: #3A3A38; /* Fond d’une photo verrouillée */
     --aod-photo-verrou-bordure: #6E6E6B; /* Bordure pointillée d’une photo verrouillée */
@@ -179,10 +179,10 @@
     --aod-loup-n3: #CBBFB2; /* Loup neutre : reflets */
     --aod-loup-n4: #E0D6CA; /* Loup neutre : museau */
     --aod-loup-n5: #1F1915; /* Loup neutre : yeux et truffe */
-    --aod-logo-cornee: #F7D3CC; /* Logo : couche cornée */
-    --aod-logo-epiderme: #EC8E9C; /* Logo : épiderme */
-    --aod-logo-derme: #D08A50; /* Logo : derme */
-    --aod-logo-hypoderme: #A7805C; /* Logo : hypoderme */
+    --aod-logo-cornee: #FCD0E3; /* Logo : couche cornée */
+    --aod-logo-epiderme: #F784B5; /* Logo : épiderme */
+    --aod-logo-derme: #E6A46F; /* Logo : derme */
+    --aod-logo-hypoderme: #EFCFA6; /* Logo : hypoderme */
     --aod-ombre-1: 0 1px 2px rgba(0,0,0,.14), 0 4px 12px rgba(0,0,0,.14); /* Survol des cartes, barre du bas */
     --aod-ombre-2: 0 12px 32px rgba(0,0,0,.34), 0 2px 6px rgba(0,0,0,.14); /* Menus, suggestions */
     --aod-voile: rgba(0,0,0,.6); /* Fond derrière le volet mobile */
