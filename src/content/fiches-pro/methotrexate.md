@@ -32,7 +32,7 @@ misAJour: 2026-12-20
 ## Indications en dermatologie | AMM et hors AMM
 
 > [!RESUME]
-> Seul le psoriasis (et le rhumatisme psoriasique) est une indication de l'AMM en dermatologie, avec un libellé qui dépend de la spécialité : formes modérées à sévères pour le stylo Metoject, formes sévères et invalidantes pour la seringue \[1, 2, 3\]. Hors AMM, il sert dans la pelade \[6\] et, d'après les fiches d'Atlas, dans la dermatite atopique, la maladie de Behçet, les vascularites cutanées réfractaires et la sarcoïdose.
+> AMM : psoriasis et rhumatisme psoriasique, avec un libellé qui dépend de la spécialité ; hors AMM dans plusieurs dermatoses \[1, 2\].
 
 ### AMM
 
@@ -55,7 +55,7 @@ misAJour: 2026-12-20
 ## Posologie et administration | Une prise par semaine
 
 > [!RESUME]
-> Une seule prise par semaine, toujours le même jour \[1, 7\]. Le RCP commence à 7,5 mg après une dose test ; les recommandations du psoriasis commencent plutôt à 15 mg, avec 20 mg si besoin et rarement 25 \[2, 5\]. Voie sous-cutanée de préférence, acide folique 5 mg une fois par semaine 24 heures après, et dose divisée par deux si la clairance de la créatinine est entre 30 et 59 mL/min \[1, 2, 5\].
+> Une prise par semaine, en général 15 à 20 mg sous-cutanés, acide folique 24 heures après \[5, 7\].
 
 ### Rythme
 
@@ -94,7 +94,7 @@ misAJour: 2026-12-20
 ## Contre-indications
 
 > [!RESUME]
-> Clairance de la créatinine < 30 mL/min, atteinte hépatique sévère (fibrose F2 ou plus, transaminases > 3 N persistantes), alcoolisme, cytopénies, infection grave ou immunodéficience, ulcère digestif ou buccal évolutif, grossesse et allaitement, vaccins vivants \[1, 4\]. Les recommandations ajoutent la greffe hépatique et une fonction respiratoire très altérée \[4, 5\].
+> Clairance < 30 mL/min, atteinte hépatique sévère, alcoolisme, cytopénies, infection grave, grossesse \[1, 4\].
 
 | Source | Contre-indications |
 | --- | --- |
@@ -105,7 +105,7 @@ misAJour: 2026-12-20
 ## Bilan avant traitement
 
 > [!RESUME]
-> Hémogramme, transaminases, bilirubine, albumine, créatinine et radiographie thoracique ; tuberculose et hépatites virales selon le contexte \[1\]. Évaluer le risque de fibrose hépatique chez les patients à risque (FIB-4, score de fibrose NAFLD ou APRI) \[4\]. Éliminer une grossesse, organiser la contraception et mettre les vaccins à jour \[1, 4, 6\].
+> Hémogramme, bilans hépatique et rénal, radiographie thoracique, risque de fibrose, contraception \[1, 4\].
 
 - **Biologie (RCP)** : hémogramme avec plaquettes, enzymes hépatiques, bilirubine, albuminémie, fonction rénale \[1\].
 - **Imagerie** : radiographie thoracique \[1\].
@@ -118,7 +118,7 @@ misAJour: 2026-12-20
 ## Surveillance | Biologie, foie, poumon
 
 > [!RESUME]
-> Hémogramme, transaminases et créatinine, rapprochés les premiers mois puis au moins tous les 3 mois, et plus souvent après une hausse de dose ou chez le sujet âgé \[1, 2, 5\]. Réduire ou arrêter devant des leucocytes < 3 G/L, des neutrophiles < 1 G/L, des plaquettes < 100 G/L ou des transaminases à plus de 2 à 3 fois la valeur de départ \[5\]. Une toux sèche avec essoufflement ou fièvre fait rechercher une atteinte pulmonaire, qui impose l'arrêt \[1\].
+> Hémogramme, transaminases, créatinine : rapprochés au début, puis tous les 3 mois \[1, 5\].
 
 ### Calendrier
 
@@ -148,7 +148,7 @@ misAJour: 2026-12-20
 ## Effets indésirables
 
 > [!RESUME]
-> Les plus graves sont la toxicité médullaire, parfois brutale même à dose habituelle, la toxicité hépatique avec fibrose, la pneumopathie et les infections \[1\]. Les signes d'alerte à apprendre au patient : fièvre, maux de gorge, aphtes, diarrhée, vomissements, éruption, saignements, grande fatigue \[7\].
+> Moelle, foie, poumon, infections ; fièvre, aphtes ou saignements doivent alerter \[1, 7\].
 
 | Organe | Ce qu'il faut savoir |
 | --- | --- |
@@ -159,10 +159,12 @@ misAJour: 2026-12-20
 | Infections | Contre-indication en cas d'infection grave ; vaccins vivants contre-indiqués \[1\] |
 | Fertilité | Troubles des règles, aménorrhée ; oligo- ou azoospermie, réversibles à l'arrêt \[6\] |
 
+- **Signes d'alerte à apprendre au patient** : fièvre, maux de gorge, aphtes, diarrhée, vomissements, éruption, saignements, grande fatigue \[7\].
+
 ## Interactions
 
 > [!RESUME]
-> Le cotrimoxazole, les AINS et l'aspirine, les inhibiteurs de la pompe à protons, certains antibiotiques (pénicillines, sulfamides, ciprofloxacine) et le probénécide augmentent la toxicité du méthotrexate \[1\]. Léflunomide, alcool, protoxyde d'azote et vaccins vivants sont à éviter ou contre-indiqués \[1\].
+> Cotrimoxazole, AINS, inhibiteurs de la pompe à protons, probénécide, léflunomide, alcool \[1\].
 
 | Médicament | Risque |
 | --- | --- |
@@ -182,7 +184,7 @@ misAJour: 2026-12-20
 ## Vaccins et chirurgie
 
 > [!RESUME]
-> Vaccins vivants contre-indiqués sous traitement ; s'ils sont nécessaires, suspendre le méthotrexate 2 à 4 semaines avant et le reprendre 2 à 4 semaines après \[1, 4\]. Pour une chirurgie, ne pas l'arrêter, avec prudence au cas par cas si le risque opératoire est intermédiaire ou élevé \[4\].
+> Pas de vaccin vivant sous traitement ; ne pas l'arrêter pour une chirurgie \[1, 4\].
 
 - **Vaccins inactivés** : suspendre le méthotrexate 2 semaines après la vaccination quand c'est possible \[4\].
 - **Vaccins vivants** : contre-indiqués pendant le traitement \[1\]. Les recommandations françaises 2025 proposent de suspendre le méthotrexate 2 à 4 semaines avant et de le reprendre 2 à 4 semaines après \[4\].
@@ -193,7 +195,7 @@ misAJour: 2026-12-20
 ## Grossesse, allaitement et paternité
 
 > [!RESUME]
-> Contre-indiqué pendant la grossesse : risque de fausse couche et de malformations, même à faible dose \[1, 6\]. Les sources divergent sur le délai entre l'arrêt et la conception : 24 heures (CRAT, recommandations françaises), 1 à 3 mois (recommandations internationales), 6 mois (RCP) \[4, 6\]. Chez l'homme, le CRAT (janvier 2025) et l'EULAR (2025) autorisent la poursuite à 25 mg par semaine au plus, alors que le RCP demande 3 mois de contraception après l'arrêt \[1, 6\].
+> Contre-indiqué pendant la grossesse ; délai avant une conception de 24 heures à 6 mois selon les sources ; poursuite possible chez l'homme \[1, 4, 6\].
 
 ### Chez la femme
 
@@ -232,8 +234,9 @@ misAJour: 2026-12-20
 ## Surdosage | Erreurs de prise et antidote
 
 > [!RESUME]
-> Le surdosage vient surtout d'une prise quotidienne au lieu d'hebdomadaire ; il a causé des décès \[7, 8\]. Devant des aphtes, une diarrhée, de la fièvre ou des saignements chez un patient traité, penser au surdosage \[7\]. L'antidote est l'acide folinique (folinate de calcium), par voie intraveineuse ou intramusculaire, au mieux dans l'heure, à une dose au moins égale à celle du méthotrexate \[1\].
+> Surtout par prise quotidienne au lieu d'hebdomadaire ; antidote : acide folinique, dans l'heure \[1, 7\].
 
+- **Risque** : des prises quotidiennes par erreur ont causé des surdosages graves, parfois mortels \[7, 8\].
 - **Patients à surveiller** : sujets âgés, troubles cognitifs \[7\].
 - **Prévention** : jour de prise écrit sur l'ordonnance et la boîte ; carte patient dans chaque boîte de comprimés ; le pharmacien fait noter le jour de prise sur la carte \[7\].
 - **Antidote** : acide folinique par voie intraveineuse ou intramusculaire, dans l'heure suivant un surdosage accidentel, à une dose égale ou supérieure à la dose de méthotrexate, jusqu'à une concentration sérique inférieure à 10⁻⁷ mol/L \[1\].

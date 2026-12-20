@@ -164,10 +164,15 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-bloc > h3, .aod-bloc__tete > h3 { margin: 0; }
 .aod-bloc__tete { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
 
-/* Sélecteur « Concis | Précis » : petit rectangle ; liseré rose néon sur « Précis » quand il est choisi. */
+/* Sélecteur « Concis | Précis » : petit rectangle (fond gris le jour) ; liseré rose néon sur « Précis » choisi. */
+:root { --aod-niveau-fond: #E4E4E7; --aod-niveau-bord: #D4D4D8; --aod-niveau-actif: #FFFFFF; --aod-niveau-ombre: 0 1px 2px rgba(0, 0, 0, 0.12); }
+:root[data-theme="dark"] { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
+}
 .aod-niveau {
   display: flex; width: fit-content; flex: 0 0 auto; gap: 2px; padding: 2px;
-  border: 1px solid var(--aod-bordure); border-radius: 8px; background: var(--aod-surface);
+  border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond);
 }
 /* À droite, même quand un titre long fait passer le sélecteur à la ligne. */
 .aod-section__contenu > .aod-niveau, .aod-bloc__tete > .aod-niveau { margin-left: auto; }
@@ -176,9 +181,9 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   background: transparent; color: var(--aod-texte-2); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
 }
 .aod-niveau__choix:hover { color: var(--aod-texte); }
-.aod-niveau__choix[aria-pressed="true"] { background: var(--aod-surface-beige); color: var(--aod-texte); }
+.aod-niveau__choix[aria-pressed="true"] { background: var(--aod-niveau-actif); color: var(--aod-texte); box-shadow: var(--aod-niveau-ombre); }
 .aod-niveau__choix[data-niveau="precis"][aria-pressed="true"] {
-  background: transparent; border-color: #FF2E97;
+  border-color: #FF2E97;
   box-shadow: 0 0 6px rgba(255, 46, 151, 0.55), inset 0 0 4px rgba(255, 46, 151, 0.2);
 }
 .aod-niveau__choix:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
