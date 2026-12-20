@@ -467,7 +467,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Méthotrexate
 
 > [!RESUME]
-> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indications, bilan, surveillance, interactions et grossesse : voir la fiche [Méthotrexate](/pathologies/methotrexate).
+> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Surveillance : hémogramme, transaminases, créatinine \[24\].
 
 > [!FICHE] [Méthotrexate](/pathologies/methotrexate)
 
