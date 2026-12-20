@@ -122,3 +122,24 @@ test('une section sans aucun résumé ne change pas', () => {
   assert.equal(arbre.children[0].children[1].children[0].tagName, 'ol');
   assert.ok(!classes(arbre.children[0]).includes('aod-section--resumee'));
 });
+
+test('« > [!FICHE] » : bouton vers la fiche liée, visible sous le résumé du bloc', () => {
+  const fiche = () => el('blockquote', [t('\n'), el('p', [t('[!FICHE] '), { type: 'element', tagName: 'a', properties: { href: '/pathologies/methotrexate' }, children: [t('Méthotrexate')] }]), t('\n')]);
+  const arbre = { type: 'root', children: [
+    el('h2', [t('Systémiques')]),
+    el('h3', [t('Méthotrexate')]), resume('15 mg par semaine.'), fiche(), el('p', [t('Détail MTX.')]),
+    el('h2', [t('Autre')]), fiche(),
+  ] };
+  rehypeFiche()(arbre);
+  const [tete, r, bouton, detail] = arbre.children[0].children[1].children[0].children;
+  assert.deepEqual(classes(tete), ['aod-bloc__tete']);
+  assert.deepEqual(classes(r), ['aod-resume']);
+  assert.deepEqual(classes(bouton), ['aod-fiche-liee'], 'hors du détail repliable');
+  const lien = bouton.children[0];
+  assert.equal(lien.properties.href, '/pathologies/methotrexate');
+  assert.equal(lien.children[0].value, 'Voir la fiche Méthotrexate');
+  assert.deepEqual(classes(detail), ['aod-detail']);
+  assert.equal(detail.children.length, 1);
+  const seul = arbre.children[1].children[1].children[0];
+  assert.deepEqual(classes(seul), ['aod-fiche-liee'], 'aussi dans une section sans résumé');
+});

@@ -87,6 +87,29 @@ function lireResume(node) {
   ]);
 }
 
+// 5. Bouton vers une fiche liée : « > [!FICHE] [Méthotrexate](/pathologies/methotrexate) » devient
+//    « Voir la fiche Méthotrexate ». Dans un bloc ou une section résumés, il reste visible en concis comme en précis.
+const FICHE = /^\s*\[!FICHE\]\s*/;
+const FLECHE = el('svg', { className: ['aod-fiche-liee__fleche'], width: 16, height: 16, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', ariaHidden: 'true' },
+  [el('path', { d: 'M5 12h14M13 6l6 6-6 6' })]);
+
+function ficheLiee(node) {
+  if (!estElement(node, 'blockquote')) return node;
+  const premier = node.children.find((c) => !estVide(c));
+  const debut = premier?.tagName === 'p' ? premier.children[0] : null;
+  if (!(debut?.type === 'text' && FICHE.test(debut.value))) return node;
+  const lien = premier.children.find((c) => estElement(c, 'a'));
+  if (!lien) return node;
+  return el('p', { className: ['aod-fiche-liee'] }, [
+    el('a', { className: ['aod-fiche-liee__lien'], href: lien.properties.href }, [
+      txt(`Voir la fiche ${texte(lien).trim()}`),
+      FLECHE,
+    ]),
+  ]);
+}
+
+const estFicheLiee = (node) => estElement(node, 'p') && node.properties?.className?.includes('aod-fiche-liee');
+
 // Sélecteur à deux icônes, à côté du titre : joystick = Concis, manette = Précis (images dans public/icones/).
 const choixIcone = (niveau, nom, presse) =>
   el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: niveau, ariaPressed: String(presse), ariaLabel: nom, title: nom },
@@ -113,7 +136,7 @@ function structurerResumes(section) {
       const j = prochainElement(reste, k + 1);
       const resumeBloc = j >= 0 ? lireResume(reste[j]) : null;
       if (resumeBloc) {
-        bloc = { titre: n, resume: resumeBloc, detail: [] };
+        bloc = { titre: n, resume: resumeBloc, liens: [], detail: [] };
         morceaux.push(bloc);
         k = j;
         continue;
@@ -124,6 +147,12 @@ function structurerResumes(section) {
     if (estElement(n, 'div') && n.properties?.dataAodPhotos !== undefined) {
       morceaux.push({ visible: n });
       bloc = null;
+      continue;
+    }
+    // Les boutons vers une fiche liée restent visibles aussi : sous le résumé du bloc, ou à leur place dans la section.
+    if (estFicheLiee(n)) {
+      if (bloc) bloc.liens.push(n);
+      else morceaux.push({ visible: n });
       continue;
     }
     if (bloc) bloc.detail.push(n);
@@ -155,6 +184,7 @@ function structurerResumes(section) {
       sortie.push(el('div', { className: ['aod-bloc'], ...(detail ? { dataNiveau: 'concis' } : {}) }, [
         detail ? el('div', { className: ['aod-bloc__tete'] }, [m.titre, choixNiveau()]) : m.titre,
         m.resume,
+        ...m.liens,
         ...(detail ? [el('div', { className: ['aod-detail'] }, m.detail)] : []),
       ]));
     }
@@ -168,7 +198,7 @@ export default function rehypeFiche() {
     const sortie = [];
     let section = null;
     for (const brut of arbre.children) {
-      const node = encadre(brut);
+      const node = ficheLiee(encadre(brut));
       if (node.type === 'element' && node.tagName === 'h2') {
         const [titre, sousTitre] = texte(node).split('|').map((s) => s.trim());
         const id = node.properties?.id;

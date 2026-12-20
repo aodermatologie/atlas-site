@@ -216,3 +216,13 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-bloc[data-niveau="precis"] > .aod-resume > * + * { margin-top: 0; }
 .aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > .aod-resume__etiquette,
 .aod-bloc[data-niveau="precis"] > .aod-resume > .aod-resume__etiquette { display: block; }
+
+/* Bouton vers une fiche liée (« > [!FICHE] [Nom](/chemin) », voir rehype-fiche.mjs) */
+.aod-section__contenu p.aod-fiche-liee { margin-top: 14px; }
+.aod-fiche-liee__lien {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px;
+  border: 1px solid var(--aod-action-clair-bordure); border-radius: 999px; background: var(--aod-action-clair);
+  color: var(--aod-action); font-size: 14px; font-weight: 600; text-decoration: none;
+}
+.aod-fiche-liee__lien:hover { border-color: var(--aod-action); }
+.aod-fiche-liee__lien:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
