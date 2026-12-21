@@ -1,5 +1,5 @@
 ---
-titre: "Acrosyndromes vasculaires"
+titre: "Acrosyndromes vasculaires (Raynaud, érythermalgie, engelures)"
 famille: autres
 statut: brouillon
 chapo: "Un acrosyndrome vasculaire est un trouble circulatoire des extrémités (doigts, orteils, parfois nez, oreilles, mamelons), classé selon son caractère paroxystique ou permanent et selon l'existence de lésions trophiques."
