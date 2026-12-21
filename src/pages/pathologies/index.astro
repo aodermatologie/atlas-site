@@ -11,14 +11,14 @@ const familles = famillesOrdonnees()
   .filter((f) => f.fiches.length > 0);
 const publiees = elements.filter((e) => e.href).length;
 ---
-<Page titre="Pathologies" actif="pathologies" description="Toutes les fiches de pathologies d'Atlas, classées par famille.">
+<Page titre="Bibliothèque" actif="pathologies" description="Toutes les fiches d'Atlas (situations cliniques, pathologies et traitements), classées par famille.">
   <div class="aod-deux-colonnes">
-    <aside class="aod-colonne-laterale" aria-label="Rechercher une pathologie">
+    <aside class="aod-colonne-laterale" aria-label="Rechercher dans la bibliothèque">
       <ListePathologies client:load elements={elements} />
     </aside>
     <div class="aod-colonne-principale" style="max-width:none">
       <header style="display:flex;flex-direction:column;gap:12px">
-        <h1 class="aod-titre-1" style="margin:0">Pathologies</h1>
+        <h1 class="aod-titre-1" style="margin:0">Bibliothèque</h1>
         <p class="aod-chapo">
           {publiees === 1 ? '1 fiche publiée' : `${publiees} fiches publiées`} sur {elements.length}, classées par famille. Les autres sont en cours de rédaction.
         </p>

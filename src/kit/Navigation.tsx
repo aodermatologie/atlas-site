@@ -11,7 +11,7 @@ export type IdModule = 'pathologies' | 'atlas' | 'lupus' | 'dermoscopie' | 'coff
 export type Module = { id: IdModule; libelle: string; etiquette?: string; href: string };
 
 export const MODULES: Module[] = [
-  { id: 'pathologies', libelle: 'Pathologies', href: '/pathologies' },
+  { id: 'pathologies', libelle: 'Bibliothèque', href: '/pathologies' },
   { id: 'atlas', libelle: 'Atlas', href: '/atlas' },
   { id: 'lupus', libelle: 'Lupus', etiquette: "Lupus, l'assistant", href: '/lupus' },
   { id: 'dermoscopie', libelle: 'Dermoscopie', href: '/dermoscopie' },

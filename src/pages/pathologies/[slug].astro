@@ -61,12 +61,12 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
 ---
 <Page titre={d.titre} description={d.chapo || undefined} actif="pathologies">
   <div class="aod-deux-colonnes">
-    <aside class="aod-colonne-laterale aod-colonne-laterale--fiche" aria-label="Toutes les pathologies">
+    <aside class="aod-colonne-laterale aod-colonne-laterale--fiche" aria-label="Toute la bibliothèque">
       <ListePathologies client:load elements={elements} courant={fiche.id} />
     </aside>
 
     <article class="aod-colonne-principale">
-      <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
+      <FilAriane niveaux={[{ libelle: 'Bibliothèque', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
         {versions[0]?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
         <!-- À côté du titre : « Tout déplier » (pointe de flèche vers le bas, qui se retourne une fois tout déplié pour « Tout replier »),
