@@ -12,6 +12,8 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
 body > main.aod-page { flex: 1 0 auto; width: 100%; }
 
 /* Bouton jour/nuit : les deux icônes sont présentes, la bonne s'affiche selon le mode. */
+/* Les deux icônes en boîte flexible : sinon la lune, posée sur la ligne de base du texte, remonte dans le bouton. */
+.aod-theme__lune { display: inline-flex; }
 .aod-theme__soleil { display: none; }
 :root[data-theme="dark"] .aod-theme__lune { display: none; }
 :root[data-theme="dark"] .aod-theme__soleil { display: inline-flex; }
