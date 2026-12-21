@@ -160,16 +160,14 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 /* Spécificité plus forte que « .aod-section__contenu ul { margin: 0 } », pour garder l'espace après un tableau. */
 .aod-section__contenu .aod-resume > * + *, .aod-section__contenu .aod-detail > * + *, .aod-section__contenu .aod-bloc > * + * { margin-top: 14px; }
 .aod-resume__etiquette { display: none; font-size: var(--aod-t-etiquette); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aod-texte-3); }
-.aod-bloc > h3, .aod-bloc__tete > h3 { margin: 0; }
+.aod-bloc > h3 { margin: 0; }
 /* Titre de la fiche et son sélecteur « Concis | Précis » (toute la fiche) */
 .aod-fiche-titre { display: flex; align-items: center; gap: 12px; }
 .aod-fiche-titre > h1 { flex: 1 1 auto; min-width: 0; }
-.aod-fiche-titre > .aod-niveau { flex: 0 0 auto; }
-.aod-bloc__tete { display: flex; align-items: center; gap: 12px; }
-.aod-bloc__tete > h3 { flex: 1 1 auto; min-width: 0; }
+.aod-fiche-outils { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
 
-/* Sélecteur « Concis | Précis » : deux petites icônes à côté du titre (joystick, manette), fond gris le jour ;
-   liseré rose néon sur « Précis » choisi. Celui d'une section n'apparaît que quand elle est ouverte. */
+/* Sélecteur « Concis | Précis » à côté du titre : deux icônes sur téléphone (joystick, manette), les mots sur ordinateur ;
+   fond gris le jour, liseré rose néon sur « Précis » choisi. */
 :root { --aod-niveau-fond: #E4E4E7; --aod-niveau-bord: #D4D4D8; --aod-niveau-actif: #FFFFFF; --aod-niveau-ombre: 0 1px 2px rgba(0, 0, 0, 0.12); }
 :root[data-theme="dark"] { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
 @media (prefers-color-scheme: dark) {
@@ -179,7 +177,6 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   display: flex; width: fit-content; flex: 0 0 auto; gap: 2px; padding: 2px;
   border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond);
 }
-details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
 .aod-niveau { position: relative; }
 /* Bulle « Concis » / « Précis » au toucher (pas de survol sur téléphone), retirée par le script. */
 .aod-niveau__bulle {
@@ -198,6 +195,22 @@ details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
   -webkit-mask: var(--aod-icone) center / contain no-repeat; mask: var(--aod-icone) center / contain no-repeat;
 }
 .aod-niveau__choix[data-niveau="concis"] { --aod-icone: url("/icones/niveau-concis.svg"); }
+/* Ordinateur : les mots « Concis » et « Précis » à la place des icônes */
+.aod-niveau__texte { display: none; }
+@media (min-width: 761px) {
+  .aod-niveau__icone { display: none; }
+  .aod-niveau__texte { display: inline; }
+  .aod-niveau__choix { width: auto; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 600; }
+}
+/* « Tout déplier » : flèche vers le bas, retournée vers le haut une fois tout déplié (« Tout replier ») */
+.aod-tout {
+  position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; flex: 0 0 auto;
+  border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond); color: var(--aod-texte-2); cursor: pointer;
+}
+.aod-tout svg { transition: transform 0.2s ease; }
+.aod-tout[data-etat="ouvert"] svg { transform: rotate(180deg); }
+.aod-tout:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .aod-tout svg { transition: none; } }
 .aod-niveau__choix[data-niveau="precis"] { --aod-icone: url("/icones/niveau-precis.svg"); }
 .aod-niveau__choix:hover { color: var(--aod-texte); }
 .aod-niveau__choix[aria-pressed="true"] { background: var(--aod-niveau-actif); color: var(--aod-texte); box-shadow: var(--aod-niveau-ombre); }

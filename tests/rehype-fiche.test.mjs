@@ -56,19 +56,13 @@ test('« [[photos]] » marque l’emplacement des photos et le sous-titre de la 
 const resume = (texteResume) => el('blockquote', [t('\n'), el('p', [t(`[!RESUME]\n${texteResume}`)]), t('\n')]);
 const classes = (n) => n.properties?.className ?? [];
 
-test('« > [!RESUME] » après un titre de section : sélecteur Concis | Précis, résumé, puis détail', () => {
+test('« > [!RESUME] » après un titre de section : résumé, puis détail, sans sélecteur dans la section', () => {
   const arbre = { type: 'root', children: [el('h2', [t('Traitement')]), resume('Méthotrexate en référence.'), el('p', [t('Texte complet.')]), el('ul', [])] };
   rehypeFiche()(arbre);
   const section = arbre.children[0];
   assert.ok(classes(section).includes('aod-section--resumee'));
   assert.equal(section.properties.dataNiveau, 'concis', 'concis par défaut');
-  const [textes, choix, chevron] = section.children[0].children;
-  assert.deepEqual(classes(textes), ['aod-section__textes']);
-  assert.deepEqual(classes(chevron), ['aod-section__chevron']);
-  assert.deepEqual(classes(choix), ['aod-niveau'], 'sélecteur dans la ligne du titre, avant le chevron');
-  assert.deepEqual(choix.children.map((b) => b.properties.ariaLabel), ['Concis', 'Précis']);
-  assert.deepEqual(choix.children.map((b) => b.properties.dataNiveau), ['concis', 'precis']);
-  assert.deepEqual(choix.children.map((b) => b.properties.ariaPressed), ['true', 'false']);
+  assert.deepEqual(section.children[0].children.map(classes), [['aod-section__textes'], ['aod-section__chevron']], 'ligne du titre inchangée');
   const [r, detail] = section.children[1].children;
   assert.deepEqual(classes(r), ['aod-resume']);
   assert.equal(r.children[0].children[0].value, 'En bref');
@@ -89,10 +83,8 @@ test('« > [!RESUME] » après un titre « ### » : un bloc avec son propre dét
   const bloc = contenu[1];
   assert.deepEqual(classes(bloc), ['aod-bloc']);
   assert.equal(bloc.properties.dataNiveau, 'concis');
-  const [tete, r, detail] = bloc.children;
-  assert.deepEqual(classes(tete), ['aod-bloc__tete']);
-  assert.equal(tete.children[0].tagName, 'h3');
-  assert.deepEqual(classes(tete.children[1]), ['aod-niveau']);
+  const [titre, r, detail] = bloc.children;
+  assert.equal(titre.tagName, 'h3');
   assert.deepEqual(classes(r), ['aod-resume']);
   assert.equal(detail.children[0].children[0].value, 'Détail MTX.');
   assert.equal(contenu[2].tagName, 'h3', 'un « ### » sans résumé ferme le bloc');
@@ -107,7 +99,7 @@ test('les photos restent visibles dans une section résumée', () => {
   assert.ok(photos, 'le marqueur des photos est un enfant direct du contenu de la section');
 });
 
-test('un bloc résumé sans texte complet n\u2019a pas de sélecteur', () => {
+test('un bloc résumé sans texte complet ne change pas de niveau', () => {
   const arbre = { type: 'root', children: [el('h2', [t('Systémiques')]), el('h3', [t('Fumarates')]), resume('Non remboursés.')] };
   rehypeFiche()(arbre);
   const bloc = arbre.children[0].children[1].children[0];
@@ -133,8 +125,8 @@ test('« > [!FICHE] » et « > [!ORDONNANCE] » : boutons sur une même ligne, v
     el('h2', [t('Autre')]), lien('FICHE', 'Méthotrexate', '/pathologies/methotrexate'),
   ] };
   rehypeFiche()(arbre);
-  const [tete, r, liens, detail] = arbre.children[0].children[1].children[0].children;
-  assert.deepEqual(classes(tete), ['aod-bloc__tete']);
+  const [titre, r, liens, detail] = arbre.children[0].children[1].children[0].children;
+  assert.equal(titre.tagName, 'h3');
   assert.deepEqual(classes(r), ['aod-resume']);
   assert.deepEqual(classes(liens), ['aod-liens'], 'hors du détail repliable');
   assert.equal(liens.children.length, 2, 'deux boutons qui se suivent : une seule rangée');
