@@ -38,7 +38,7 @@ const urgences = elements.filter((e) => URGENCES.includes(e.id));
           </section>
         )}
         {familles.map((f) => (
-          <section aria-labelledby={`famille-${f.id}`} style="display:flex;flex-direction:column;gap:12px">
+          <section aria-labelledby={`famille-${f.id}`} class="aod-famille">
             <h2 id={`famille-${f.id}`} class="aod-famille__titre">{f.titre}</h2>
             <ul class="aod-famille__grille">
               {f.fiches.map((e) => (
