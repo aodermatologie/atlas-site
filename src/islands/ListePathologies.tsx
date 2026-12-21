@@ -1,4 +1,5 @@
-// Barre latérale des pathologies : recherche + liste alphabétique, partie tapée surlignée.
+// Barre latérale des pathologies : recherche + liste alphabétique. Pendant une recherche, seules les pathologies
+// qui correspondent restent affichées (partie tapée surlignée) ; « × » ou Échap quittent la recherche.
 // Sur mobile, la liste est repliée derrière un bouton tant qu'on ne cherche pas.
 import * as React from 'react';
 import { ChampRecherche, Surligne } from '../kit/Champs';
@@ -16,22 +17,25 @@ export default function ListePathologies({ elements, courant }: { elements: Elem
 
   return (
     <>
-      <ChampRecherche label="Rechercher une pathologie" placeholder="Psoriasis, zona…" value={q} onChange={(e) => setQ(e.target.value)} />
+      <ChampRecherche label="Rechercher une pathologie" placeholder="Psoriasis, zona…" value={q} onChange={(e) => setQ(e.target.value)}
+        onEffacer={() => setQ('')} onKeyDown={(ev) => { if (ev.key === 'Escape') { setQ(''); (ev.target as HTMLInputElement).blur(); } }} />
       <span className="aod-compteur" aria-live="polite" style={{ fontSize: 13 }}>
         {qf ? (n === 0 ? 'Aucun résultat' : n === 1 ? '1 résultat' : `${n} résultats`) : `${elements.length} pathologies`}
       </span>
-      <button type="button" className="aod-btn aod-btn--discret aod-btn--compact aod-bouton-liste" aria-expanded={deplie} aria-controls={listeId}
-        onClick={() => setDeplie((d) => !d)} style={{ alignSelf: 'flex-start', textDecoration: 'none' }}>
-        {deplie ? 'Masquer la liste' : `Toutes les pathologies (${elements.length})`}
-        <IconeChevronBas taille={16} style={{ transform: deplie ? 'rotate(180deg)' : undefined }} />
-      </button>
+      {!qf && (
+        <button type="button" className="aod-btn aod-btn--discret aod-btn--compact aod-bouton-liste" aria-expanded={deplie} aria-controls={listeId}
+          onClick={() => setDeplie((d) => !d)} style={{ alignSelf: 'flex-start', textDecoration: 'none' }}>
+          {deplie ? 'Masquer la liste' : `Toutes les pathologies (${elements.length})`}
+          <IconeChevronBas taille={16} style={{ transform: deplie ? 'rotate(180deg)' : undefined }} />
+        </button>
+      )}
       <ul id={listeId} className={`aod-liste-patho${!qf && !deplie ? ' aod-liste-patho--repliee' : ''}`}>
-        {elements.map((e) => (
-          <li key={e.id} className={correspond(e) ? undefined : 'aod-liste-patho__masque'}>
+        {elements.filter(correspond).map((e) => (
+          <li key={e.id}>
             {e.href ? (
-              <a href={e.href} aria-current={e.id === courant ? 'page' : undefined}><span style={{ padding: 0, minHeight: 0 }}><Surligne texte={e.titre} requete={q} /></span></a>
+              <a href={e.href} aria-current={e.id === courant ? 'page' : undefined}><span className="aod-liste-patho__titre"><Surligne texte={e.titre} requete={q} /></span></a>
             ) : (
-              <span className="aod-a-venir"><Surligne texte={e.titre} requete={q} /><small>à venir</small></span>
+              <span className="aod-a-venir"><span className="aod-liste-patho__titre"><Surligne texte={e.titre} requete={q} /></span><small>à venir</small></span>
             )}
           </li>
         ))}
