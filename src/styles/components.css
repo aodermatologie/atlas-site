@@ -147,6 +147,28 @@
 .aod-entete__marque:hover { color: var(--aod-texte); }
 .aod-entete__nom { font-family: var(--aod-font-titre); font-size: 22px; font-weight: 500; letter-spacing: -0.015em; font-variation-settings: 'opsz' 144; }
 .aod-entete__nom em { font-style: italic; font-weight: 400; color: var(--aod-accent); }
+/* Ordinateur : nom complet, mots un peu plus espacés. Téléphone : « AOD ». */
+.aod-entete__nom--long { word-spacing: 0.14em; }
+/* « AOD » : Jost Black (reprise libre de Futura, licence OFL, public/fonts/jost-OFL.txt), réduite aux trois lettres,
+   A retouché au sommet coupé à plat, lettres droites penchées de 12°. Noir simple le jour ; enseigne néon la nuit. */
+@font-face { font-family: 'AOD Jost'; font-style: normal; font-weight: 900; font-display: block; src: url('/fonts/jost-900-aod.woff2') format('woff2'); }
+.aod-entete__nom--neon {
+  display: none; font-family: 'AOD Jost', Futura, 'Century Gothic', sans-serif; font-style: normal; font-weight: 900;
+  font-size: 26px; line-height: 1; letter-spacing: 0.04em; font-variation-settings: normal; padding-right: 0.12em;
+  transform: skewX(-12deg); color: #000; text-shadow: none;
+}
+@media (max-width: 760px) {
+  .aod-entete__nom--long { display: none; }
+  .aod-entete__nom--neon { display: inline-block; }
+}
+:root[data-theme="dark"] .aod-entete__nom--neon {
+  color: #FFE3EA; text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 36px #E0003C;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .aod-entete__nom--neon {
+    color: #FFE3EA; text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 36px #E0003C;
+  }
+}
 .aod-entete__nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px; }
 .aod-nav-lien {
   display: flex; align-items: center; gap: 8px; height: var(--aod-cible); padding: 0 14px;
@@ -176,7 +198,7 @@
 
 @media (max-width: 760px) {
   .aod-entete { padding: 10px 16px; }
-  .aod-entete__nav, .aod-entete__long { display: none; }
+  .aod-entete__nav { display: none; }
   .aod-entete__theme { margin-left: auto; }
   .aod-barre { display: flex; }
 }

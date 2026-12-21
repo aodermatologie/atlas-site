@@ -41,6 +41,7 @@ const canonique = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     {!indexer && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonique} />
+    <link rel="preload" href="/fonts/jost-900-aod.woff2" as="font" type="font/woff2" crossorigin media="(max-width: 760px)" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
