@@ -42,18 +42,21 @@ function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> 
   return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
 }
 // Version courte intégrée : quand la version détaillée contient des résumés (« > [!RESUME] », voir rehype-fiche.mjs),
-// une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Version courte ») et le texte complet.
+// une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Concis ») et le texte complet (« Précis »).
 // Elle remplace alors la fiche courte séparée, s'il y en a une.
 const avecResumes = !!pro && (pro.rendered?.html ?? '').includes('class="aod-resume"');
+// Boutons en haut de la fiche : « Concis » (fiche courte, ou résumés) et « Précis » (version détaillée),
+// comme le sélecteur de chaque section. Les identifiants restent « courte » et « detaillee » (adresse « #detaillee »).
 const versions: Version[] = avecResumes
-  ? [version('detaillee', 'Version détaillée', pro!)]
+  ? [version('detaillee', 'Précis', pro!)]
   : [
-      ...(courte ? [version('courte', 'Version courte', courte)] : []),
-      ...(pro ? [version('detaillee', 'Version détaillée', pro)] : []),
+      ...(courte ? [version('courte', 'Concis', courte)] : []),
+      ...(pro ? [version('detaillee', 'Précis', pro)] : []),
     ];
 const modes = avecResumes
-  ? [{ id: 'courte', libelle: 'Version courte' }, { id: 'detaillee', libelle: 'Version détaillée' }]
+  ? [{ id: 'courte', libelle: 'Concis' }, { id: 'detaillee', libelle: 'Précis' }]
   : versions.map((v) => ({ id: v.id, libelle: v.libelle }));
+const avecSections = versions.some((v) => `${v.avant}${v.apres}`.includes('aod-section'));
 const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(x);
 ---
 <Page titre={d.titre} description={d.chapo || undefined} actif="pathologies">
@@ -66,18 +69,31 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
         {versions[0]?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
-        <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
-        {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
-          {d.misAJour ? <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span> : <span />}
-          <div class="aod-actions-fiche">
-            {modes.length > 1 && modes.map((v, i) => (
-              <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-version={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.libelle}</button>
-            ))}
-            <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="ouvrir">Tout déplier</button>
-            <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="fermer">Tout replier</button>
+        <!-- À côté du titre : « Tout déplier » (pointe de flèche vers le bas, qui se retourne une fois tout déplié pour « Tout replier »),
+             puis le sélecteur « Concis | Précis » de toute la fiche (icônes sur téléphone : joystick, manette ; mots sur ordinateur). -->
+        <div class="aod-fiche-titre">
+          <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
+          <div class="aod-fiche-outils">
+            {avecSections && (
+              <button type="button" class="aod-tout" data-tout data-etat="ferme" aria-label="Tout déplier" title="Tout déplier">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </button>
+            )}
+            {modes.length > 1 && (
+              <div class="aod-niveau" role="group" aria-label="Niveau de détail de toute la fiche">
+                {modes.map((v, i) => (
+                  <button type="button" class="aod-niveau__choix" data-version={v.id} data-niveau={v.id === 'detaillee' ? 'precis' : 'concis'}
+                    aria-pressed={i === 0 ? 'true' : 'false'} aria-label={v.libelle} title={v.libelle}>
+                    <span class="aod-niveau__icone" aria-hidden="true"></span>
+                    <span class="aod-niveau__texte" aria-hidden="true">{v.libelle}</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </div>
+        {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
+        {d.misAJour && <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span>}
       </header>
 
       {d.essentiel.length > 0 && <Essentiel points={d.essentiel} />}
@@ -148,38 +164,46 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       fiches[0].dataset.mode = id;
       fiches[0].querySelectorAll<HTMLElement>('.aod-section[data-niveau], .aod-bloc[data-niveau]').forEach((c) => regler(c, id === 'detaillee' ? 'precis' : 'concis'));
     } else fiches.forEach((c) => { c.hidden = c.dataset.contenu !== id; });
+    majTout();
   }
-  // Sélecteur « Concis | Précis » d'une section ou d'un bloc : résumé seul, ou résumé puis texte complet.
-  function selecteur(conteneur: HTMLElement) {
-    return conteneur.classList.contains('aod-bloc')
-      ? conteneur.querySelector(':scope > .aod-bloc__tete > .aod-niveau')
-      : conteneur.querySelector(':scope > summary > .aod-niveau');
-  }
+  // Résumé seul (concis), ou résumé puis texte complet (précis), pour une section ou un bloc résumé.
   function regler(conteneur: HTMLElement, niveau: string) {
     conteneur.dataset.niveau = niveau;
-    selecteur(conteneur)?.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.niveau === niveau)));
+  }
+  // Sur téléphone, les boutons n'ont que des icônes et pas de survol : une bulle donne leur nom un court instant.
+  const telephone = window.matchMedia('(max-width: 760px)');
+  function bulle(hote: HTMLElement, texte: string) {
+    if (!telephone.matches) return;
+    hote.querySelector('.aod-niveau__bulle')?.remove();
+    const b = document.createElement('span');
+    b.className = 'aod-niveau__bulle';
+    b.setAttribute('aria-hidden', 'true');
+    b.textContent = texte;
+    hote.append(b);
+    setTimeout(() => b.remove(), 1200);
   }
   document.querySelectorAll<HTMLButtonElement>('.aod-niveau__choix').forEach((bouton) =>
-    bouton.addEventListener('click', (e) => {
-      // Le sélecteur d'une section est dans la ligne du titre : le clic ne doit pas replier la section.
-      e.preventDefault();
-      e.stopPropagation();
-      const groupe = bouton.parentElement;
-      const tete = groupe?.parentElement;
-      const conteneur = tete?.classList.contains('aod-bloc__tete') ? tete.parentElement : groupe?.closest<HTMLElement>('.aod-section');
-      if (conteneur) regler(conteneur, bouton.dataset.niveau ?? 'concis');
-      // Pas de survol sur téléphone : une bulle donne le nom du niveau choisi pendant un court instant.
-      if (groupe) {
-        groupe.querySelector('.aod-niveau__bulle')?.remove();
-        const bulle = document.createElement('span');
-        bulle.className = 'aod-niveau__bulle';
-        bulle.setAttribute('aria-hidden', 'true');
-        bulle.textContent = bouton.getAttribute('aria-label') ?? '';
-        groupe.append(bulle);
-        setTimeout(() => bulle.remove(), 1200);
-      }
-    }),
+    bouton.addEventListener('click', () => { if (bouton.parentElement) bulle(bouton.parentElement, bouton.getAttribute('aria-label') ?? ''); }),
   );
+  // « Tout déplier » / « Tout replier » : la flèche suit l'état des sections de la fiche affichée.
+  const tout = document.querySelector<HTMLButtonElement>('[data-tout]');
+  const sections = () => [...document.querySelectorAll<HTMLDetailsElement>('.aod-fiche:not([hidden]) details.aod-section')];
+  function majTout() {
+    if (!tout) return;
+    const liste = sections();
+    const ouvert = liste.length > 0 && liste.every((d) => d.open);
+    const nom = ouvert ? 'Tout replier' : 'Tout déplier';
+    tout.dataset.etat = ouvert ? 'ouvert' : 'ferme';
+    tout.setAttribute('aria-label', nom);
+    tout.title = nom;
+  }
+  tout?.addEventListener('click', () => {
+    const ouvrir = tout.dataset.etat !== 'ouvert';
+    sections().forEach((d) => { d.open = ouvrir; });
+    majTout();
+    bulle(tout, ouvrir ? 'Tout déplié' : 'Tout replié');
+  });
+  document.querySelectorAll<HTMLDetailsElement>('details.aod-section').forEach((d) => d.addEventListener('toggle', majTout));
   boutonsVersion.forEach((bouton) =>
     bouton.addEventListener('click', () => {
       const id = bouton.dataset.version ?? 'courte';
@@ -189,14 +213,9 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
   );
   if (location.hash === '#detaillee' && boutonsVersion.length) montrer('detaillee');
 
-  document.querySelectorAll<HTMLButtonElement>('[data-tout]').forEach((bouton) =>
-    bouton.addEventListener('click', () => {
-      const ouvrir = bouton.dataset.tout === 'ouvrir';
-      document.querySelectorAll<HTMLDetailsElement>('.aod-fiche:not([hidden]) details.aod-section').forEach((d) => { d.open = ouvrir; });
-    }),
-  );
   // Lien direct vers une section (#clinique…) : on l'ouvre dans la version affichée.
   const ancre = location.hash && location.hash !== '#detaillee' ? decodeURIComponent(location.hash.slice(1)) : '';
   const cible = ancre ? document.querySelector<HTMLElement>(`.aod-fiche:not([hidden]) [id="${CSS.escape(ancre)}"]`) : null;
   cible?.closest('details')?.setAttribute('open', '');
+  majTout();
 </script>

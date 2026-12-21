@@ -55,9 +55,9 @@ function marquerPhotos(section) {
 
 // 4. Version courte intégrée à la version détaillée. Un « > [!RESUME] … » placé juste après un titre « ## »
 //    résume la section ; placé juste après un titre « ### », il résume ce bloc (un médicament, par exemple).
-//    Chaque section ou bloc résumé porte un petit sélecteur « Concis | Précis » : en concis, le résumé seul ;
-//    en précis, le résumé (encadré « En bref ») puis le texte complet. « Version courte » et « Version détaillée »
-//    règlent toutes les sections d'un coup. Une section sans résumé s'affiche en entier dans les deux cas.
+//    Le sélecteur « Concis | Précis » à côté du titre de la fiche règle toutes les sections d'un coup : en concis,
+//    le résumé seul ; en précis, le résumé (encadré « En bref ») puis le texte complet (data-niveau sur la section
+//    ou le bloc). Une section sans résumé s'affiche en entier dans les deux cas.
 const RESUME = /^\s*\[!RESUME\]\s*/;
 
 function estElement(node, tagName) {
@@ -122,16 +122,6 @@ function poserBouton(liste, bouton) {
   else liste.push(el('div', { className: ['aod-liens'] }, [bouton]));
 }
 
-// Sélecteur à deux icônes, à côté du titre : joystick = Concis, manette = Précis (images dans public/icones/).
-const choixIcone = (niveau, nom, presse) =>
-  el('button', { type: 'button', className: ['aod-niveau__choix'], dataNiveau: niveau, ariaPressed: String(presse), ariaLabel: nom, title: nom },
-    [el('span', { className: ['aod-niveau__icone'], ariaHidden: 'true' }, [])]);
-const choixNiveau = () =>
-  el('div', { className: ['aod-niveau'], role: 'group', ariaLabel: 'Niveau de détail' }, [
-    choixIcone('concis', 'Concis', true),
-    choixIcone('precis', 'Précis', false),
-  ]);
-
 function structurerResumes(section) {
   const contenu = section.children[1].children;
   let i = prochainElement(contenu, 0);
@@ -176,11 +166,7 @@ function structurerResumes(section) {
   const sortie = [];
   const aDuTexte = (noeuds) => noeuds.some((n) => !estVide(n));
   if (resumeSection) {
-    if (morceaux.some((m) => Array.isArray(m) && aDuTexte(m))) {
-      // Dans la ligne du titre, entre le titre et le chevron.
-      section.children[0].children.splice(1, 0, choixNiveau());
-      section.properties.dataNiveau = 'concis';
-    }
+    if (morceaux.some((m) => Array.isArray(m) && aDuTexte(m))) section.properties.dataNiveau = 'concis';
     sortie.push(resumeSection);
   }
   for (const m of morceaux) {
@@ -194,7 +180,7 @@ function structurerResumes(section) {
     } else {
       const detail = aDuTexte(m.detail);
       sortie.push(el('div', { className: ['aod-bloc'], ...(detail ? { dataNiveau: 'concis' } : {}) }, [
-        detail ? el('div', { className: ['aod-bloc__tete'] }, [m.titre, choixNiveau()]) : m.titre,
+        m.titre,
         m.resume,
         ...m.liens,
         ...(detail ? [el('div', { className: ['aod-detail'] }, m.detail)] : []),
