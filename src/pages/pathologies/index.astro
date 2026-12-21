@@ -3,13 +3,14 @@
 // Les fiches « à rédiger » apparaissent grisées, sans lien.
 import Page from '../../layouts/Page.astro';
 import ListePathologies from '../../islands/ListePathologies';
-import { famillesOrdonnees, listePathologies } from '../../lib/site';
+import { famillesOrdonnees, listePathologies, URGENCES } from '../../lib/site';
 
 const elements = await listePathologies();
 const familles = famillesOrdonnees()
   .map((f) => ({ ...f, fiches: elements.filter((e) => e.famille === f.id) }))
   .filter((f) => f.fiches.length > 0);
 const publiees = elements.filter((e) => e.href).length;
+const urgences = elements.filter((e) => URGENCES.includes(e.id));
 ---
 <Page titre="Bibliothèque" actif="pathologies" description="Toutes les fiches d'Atlas (situations cliniques, pathologies et traitements), classées par famille.">
   <div class="aod-deux-colonnes">
@@ -24,6 +25,23 @@ const publiees = elements.filter((e) => e.href).length;
         </p>
       </header>
       <div class="aod-familles">
+        <!-- Urgences : en tête, avec une enseigne au néon ; les fiches figurent aussi dans leur famille. -->
+        {urgences.length > 0 && (
+          <section aria-labelledby="famille-urgences" class="aod-urgences">
+            <h2 id="famille-urgences" class="aod-enseigne"><span class="aod-enseigne__neon">Urgences</span></h2>
+            <ul class="aod-famille__grille">
+              {urgences.map((e) => (
+                <li>
+                  {e.href ? (
+                    <a class="aod-famille__lien aod-famille__lien--urgence" href={e.href}>{e.titre}</a>
+                  ) : (
+                    <span class="aod-famille__lien aod-famille__lien--a-venir">{e.titre}<small>à venir</small></span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {familles.map((f) => (
           <section aria-labelledby={`famille-${f.id}`} style="display:flex;flex-direction:column;gap:12px">
             <h2 id={`famille-${f.id}`} class="aod-titre-3" style="margin:0">{f.titre}</h2>
