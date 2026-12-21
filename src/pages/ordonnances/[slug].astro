@@ -1,0 +1,222 @@
+---
+// Une ordonnance type, imprimable. À l'écran : réglages (dose, jour, durée), lignes à cocher, aide et sources.
+// À l'impression : la feuille seule, sans en-tête du site ni lignes décochées.
+// Rien de ce qui est saisi (patient, réglages) n'est enregistré ni envoyé : tout reste dans la page.
+import Page from '../../layouts/Page.astro';
+import { FilAriane } from '../../kit/Navigation';
+import { ORDONNANCES, type Ordonnance } from '../../data/ordonnances';
+
+export function getStaticPaths() {
+  return ORDONNANCES.map((o) => ({ params: { slug: o.slug }, props: { o } }));
+}
+
+const { o } = Astro.props as { o: Ordonnance };
+const VIDE = '………';
+const FLECHE = '<svg class="aod-fiche-liee__fleche" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const valeurInitiale: Record<string, string> = {};
+for (const r of o.reglages) {
+  const opt = r.options.find((x) => x.valeur === r.defaut);
+  if (r.id === 'dose') {
+    valeurInitiale.dose = opt?.valeur ?? VIDE;
+    valeurInitiale['dose-lettres'] = opt?.lettres ?? VIDE;
+  } else if (r.id === 'jour') {
+    valeurInitiale.jour = opt?.valeur ?? VIDE;
+    valeurInitiale.lendemain = VIDE;
+  } else valeurInitiale[r.id] = opt?.valeur ?? VIDE;
+}
+// Texte d'une ligne découpé en morceaux : texte simple, ou valeur d'un réglage ({jour}, {dose}…).
+const morceaux = (texte: string) =>
+  texte.split(/\{([a-z-]+)\}/).map((m, i) => (i % 2 ? { valeur: m } : { texte: m }));
+// Peigne de cases du Cerfa : un trait par case ; trait haut au début de chaque groupe de chiffres et en fin de peigne.
+const peigne = (groupes: number[]) => groupes.flatMap((n) => Array.from({ length: n }, (_, i) => i === 0));
+const dateLongue = (x: string) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(x));
+---
+<Page titre={`Ordonnance : ${o.titre}`} description={`Ordonnance type pré-remplie : ${o.titre.toLowerCase()}.`} actif="pathologies">
+  <article class="aod-ordo-page">
+    <div class="aod-ordo-ecran">
+      <FilAriane niveaux={[{ libelle: 'Ordonnances', href: '/ordonnances/' }, { libelle: o.medicament.nom, href: `/ordonnances/#${o.medicament.id}` }, { libelle: o.bouton }]} />
+      <h1 class="aod-titre-1" style="margin:0">Ordonnance : {o.titre}</h1>
+      <p class="aod-ordo-ecran__aide">{o.aide}</p>
+      <p class="aod-ordo-ecran__avertissement">Modèle pré-rempli, à vérifier et adapter au patient, puis à signer. Ce que vous saisissez n'est ni enregistré ni envoyé.</p>
+      <div class="aod-ordo-reglages">
+        {o.reglages.map((r) => (
+          <label class="aod-ordo-reglage">
+            <span>{r.libelle}</span>
+            <select class="aod-input" data-reglage={r.id}>
+              {!r.defaut && <option value="">À choisir</option>}
+              {r.options.map((x) => (
+                <option value={x.valeur} data-lettres={x.lettres} selected={x.valeur === r.defaut}>
+                  {r.id === 'dose' ? `${x.valeur} mg` : x.valeur}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
+        <label class="aod-ordo-ald">
+          <input type="checkbox" data-ald />
+          <span>ALD<small>Ordonnance bizone (Cerfa 14465*01), prescriptions dans la zone de l'affection exonérante</small></span>
+        </label>
+      </div>
+      <div class="aod-ordo-actions">
+        <button type="button" class="aod-btn" data-imprimer>Imprimer ou enregistrer en PDF</button>
+        <a class="aod-fiche-liee__lien" href={`/pathologies/${o.medicament.id}`}>Voir la fiche {o.medicament.nom}<Fragment set:html={FLECHE} /></a>
+      </div>
+    </div>
+
+    <!-- Deux modèles : ordonnance simple (deux cadres, prescripteur et patient), ou bizone (case ALD, Cerfa 14465*01).
+         Les libellés des champs (.aod-ordo__libelle) et les traits de saisie ne s'impriment pas : seules les valeurs saisies. -->
+    <section class="aod-ordo" aria-label="Ordonnance" data-ordo>
+      <div class="aod-ordo__classique aod-ordo__cerfa">
+        <div class="aod-ordo__simple-titre">Ordonnance</div>
+        <div class="aod-ordo__cadres">
+          <div class="aod-ordo__cadre">
+            <span class="aod-ordo__cadre-titre">Identification du prescripteur</span>
+            <i>(nom, prénom et identifiant RPPS)</i>
+            <span class="aod-ordo__cases">{peigne([11]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+          </div>
+          <div class="aod-ordo__cadre aod-ordo__cadre--champs">
+            <span class="aod-ordo__cadre-titre">Identification du patient</span>
+            <label><span class="aod-ordo__libelle">Nom</span> <input type="text" data-patient="nom" aria-label="Nom du patient" /></label>
+            <label><span class="aod-ordo__libelle">Prénom</span> <input type="text" data-patient="prenom" aria-label="Prénom du patient" /></label>
+            <label><span class="aod-ordo__libelle">Né(e) le</span> <input type="text" data-patient="naissance" aria-label="Date de naissance" placeholder="jj/mm/aaaa" /></label>
+          </div>
+        </div>
+        <div class="aod-ordo__zone-titre"><b>Prescriptions</b></div>
+      </div>
+
+      <div class="aod-ordo__bizone aod-ordo__cerfa">
+        <div class="aod-ordo__cerfa-haut">
+          <div class="aod-ordo__cerfa-num"><img class="aod-ordo__cerfa-logo" src="/icones/cerfa.png" alt="cerfa" width="1136" height="565" /><b class="aod-ordo__cerfa-n">n° 14465*01</b></div>
+          <div class="aod-ordo__cerfa-titre">
+            <span>Ordonnance bizone</span>
+            <small>Articles L. 322-3, 3° et 4°, L. 324-1 et R. 161-45 du Code de la sécurité sociale.</small>
+          </div>
+        </div>
+        <div class="aod-ordo__cadres">
+          <div class="aod-ordo__cadre aod-ordo__cadre--prescripteur">
+            <span class="aod-ordo__cadre-titre">Identification du prescripteur</span>
+            <i>(nom, prénom et identifiant)</i>
+            <span class="aod-ordo__cases">{peigne([11]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+          </div>
+          <div class="aod-ordo__cadre aod-ordo__cadre--structure">
+            <span class="aod-ordo__cadre-titre">Identification de la structure</span>
+            <i>(raison sociale du cabinet, de l'établissement et n° AM, FINESS ou SIRET)</i>
+            <span class="aod-ordo__cases aod-ordo__cases--hautes">{peigne([14]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+          </div>
+        </div>
+        <div class="aod-ordo__cadre aod-ordo__cadre--patient">
+          <span class="aod-ordo__cadre-titre">Identification du patient</span>
+          <i>(nom de famille (de naissance) suivi du nom d'usage<br />(facultatif et s'il y a lieu)) (à compléter par le prescripteur)</i>
+          <input type="text" data-patient="bizone" aria-label="Nom et prénom du patient" />
+          <i class="aod-ordo__immat-titre">n° d'immatriculation (à compléter par l'assuré(e))</i>
+          <span class="aod-ordo__immat">
+            <span class="aod-ordo__cases">{peigne([1, 2, 2, 2, 3, 3]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+            <span class="aod-ordo__cases">{peigne([2]).map((debut) => <span class={debut ? 'aod-ordo__case-debut' : undefined} />)}</span>
+          </span>
+        </div>
+        <div class="aod-ordo__zone-titre aod-ordo__zone-titre--ald">
+          <b>Prescriptions relatives au traitement de l'affection de longue durée reconnue (liste ou hors liste)</b>
+          <span>(AFFECTION EXONÉRANTE)</span>
+        </div>
+      </div>
+
+      <div class="aod-ordo__corps">
+        <div class="aod-ordo__date">Le <input type="text" data-date aria-label="Date de l'ordonnance" />,<span class="aod-ordo__mesure" aria-hidden="true"></span></div>
+        <ul class="aod-ordo__lignes">
+          {o.lignes.map((l) => l.rubrique ? (
+            <li class="aod-ordo__rubrique">{l.texte}</li>
+          ) : (
+            <li class={`aod-ordo__ligne${l.optionnelle === 'decochee' ? ' aod-ordo__ligne--off' : ''}`}>
+              {l.optionnelle && (
+                <input type="checkbox" class="aod-ordo__case" checked={l.optionnelle === 'cochee'} aria-label={`Inclure : ${l.texte}`} />
+              )}
+              <span class="aod-ordo__texte">
+                <span>{morceaux(l.texte).map((m) => 'valeur' in m
+                  ? <span class="aod-ordo__valeur" data-valeur={m.valeur}>{valeurInitiale[m.valeur] ?? VIDE}</span>
+                  : m.texte)}</span>
+                {l.note && <span class="aod-ordo__note">{l.note}</span>}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <div class="aod-ordo__signature"><span class="aod-ordo__libelle">Signature</span></div>
+      </div>
+
+      <div class="aod-ordo__bizone aod-ordo__cerfa-bas">
+        <div class="aod-ordo__zone-titre aod-ordo__zone-titre--intercurrentes">
+          <b>Prescriptions SANS RAPPORT avec l'affection de longue durée</b>
+          <span>(MALADIES INTERCURRENTES)</span>
+        </div>
+        <div class="aod-ordo__zone-vide"></div>
+        <p class="aod-ordo__fraude">Quiconque se rend coupable de fraude ou de fausse déclaration est passible de pénalités financières, d'amende et/ou d'emprisonnement (articles 313-1, 441-1 et 441-6 du Code pénal, articles L.114-13 et L. 162-1-14 du Code de la sécurité sociale).</p>
+        <b class="aod-ordo__cerfa-ref">S 3321b</b>
+      </div>
+
+    </section>
+
+    <div class="aod-ordo-ecran aod-ordo-sources">
+      <h2 class="aod-titre-3" style="margin:0">Sources</h2>
+      <p class="aod-compteur" style="margin:0">Numérotées comme dans la fiche {o.medicament.nom}. Mise à jour : {dateLongue(o.misAJour)}.</p>
+      <ol>
+        {o.sources.map((s) => <li value={s.numero}><a href={s.href} rel="noopener" target="_blank">{s.texte}</a></li>)}
+      </ol>
+    </div>
+  </article>
+</Page>
+
+<script>
+  import { JOURS } from '../../data/ordonnances';
+  const VIDE = '………';
+  const ecrire = (nom: string, valeur: string) =>
+    document.querySelectorAll<HTMLElement>(`[data-valeur="${nom}"]`).forEach((s) => { s.textContent = valeur || VIDE; });
+
+  document.querySelectorAll<HTMLSelectElement>('[data-reglage]').forEach((select) => {
+    const appliquer = () => {
+      const choix = select.selectedOptions[0];
+      if (select.dataset.reglage === 'dose') {
+        ecrire('dose', select.value);
+        ecrire('dose-lettres', choix?.dataset.lettres ?? '');
+      } else if (select.dataset.reglage === 'jour') {
+        ecrire('jour', select.value);
+        const i = JOURS.indexOf(select.value);
+        ecrire('lendemain', i >= 0 ? JOURS[(i + 1) % 7] : '');
+      } else ecrire(select.dataset.reglage ?? '', select.value);
+    };
+    select.addEventListener('change', appliquer);
+    appliquer();
+  });
+
+  // Ligne décochée : grisée à l'écran, absente à l'impression.
+  document.querySelectorAll<HTMLInputElement>('.aod-ordo__case').forEach((c) =>
+    c.addEventListener('change', () => c.closest('.aod-ordo__ligne')?.classList.toggle('aod-ordo__ligne--off', !c.checked)),
+  );
+
+  // Case ALD : ordonnance bizone.
+  const ordo = document.querySelector<HTMLElement>('[data-ordo]');
+  const ald = document.querySelector<HTMLInputElement>('[data-ald]');
+  ald?.addEventListener('change', () => ordo?.classList.toggle('aod-ordo--bizone', ald.checked));
+
+  // Date du jour ; nom et prénom repris dans le cadre patient de la bizone.
+  // La date est suivie d'une virgule : le champ prend la largeur de son texte.
+  const date = document.querySelector<HTMLInputElement>('[data-date]');
+  const mesure = document.querySelector<HTMLElement>('.aod-ordo__mesure');
+  const ajuster = () => {
+    if (!date || !mesure) return;
+    mesure.textContent = date.value || ' ';
+    date.style.width = `${Math.ceil(mesure.getBoundingClientRect().width) + 1}px`;
+  };
+  if (date && !date.value) date.value = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date());
+  date?.addEventListener('input', ajuster);
+  ajuster();
+  document.fonts?.ready.then(ajuster);
+  const champ = (nom: string) => document.querySelector<HTMLInputElement>(`[data-patient="${nom}"]`);
+  const [nom, prenom, bizone] = [champ('nom'), champ('prenom'), champ('bizone')];
+  const reporter = () => { if (bizone) bizone.value = [nom?.value, prenom?.value].filter(Boolean).join(' '); };
+  nom?.addEventListener('input', reporter);
+  prenom?.addEventListener('input', reporter);
+
+  document.querySelector('[data-imprimer]')?.addEventListener('click', () => {
+    (document.activeElement as HTMLElement | null)?.blur();
+    window.print();
+  });
+</script>

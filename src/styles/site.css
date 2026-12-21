@@ -156,3 +156,244 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   .aod-tableau th, .aod-tableau td { min-width: 8rem; padding: 9px 11px; }
   .aod-tableau th:first-child, .aod-tableau td:first-child { min-width: 6.5rem; max-width: 8.5rem; }
 }
+
+/* Version courte intégrée (« > [!RESUME] » dans une fiche détaillée, voir rehype-fiche.mjs) */
+/* Spécificité plus forte que « .aod-section__contenu ul { margin: 0 } », pour garder l'espace après un tableau. */
+.aod-section__contenu .aod-resume > * + *, .aod-section__contenu .aod-detail > * + *, .aod-section__contenu .aod-bloc > * + * { margin-top: 14px; }
+.aod-resume__etiquette { display: none; font-size: var(--aod-t-etiquette); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aod-texte-3); }
+.aod-bloc > h3, .aod-bloc__tete > h3 { margin: 0; }
+.aod-bloc__tete { display: flex; align-items: center; gap: 12px; }
+.aod-bloc__tete > h3 { flex: 1 1 auto; min-width: 0; }
+
+/* Sélecteur « Concis | Précis » : deux petites icônes à côté du titre (joystick, manette), fond gris le jour ;
+   liseré rose néon sur « Précis » choisi. Celui d'une section n'apparaît que quand elle est ouverte. */
+:root { --aod-niveau-fond: #E4E4E7; --aod-niveau-bord: #D4D4D8; --aod-niveau-actif: #FFFFFF; --aod-niveau-ombre: 0 1px 2px rgba(0, 0, 0, 0.12); }
+:root[data-theme="dark"] { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --aod-niveau-fond: var(--aod-surface); --aod-niveau-bord: var(--aod-bordure); --aod-niveau-actif: var(--aod-surface-beige); --aod-niveau-ombre: none; }
+}
+.aod-niveau {
+  display: flex; width: fit-content; flex: 0 0 auto; gap: 2px; padding: 2px;
+  border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond);
+}
+details.aod-section:not([open]) > summary > .aod-niveau { display: none; }
+.aod-niveau { position: relative; }
+/* Bulle « Concis » / « Précis » au toucher (pas de survol sur téléphone), retirée par le script. */
+.aod-niveau__bulle {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 5; padding: 4px 10px; border-radius: 6px;
+  background: var(--aod-texte); color: var(--aod-fond); font-size: 12px; font-weight: 600; white-space: nowrap;
+  pointer-events: none; animation: aod-bulle 1.2s ease forwards;
+}
+@keyframes aod-bulle { 0% { opacity: 0; transform: translateY(-3px); } 12%, 75% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .aod-niveau__bulle { animation: none; } }
+.aod-niveau__choix {
+  display: grid; place-items: center; width: 34px; height: 30px; padding: 0;
+  border: 1.5px solid transparent; border-radius: 6px; background: transparent; color: var(--aod-texte-3); cursor: pointer;
+}
+.aod-niveau__icone {
+  width: 20px; height: 20px; background: currentColor;
+  -webkit-mask: var(--aod-icone) center / contain no-repeat; mask: var(--aod-icone) center / contain no-repeat;
+}
+.aod-niveau__choix[data-niveau="concis"] { --aod-icone: url("/icones/niveau-concis.svg"); }
+.aod-niveau__choix[data-niveau="precis"] { --aod-icone: url("/icones/niveau-precis.svg"); }
+.aod-niveau__choix:hover { color: var(--aod-texte); }
+.aod-niveau__choix[aria-pressed="true"] { background: var(--aod-niveau-actif); color: var(--aod-texte); box-shadow: var(--aod-niveau-ombre); }
+.aod-niveau__choix[data-niveau="precis"][aria-pressed="true"] {
+  border-color: #FF2E97;
+  box-shadow: 0 0 6px rgba(255, 46, 151, 0.55), inset 0 0 4px rgba(255, 46, 151, 0.2);
+}
+.aod-niveau__choix:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
+
+/* Concis : le résumé seul. Précis : le résumé en encadré « En bref », puis le texte complet. */
+.aod-section[data-niveau="concis"] > .aod-section__contenu > .aod-detail,
+.aod-bloc[data-niveau="concis"] > .aod-detail { display: none; }
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume,
+.aod-bloc[data-niveau="precis"] > .aod-resume {
+  display: flex; flex-direction: column; gap: 6px; padding: 14px 16px;
+  border-radius: var(--aod-r-photo); background: var(--aod-surface-beige);
+}
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > * + *,
+.aod-bloc[data-niveau="precis"] > .aod-resume > * + * { margin-top: 0; }
+.aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume > .aod-resume__etiquette,
+.aod-bloc[data-niveau="precis"] > .aod-resume > .aod-resume__etiquette { display: block; }
+
+/* Boutons de lien (« > [!FICHE] … », « > [!ORDONNANCE] … », voir rehype-fiche.mjs), sur une même ligne */
+.aod-liens { display: flex; flex-wrap: wrap; gap: 8px; }
+.aod-fiche-liee__lien {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px;
+  border: 1px solid var(--aod-action-clair-bordure); border-radius: 999px; background: var(--aod-action-clair);
+  color: var(--aod-action); font-size: 14px; font-weight: 600; text-decoration: none;
+}
+.aod-fiche-liee__lien:hover { border-color: var(--aod-action); }
+.aod-fiche-liee__lien:focus-visible { outline: 2px solid var(--aod-action); outline-offset: 2px; }
+.aod-fiche-liee__lien--ordonnance { background: transparent; }
+
+/* ============ Ordonnances types (/ordonnances/) ============ */
+.aod-ordo-liste, .aod-ordo-page { max-width: 720px; display: flex; flex-direction: column; gap: 20px; }
+.aod-ordo-liste__groupe { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 80px; }
+.aod-ordo-ecran { display: flex; flex-direction: column; gap: 12px; }
+.aod-ordo-ecran__aide { margin: 0; color: var(--aod-texte-2); }
+.aod-ordo-ecran__avertissement { margin: 0; font-size: var(--aod-t-legende); color: var(--aod-texte-3); }
+.aod-ordo-reglages { display: flex; flex-wrap: wrap; gap: 12px; }
+.aod-ordo-reglage { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; color: var(--aod-texte-2); }
+.aod-ordo-reglage select { min-width: 140px; }
+.aod-ordo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.aod-ordo-sources ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-size: var(--aod-t-legende); }
+
+.aod-ordo-ald {
+  display: flex; align-items: flex-start; gap: 10px; flex: 1 1 100%; padding: 10px 12px;
+  border: 1px solid var(--aod-bordure); border-radius: 8px; font-weight: 700; cursor: pointer;
+}
+.aod-ordo-ald input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
+.aod-ordo-ald span { display: flex; flex-direction: column; gap: 2px; }
+.aod-ordo-ald small { font-size: 13px; font-weight: 400; color: var(--aod-texte-3); }
+
+/* La feuille : une feuille de papier (blanche, même en mode sombre) ; à l'impression, une page A4.
+   Deux modèles de même présentation : ordonnance simple (deux cadres, prescripteur et patient) ;
+   .aod-ordo--bizone (case ALD) : Cerfa 14465*01. Cadres et titres en Times, prescriptions dans la police du site. */
+.aod-ordo {
+  --ordo-encre: #1B1B1F; --ordo-gris: #6B6B73; --ordo-trait: #B9B9C2;
+  display: flex; flex-direction: column; gap: 12px; padding: 22px 20px 24px;
+  border: 1px solid var(--aod-bordure); border-radius: 6px; background: #fff; color: var(--ordo-encre);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); font-family: "Times New Roman", Times, serif; font-size: 15px; line-height: 1.45;
+}
+.aod-ordo:not(.aod-ordo--bizone) .aod-ordo__bizone, .aod-ordo--bizone .aod-ordo__classique { display: none !important; }
+.aod-ordo input[type="text"] {
+  border: 0; border-bottom: 1px dashed var(--ordo-trait); background: transparent; color: inherit; padding: 1px 2px; min-width: 0;
+  font-family: var(--aod-font-texte); font-size: 15px;
+}
+.aod-ordo input[type="text"]:focus { outline: none; border-bottom: 1px solid var(--aod-action); }
+.aod-ordo__simple-titre { text-align: center; font-size: 28px; color: #7A7A7A; line-height: 1.15; }
+.aod-ordo__cadre--champs { align-items: stretch; gap: 6px; text-align: left; }
+.aod-ordo__cadre--champs .aod-ordo__cadre-titre { text-align: center; }
+.aod-ordo__cadre--champs label { display: flex; align-items: baseline; gap: 6px; font-size: 13px; }
+.aod-ordo__cadre--champs input { flex: 1 1 auto; text-align: center; }
+.aod-ordo__date { position: relative; align-self: flex-end; }
+.aod-ordo__date input { width: 170px; min-width: 60px; padding-left: 0; padding-right: 0; }
+/* Sert à mesurer la date (largeur du champ, pour coller la virgule) ; placé à gauche pour ne pas déborder de la page. */
+.aod-ordo__mesure { position: absolute; left: 0; top: 0; visibility: hidden; white-space: pre; font-family: var(--aod-font-texte); font-size: 15px; }
+.aod-ordo__signature { align-self: flex-end; min-width: 170px; padding-bottom: 40px; font-size: 13px; color: var(--ordo-gris); text-align: center; }
+
+/* Lignes de prescription */
+.aod-ordo__corps { display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto; }
+.aod-ordo__lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-family: var(--aod-font-texte); }
+.aod-ordo__rubrique { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ordo-gris); }
+.aod-ordo__ligne { display: flex; align-items: flex-start; gap: 10px; }
+.aod-ordo__ligne::before { content: "–"; color: var(--ordo-gris); }
+.aod-ordo__ligne:has(.aod-ordo__case)::before { content: none; }
+.aod-ordo__case { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--aod-action); flex: 0 0 auto; }
+.aod-ordo__texte { display: flex; flex-direction: column; gap: 2px; }
+.aod-ordo__note { font-size: 13px; color: var(--ordo-gris); }
+.aod-ordo__ligne--off .aod-ordo__texte > span:first-child { color: var(--ordo-gris); text-decoration: line-through; }
+.aod-ordo__valeur { font-weight: 700; }
+
+/* Cadres, zones et mentions (les deux modèles ; bizone : Cerfa 14465*01) */
+.aod-ordo__cerfa { display: flex; flex-direction: column; gap: 10px; }
+.aod-ordo__cerfa-haut { display: flex; align-items: flex-start; gap: 14px; }
+.aod-ordo__cerfa-num { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; white-space: nowrap; }
+/* Logo cerfa (public/icones/cerfa.png, fourni par Thomas) */
+.aod-ordo__cerfa-logo { display: block; width: 66px; height: auto; }
+.aod-ordo__cerfa-titre { display: flex; flex-direction: column; align-items: center; flex: 1 1 auto; text-align: center; }
+.aod-ordo__cerfa-titre span { font-size: 26px; color: #7A7A7A; line-height: 1.15; }
+.aod-ordo__cerfa-titre small { font-size: 11px; }
+.aod-ordo__cadres { display: flex; flex-wrap: wrap; gap: 10px; }
+.aod-ordo__cadre {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1 1 240px; min-height: 92px; padding: 4px 8px 6px;
+  border: 1px solid #000; text-align: center;
+}
+.aod-ordo__cadre-titre { font-size: 15px; }
+.aod-ordo__cadre i { font-size: 11px; }
+.aod-ordo__cadre > .aod-ordo__cases { margin-top: auto; }
+.aod-ordo__cadre--patient { align-self: center; width: fit-content; max-width: 100%; flex: 0 0 auto; }
+.aod-ordo__cadre--patient input[type="text"] { width: 100%; margin: 4px 0 6px; text-align: center; }
+.aod-ordo__immat { display: flex; gap: 10px; }
+/* Peigne : un trait par case, plus haut au début de chaque groupe et en fin de peigne */
+.aod-ordo__cases { display: inline-flex; align-items: flex-end; height: 9px; border-bottom: 1.5px solid #9C9C9C; }
+.aod-ordo__cases > span { width: 11px; height: 7px; border-left: 1.5px solid #9C9C9C; }
+.aod-ordo__cases > .aod-ordo__case-debut, .aod-ordo__cases--hautes > span { height: 9px; }
+.aod-ordo__cases::after { content: ""; height: 9px; border-left: 1.5px solid #9C9C9C; }
+.aod-ordo__zone-titre { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; border-top: 2px solid #000; border-bottom: 2px solid #000; text-align: center; font-size: 13px; }
+.aod-ordo__cerfa-bas { display: flex; flex-direction: column; gap: 10px; }
+.aod-ordo__zone-vide { min-height: 120px; }
+.aod-ordo__fraude { margin: 0; padding-top: 6px; border-top: 1px solid #000; max-width: 100%; font-size: 11px; }
+.aod-ordo__cerfa-ref { align-self: flex-end; font-size: 13px; }
+
+@media print {
+  @page { size: A4; margin: 0; }
+  .aod-entete, .aod-barre, .aod-pied, .aod-lien-evitement, .aod-ordo-ecran { display: none !important; }
+  html, body, .aod-page { background: #fff !important; color: #000 !important; }
+  .aod-page { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .aod-ordo-page { max-width: none; }
+  .aod-ordo {
+    box-sizing: border-box; min-height: 296mm; padding: 14mm 16mm; border: 0; border-radius: 0; box-shadow: none; font-size: 11.5pt;
+  }
+  .aod-ordo__cadres { flex-wrap: nowrap; }
+  .aod-ordo__corps { flex: 1 1 auto; }
+  .aod-ordo--bizone .aod-ordo__corps { flex: 1.1 1 0; }
+  .aod-ordo--bizone .aod-ordo__cerfa-bas { flex: 1 1 0; }
+  .aod-ordo__zone-vide { flex: 1 1 auto; }
+  .aod-ordo__case, .aod-ordo__note, .aod-ordo__ligne--off { display: none !important; }
+  .aod-ordo__ligne:has(.aod-ordo__case)::before { content: "–"; }
+  .aod-ordo__libelle, .aod-ordo__mesure { display: none; }
+  .aod-ordo input[type="text"] { border-bottom: 0; outline: none; box-shadow: none; }
+  .aod-ordo input[type="text"]::placeholder { color: transparent; }
+
+  /* Bizone : reprise du Cerfa 14465*01 au millimètre (positions et tailles relevées sur le modèle, page A4 sans marge).
+     Chaque texte est placé par le haut de ses lettres : top = haut des lettres - 0,17 × corps. */
+  .aod-ordo.aod-ordo--bizone {
+    position: relative; display: block; width: 210mm; height: 296.5mm; min-height: 0; padding: 0; overflow: hidden;
+    font-family: "Times New Roman", Times, serif; color: #000;
+  }
+  .aod-ordo--bizone .aod-ordo__cerfa, .aod-ordo--bizone .aod-ordo__cerfa-haut, .aod-ordo--bizone .aod-ordo__cerfa-num,
+  .aod-ordo--bizone .aod-ordo__cerfa-titre, .aod-ordo--bizone .aod-ordo__cadres, .aod-ordo--bizone .aod-ordo__cerfa-bas { display: contents; }
+  .aod-ordo--bizone .aod-ordo__zone-vide { display: none; }
+  .aod-ordo--bizone .aod-ordo__cerfa-logo { position: absolute; left: 11.16mm; top: 4.76mm; width: 16.57mm; height: auto; }
+  .aod-ordo--bizone .aod-ordo__cerfa-n { position: absolute; left: 19.6mm; top: 13.8mm; transform: translateX(-50%); font-size: 9.57pt; line-height: 1; white-space: nowrap; }
+  .aod-ordo--bizone .aod-ordo__cerfa-titre > span { position: absolute; left: 105mm; top: 4.42mm; transform: translateX(-50%); font-size: 22.1pt; line-height: 1; color: #707070; white-space: nowrap; }
+  .aod-ordo--bizone .aod-ordo__cerfa-titre > small { position: absolute; left: 105.9mm; top: 13.17mm; transform: translateX(-50%); font-size: 8.89pt; line-height: 1; white-space: nowrap; }
+
+  .aod-ordo--bizone .aod-ordo__cadre { position: absolute; display: block; min-height: 0; padding: 0; border: 0.25mm solid #000; }
+  .aod-ordo--bizone .aod-ordo__cadre > * { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; line-height: 1; white-space: nowrap; }
+  .aod-ordo--bizone .aod-ordo__cadre--prescripteur { left: 8.12mm; top: 20.13mm; width: 95.2mm; height: 25.2mm; }
+  .aod-ordo--bizone .aod-ordo__cadre--structure { left: 105.7mm; top: 19.95mm; width: 97.2mm; height: 25.5mm; border-right-width: 0.45mm; border-bottom-width: 0.45mm; }
+  .aod-ordo--bizone .aod-ordo__cadre--patient { left: 56.3mm; top: 47.2mm; width: 95.4mm; height: 23.7mm; max-width: none; }
+  .aod-ordo--bizone .aod-ordo__cadre-titre { top: 0.39mm; font-size: 9.95pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--structure .aod-ordo__cadre-titre { top: 0.67mm; left: calc(50% + 1.1mm); font-size: 9.92pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--patient .aod-ordo__cadre-titre { top: 0.71mm; font-size: 9.13pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--prescripteur > i { top: 3.85mm; font-size: 8.29pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--structure > i { top: 4.16mm; left: calc(50% + 0.76mm); font-size: 8.18pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--patient > i:first-of-type { top: 4.14mm; font-size: 8.3pt; transform: translateX(-50%) scaleX(0.711); }
+  .aod-ordo--bizone .aod-ordo__cadre--patient br { display: none; }
+  .aod-ordo--bizone .aod-ordo__immat-titre { top: 14.62mm; font-size: 8.31pt; }
+  .aod-ordo--bizone .aod-ordo__cadre--patient input[type="text"] { top: 8.3mm; width: 85mm; height: 5mm; margin: 0; font-size: 11pt; }
+  .aod-ordo--bizone .aod-ordo__cases { height: 2.4mm; border-bottom-width: 0.3mm; }
+  .aod-ordo--bizone .aod-ordo__cases > span { height: 2mm; border-left-width: 0.3mm; }
+  .aod-ordo--bizone .aod-ordo__cases > .aod-ordo__case-debut, .aod-ordo--bizone .aod-ordo__cases--hautes > span,
+  .aod-ordo--bizone .aod-ordo__cases::after { height: 2.4mm; }
+  .aod-ordo--bizone .aod-ordo__cases::after { border-left-width: 0.3mm; }
+  .aod-ordo--bizone .aod-ordo__cadre--prescripteur > .aod-ordo__cases { top: 21.1mm; left: 26.6mm; transform: none; }
+  .aod-ordo--bizone .aod-ordo__cadre--prescripteur .aod-ordo__cases > span { width: 3.645mm; }
+  .aod-ordo--bizone .aod-ordo__cadre--structure > .aod-ordo__cases { top: 21.3mm; left: 25.95mm; transform: none; }
+  .aod-ordo--bizone .aod-ordo__cadre--structure .aod-ordo__cases > span { width: 3.42mm; }
+  .aod-ordo--bizone .aod-ordo__immat { top: 19.85mm; left: 19.05mm; transform: none; display: flex; align-items: flex-end; gap: 2.4mm; }
+  .aod-ordo--bizone .aod-ordo__immat .aod-ordo__cases > span { width: 3.716mm; }
+  .aod-ordo--bizone .aod-ordo__immat .aod-ordo__cases + .aod-ordo__cases > span { width: 3.55mm; }
+
+  .aod-ordo--bizone .aod-ordo__zone-titre {
+    position: absolute; display: block; left: 8.62mm; width: 191.6mm; padding: 0; border-top: 0.5mm solid #000; border-bottom: 0.5mm solid #000;
+  }
+  .aod-ordo--bizone .aod-ordo__zone-titre > * { position: absolute; left: 50%; transform: translateX(-50%); line-height: 1; white-space: nowrap; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--ald { top: 74.0mm; height: 11.05mm; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--ald > b { top: 1.6mm; font-size: 9.01pt; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--ald > span { top: 6.5mm; font-size: 8.94pt; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--intercurrentes { top: 179.3mm; height: 10.95mm; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--intercurrentes > b { top: 1.76mm; font-size: 9.03pt; }
+  .aod-ordo--bizone .aod-ordo__zone-titre--intercurrentes > span { top: 6.56mm; font-size: 8.93pt; }
+
+  .aod-ordo--bizone .aod-ordo__corps { position: absolute; left: 11mm; top: 88mm; width: 188mm; height: 88mm; font-size: 10.5pt; }
+  .aod-ordo--bizone .aod-ordo__fraude {
+    position: absolute; left: 8.1mm; top: 281.06mm; width: 194mm; padding: 0; border: 0; font-size: 9pt; line-height: 3.72mm;
+  }
+  .aod-ordo--bizone .aod-ordo__fraude::before { content: ""; position: absolute; left: 0; top: -3.01mm; width: 50.6mm; border-top: 0.3mm solid #000; }
+  .aod-ordo--bizone .aod-ordo__cerfa-ref { position: absolute; right: 6.1mm; top: 289.64mm; font-size: 9.84pt; line-height: 1; }
+}

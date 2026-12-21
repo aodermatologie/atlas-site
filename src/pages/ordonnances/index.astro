@@ -1,0 +1,25 @@
+---
+// Liste des ordonnances types, regroupées par médicament (ancre #<id du médicament>, utilisée par les fiches).
+import Page from '../../layouts/Page.astro';
+import { parMedicament } from '../../data/ordonnances';
+
+const groupes = parMedicament();
+const FEUILLE = '<svg class="aod-fiche-liee__feuille" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></svg>';
+---
+<Page titre="Ordonnances types" description="Ordonnances types pré-remplies, à vérifier, compléter et signer par le prescripteur." actif="pathologies">
+  <div class="aod-ordo-liste">
+    <h1 class="aod-titre-1" style="margin:0">Ordonnances types</h1>
+    <p class="aod-chapo" style="margin:0">Pré-remplies, sans nom de prescripteur : à vérifier, compléter et signer. Chacune s'imprime ou s'enregistre en PDF.</p>
+    {groupes.map((g) => (
+      <section id={g.medicament.id} class="aod-ordo-liste__groupe">
+        <h2 class="aod-titre-2" style="margin:0">{g.medicament.nom}</h2>
+        <div class="aod-liens">
+          {g.ordonnances.map((o) => (
+            <a class="aod-fiche-liee__lien aod-fiche-liee__lien--ordonnance" href={`/ordonnances/${o.slug}/`}><Fragment set:html={FEUILLE} />{o.bouton}</a>
+          ))}
+        </div>
+        <a href={`/pathologies/${g.medicament.id}`}>Voir la fiche {g.medicament.nom}</a>
+      </section>
+    ))}
+  </div>
+</Page>
