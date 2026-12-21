@@ -98,23 +98,24 @@
   color-scheme: light;
 }
 
+/* Nuit (essai du 21/12/2026) : texte #E4E6EB sur gris neutre #18191A, cartes #242526 ; le jour reste inchangé. */
 :root[data-theme="dark"] {
-  --aod-fond: #1F1915; /* Fond de page */
-  --aod-surface: #2A211C; /* Cartes, menus, barre du bas (« Lecture ») */
-  --aod-papier: #1F1915; /* Champs posés dans une carte */
-  --aod-champ-page: #2A211C; /* Champs posés directement sur le fond de page */
-  --aod-survol: #3A2F29; /* Survol des lignes de menu */
-  --aod-surface-beige: #3A2F29; /* Bulles de question, bouton inactif, séparateurs doux */
-  --aod-bordure: #4A3E37; /* Bordures des cartes et des champs */
-  --aod-separateur: #3A2F29; /* Séparateurs dans les listes */
-  --aod-texte: #F5EFE6; /* Titres et texte courant */
-  --aod-texte-2: #CBBFB2; /* Chapôs, descriptions */
-  --aod-texte-3: #A99C90; /* Légendes, compteurs, étiquettes */
-  --aod-inactif: #8A7C70; /* Icônes et textes inactifs */
-  --aod-case-bordure: #7D7066; /* Bordure des cases à cocher */
+  --aod-fond: #18191A; /* Fond de page */
+  --aod-surface: #242526; /* Cartes, menus, barre du bas (« Lecture ») */
+  --aod-papier: #18191A; /* Champs posés dans une carte */
+  --aod-champ-page: #242526; /* Champs posés directement sur le fond de page */
+  --aod-survol: #3A3B3C; /* Survol des lignes de menu */
+  --aod-surface-beige: #3A3B3C; /* Bulles de question, bouton inactif, séparateurs doux */
+  --aod-bordure: #3E4042; /* Bordures des cartes et des champs */
+  --aod-separateur: #3A3B3C; /* Séparateurs dans les listes */
+  --aod-texte: #E4E6EB; /* Titres et texte courant */
+  --aod-texte-2: #BABCC2; /* Chapôs, descriptions */
+  --aod-texte-3: #A0A3A9; /* Légendes, compteurs, étiquettes */
+  --aod-inactif: #7F8288; /* Icônes et textes inactifs */
+  --aod-case-bordure: #6E7177; /* Bordure des cases à cocher */
   --aod-action: #6FB7BC; /* Liens, bouton principal, focus */
   --aod-action-survol: #8FCACE; /* Bouton principal survolé */
-  --aod-sur-action: #1F1915; /* Texte posé sur la couleur d’action */
+  --aod-sur-action: #18191A; /* Texte posé sur la couleur d’action */
   --aod-action-clair: #1E3A3D; /* Module actif, tuiles d’icône, pastilles */
   --aod-action-clair-bordure: #2F5559; /* Bordure des pastilles */
   --aod-alerte: #F06A6A; /* Signe d’alerte, erreurs */
@@ -145,22 +146,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --aod-fond: #1F1915; /* Fond de page */
-    --aod-surface: #2A211C; /* Cartes, menus, barre du bas (« Lecture ») */
-    --aod-papier: #1F1915; /* Champs posés dans une carte */
-    --aod-champ-page: #2A211C; /* Champs posés directement sur le fond de page */
-    --aod-survol: #3A2F29; /* Survol des lignes de menu */
-    --aod-surface-beige: #3A2F29; /* Bulles de question, bouton inactif, séparateurs doux */
-    --aod-bordure: #4A3E37; /* Bordures des cartes et des champs */
-    --aod-separateur: #3A2F29; /* Séparateurs dans les listes */
-    --aod-texte: #F5EFE6; /* Titres et texte courant */
-    --aod-texte-2: #CBBFB2; /* Chapôs, descriptions */
-    --aod-texte-3: #A99C90; /* Légendes, compteurs, étiquettes */
-    --aod-inactif: #8A7C70; /* Icônes et textes inactifs */
-    --aod-case-bordure: #7D7066; /* Bordure des cases à cocher */
+    --aod-fond: #18191A; /* Fond de page */
+    --aod-surface: #242526; /* Cartes, menus, barre du bas (« Lecture ») */
+    --aod-papier: #18191A; /* Champs posés dans une carte */
+    --aod-champ-page: #242526; /* Champs posés directement sur le fond de page */
+    --aod-survol: #3A3B3C; /* Survol des lignes de menu */
+    --aod-surface-beige: #3A3B3C; /* Bulles de question, bouton inactif, séparateurs doux */
+    --aod-bordure: #3E4042; /* Bordures des cartes et des champs */
+    --aod-separateur: #3A3B3C; /* Séparateurs dans les listes */
+    --aod-texte: #E4E6EB; /* Titres et texte courant */
+    --aod-texte-2: #BABCC2; /* Chapôs, descriptions */
+    --aod-texte-3: #A0A3A9; /* Légendes, compteurs, étiquettes */
+    --aod-inactif: #7F8288; /* Icônes et textes inactifs */
+    --aod-case-bordure: #6E7177; /* Bordure des cases à cocher */
     --aod-action: #6FB7BC; /* Liens, bouton principal, focus */
     --aod-action-survol: #8FCACE; /* Bouton principal survolé */
-    --aod-sur-action: #1F1915; /* Texte posé sur la couleur d’action */
+    --aod-sur-action: #18191A; /* Texte posé sur la couleur d’action */
     --aod-action-clair: #1E3A3D; /* Module actif, tuiles d’icône, pastilles */
     --aod-action-clair-bordure: #2F5559; /* Bordure des pastilles */
     --aod-alerte: #F06A6A; /* Signe d’alerte, erreurs */
