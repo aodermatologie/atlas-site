@@ -42,17 +42,19 @@ function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> 
   return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
 }
 // Version courte intégrée : quand la version détaillée contient des résumés (« > [!RESUME] », voir rehype-fiche.mjs),
-// une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Version courte ») et le texte complet.
+// une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Concis ») et le texte complet (« Précis »).
 // Elle remplace alors la fiche courte séparée, s'il y en a une.
 const avecResumes = !!pro && (pro.rendered?.html ?? '').includes('class="aod-resume"');
+// Boutons en haut de la fiche : « Concis » (fiche courte, ou résumés) et « Précis » (version détaillée),
+// comme le sélecteur de chaque section. Les identifiants restent « courte » et « detaillee » (adresse « #detaillee »).
 const versions: Version[] = avecResumes
-  ? [version('detaillee', 'Version détaillée', pro!)]
+  ? [version('detaillee', 'Précis', pro!)]
   : [
-      ...(courte ? [version('courte', 'Version courte', courte)] : []),
-      ...(pro ? [version('detaillee', 'Version détaillée', pro)] : []),
+      ...(courte ? [version('courte', 'Concis', courte)] : []),
+      ...(pro ? [version('detaillee', 'Précis', pro)] : []),
     ];
 const modes = avecResumes
-  ? [{ id: 'courte', libelle: 'Version courte' }, { id: 'detaillee', libelle: 'Version détaillée' }]
+  ? [{ id: 'courte', libelle: 'Concis' }, { id: 'detaillee', libelle: 'Précis' }]
   : versions.map((v) => ({ id: v.id, libelle: v.libelle }));
 const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(x);
 ---

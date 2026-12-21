@@ -56,7 +56,7 @@ function marquerPhotos(section) {
 // 4. Version courte intégrée à la version détaillée. Un « > [!RESUME] … » placé juste après un titre « ## »
 //    résume la section ; placé juste après un titre « ### », il résume ce bloc (un médicament, par exemple).
 //    Chaque section ou bloc résumé porte un petit sélecteur « Concis | Précis » : en concis, le résumé seul ;
-//    en précis, le résumé (encadré « En bref ») puis le texte complet. « Version courte » et « Version détaillée »
+//    en précis, le résumé (encadré « En bref ») puis le texte complet. « Concis » et « Précis » en haut de la fiche
 //    règlent toutes les sections d'un coup. Une section sans résumé s'affiche en entier dans les deux cas.
 const RESUME = /^\s*\[!RESUME\]\s*/;
 
