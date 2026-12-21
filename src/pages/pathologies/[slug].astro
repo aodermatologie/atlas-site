@@ -69,14 +69,14 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
         {versions[0]?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
-        <!-- À côté du titre : « Tout déplier » (flèche vers le bas, qui se retourne une fois tout déplié pour « Tout replier »),
+        <!-- À côté du titre : « Tout déplier » (pointe de flèche vers le bas, qui se retourne une fois tout déplié pour « Tout replier »),
              puis le sélecteur « Concis | Précis » de toute la fiche (icônes sur téléphone : joystick, manette ; mots sur ordinateur). -->
         <div class="aod-fiche-titre">
           <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
           <div class="aod-fiche-outils">
             {avecSections && (
               <button type="button" class="aod-tout" data-tout data-etat="ferme" aria-label="Tout déplier" title="Tout déplier">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
               </button>
             )}
             {modes.length > 1 && (

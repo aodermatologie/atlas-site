@@ -202,7 +202,7 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   .aod-niveau__texte { display: inline; }
   .aod-niveau__choix { width: auto; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 600; }
 }
-/* « Tout déplier » : flèche vers le bas, retournée vers le haut une fois tout déplié (« Tout replier ») */
+/* « Tout déplier » : pointe de flèche vers le bas, retournée vers le haut une fois tout déplié (« Tout replier ») */
 .aod-tout {
   position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; flex: 0 0 auto;
   border: 1px solid var(--aod-niveau-bord); border-radius: 8px; background: var(--aod-niveau-fond); color: var(--aod-texte-2); cursor: pointer;
