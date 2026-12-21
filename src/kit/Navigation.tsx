@@ -44,7 +44,7 @@ export function BoutonTheme({ className }: { className?: string }) {
   );
 }
 
-/** En-tête ordinateur : logo et enseigne néon « AOD » à gauche, sections à droite, puis jour/nuit.
+/** En-tête ordinateur : logo et « Atlas ouvert de dermatologie » à gauche (« AOD » sur téléphone), sections à droite, puis jour/nuit.
     Sous 760 px : « Atlas » seul, sections masquées (la barre du bas prend le relais). Sur l'accueil : avecLogo={false}. */
 export function Entete({ actif, modules = MODULES, avecLogo = true, hrefAccueil = '/', Lien = LienParDefaut }:
   { actif?: IdModule; modules?: Module[]; avecLogo?: boolean; hrefAccueil?: string; Lien?: ComposantLien }) {
@@ -53,6 +53,7 @@ export function Entete({ actif, modules = MODULES, avecLogo = true, hrefAccueil 
       {avecLogo && (
         <Lien href={hrefAccueil} className="aod-entete__marque" aria-label="Atlas ouvert de dermatologie, retour à l'accueil">
           <LivreCompact largeur={42} />
+          <span className="aod-entete__nom aod-entete__nom--long">Atlas <em>ouvert</em> de dermatologie</span>
           <span className="aod-entete__nom aod-entete__nom--neon" aria-hidden="true">AOD</span>
         </Lien>
       )}
