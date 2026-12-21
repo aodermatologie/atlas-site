@@ -65,7 +65,10 @@ details.aod-section[open] > summary .aod-section__chevron { transform: rotate(18
   .aod-colonne-laterale--fiche { display: none; }
 }
 
-.aod-familles { display: flex; flex-direction: column; gap: 32px; }
+/* Espacement : 24 px entre un titre et ses fiches, 56 px entre la fin d'un groupe et le titre suivant (44 px sur téléphone). */
+.aod-familles { display: flex; flex-direction: column; gap: 56px; }
+.aod-famille { display: flex; flex-direction: column; gap: 24px; }
+@media (max-width: 760px) { .aod-familles { gap: 44px; } .aod-famille { gap: 20px; } }
 .aod-famille__grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
 .aod-famille__lien {
   display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; padding: 8px 14px;
@@ -78,7 +81,8 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 
 /* Urgences : titre en néon, comme une enseigne de devanture : police des titres, lettres lumineuses en relief,
    sans panneau ni contour. Le jour, lettres rose-rouge avec un halo discret, sans relief ; la nuit, cœur blanc et halo rouge. */
-.aod-urgences { display: flex; flex-direction: column; gap: 14px; }
+.aod-urgences { display: flex; flex-direction: column; gap: 24px; }
+@media (max-width: 760px) { .aod-urgences { gap: 20px; } }
 .aod-enseigne { margin: 0; padding: 4px 0 2px; }
 .aod-enseigne__neon {
   display: inline-block; font-family: var(--aod-font-titre); font-weight: 600; font-size: 38px; line-height: 1.1;
