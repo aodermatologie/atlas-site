@@ -52,7 +52,7 @@
 
 .aod-recherche { position: relative; }
 .aod-recherche__icone { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(--aod-texte-3); pointer-events: none; }
-.aod-recherche .aod-input { padding-left: 40px; }
+.aod-recherche .aod-input { padding-left: 40px; text-overflow: ellipsis; }
 .aod-recherche--grande .aod-input { height: var(--aod-h-recherche); border-radius: var(--aod-r-l); padding-left: 50px; font-size: var(--aod-t-corps); }
 .aod-recherche--grande .aod-recherche__icone { left: 18px; }
 /* Bouton « × » pour quitter la recherche (le bouton natif du navigateur est masqué : absent sur iPhone, différent ailleurs) */
