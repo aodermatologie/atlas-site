@@ -68,18 +68,22 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
       <FilAriane niveaux={[{ libelle: 'Pathologies', href: '/pathologies' }, { libelle: d.titre }]} />
       <header style="display:flex;flex-direction:column;gap:12px">
         {versions[0]?.data.statut === 'brouillon' && <span class="aod-badge">En relecture</span>}
-        <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
-        {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
-          {d.misAJour ? <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span> : <span />}
-          <div class="aod-actions-fiche">
-            {modes.length > 1 && modes.map((v, i) => (
-              <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-version={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.libelle}</button>
-            ))}
-            <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="ouvrir">Tout déplier</button>
-            <button type="button" class="aod-btn aod-btn--discret aod-btn--compact" data-tout="fermer">Tout replier</button>
-          </div>
+        <!-- À côté du titre, le même sélecteur que dans les sections (joystick = Concis, manette = Précis) : règle toute la fiche. -->
+        <div class="aod-fiche-titre">
+          <h1 class="aod-titre-1" style="margin:0">{d.titre}</h1>
+          {modes.length > 1 && (
+            <div class="aod-niveau" role="group" aria-label="Niveau de détail de toute la fiche">
+              {modes.map((v, i) => (
+                <button type="button" class="aod-niveau__choix" data-version={v.id} data-niveau={v.id === 'detaillee' ? 'precis' : 'concis'}
+                  aria-pressed={i === 0 ? 'true' : 'false'} aria-label={v.libelle} title={v.libelle}>
+                  <span class="aod-niveau__icone" aria-hidden="true"></span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
+        {d.chapo && <p class="aod-chapo">{d.chapo}</p>}
+        {d.misAJour && <span class="aod-compteur">Mise à jour : {dateLongue(d.misAJour)}</span>}
       </header>
 
       {d.essentiel.length > 0 && <Essentiel points={d.essentiel} />}
@@ -191,12 +195,6 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
   );
   if (location.hash === '#detaillee' && boutonsVersion.length) montrer('detaillee');
 
-  document.querySelectorAll<HTMLButtonElement>('[data-tout]').forEach((bouton) =>
-    bouton.addEventListener('click', () => {
-      const ouvrir = bouton.dataset.tout === 'ouvrir';
-      document.querySelectorAll<HTMLDetailsElement>('.aod-fiche:not([hidden]) details.aod-section').forEach((d) => { d.open = ouvrir; });
-    }),
-  );
   // Lien direct vers une section (#clinique…) : on l'ouvre dans la version affichée.
   const ancre = location.hash && location.hash !== '#detaillee' ? decodeURIComponent(location.hash.slice(1)) : '';
   const cible = ancre ? document.querySelector<HTMLElement>(`.aod-fiche:not([hidden]) [id="${CSS.escape(ancre)}"]`) : null;

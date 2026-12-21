@@ -77,7 +77,6 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
   display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: var(--aod-r-pilule);
   border: 1px solid var(--aod-precaution); color: var(--aod-precaution); font-size: 12px; font-weight: 600; width: fit-content;
 }
-.aod-actions-fiche { display: flex; flex-wrap: wrap; gap: 4px; }
 
 /* Photos dans les fiches */
 .aod-photos-dans-texte { margin-top: 14px; }
@@ -162,6 +161,10 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-section__contenu .aod-resume > * + *, .aod-section__contenu .aod-detail > * + *, .aod-section__contenu .aod-bloc > * + * { margin-top: 14px; }
 .aod-resume__etiquette { display: none; font-size: var(--aod-t-etiquette); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aod-texte-3); }
 .aod-bloc > h3, .aod-bloc__tete > h3 { margin: 0; }
+/* Titre de la fiche et son sélecteur « Concis | Précis » (toute la fiche) */
+.aod-fiche-titre { display: flex; align-items: center; gap: 12px; }
+.aod-fiche-titre > h1 { flex: 1 1 auto; min-width: 0; }
+.aod-fiche-titre > .aod-niveau { flex: 0 0 auto; }
 .aod-bloc__tete { display: flex; align-items: center; gap: 12px; }
 .aod-bloc__tete > h3 { flex: 1 1 auto; min-width: 0; }
 
