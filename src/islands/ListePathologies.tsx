@@ -17,15 +17,16 @@ export default function ListePathologies({ elements, courant }: { elements: Elem
 
   return (
     <>
-      <ChampRecherche label="Rechercher une pathologie" placeholder="Psoriasis, dermatite atopique…" value={q} onChange={(e) => setQ(e.target.value)}
+      <ChampRecherche label="Rechercher dans la bibliothèque" labelVisible={false} placeholder="Psoriasis, méthotrexate…" value={q} onChange={(e) => setQ(e.target.value)}
         onEffacer={() => setQ('')} onKeyDown={(ev) => { if (ev.key === 'Escape') { setQ(''); (ev.target as HTMLInputElement).blur(); } }} />
+      {/* Nombre de résultats pendant une recherche seulement (la bibliothèque ne contient pas que des pathologies). */}
       <span className="aod-compteur" aria-live="polite" style={{ fontSize: 13 }}>
-        {qf ? (n === 0 ? 'Aucun résultat' : n === 1 ? '1 résultat' : `${n} résultats`) : `${elements.length} pathologies`}
+        {qf ? (n === 0 ? 'Aucun résultat' : n === 1 ? '1 résultat' : `${n} résultats`) : null}
       </span>
       {!qf && (
         <button type="button" className="aod-btn aod-btn--discret aod-btn--compact aod-bouton-liste" aria-expanded={deplie} aria-controls={listeId}
           onClick={() => setDeplie((d) => !d)} style={{ alignSelf: 'flex-start', textDecoration: 'none' }}>
-          {deplie ? 'Masquer la liste' : `Toutes les pathologies (${elements.length})`}
+          {deplie ? 'Masquer la liste' : `Toutes les fiches (${elements.length})`}
           <IconeChevronBas taille={16} style={{ transform: deplie ? 'rotate(180deg)' : undefined }} />
         </button>
       )}

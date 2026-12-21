@@ -24,13 +24,13 @@ export default function RechercheAccueil({ elements }: { elements: ElementListe[
 
   return (
     <div className="aod-recherche-accueil">
-      <ChampRecherche label="Rechercher une pathologie" labelVisible={false} grande placeholder="Psoriasis, dermatite atopique…"
+      <ChampRecherche label="Rechercher dans la bibliothèque" labelVisible={false} grande placeholder="Psoriasis, méthotrexate…"
         value={q} onChange={(e) => { setQ(e.target.value); setChoix(0); }} onKeyDown={touche} onEffacer={() => { setQ(''); setChoix(0); }}
         role="combobox" aria-expanded={visibles.length > 0} aria-controls={listeId} aria-autocomplete="list" />
       {qf && (
         <div className="aod-suggestions" id={listeId} role="listbox" aria-label="Suggestions">
           <span className="aod-suggestions__compte" aria-live="polite">
-            {resultats.length === 0 ? 'Aucune pathologie trouvée' : resultats.length === 1 ? '1 pathologie' : `${resultats.length} pathologies`}
+            {resultats.length === 0 ? 'Aucun résultat' : resultats.length === 1 ? '1 résultat' : `${resultats.length} résultats`}
           </span>
           {visibles.map((e, i) =>
             e.href ? (

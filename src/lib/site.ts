@@ -3,7 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { FAMILLES } from '../content.config';
 
 export const MODULES = [
-  { id: 'pathologies', libelle: 'Pathologies', etiquette: 'Pathologies', href: '/pathologies' },
+  { id: 'pathologies', libelle: 'Bibliothèque', etiquette: 'Bibliothèque', href: '/pathologies' },
   { id: 'atlas', libelle: 'Atlas', etiquette: 'Atlas', href: '/atlas' },
   { id: 'lupus', libelle: 'Lupus', etiquette: "Lupus, l'assistant", href: '/lupus' },
   { id: 'dermoscopie', libelle: 'Dermoscopie', etiquette: 'Dermoscopie', href: '/dermoscopie' },
