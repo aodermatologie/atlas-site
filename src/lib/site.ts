@@ -38,6 +38,7 @@ export async function listePathologies(): Promise<ElementListe[]> {
 // Catégorie « Urgences », en tête de la Bibliothèque : ces fiches gardent leur famille et y figurent en plus.
 // Liste tenue ici (identifiants de fiche) plutôt que dans les fiches, pour ne pas toucher aux fichiers de la production.
 export const URGENCES = [
+  'anaphylaxie',
   'angioedemes-non-histaminiques',
   'brulures',
   'chocs-toxiques',
