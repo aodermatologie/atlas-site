@@ -103,6 +103,12 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 }
 @media (prefers-reduced-motion: reduce) { .aod-enseigne__neon { animation: none; } }
 @media (max-width: 760px) { .aod-enseigne__neon { font-size: 34px; } }
+/* Titres de famille à la même taille que l'enseigne « Urgences ». */
+.aod-famille__titre {
+  margin: 0; font-family: var(--aod-font-titre); font-weight: 500; font-size: 38px; line-height: 1.1;
+  font-variation-settings: 'opsz' 144; letter-spacing: -0.01em; color: var(--aod-texte);
+}
+@media (max-width: 760px) { .aod-famille__titre { font-size: 34px; } }
 .aod-famille__lien--urgence { border-left: 3px solid #E0003C; }
 
 

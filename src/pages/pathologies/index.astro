@@ -9,7 +9,6 @@ const elements = await listePathologies();
 const familles = famillesOrdonnees()
   .map((f) => ({ ...f, fiches: elements.filter((e) => e.famille === f.id) }))
   .filter((f) => f.fiches.length > 0);
-const publiees = elements.filter((e) => e.href).length;
 const urgences = elements.filter((e) => URGENCES.includes(e.id));
 ---
 <Page titre="Bibliothèque" actif="pathologies" description="Toutes les fiches d'Atlas (situations cliniques, pathologies et traitements), classées par famille.">
@@ -18,12 +17,8 @@ const urgences = elements.filter((e) => URGENCES.includes(e.id));
       <ListePathologies client:load elements={elements} />
     </aside>
     <div class="aod-colonne-principale" style="max-width:none">
-      <header style="display:flex;flex-direction:column;gap:12px">
-        <h1 class="aod-titre-1" style="margin:0">Bibliothèque</h1>
-        <p class="aod-chapo">
-          {publiees === 1 ? '1 fiche publiée' : `${publiees} fiches publiées`} sur {elements.length}, classées par famille. Les autres sont en cours de rédaction.
-        </p>
-      </header>
+      <!-- Titre de page gardé pour les lecteurs d'écran et le référencement, invisible à l'écran. -->
+      <h1 class="aod-sr-only">Bibliothèque</h1>
       <div class="aod-familles">
         <!-- Urgences : en tête, avec une enseigne au néon ; les fiches figurent aussi dans leur famille. -->
         {urgences.length > 0 && (
@@ -44,7 +39,7 @@ const urgences = elements.filter((e) => URGENCES.includes(e.id));
         )}
         {familles.map((f) => (
           <section aria-labelledby={`famille-${f.id}`} style="display:flex;flex-direction:column;gap:12px">
-            <h2 id={`famille-${f.id}`} class="aod-titre-3" style="margin:0">{f.titre}</h2>
+            <h2 id={`famille-${f.id}`} class="aod-famille__titre">{f.titre}</h2>
             <ul class="aod-famille__grille">
               {f.fiches.map((e) => (
                 <li>
