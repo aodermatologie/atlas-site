@@ -147,6 +147,22 @@
 .aod-entete__marque:hover { color: var(--aod-texte); }
 .aod-entete__nom { font-family: var(--aod-font-titre); font-size: 22px; font-weight: 500; letter-spacing: -0.015em; font-variation-settings: 'opsz' 144; }
 .aod-entete__nom em { font-style: italic; font-weight: 400; color: var(--aod-accent); }
+/* « AOD » en enseigne néon : Jost (reprise libre de Futura, licence OFL, public/fonts/jost-OFL.txt), gras oblique,
+   réduite aux trois lettres (880 octets). Même néon que « Urgences » : halo discret le jour, cœur blanc et halo rouge la nuit. */
+@font-face { font-family: 'AOD Jost'; font-style: italic; font-weight: 700; font-display: block; src: url('/fonts/jost-700-italic-aod.woff2') format('woff2'); }
+.aod-entete__nom--neon {
+  font-family: 'AOD Jost', Futura, 'Century Gothic', sans-serif; font-style: italic; font-weight: 700;
+  font-size: 26px; line-height: 1; letter-spacing: 0.04em; font-variation-settings: normal; padding-right: 0.08em;
+  color: #FF2E63; text-shadow: 0 0 4px rgba(255, 46, 99, 0.3), 0 0 10px rgba(255, 31, 85, 0.16);
+}
+:root[data-theme="dark"] .aod-entete__nom--neon {
+  color: #FFE3EA; text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 36px #E0003C;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .aod-entete__nom--neon {
+    color: #FFE3EA; text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 36px #E0003C;
+  }
+}
 .aod-entete__nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px; }
 .aod-nav-lien {
   display: flex; align-items: center; gap: 8px; height: var(--aod-cible); padding: 0 14px;
