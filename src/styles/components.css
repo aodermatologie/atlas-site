@@ -52,9 +52,12 @@
 
 .aod-recherche { position: relative; }
 .aod-recherche__icone { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(--aod-texte-3); pointer-events: none; }
-.aod-recherche .aod-input { padding-left: 40px; }
+.aod-recherche .aod-input { padding-left: 40px; text-overflow: ellipsis; }
 .aod-recherche--grande .aod-input { height: var(--aod-h-recherche); border-radius: var(--aod-r-l); padding-left: 50px; font-size: var(--aod-t-corps); }
 .aod-recherche--grande .aod-recherche__icone { left: 18px; }
+/* Téléphone : un peu moins de marge à gauche, pour que l'exemple du champ tienne en entier. */
+@media (max-width: 760px) { .aod-recherche--grande .aod-input { padding-left: 44px; padding-right: 12px; } .aod-recherche--grande .aod-recherche__icone { left: 15px; } }
+@media (max-width: 380px) { .aod-recherche--grande .aod-input::placeholder { font-size: 14px; } }
 /* Bouton « × » pour quitter la recherche (le bouton natif du navigateur est masqué : absent sur iPhone, différent ailleurs) */
 .aod-recherche input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; display: none; }
 .aod-recherche--effacable .aod-input { padding-right: 46px; }

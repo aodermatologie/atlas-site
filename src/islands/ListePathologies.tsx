@@ -17,7 +17,7 @@ export default function ListePathologies({ elements, courant }: { elements: Elem
 
   return (
     <>
-      <ChampRecherche label="Rechercher une pathologie" placeholder="Psoriasis, zona…" value={q} onChange={(e) => setQ(e.target.value)}
+      <ChampRecherche label="Rechercher une pathologie" placeholder="Psoriasis, dermatite atopique…" value={q} onChange={(e) => setQ(e.target.value)}
         onEffacer={() => setQ('')} onKeyDown={(ev) => { if (ev.key === 'Escape') { setQ(''); (ev.target as HTMLInputElement).blur(); } }} />
       <span className="aod-compteur" aria-live="polite" style={{ fontSize: 13 }}>
         {qf ? (n === 0 ? 'Aucun résultat' : n === 1 ? '1 résultat' : `${n} résultats`) : `${elements.length} pathologies`}

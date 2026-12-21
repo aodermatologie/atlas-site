@@ -24,7 +24,7 @@ export default function RechercheAccueil({ elements }: { elements: ElementListe[
 
   return (
     <div className="aod-recherche-accueil">
-      <ChampRecherche label="Rechercher une pathologie" labelVisible={false} grande placeholder="Rechercher une pathologie : psoriasis, zona…"
+      <ChampRecherche label="Rechercher une pathologie" labelVisible={false} grande placeholder="Psoriasis, dermatite atopique…"
         value={q} onChange={(e) => { setQ(e.target.value); setChoix(0); }} onKeyDown={touche} onEffacer={() => { setQ(''); setChoix(0); }}
         role="combobox" aria-expanded={visibles.length > 0} aria-controls={listeId} aria-autocomplete="list" />
       {qf && (
