@@ -1,6 +1,6 @@
 /* Champs : recherche (44 px, ou 56 px pour la grande recherche de l'accueil), champ de texte avec erreur, suggestions. */
 import * as React from 'react';
-import { IconeAlerte, IconeLoupe } from './icones';
+import { IconeAlerte, IconeFermer, IconeLoupe } from './icones';
 import { decouper } from './theme';
 
 type ChampRechercheProps = {
@@ -8,17 +8,26 @@ type ChampRechercheProps = {
   labelVisible?: boolean;
   grande?: boolean;            // accueil uniquement
   surPage?: boolean;           // fond « Lecture » quand le champ est posé sur le fond de page
+  onEffacer?: () => void;      // avec du texte tapé : bouton « × » qui vide la recherche et referme le clavier
 } & Omit<React.InputHTMLAttributes<HTMLInputElement>, 'type'>;
 
-export function ChampRecherche({ label, labelVisible = true, grande = false, surPage = false, id, className, ...props }: ChampRechercheProps) {
+export function ChampRecherche({ label, labelVisible = true, grande = false, surPage = false, onEffacer, id, className, ...props }: ChampRechercheProps) {
   const autoId = React.useId();
   const champId = id ?? autoId;
+  const champ = React.useRef<HTMLInputElement>(null);
+  const effacable = !!onEffacer && String(props.value ?? '').length > 0;
   return (
     <div className={`aod-champ${className ? ' ' + className : ''}`}>
       <label htmlFor={champId} className={labelVisible ? 'aod-label' : 'aod-sr-only'}>{label}</label>
-      <div className={`aod-recherche${grande ? ' aod-recherche--grande' : ''}`}>
+      <div className={`aod-recherche${grande ? ' aod-recherche--grande' : ''}${effacable ? ' aod-recherche--effacable' : ''}`}>
         <span className="aod-recherche__icone"><IconeLoupe taille={grande ? 20 : 18} /></span>
-        <input id={champId} type="search" autoComplete="off" className={`aod-input${surPage || grande ? ' aod-input--page' : ''}`} {...props} />
+        <input ref={champ} id={champId} type="search" autoComplete="off" className={`aod-input${surPage || grande ? ' aod-input--page' : ''}`} {...props} />
+        {effacable && (
+          <button type="button" className="aod-recherche__effacer" aria-label="Effacer la recherche" title="Effacer la recherche"
+            onClick={() => { onEffacer?.(); champ.current?.blur(); }}>
+            <IconeFermer taille={grande ? 20 : 18} />
+          </button>
+        )}
       </div>
     </div>
   );

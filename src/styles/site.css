@@ -46,11 +46,12 @@ details.aod-section[open] > summary .aod-section__chevron { transform: rotate(18
   display: flex; align-items: center; min-height: 40px; padding: 0 10px; border-radius: var(--aod-r-s);
   color: var(--aod-texte); font-size: var(--aod-t-ui); text-decoration: none;
 }
+/* Titre en bloc simple : dans une boîte flexible, l'espace qui suit la partie surlignée disparaissait (« APEC(syndrome) »). */
+.aod-liste-patho .aod-liste-patho__titre { display: block; min-height: 0; padding: 0; }
 .aod-liste-patho a:hover { background: var(--aod-survol); color: var(--aod-texte); }
 .aod-liste-patho a[aria-current="page"] { background: var(--aod-action-clair); color: var(--aod-action); font-weight: 600; }
 .aod-liste-patho .aod-a-venir { color: var(--aod-inactif); }
 .aod-liste-patho .aod-a-venir small { margin-left: auto; padding-left: 8px; flex: 0 0 auto; white-space: nowrap; font-size: 11px; }
-.aod-liste-patho__masque { opacity: .4; }
 .aod-bouton-liste { display: none; }
 
 @media (max-width: 760px) {
