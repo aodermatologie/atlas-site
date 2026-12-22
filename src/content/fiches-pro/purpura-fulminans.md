@@ -489,7 +489,7 @@ Le risque de cas secondaire justifie trois actions le jour même : isoler, signa
 | **Ceftriaxone**, IM ou IV, dose unique | 250 mg | 125 mg | 125 mg, avis spécialisé (contre-indications) |
 | **Ciprofloxacine**, orale, dose unique | 500 mg | 20 mg/kg (maximum 500 mg) | Non précisée |
 
-Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 8-2 [2]. Le [compte rendu ministériel du 26 mars 2025](https://peps.sante.gouv.fr/actu/2025/25_ccs_cr-doctrine-antibioprophylaxie-iim_26032025.pdf), consulté sur extrait seulement, maintient la rifampicine en première intention. En cas de tension d'approvisionnement, suivre les consignes de l'ARS.
+Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 8-2 [2]. Le [compte rendu ministériel du 26 mars 2025](https://peps.sante.gouv.fr/actu/2025/25_ccs_cr-doctrine-antibioprophylaxie-iim_26032025.pdf), consulté sur extrait seulement, maintient la rifampicine en première intention. En cas de tension d'approvisionnement, suivre les consignes de l'ARS. L'historique des consignes est dans la fiche « Méningococcémie chronique ».
 
 - **Délai** : au mieux dans les 24 à 48 heures ; inutile au-delà de 10 jours après le dernier contact [2].
 - **Quel que soit le statut vaccinal** du contact [2].
@@ -521,6 +521,7 @@ Source du tableau : [60].
 
 - **Qui** : déficit en fraction terminale du complément ou en properdine, traitement anti-complément, asplénie ou hyposplénie, greffe de cellules souches hématopoïétiques. ACWY **et** B, avec un rappel de chaque vaccin tous les 5 ans ; vacciner aussi l'entourage familial [33].
 - **Inhibiteurs du complément** : vacciner au moins 2 semaines avant la première dose (méningocoques, pneumocoque, *Haemophilus influenzae* b). Pénicilline V : adulte, 2 millions d'UI/j en 2 prises ; enfant, 100 000 UI/kg/j jusqu'à 10 kg, 50 000 UI/kg/j de 10 à 40 kg, sans dépasser 2 millions d'UI/j. Si le traitement est débuté en urgence, la poursuivre au moins 2 semaines après la fin de la vaccination [31].
+- **Adulte vivant avec le VIH** : vaccins ACWY (1 dose) et B (Bexsero, 2 doses à 1 mois ; ou Trumenba, 2 doses à 6 mois ou 3 doses), quel que soit le taux de CD4 ; fréquence des rappels non définie [61].
 - **Asplénie** : vaccins contre le pneumocoque, les méningocoques et *Haemophilus influenzae* ; pénicilline V au moins 2 ans après la splénectomie [4] ; ordonnance anticipée d'un antibiotique à prendre dès la fièvre [3].
 
 ## Stratégie d'ensemble | Qui fait quoi, et quand
@@ -615,3 +616,4 @@ Synthèse des sections précédentes : [1, 3, 11, 13, 15].
 58. Flatrès C, Roué JM, Picard C, Carausu L, Thomas C, Pellier I, et al. Investigation of primary immune deficiency after severe bacterial infection in children: A population-based study in western France. Arch Pediatr. 2021;28(5):398-404. doi:10.1016/j.arcped.2021.03.009. PMID: 33903000. [Lien](https://pubmed.ncbi.nlm.nih.gov/33903000/)
 59. Purcell B, Samuelsson S, Hahné SJ, Ehrhard I, Heuberger S, Camaroni I, et al. Effectiveness of antibiotics in preventing meningococcal disease after a case: systematic review. BMJ. 2004;328(7452):1339. doi:10.1136/bmj.328.7452.1339. PMID: 15178612. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC420283/)
 60. Santé publique France. Repères pour votre pratique : vaccination contre les infections à méningocoque. Saint-Maurice : Santé publique France ; mai 2026. 4 p. [Lien](https://invs.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006746.pdf)
+61. Haute Autorité de santé. Vaccination des personnes vivant avec le VIH. Recommandation, validée par le Collège le 10 juillet 2025. [Lien](https://has-sante.fr/upload/docs/application/pdf/2025-07/vaccination_des_personnes_vivant_avec_le_vih_-_recommandations.pdf)
