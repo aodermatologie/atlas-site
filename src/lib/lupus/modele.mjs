@@ -9,11 +9,14 @@ const DELAI = 12_000;
 export function configModele(env = process.env) {
   const fournisseur = env.LUPUS_FOURNISSEUR === 'mistral' ? 'mistral' : 'claude';
   const cle = (fournisseur === 'mistral' ? env.MISTRAL_API_KEY : env.ANTHROPIC_API_KEY) ?? '';
+  const modele = env.LUPUS_MODELE || (fournisseur === 'mistral' ? 'mistral-small-2603' : 'claude-haiku-5-5');
   return {
     fournisseur,
     cle,
-    modele: env.LUPUS_MODELE || (fournisseur === 'mistral' ? 'mistral-small-latest' : 'claude-haiku-5-5'),
-    effort: env.LUPUS_EFFORT || 'low', // réflexion de Haiku : low suffit pour choisir ou trier
+    modele,
+    // Réflexion avant de répondre. Haiku : low suffit pour choisir ou trier. Mistral Small 4 : none ou high.
+    // Autres modèles Mistral : vide, donc réglage par défaut du modèle.
+    effort: env.LUPUS_EFFORT || (fournisseur === 'claude' ? 'low' : modele.startsWith('mistral-small') ? 'none' : ''),
     adresse: env.LUPUS_MODELE_URL || (fournisseur === 'mistral' ? 'https://api.mistral.ai/v1/chat/completions' : 'https://api.anthropic.com/v1/messages'),
     pret: Boolean(cle),
   };
@@ -32,12 +35,14 @@ export async function demande(config, { consigne, message, schema }, { fetch: ap
       : { 'content-type': 'application/json', authorization: `Bearer ${config.cle}` },
     body: JSON.stringify(claude
       ? { model: config.modele, max_tokens: 2000, system: consigne, messages: [{ role: 'user', content: message }], output_config: { effort: config.effort, format: { type: 'json_schema', schema } } }
-      : { model: config.modele, max_tokens: 400, temperature: 0, messages: [{ role: 'system', content: consigne }, { role: 'user', content: message }], response_format: { type: 'json_schema', json_schema: { name: 'reponse', strict: true, schema } } }),
+      : { model: config.modele, max_tokens: 4000, temperature: 0, ...(config.effort ? { reasoning_effort: config.effort } : {}), messages: [{ role: 'system', content: consigne }, { role: 'user', content: message }], response_format: { type: 'json_schema', json_schema: { name: 'reponse', strict: true, schema } } }),
   });
   if (!r.ok) throw new Error(`modèle : réponse ${r.status}`);
   const d = await r.json();
   if (claude && d.stop_reason !== 'end_turn') throw new Error(`modèle : arrêt ${d.stop_reason}`);
-  const texte = claude ? d.content?.find((b) => b.type === 'text')?.text : d.choices?.[0]?.message?.content;
+  // Quand il réfléchit, Mistral rend une liste (réflexion, puis texte) ; sinon, une simple chaîne.
+  const contenu = claude ? d.content : d.choices?.[0]?.message?.content;
+  const texte = Array.isArray(contenu) ? contenu.findLast((b) => b.type === 'text')?.text : contenu;
   try { return JSON.parse(texte); } catch { throw new Error('modèle : JSON illisible'); }
 }
 

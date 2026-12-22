@@ -115,6 +115,19 @@ test('modèle : appel conforme à l’API, sans paramètre refusé', async () =>
   for (const p of ['temperature', 'top_p', 'top_k']) assert.ok(!(p in corps), p);
 });
 
+test('modèle : Mistral, avec ou sans réflexion', async () => {
+  const c = configModele({ LUPUS_FOURNISSEUR: 'mistral', MISTRAL_API_KEY: 'cle-de-test' });
+  assert.equal(c.effort, 'none');
+  assert.equal(configModele({ LUPUS_FOURNISSEUR: 'mistral', MISTRAL_API_KEY: 'x', LUPUS_MODELE: 'mistral-5-nano' }).effort, '');
+  const json = JSON.stringify({ genre: 'question', choix: [1], sur: true });
+  for (const content of [json, [{ type: 'thinking', thinking: [{ type: 'text', text: 'je lis' }] }, { type: 'text', text: json }]]) {
+    let corps;
+    const r = await choisit(c, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: async (u, i) => { corps = JSON.parse(i.body); return { ok: true, json: async () => ({ choices: [{ message: { content } }] }) }; } });
+    assert.deepEqual(r.choix, [0]);
+    assert.equal(corps.reasoning_effort, 'none');
+  }
+});
+
 test('modèle : un numéro hors liste ou une réponse coupée est refusé', async () => {
   const e = [{ etiquette: 'e', texte: 't' }];
   await assert.rejects(choisit(CLAUDE, 'q', e, { fetch: faux({ genre: 'question', choix: [7], sur: true }) }));
