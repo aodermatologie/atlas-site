@@ -382,7 +382,7 @@ Une question trie presque tout : la lésion était-elle complète à la naissanc
 
 ### Trois pièges
 
-- **Angiome plan du front.** Le risque de syndrome de Sturge-Weber est plus élevé quand la tache couvre le front, la moitié du visage ou la ligne médiane. Adresser à l'ophtalmologiste et au neuropédiatre. Chez un nourrisson sans signe neurologique, l'IRM systématique n'est pas recommandée : normale, elle n'écarte pas l'atteinte cérébrale [58].
+- **Angiome plan du front.** Le risque de syndrome de Sturge-Weber est plus élevé quand la tache couvre le front, la moitié du visage ou la ligne médiane. Adresser à l'ophtalmologiste et au neuropédiatre. Chez un nourrisson sans signe neurologique, les textes s'opposent sur l'IRM. Le protocole national français la conseille dans le premier mois ; le consensus américain ne la fait pas de façon systématique, car normale, elle n'écarte pas l'atteinte cérébrale. Décision du centre expert : voir « Malformations capillaires (angiomes plans) » [58].
 - **« Hémangiome » avec chute des plaquettes.** Une masse violacée, dure et ecchymotique avec thrombopénie est un phénomène de Kasabach-Merritt. C'est une urgence. Dans une observation, les plaquettes se sont normalisées en une semaine après l'ajout du sirolimus au 8e jour ; propranolol, corticoïdes, vincristine et transfusions n'avaient pas suffi [59].
 - **« Hémangiome » dur, congénital, qui grossit vite ou s'ulcère.** Penser au fibrosarcome infantile : il imite une lésion vasculaire, y compris à l'échographie. La biopsie tranche [60].
 
