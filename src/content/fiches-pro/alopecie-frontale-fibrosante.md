@@ -1,5 +1,5 @@
 ---
-titre: Alopécie frontale fibrosante
+titre: "Alopécie frontale fibrosante"
 famille: autres
 statut: brouillon
 chapo: "Alopécie cicatricielle primitive lymphocytaire, variante du lichen plan pilaire, qui fait reculer en bande la lisière frontotemporale et efface les sourcils, surtout chez la femme ménopausée. Devenue la plus fréquente des alopécies cicatricielles en consultation spécialisée, elle détruit définitivement les follicules : l'enjeu est de la reconnaître tôt et de la stabiliser."
@@ -504,7 +504,7 @@ Sources : [9-11, 42, 44, 46, 47].
 - Tenir compte du désir de grossesse dans le choix du traitement [10].
 - Inhibiteurs de la 5-alpha-réductase : contre-indiqués chez la femme dans les RCP français, tératogènes ; contraception efficace ; éviter une grossesse pendant le dutastéride et 6 mois après. Le finastéride est préféré si une grossesse est possible, du fait de sa demi-vie plus courte [10, 11, 42, 45].
 - Isotrétinoïne : éviter une grossesse pendant le traitement et 1 mois après [10].
-- Désir de grossesse : hydroxychloroquine en première ligne, avec clobétasol et inhibiteur de la calcineurine topiques [10].
+- Désir de grossesse : hydroxychloroquine en première ligne, avec clobétasol et inhibiteur de la calcineurine topiques [10]. Le RCP français ([Plaquenil](https://base-donnees-publique.medicaments.gouv.fr/medicament/67767535/extrait)) demande au contraire de l'éviter pendant la grossesse sauf si le bénéfice l'emporte : risque de malformation augmenté au premier trimestre à partir de 400 mg/j (risque relatif 1,33). En discuter avant la conception (avis de rédaction).
 - Pendant la grossesse, si nécessaire et après évaluation du rapport bénéfice-risque : clobétasol topique, triamcinolone intralésionnelle et PRP peuvent être poursuivis (consensus espagnol) [10].
 - Allaitement : le consensus espagnol juge compatibles les inhibiteurs de la calcineurine topiques et le minoxidil oral [10]. L'hydroxychloroquine est contre-indiquée pendant l'allaitement dans le RCP français [47].
 
