@@ -468,7 +468,7 @@ Des anneaux rouges et squameux du visage chez un nourrisson de moins de 3 mois �
 - **À confondre** : dermatophytie, dermatite séborrhéique, érythème annulaire, syphilis, *cutis marmorata telangiectatica congenita*.
 - **Bilan de l'enfant** : **électrocardiogramme** chez tout nouveau-né de mère anti-SSA [16], hémogramme, transaminases. Le bloc auriculoventriculaire est définitif ; il touche 1 à 2 % des enfants de mère anti-SSA et impose un stimulateur deux fois sur trois [16].
 - **Traitement** : protection solaire stricte. Un dermocorticoïde est facultatif : dans 43 % des formes guéries sans séquelle, aucun traitement n'avait été donné. Un quart des enfants gardent des télangiectasies ou des troubles pigmentaires [15].
-- **Grossesses suivantes** : échographies du cœur fœtal au moins toutes les 2 semaines entre 16 et 24 semaines [16]. L'hydroxychloroquine prise pendant la grossesse est associée à moins de lupus néonatal cutané (rapport de cotes de 0,4) [69].
+- **Grossesses suivantes** : consultation spécialisée avant ou dès le début de la grossesse. La revue française de 2015 conseillait des échographies du cœur fœtal au moins toutes les 2 semaines entre 16 et 24 semaines [16]. L'hydroxychloroquine prise pendant la grossesse est associée à moins de lupus néonatal cutané (rapport de cotes de 0,4) [69]. L'intérêt de ces échographies en série est aujourd'hui très discuté, et l'hydroxychloroquine se propose surtout après un premier enfant avec bloc : voir la fiche « Lupus néonatal ».
 
 Voir la fiche « Lupus néonatal ».
 
