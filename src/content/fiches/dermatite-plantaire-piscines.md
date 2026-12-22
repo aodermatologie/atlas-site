@@ -1,5 +1,5 @@
 ---
-titre: "Dermatite plantaire juvénile des piscines (pool palms)"
+titre: "Dermatites des piscines et des baignades"
 famille: autres
 statut: a-rediger
 ---
