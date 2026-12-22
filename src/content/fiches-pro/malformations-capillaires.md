@@ -41,7 +41,7 @@ misAJour: 2026-12-22
 - **Laser à colorant pulsé** : traitement de référence à tout âge [1, 13]. Un tiers des patients environ s'éclaircissent d'au moins 75 % [14] ; un tiers voient la tache foncer de nouveau en dix ans [15].
 - **En France, la séance de laser n'est facturable qu'à partir de 1 an, tous les 3 mois au plus, après accord préalable** [16]. C'est en contradiction avec les avis d'experts, qui préfèrent commencer plus tôt.
 - **Crème lidocaïne-prilocaïne chez le nourrisson** : 1 g sur 10 cm² avant 3 mois, 2 g sur 20 cm² de 3 à 11 mois, une heure au plus. Interdite avant 1 an avec un médicament qui favorise la méthémoglobinémie, dont le phénobarbital et la phénytoïne [17].
-- **Alpelisib (Vijoice)** : autorisation européenne conditionnelle depuis le 15 juillet 2026 pour les formes graves des syndromes liés à *PIK3CA*, à partir de 2 ans. L'accès compassionnel français a pris fin le 7 décembre 2026 [18, 19]. Il ne traite pas l'angiome plan isolé.
+- **Alpélisib (Vijoice)** : autorisation européenne conditionnelle depuis le 15 juillet 2026 pour les formes graves des syndromes liés à *PIK3CA*, à partir de 2 ans. L'accès compassionnel français a pris fin le 7 décembre 2026 [18, 19]. Il ne traite pas l'angiome plan isolé.
 
 ## Définition et classification | Un nom, plusieurs maladies
 
@@ -623,7 +623,7 @@ Un dérivé de porphyrine est injecté dans une veine, puis la tache est éclair
 - **Par voie orale** : aucune donnée solide pour l'angiome plan isolé. Rapamune est autorisé après greffe de rein et dans la lymphangioléiomyomatose [88] ; l'usage dans les malformations est hors AMM et décidé en centre expert.
 - **Imiquimod et timolol en appoint** : un essai favorable pour l'imiquimod chez 22 patients, aucun effet du timolol [89]. Non recommandés [13].
 
-### Alpelisib et syndromes liés à *PIK3CA*
+### Alpélisib et syndromes liés à *PIK3CA*
 
 L'alpelisib (Vijoice) bloque l'enzyme anormalement active dans ces syndromes. **Il ne concerne pas l'angiome plan isolé, dont la mutation est dans *GNAQ*.**
 
