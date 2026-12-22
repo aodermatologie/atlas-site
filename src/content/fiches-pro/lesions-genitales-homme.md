@@ -559,7 +559,7 @@ L'antibiotique de la syphilis et celui des anaérobies ont l'AMM dans ces infect
 | **Candidose** | Pas de traitement systématique [3] ; traiter la personne qui a des symptômes [27] |
 | **Syphilis primaire** | Prévenir les partenaires des 3 derniers mois et de la durée des symptômes ; traitement d'emblée à privilégier, avec sérologie initiale [32] |
 | **Chancre mou** | Partenaires des 10 jours précédents, même sans symptôme [1] |
-| **Lymphogranulomatose vénérienne** | Partenaires des 30 jours précédents : examen, dépistage, traitement [1] |
+| **Lymphogranulomatose vénérienne** | Partenaires des **6 derniers mois** informés et testés ; traités d'emblée si le dernier rapport date de moins de 14 jours ([HAS, 2025](https://www.has-sante.fr/jcms/p_3604614/fr/traitement-curatif-des-personnes-infectees-par-chlamydia-trachomatis)). La SFD écrivait 30 jours en 2016 [1] |
 | **Condylomes, PeIN** | Expliquer que l'infection à HPV est très courante et souvent ancienne. Pas d'excès de cancer du col chez les partenaires d'hommes atteints de cancer du pénis [7]. Dépistage du col selon l'âge |
 | **Dermatoses** (lichen scléreux, psoriasis, Zoon) | Non contagieuses : le dire à deux si le patient le souhaite |
 
