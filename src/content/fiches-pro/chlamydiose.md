@@ -54,7 +54,7 @@ Les infections à *C. trachomatis* regroupent les infections muqueuses à génot
 - La prévalence en population générale de 18 à 59 ans était de 0,93 % chez les femmes et de 0,58 % chez les hommes en 2023 (enquête PrévIST), avec un maximum entre 25 et 29 ans (3,9 % chez les femmes, 6,7 % chez les hommes) [3].
 - Les départements et régions d'outre-mer ont les incidences les plus élevées : 226 pour 100 000 en Guyane en 2024 [3].
 - Le dépistage a beaucoup augmenté : 3,4 millions de personnes testées en 2024 (50 pour 1 000 habitants, contre 19 pour 1 000 en 2014). Depuis septembre 2024, le dispositif « Mon test IST » permet aux moins de 26 ans un dépistage gratuit en laboratoire sans ordonnance [3].
-- LGV : l'enquête Anachla du Centre national de référence (CNR) des IST bactériennes génotype les prélèvements ano-rectaux positifs. La LGV représentait 11,2 % des infections ano-rectales génotypées en 2024 (187 sur 1 665), entre 7,8 % et 16,9 % selon les années depuis 2020 [3]. Le nombre de LGV rapportées était passé de 184 en 2010 à 481 en 2015 [5].
+- LGV : l'enquête Anachla du Centre national de référence (CNR) des IST bactériennes génotype les prélèvements ano-rectaux positifs. La LGV représentait 11,2 % des infections ano-rectales génotypées en 2024 (187 sur 1 665), entre 7,8 % et 16,9 % selon les années depuis 2020 [3]. Le nombre de LGV rapportées était passé de 184 en 2010 à 481 en 2015 [5]. En 2025, la LGV représentait 8,0 % des infections ano-rectales génotypées (116 sur 1 459) ([rapport 2026 du CNR](https://www.cnr-ist.fr/ressources/editeur/Rapport_CNR_IST_2025_final.pdf)).
 
 ### Âge et terrain
 
