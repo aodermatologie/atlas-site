@@ -8,7 +8,7 @@ sources:
   - titre: "Le nævus bleu et ses variantes (fiche d'histopathologie cutanée, groupe de la Société française de dermatologie)"
     organisme: "Ann Dermatol Venereol (Osio et Battistella)"
     annee: 2012
-    url: "https://www.sfdermato.org/upload/groupe/bloc/file/le-nvus-bleu-et-ses-variantes.pdf"
+    url: "https://doi.org/10.1016/j.annder.2012.05.020"
   - titre: "Patchy dermal melanocytosis: differential diagnosis and management"
     organisme: "J Cosmet Dermatol (Zhu et al.)"
     annee: 2025
@@ -359,7 +359,7 @@ Les conduites de cette section sans référence sont des avis de rédaction.
 
 ## Références | 35 références
 
-1. Osio A, Battistella M. [Blue naevi and variants]. Ann Dermatol Venereol. 2012;139(10):677-80. doi:10.1016/j.annder.2012.05.020. PMID: 23122383. [Lien](https://www.sfdermato.org/upload/groupe/bloc/file/le-nvus-bleu-et-ses-variantes.pdf)
+1. Osio A, Battistella M. [Blue naevi and variants]. Ann Dermatol Venereol. 2012;139(10):677-80. doi:10.1016/j.annder.2012.05.020. PMID: 23122383. [Lien](https://doi.org/10.1016/j.annder.2012.05.020)
 2. Zhu J, Cen Q, Chang R, Han Y, Lin X. Patchy Dermal Melanocytosis: Differential Diagnosis and Management. J Cosmet Dermatol. 2025;24(1):e16607. doi:10.1111/jocd.16607. PMID: 39485055. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11743229/)
 3. Kettner M, Birngruber CG, Niess C, Baz-Bartels M, Bunzel L, Verhoff MA, et al. Mongolian spots as a finding in forensic examinations of possible child abuse-implications for case work. Int J Legal Med. 2020;134(3):1141-1148. doi:10.1007/s00414-019-02208-9. PMID: 32166386. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7181436/)
 4. Mataix J, López N, Haro R, González E, Angulo J, Requena L. Late-onset Ito's nevus: an uncommon acquired dermal melanocytosis. J Cutan Pathol. 2007;34(8):640-3. doi:10.1111/j.1600-0560.2006.00683.x. PMID: 17640235. [Lien](https://pubmed.ncbi.nlm.nih.gov/17640235/)
