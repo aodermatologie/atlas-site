@@ -33,7 +33,7 @@ misAJour: 2026-12-22
 - **Nodules plantaires très douloureux dans les 40 heures** : syndrome du pied chaud à *Pseudomonas* [8], pas un simple frottement.
 - **Lac ou étang** : prurit en moins de 30 minutes une fois sur deux, papules dans les 24 heures. C'est la dermatite cercarienne (« puce du canard »), bénigne, qui peut durer plus de 10 jours [9].
 - **Mer chaude** : papules très prurigineuses **sous** le maillot, dues à des larves de méduses ou d'anémones [10, 11].
-- **Pulpes et paumes rouges, lisses, sans prurit** chez l'enfant : dermatite de friction (*pool palms*). Aucun examen ; arrêter le frottement [12, 13].
+- **Pulpes et paumes rouges, lisses, sans prurit** chez l'enfant : dermatite de friction, dite « dermite des margelles » (*pool palms*). Aucun examen ; arrêter le frottement [12, 13].
 - **Eczéma à chaque bain** : tester les désinfectants (persulfates, brome) et le matériel [14, 15].
 - **Urticaire dans l'eau froide** : risque d'anaphylaxie, donc de noyade [16].
 - **Nodule qui traîne des semaines** après une piscine ou un aquarium : mycobactérie à rechercher [17, 18].
@@ -77,7 +77,7 @@ L'eau en cause, le délai et le siège séparent les entités avant tout examen.
 | **Dermatite des nageurs, du baigneur, « puce du canard »** | Dermatite cercarienne pour Santé publique France et les ARS [9, 19] | « Dermatite cercarienne » |
 | **Dermatite des baigneurs, éruption du baigneur** | *Seabather's eruption* en mer pour Morand [20] | « Éruption du baigneur en mer (larves de cnidaires) » |
 | **Dermatite des spas, *hot tub folliculitis*** | Folliculite à *Pseudomonas aeruginosa* [6] | « Folliculite des bains chauds à *Pseudomonas* » |
-| **« Dermite des margelles »** | **Terme introuvable** dans PubMed, Europe PMC, HAL et sur le web (recherche du 22 décembre 2026). Le mécanisme supposé, la peau mouillée frottée sur le bord, est celui des *pool palms* [27], mais aucune source ne dit que les deux noms sont synonymes | Ne pas l'employer ; écrire « dermatite de friction des piscines » |
+| **« Dermite des margelles »** | Nom courant de la dermatite de friction (*pool palms*) : les pulpes frottent sur la margelle, le rebord du bassin. Employé dans la presse et par des médecins qui s'adressent aux parents ; absent des articles indexés dans PubMed et HAL (recherche du 22 décembre 2026) | Synonyme utile avec les parents ; dans un compte rendu, « dermatite de friction des piscines » |
 | ***Pool feet*** | **Brûlure** par un sol surchauffé pour Cohen [22] ; **friction** pour Lee [13] | Écrire le mécanisme |
 
 ### Examens utiles
@@ -90,7 +90,7 @@ L'eau en cause, le délai et le siège séparent les entités avant tout examen.
 | **Test au glaçon** | Urticaire dans l'eau froide. Voir Urticaires chroniques inductibles |
 | **Culture mycobactérienne** (la demander explicitement) | Nodule ou abcès de plus de 2 à 3 semaines après une piscine ou un aquarium (avis d'expert) |
 | **Prélèvement mycologique** | Atteinte interdigitale ou d'un seul pied, avant tout corticoïde (avis d'expert). Voir Dermatophytoses |
-| **Sérologie de cercaires aviaires** | Inutile : aucun antigène de valeur diagnostique universelle [28] |
+| **Sérologie de cercaires aviaires** | Inutile : aucun antigène de valeur diagnostique universelle [27] |
 
 ## Irritation par l'eau chlorée | Barrière altérée, aggravation non prouvée
 
@@ -98,9 +98,9 @@ L'eau de piscine dessèche et irrite. Son rôle dans les poussées de dermatite 
 
 ### Cause
 
-- **Chlore libre** : après 10 minutes de bain à 40 °C, la couche cornée retient moins bien l'eau dès 0,5 mg/L chez 20 malades atopiques, et seulement à 2 mg/L chez 10 témoins [1]. Les bassins français doivent contenir 0,4 à 1,4 mg/L de chlore libre **actif** [29], fraction du chlore libre : l'exposition courante atteint donc ce seuil.
+- **Chlore libre** : après 10 minutes de bain à 40 °C, la couche cornée retient moins bien l'eau dès 0,5 mg/L chez 20 malades atopiques, et seulement à 2 mg/L chez 10 témoins [1]. Les bassins français doivent contenir 0,4 à 1,4 mg/L de chlore libre **actif** [28], fraction du chlore libre : l'exposition courante atteint donc ce seuil.
 - **Nage prolongée** : après 2 heures d'entraînement, la perte insensible en eau augmente aux avant-bras, aux plis du coude et aux mains des nageurs. Chez les footballeurs, elle n'augmente qu'aux mains [2].
-- **Chloramines** : elles naissent du chlore et des matières apportées par les baigneurs (sueur, urine, cosmétiques). Une ARS leur attribue des troubles respiratoires, oculaires et cutanés [30] ; aucune étude mesurant leur effet propre sur la peau n'a été trouvée. Leur limite réglementaire est de 0,6 mg/L [29].
+- **Chloramines** : elles naissent du chlore et des matières apportées par les baigneurs (sueur, urine, cosmétiques). Une ARS leur attribue des troubles respiratoires, oculaires et cutanés [29] ; aucune étude mesurant leur effet propre sur la peau n'a été trouvée. Leur limite réglementaire est de 0,6 mg/L [28].
 - **Eau et douche chaude** : l'eau dilue le sébum, et une longue douche chaude après la nage aggrave la sécheresse [22].
 
 ### Dermatite atopique et piscine : ce que l'on sait
@@ -108,12 +108,12 @@ L'eau de piscine dessèche et irrite. Son rôle dans les poussées de dermatite 
 | Étude | Population | Résultat |
 |---|---|---|
 | **Sabadell, Espagne** [3] | 3 223 enfants de 9 à 12 ans, enquête transversale | Eczéma plus fréquent après plus de 5 ans de piscine : OR 1,71 (IC 95 % 1,38-2,12). Causalité inverse possible selon les auteurs |
-| **Louvain, équipe belge** [31] | 358 enfants de 5 à 6 ans, enquête transversale | Bébé nageur **et** atopique : OR 2,72 (1,29-5,74). Aucune mesure d'interaction significative |
+| **Louvain, équipe belge** [30] | 358 enfants de 5 à 6 ans, enquête transversale | Bébé nageur **et** atopique : OR 2,72 (1,29-5,74). Aucune mesure d'interaction significative |
 | **ALSPAC, Royaume-Uni** [4] | 5 738 enfants suivis depuis la naissance | Aucun symptôme allergique plus fréquent, y compris chez les atopiques |
 
 Les enquêtes transversales trouvent un lien ; la cohorte prospective n'en trouve pas. Aucune de ces études ne mesure la **poussée** dans les jours qui suivent un bain.
 
-**Et les bains d'eau de Javel ?** Ils ne prouvent pas que la piscine soit bénéfique. La concentration étudiée, 0,005 % (environ 50 mg/L), dépasse de plusieurs dizaines de fois celle d'un bassin, pour quelques minutes et avec des soins associés. Une méta-analyse de 10 essais (307 participants) conclut à une amélioration probable : 32 % contre 22 % de patients améliorés de moitié [32]. La recommandation française de 2025 n'y voit pas d'intérêt [33]. Elle ne dit rien de la piscine.
+**Et les bains d'eau de Javel ?** Ils ne prouvent pas que la piscine soit bénéfique. La concentration étudiée, 0,005 % (environ 50 mg/L), dépasse de plusieurs dizaines de fois celle d'un bassin, pour quelques minutes et avec des soins associés. Une méta-analyse de 10 essais (307 participants) conclut à une amélioration probable : 32 % contre 22 % de patients améliorés de moitié [31]. La recommandation française de 2025 n'y voit pas d'intérêt [32]. Elle ne dit rien de la piscine.
 
 ### Clinique
 
@@ -128,8 +128,8 @@ Il est clinique : éruption sèche, diffuse, sans pustule, liée au nombre de ba
 
 ### Traitement et prévention
 
-- **Émollient ou crème barrière** : dans un essai randomisé de 20 nageurs de compétition, une crème barrière appliquée 3 semaines a amélioré l'hydratation (28,6 % contre 18,2 %) et le score de sécheresse (8,5 contre 12,9) [34]. L'effectif est faible.
-- **Après le bain** : rinçage court à l'eau tiède, séchage en tamponnant, émollient sur peau encore humide. La SFD conseille ce même ordre après toute douche, à 27-30 °C et pendant environ 5 minutes [33].
+- **Émollient ou crème barrière** : dans un essai randomisé de 20 nageurs de compétition, une crème barrière appliquée 3 semaines a amélioré l'hydratation (28,6 % contre 18,2 %) et le score de sécheresse (8,5 contre 12,9) [33]. L'effectif est faible.
+- **Après le bain** : rinçage court à l'eau tiède, séchage en tamponnant, émollient sur peau encore humide. La SFD conseille ce même ordre après toute douche, à 27-30 °C et pendant environ 5 minutes [32].
 - **Poussée d'eczéma** : traitement habituel. Voir Dermatite atopique. Suspendre la piscine tant que les lésions suintent ou piquent au contact de l'eau (avis d'expert).
 - **Bassin** : une forte odeur de chlore, des yeux rouges et une toux chez plusieurs nageurs font suspecter un excès de chloramines (avis d'expert).
 
@@ -144,12 +144,12 @@ L'allergie est plus rare que l'irritation, mais elle seule impose l'éviction d'
 | **Eau de spa ou de piscine, traitement « choc »** | Peroxymonosulfate de potassium (persulfate) | Corps entier, tronc, mains | Sur 10 526 patients testés, 1,8 % réagissaient au persulfate d'ammonium. Piscines et spas étaient la première source (23,3 %) [15] |
 | **Désinfectant bromé** | 1-bromo-3-chloro-5,5-diméthylhydantoïne (BCDMH) | Corps entier | 10 patients sur 10 positifs, 40 témoins négatifs [14] |
 | **Correcteur de pH** | Métabisulfite de sodium | Corps entier | Cas publiés, cités par une revue [22] |
-| **Palmes, chaussons** | Thiourées, dérivés de la p-phénylènediamine | Dos des pieds | Revue [22] ; un enfant de 10 ans allergique à ses palmes, pieds et cuisses atteints [35] |
-| **Lunettes de natation** | Mousse de caoutchouc noire | Paupières, contour des yeux | Un cas, test positif avec la mousse [36] |
+| **Palmes, chaussons** | Thiourées, dérivés de la p-phénylènediamine | Dos des pieds | Revue [22] ; un enfant de 10 ans allergique à ses palmes, pieds et cuisses atteints [34] |
+| **Lunettes de natation** | Mousse de caoutchouc noire | Paupières, contour des yeux | Un cas, test positif avec la mousse [35] |
 | **Bonnet, maillot** | Additifs du caoutchouc, colorants | Front, nuque ; plis et tronc | Aucune série trouvée (avis d'expert) |
 
 - **Allergie au chlore lui-même** : elle existe mais reste exceptionnelle ; les cas publiés concernent surtout les dérivés bromés et les persulfates [14, 22]. « Allergique au chlore » désigne presque toujours une irritation (avis d'expert).
-- **En France**, aucun désinfectant à base de brome n'est autorisé dans les piscines à usage **collectif** [30]. Devant une allergie au brome, interroger sur un spa privé ou un séjour à l'étranger.
+- **En France**, aucun désinfectant à base de brome n'est autorisé dans les piscines à usage **collectif** [29]. Devant une allergie au brome, interroger sur un spa privé ou un séjour à l'étranger.
 - **Conduite** : faire apporter l'étiquette des produits et un fragment du matériel. Changer de désinfectant ou d'objet ; pour les palmes, une chaussette qui supprime le contact peut suffire [22]. Voir Eczéma de contact.
 
 ### Urticaires
@@ -168,7 +168,7 @@ La même bactérie donne une folliculite sous le maillot et des nodules douloure
 
 - **Réservoir** : spas, piscines chaudes, bassins de rééducation, jouets de bain, combinaisons de plongée mal séchées [6, 20].
 - **« Eau mal désinfectée » : pas toujours.** La bactérie survit dans le biofilm des canalisations, même quand l'eau est correctement chlorée [6].
-- **Durée du bain** : c'est le seul facteur retenu par l'enquête française. Dans un hôtel de Corse-du-Sud, en novembre 2004, 16 des 59 clients interrogés ont été atteints. Le taux était de 44 % chez les utilisateurs du spa et nul chez les autres. Plus de 30 minutes au total multipliaient le risque par 42 (IC 4,7-387) par rapport à moins de 11 minutes [37].
+- **Durée du bain** : c'est le seul facteur retenu par l'enquête française. Dans un hôtel de Corse-du-Sud, en novembre 2004, 16 des 59 clients interrogés ont été atteints. Le taux était de 44 % chez les utilisateurs du spa et nul chez les autres. Plus de 30 minutes au total multipliaient le risque par 42 (IC 4,7-387) par rapport à moins de 11 minutes [36].
 - **Panne de chloration** : dans le Tennessee en 1980, 37 baigneurs sur 60 (62 %) ont été atteints après 2 jours sans chlore [5].
 - **Sol abrasif** : le fond de la pataugeoire canadienne était couvert de grain abrasif [8]. La peau usée par le frottement pourrait laisser entrer la bactérie : c'est une hypothèse [25].
 
@@ -178,14 +178,14 @@ La même bactérie donne une folliculite sous le maillot et des nodules douloure
 |---|---|---|
 | **Terrain** | Tout âge | Enfant : 2 à 15 ans dans la série canadienne [8] |
 | **Délai** | 8 heures à 5 jours [5] | 40 heures au plus [8] |
-| **Siège** | Fesses, hanches, aisselles [5] ; jamais la plante, qui n'a pas de follicule [22] | Appuis plantaires ; paumes possibles [38] |
+| **Siège** | Fesses, hanches, aisselles [5] ; jamais la plante, qui n'a pas de follicule [22] | Appuis plantaires ; paumes possibles [37] |
 | **Lésion** | Macule, puis papule et pustule centrée par un poil | Nodule rouge profond, parfois pustule |
 | **Signes associés** | Otite externe (49 %), mastite (11 %) dans une épidémie [5] ; fatigue, céphalées, fébricule | Marche difficile ; fébricule possible [25] |
 | **Évolution** | En général moins de 14 jours [6] | 14 jours ; 3 enfants sur 40 ont rechuté dans les 24 heures après un nouveau bain [8] |
 
-- **Formes associées** : 33 enfants d'une même fête ont développé, en 6 à 48 heures, des nodules des paumes et des plantes ; l'un d'eux avait aussi des pustules du visage et du tronc. Deux ont été hospitalisés [38].
+- **Formes associées** : 33 enfants d'une même fête ont développé, en 6 à 48 heures, des nodules des paumes et des plantes ; l'un d'eux avait aussi des pustules du visage et du tronc. Deux ont été hospitalisés [37].
 - **Peau foncée** : rougeur peu visible ; hyperpigmentation séquellaire fréquente [6].
-- **Immunodéprimé** : chez 6 malades, une folliculite semblable a évolué en 24 heures vers un ecthyma gangrenosum. La source était l'eau de l'hôpital [39]. Voir Ecthyma gangrenosum.
+- **Immunodéprimé** : chez 6 malades, une folliculite semblable a évolué en 24 heures vers un ecthyma gangrenosum. La source était l'eau de l'hôpital [38]. Voir Ecthyma gangrenosum.
 
 ### Diagnostic
 
@@ -201,11 +201,11 @@ Bain chaud récent, zones couvertes, pustules folliculaires : la clinique suffit
 
 ### Traitement
 
-- **Sujet sain** : arrêt du bain en cause, douche, savon ; antiseptique local si besoin [6]. Un cas a guéri en 6 jours alors que la bactérie résistait au cotrimoxazole prescrit ; les auteurs l'attribuent à l'évolution spontanée [40]. Une pommade à la polymyxine B, active sur *Pseudomonas*, était toutefois associée. Dans la série du pied chaud, 37 enfants sur 40 n'ont eu qu'un traitement symptomatique [8].
+- **Sujet sain** : arrêt du bain en cause, douche, savon ; antiseptique local si besoin [6]. Un cas a guéri en 6 jours alors que la bactérie résistait au cotrimoxazole prescrit ; les auteurs l'attribuent à l'évolution spontanée [39]. Une pommade à la polymyxine B, active sur *Pseudomonas*, était toutefois associée. Dans la série du pied chaud, 37 enfants sur 40 n'ont eu qu'un traitement symptomatique [8].
 - **Antibiotique** : réservé aux formes diffuses et à l'immunodéprimé, car les résistances se sélectionnent vite [20]. Aucun essai n'a été trouvé.
 - **Immunodéprimé, fièvre, nécrose** : hospitalisation, hémocultures, antibiotique actif sur *Pseudomonas* sans attendre la culture (avis d'expert).
 
-> [!PRECAUTION] **Ciprofloxacine : ce que dit le résumé des caractéristiques du produit** (Ciflox 500 mg, mis à jour le 13 mars 2026) [41]. **Adulte** : les infections de la peau et des parties molles à Gram négatif sont une indication, à 500 à 750 mg deux fois par jour pendant 7 à 14 jours. **Enfant et adolescent** : la peau n'est pas une indication propre. Seules le sont l'infection bronchopulmonaire à *Pseudomonas* de la mucoviscidose, les infections urinaires compliquées et le charbon. Une autre infection **sévère** peut être traitée si nécessaire (20 mg/kg deux fois par jour, 750 mg au plus par prise), par un médecin expérimenté. **Dans tous les cas**, l'ANSM demande de ne pas prescrire de fluoroquinolone pour une infection non sévère ou spontanément résolutive [7] : la folliculite des spas et le pied chaud de l'enfant sain en font partie.
+> [!PRECAUTION] **Ciprofloxacine : ce que dit le résumé des caractéristiques du produit** (Ciflox 500 mg, mis à jour le 13 mars 2026) [40]. **Adulte** : les infections de la peau et des parties molles à Gram négatif sont une indication, à 500 à 750 mg deux fois par jour pendant 7 à 14 jours. **Enfant et adolescent** : la peau n'est pas une indication propre. Seules le sont l'infection bronchopulmonaire à *Pseudomonas* de la mucoviscidose, les infections urinaires compliquées et le charbon. Une autre infection **sévère** peut être traitée si nécessaire (20 mg/kg deux fois par jour, 750 mg au plus par prise), par un médecin expérimenté. **Dans tous les cas**, l'ANSM demande de ne pas prescrire de fluoroquinolone pour une infection non sévère ou spontanément résolutive [7] : la folliculite des spas et le pied chaud de l'enfant sain en font partie.
 
 ### Prévention
 
@@ -219,14 +219,14 @@ Une larve de parasite d'oiseau aquatique pénètre dans la peau par erreur et y 
 ### Cause
 
 - **Agent** : cercaires de schistosomes aviaires, surtout du genre *Trichobilharzia* ; hôte définitif, un oiseau d'eau, souvent le canard ; hôte intermédiaire, un escargot d'eau (*Radix*, *Lymnaea*) [9].
-- **Eau** : lacs, étangs, plans d'eau aménagés. Le lac d'Annecy et un plan d'eau du Puy-de-Dôme sont des foyers décrits [9, 26]. Des formes marines existent, plus rares [42]. Une piscine chlorée et bien entretenue n'expose pas [42].
+- **Eau** : lacs, étangs, plans d'eau aménagés. Le lac d'Annecy et un plan d'eau du Puy-de-Dôme sont des foyers décrits [9, 26]. Des formes marines existent, plus rares [41]. Une piscine chlorée et bien entretenue n'expose pas [41].
 - **Facteurs de risque** : eau peu profonde, végétation, matin, chaleur, bain long, jeune enfant [9, 21].
-- **Allergie** : le premier contact peut passer inaperçu. Chez 10 personnes exposées le même jour, l'éruption était plus rapide et plus forte en cas d'antécédent [28].
+- **Allergie** : le premier contact peut passer inaperçu. Chez 10 personnes exposées le même jour, l'éruption était plus rapide et plus forte en cas d'antécédent [27].
 
 ### Clinique
 
 - **Prurit** d'abord : en moins de 30 minutes dans 52 % des cas, jamais après 24 heures [9].
-- **Puis macules et papules**, parfois vésicules, dans les 24 heures ; maximum entre 1 et 3 jours [43].
+- **Puis macules et papules**, parfois vésicules, dans les 24 heures ; maximum entre 1 et 3 jours [42].
 - **Siège** : peau immergée, surtout découverte. L'atteinte de tout le corps est fréquente [9, 26].
 - **Durée** : plus longue que les « quelques jours » souvent annoncés. Moyenne de 4,8 jours et maximum de 18 jours à Annecy [26] ; 10 jours ou plus pour 60 % des éruptions en Auvergne [9].
 - **Signes généraux** : 3 malades sur 21 en Auvergne, avec troubles digestifs ou fièvre de courte durée [9].
@@ -234,7 +234,7 @@ Une larve de parasite d'oiseau aquatique pénètre dans la peau par erreur et y 
 
 ### Diagnostic
 
-Il repose sur le bain en eau douce et le délai. La biopsie ne montre le parasite que très tôt : il disparaît en 2 jours environ [43]. Aucune PCR n'est disponible en pratique, et la sérologie n'aide pas [21, 28].
+Il repose sur le bain en eau douce et le délai. La biopsie ne montre le parasite que très tôt : il disparaît en 2 jours environ [42]. Aucune PCR n'est disponible en pratique, et la sérologie n'aide pas [21, 27].
 
 | Diagnostic voisin | Ce qui le distingue |
 |---|---|
@@ -246,13 +246,13 @@ Il repose sur le bain en eau douce et le délai. La biopsie ne montre le parasit
 
 ### Traitement
 
-- **Symptomatique** : compresses froides, dermocorticoïde local, antihistaminique oral si le prurit gêne [42]. Aucun essai n'a été trouvé ; les textes lus ne précisent ni classe de dermocorticoïde, ni durée.
+- **Symptomatique** : compresses froides, dermocorticoïde local, antihistaminique oral si le prurit gêne [41]. Aucun essai n'a été trouvé ; les textes lus ne précisent ni classe de dermocorticoïde, ni durée.
 - **Pas d'antiparasitaire** : la larve meurt dans la peau (avis d'expert).
-- **Surinfection** par grattage : à traiter comme un impétigo (avis d'expert). L'affection n'est pas contagieuse [42].
+- **Surinfection** par grattage : à traiter comme un impétigo (avis d'expert). L'affection n'est pas contagieuse [41].
 
 ### Prévention
 
-- Éviter les zones à canards et l'eau peu profonde ; ne pas nourrir les oiseaux [19, 42].
+- Éviter les zones à canards et l'eau peu profonde ; ne pas nourrir les oiseaux [19, 41].
 - Écourter le bain. Se doucher et s'essuyer **tout de suite** : la serviette n'agit plus après 5 minutes environ [9]. Son efficacité n'est pas prouvée : en Auvergne, elle ne réduisait pas le risque [9].
 - **Crème répulsive IR3535** : échec. Sur 78 nageurs protégés d'un seul côté, 64 (82 %) ont été atteints [26].
 
@@ -260,32 +260,32 @@ Il repose sur le bain en eau douce et le délai. La biopsie ne montre le parasit
 
 La *seabather's eruption* est l'image en miroir de la dermatite cercarienne : mer au lieu d'eau douce, peau couverte au lieu de peau découverte.
 
-- **Cause** : larves de cnidaires, presque invisibles. *Linuche unguiculata* (méduse) en Floride et dans les Caraïbes [10], *Edwardsiella lineata* (anémone) près de New York [11]. Piégées sous le tissu, elles déchargent leurs cellules urticantes sous l'effet de la pression ou de l'eau douce [44].
-- **Où** : Floride, Caraïbes, golfe du Mexique, Brésil [20] ; y penser au retour des Antilles (avis d'expert). **Méditerranée** : 7 cas ont été décrits en 2024, colligés entre 1987 et 2023, sans agent identifié [45]. En métropole, le diagnostic reste donc exceptionnel.
-- **Clinique** : papules très prurigineuses quelques heures après le bain, maximales sous le maillot ; aisselles, poitrine et ventre des surfeurs [10, 44]. Durée moyenne de 12,5 jours ; récidive dans 4,3 % des cas [10].
+- **Cause** : larves de cnidaires, presque invisibles. *Linuche unguiculata* (méduse) en Floride et dans les Caraïbes [10], *Edwardsiella lineata* (anémone) près de New York [11]. Piégées sous le tissu, elles déchargent leurs cellules urticantes sous l'effet de la pression ou de l'eau douce [43].
+- **Où** : Floride, Caraïbes, golfe du Mexique, Brésil [20] ; y penser au retour des Antilles (avis d'expert). **Méditerranée** : 7 cas ont été décrits en 2024, colligés entre 1987 et 2023, sans agent identifié [44]. En métropole, le diagnostic reste donc exceptionnel.
+- **Clinique** : papules très prurigineuses quelques heures après le bain, maximales sous le maillot ; aisselles, poitrine et ventre des surfeurs [10, 43]. Durée moyenne de 12,5 jours ; récidive dans 4,3 % des cas [10].
 - **Enfant** : signes généraux plus fréquents que chez l'adulte [10].
 - **Terrain** : aucune donnée trouvée sur peau foncée ou chez l'immunodéprimé ; mêmes précautions que pour la dermatite cercarienne (avis d'expert).
 - **Diagnostic** : clinique. Écarter une gale (fesses, organes génitaux) [20], une folliculite à *Pseudomonas* (pustules folliculaires, spa) et une dermatite cercarienne. Une piqûre de méduse adulte est immédiate, douloureuse et linéaire (avis d'expert).
 - **Traitement** : émollients, dermocorticoïde, antihistaminique [20]. L'effet est souvent décevant [10].
 - **Prévention** : enlever le maillot **avant** la douche à l'eau douce, puis le laver avant de le remettre. Préférer un deux-pièces à un maillot couvrant [20].
 
-## Dermatite de friction | Pool palms, pool toes
+## Dermatite de friction | « Dermite des margelles », pool palms, pool toes
 
-C'est une dermatite mécanique de la peau mouillée de l'enfant. Elle a été décrite en 1992 sous le nom de *pool palms* [27], puis nommée en français « dermatite palmaire juvénile des piscines » par Lacour en 1995 [46].
+C'est une dermatite mécanique de la peau mouillée de l'enfant. Elle a été décrite en 1992 sous le nom de *pool palms* [45], puis nommée en français « dermatite palmaire juvénile des piscines » par Lacour en 1995 [46]. Son nom courant, « dermite des margelles », vient du rebord du bassin auquel l'enfant s'agrippe.
 
 ### Cause
 
-- **Le geste** : s'agripper au bord ou aux marches en apprenant à nager, sauter, sortir et rentrer, courir en petit bain [13, 24, 27].
+- **Le geste** : s'agripper au bord ou aux marches en apprenant à nager, sauter, sortir et rentrer, courir en petit bain [13, 24, 45].
 - **La surface** : revêtement antidérapant de ciment et de galets, fond rugueux des zones peu profondes [22]. Un parent avait remarqué que seule la piscine rugueuse provoquait l'éruption [13].
 - **Le moment** : bassin neuf ou début de saison, avant que la peau ne s'épaississe [22].
 - **Les produits de l'eau** ne sont pas tenus pour responsables [12].
-- **Fréquence** : inconnue. Une revue n'a retrouvé que 15 cas publiés [27] ; les auteurs jugent l'affection sous-diagnostiquée plutôt que rare [12, 23]. Âge moyen de 6,4 ans [27] ; 75 % des cas d'une autre revue avaient de 4 à 8 ans [12].
+- **Fréquence** : inconnue. Une revue n'a retrouvé que 15 cas publiés [45] ; les auteurs jugent l'affection sous-diagnostiquée plutôt que rare [12, 23]. Âge moyen de 6,4 ans [45] ; 75 % des cas d'une autre revue avaient de 4 à 8 ans [12].
 
 ### Clinique
 
-- **Lésion** : macules ou plaques peu épaisses, rouges ou violacées, lisses et brillantes, non infiltrées [12, 27]. Elles s'effacent à la pression [13].
-- **Siège** : zones convexes, celles qui touchent la paroi. Les mains sont atteintes dans 87,5 % des cas : pulpes, puis reliefs des paumes [12]. Au pied : pulpes des orteils, têtes métatarsiennes, parfois talon ; le creux de la voûte est respecté [22]. L'atteinte est symétrique [27].
-- **Signes ressentis** : souvent aucun ; sinon douleur, brûlure, gêne à la marche [22, 27]. Le prurit est habituellement absent [12].
+- **Lésion** : macules ou plaques peu épaisses, rouges ou violacées, lisses et brillantes, non infiltrées [12, 45]. Elles s'effacent à la pression [13].
+- **Siège** : zones convexes, celles qui touchent la paroi. Les mains sont atteintes dans 87,5 % des cas : pulpes, puis reliefs des paumes [12]. Au pied : pulpes des orteils, têtes métatarsiennes, parfois talon ; le creux de la voûte est respecté [22]. L'atteinte est symétrique [45].
+- **Signes ressentis** : souvent aucun ; sinon douleur, brûlure, gêne à la marche [22, 45]. Le prurit est habituellement absent [12].
 - **Forme sévère** : vésicules, bulles ou érosions, surtout aux orteils [22, 23]. **Forme tardive** : surface râpeuse, fine desquamation [13, 24].
 - **Atopie** : une dermatite atopique était notée chez 18,7 % des cas [12].
 - **Terrain** : aucune description trouvée sur peau foncée. Paumes et plantes sont moins pigmentées : la rougeur s'y lit mieux ; s'appuyer aussi sur la brillance et la perte du relief des crêtes (avis d'expert). Chez l'immunodéprimé, une érosion doit être couverte et revue (avis d'expert).
@@ -364,7 +364,7 @@ Six situations imposent un avis le jour même ou un bilan.
 | **Fièvre, toux, hématurie des semaines après un bain en eau douce** | Bilharziose : zone tropicale ou Corse du Sud | Sérologie, examen des urines. La forme urogénitale autochtone est à signalement obligatoire [56] |
 | **Plaie en eau de mer ou saumâtre, douleur et œdème rapides** | Dermohypodermite nécrosante à *Vibrio* ou *Aeromonas*, surtout chez l'immunodéprimé ou le diabétique [20] | Urgence chirurgicale. Voir Fasciite nécrosante |
 
-> [!ALERTE] Chez l'immunodéprimé, une « folliculite de piscine » peut devenir un ecthyma gangrenosum en 24 heures [39]. Ne pas attendre la culture pour adresser le malade.
+> [!ALERTE] Chez l'immunodéprimé, une « folliculite de piscine » peut devenir un ecthyma gangrenosum en 24 heures [38]. Ne pas attendre la culture pour adresser le malade.
 
 ### Mycobactéries : deux tableaux
 
@@ -379,7 +379,7 @@ Deux baigneurs atteints au même endroit suffisent pour donner l'alerte (avis d'
 ### Qui prévenir
 
 - **Pas de signalement obligatoire** : ni la dermatite cercarienne ni la folliculite à *Pseudomonas* ne figurent parmi les 38 maladies de la liste [56].
-- **Signalement utile** : prévenir l'exploitant, la mairie pour un plan d'eau, et l'ARS. En Auvergne comme en Corse, c'est un signalement de cas groupés qui a lancé l'enquête [9, 37].
+- **Signalement utile** : prévenir l'exploitant, la mairie pour un plan d'eau, et l'ARS. En Auvergne comme en Corse, c'est un signalement de cas groupés qui a lancé l'enquête [9, 36].
 - **À transmettre** : nombre de cas, dates et heures de bain, bassin ou plage, délai, siège, résultat de culture.
 - **À partir du 1er janvier 2027**, le responsable d'une piscine collective devra informer l'ARS des incidents pouvant toucher la santé des baigneurs [57].
 
@@ -387,14 +387,14 @@ Deux baigneurs atteints au même endroit suffisent pour donner l'alerte (avis d'
 
 | Point | Règle en vigueur au 22 décembre 2026 |
 |---|---|
-| ***Pseudomonas aeruginosa*** | Absence dans 100 mL : limite de qualité, comme pour les staphylocoques pathogènes [29] |
-| **Chlore libre actif** | 0,4 à 1,4 mg/L (bassin non stabilisé, hors eau de mer) [29] |
-| **Chlore combiné (chloramines)** | 0,6 mg/L au plus [29] |
-| **pH** | 6,9 à 7,7 en eau douce chlorée [29] |
-| **Température du bain à remous** | 36 °C au plus ; 33 °C en référence [29] |
+| ***Pseudomonas aeruginosa*** | Absence dans 100 mL : limite de qualité, comme pour les staphylocoques pathogènes [28] |
+| **Chlore libre actif** | 0,4 à 1,4 mg/L (bassin non stabilisé, hors eau de mer) [28] |
+| **Chlore combiné (chloramines)** | 0,6 mg/L au plus [28] |
+| **pH** | 6,9 à 7,7 en eau douce chlorée [28] |
+| **Température du bain à remous** | 36 °C au plus ; 33 °C en référence [28] |
 | **Vidange du bain à remous** | Moins de 10 m³ : 2 fois par mois ; 10 m³ et plus, et pataugeoires : 2 fois par an [58] |
 | **Analyses après des cas** | L'ARS peut demander des prélèvements supplémentaires quand des personnes ont des symptômes liés au bassin [59] |
-| **Fermeture** | L'ARS peut demander une fermeture temporaire jusqu'au retour à la conformité [30] |
+| **Fermeture** | L'ARS peut demander une fermeture temporaire jusqu'au retour à la conformité [29] |
 | **Sols et fonds de moins de 1,50 m** | « Antidérapants mais non abrasifs » (code du sport, article A322-21) [60] |
 
 - **La règle change le 1er janvier 2027** : l'arrêté du 23 juin 2026 confie toutes les analyses à la personne responsable de la piscine ; l'ARS garde l'inspection et les prélèvements inopinés [57, 59]. En Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte, le changement est reporté à 2030.
@@ -411,7 +411,7 @@ Deux baigneurs atteints au même endroit suffisent pour donner l'alerte (avis d'
 
 ### À tous les nageurs
 
-- **Avant** : passage aux toilettes et douche savonnée, qui réduisent la formation de chloramines [30].
+- **Avant** : passage aux toilettes et douche savonnée, qui réduisent la formation de chloramines [29].
 - **Après** : ôter le maillot, se doucher, se sécher, laver et faire sécher maillot et combinaison.
 - **Spa** : bain court ; y renoncer en cas d'éruption, de plaie ou d'immunodépression profonde (avis d'expert).
 - **Diabète ou neuropathie** : ne jamais marcher pieds nus au bord d'un bassin ; examiner les plantes après le bain (avis d'expert).
@@ -422,7 +422,7 @@ Deux baigneurs atteints au même endroit suffisent pour donner l'alerte (avis d'
 - La natation reste possible hors poussée suintante (avis d'expert).
 - Émollient avant et après le bain. Traiter les plaques avant une période de natation intense (avis d'expert).
 - Changer de lunettes (joint sans caoutchouc) si les paupières sont atteintes ; consulter si l'eczéma revient à chaque bain (avis d'expert).
-- Ne pas verser d'eau de Javel dans le bain sans avis médical : la recommandation française n'y voit pas d'intérêt [33].
+- Ne pas verser d'eau de Javel dans le bain sans avis médical : la recommandation française n'y voit pas d'intérêt [32].
 
 ### Aux parents
 
@@ -459,25 +459,25 @@ Deux baigneurs atteints au même endroit suffisent pour donner l'alerte (avis d'
 24. Lamah MR, Elhamdi N, El Khachine Y, Jakar A, El Benaye J. Pool Palm Syndrome (Case Report). Sch J Med Case Rep. 2025;13(4):610-612. doi:10.36347/sjmcr.2025.v13i04.016. [Lien](https://saspublishers.com/article/21950/download)
 25. Barradah RK. Pseudomonas-Contaminated Pool Triggering an Episode of Idiopathic Palmoplantar Hidradenitis. Case Rep Dermatol. 2021;13(2):411-416. doi:10.1159/000516355. PMID: 34594199. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8436668/)
 26. Caumes E, Felder-Moinet S, Couzigou C, Darras-Joly C, Latour P, Léger N. Failure of an ointment based on IR3535 (ethyl butylacetylaminopropionate) to prevent an outbreak of cercarial dermatitis during swimming races across Lake Annecy, France. Ann Trop Med Parasitol. 2003;97(2):157-63. doi:10.1179/000349803235001633. PMID: 12803871. [Lien](https://pubmed.ncbi.nlm.nih.gov/12803871/)
-27. Gironi LC, Guala A, Zottarelli F, Graziola F, Zavattaro E, Esposto E, et al. Telemedicine Evaluation of Pediatric Acral Dermatitis in COVID-19 Era: A Real-Life Experience on COVID-19 Toes Versus Pool Palms and Review of the Literature on Juvenile Palmar Dermatitis. Dermatol Pract Concept. 2023;13(1):e2023052. doi:10.5826/dpc.1301a52. PMID: 36892347. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9946093/)
-28. Macháček T, Turjanicová L, Bulantová J, Hrdý J, Horák P, Mikeš L. Cercarial dermatitis: a systematic follow-up study of human cases with implications for diagnostics. Parasitol Res. 2018;117(12):3881-3895. doi:10.1007/s00436-018-6095-0. PMID: 30302587. [Lien](https://pubmed.ncbi.nlm.nih.gov/30302587/)
-29. Arrêté du 26 mai 2021 relatif aux limites et références de qualité des eaux de piscine pris en application de l'article D. 1332-2 du code de la santé publique, modifié par l'arrêté du 19 décembre 2025. Texte consolidé par AIDA (Ineris). [Lien](https://aida.ineris.fr/reglementation/arrete-260521-relatif-limites-references-qualite-eaux-piscine-pris-application)
-30. Agences régionales de santé. Auvergne-Rhône-Alpes : [Recommandations pour les responsables de piscines publiques et privées à usage collectif](https://www.auvergne-rhone-alpes.ars.sante.fr/recommandations-pour-les-responsables-de-piscines-publiques-et-privees-usage-collectif?parent=16899) et [Contrôle sanitaire des piscines](https://www.auvergne-rhone-alpes.ars.sante.fr/controle-sanitaire-des-piscines-mene-par-lars-auvergne-rhone-alpes) ; Nouvelle-Aquitaine : [Piscines et bains à remous à usage collectif sous surveillance](https://www.nouvelle-aquitaine.ars.sante.fr/piscines-et-bains-remous-usage-collectif-sous-surveillance). Pages consultées le 22 décembre 2026.
-31. Chaumont A, Voisin C, Sardella A, Bernard A. Interactions between domestic water hardness, infant swimming and atopy in the development of childhood eczema. Environ Res. 2012;116:52-7. doi:10.1016/j.envres.2012.04.013. PMID: 22591883. [Lien](https://pubmed.ncbi.nlm.nih.gov/22591883/)
-32. Bakaa L, Pernica JM, Couban RJ, Tackett KJ, Burkhart CN, Leins L, et al. Bleach baths for atopic dermatitis: A systematic review and meta-analysis including unpublished data, Bayesian interpretation, and GRADE. Ann Allergy Asthma Immunol. 2022;128(6):660-668.e9. doi:10.1016/j.anai.2022.03.024. PMID: 35367346. [Lien](https://pubmed.ncbi.nlm.nih.gov/35367346/)
-33. Société française de dermatologie, Centre de preuves en dermatologie. Recommandations françaises pour la prise en charge de la dermatite atopique. Version du 9 septembre 2025. [PDF](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)
-34. Sheehan K, Sheehan D, Margaret Noland M. Evaluating and reducing xerosis in competitive swimmers: an in vitro study and randomized controlled clinical trial. J Dermatolog Treat. 2021;32(2):215-219. doi:10.1080/09546634.2019.1638882. PMID: 31257951. [Lien](https://pubmed.ncbi.nlm.nih.gov/31257951/)
-35. Seyfarth F, Krautheim A, Schliemann S, Elsner P. Sensitization to para-amino compounds in swim fins in a 10-year-old boy. J Dtsch Dermatol Ges. 2009;7(9):770-2. doi:10.1111/j.1610-0387.2009.07056.x. PMID: 19386021. [Lien](https://pubmed.ncbi.nlm.nih.gov/19386021/)
-36. Vaswani SK, Collins DD, Pass CJ. Severe allergic contact eyelid dermatitis caused by swimming goggles. Ann Allergy Asthma Immunol. 2003;90(6):672-3. doi:10.1016/S1081-1206(10)61875-3. PMID: 12839329. [Lien](https://pubmed.ncbi.nlm.nih.gov/12839329/)
-37. Gourvellec G. Investigation de cas groupés de folliculites à Pseudomonas aeruginosa dans un hôtel de la Corse-du-Sud. Novembre 2004. Santé publique France (ex-Institut de veille sanitaire) ; 2006. 28 p. [Résumé](https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/rapportsynthese/investigation-de-cas-groupes-de-folliculites-a-pseudomonas-aeruginosa-dans-un-hotel-de-la-corse-du)
-38. Yu Y, Cheng AS, Wang L, Dunne WM, Bayliss SJ. Hot tub folliculitis or hot hand-foot syndrome caused by Pseudomonas aeruginosa. J Am Acad Dermatol. 2007;57(4):596-600. doi:10.1016/j.jaad.2007.04.004. PMID: 17658195. [Lien](https://pubmed.ncbi.nlm.nih.gov/17658195/)
-39. El Baze P, Thyss A, Caldani C, Juhlin L, Schneider M, Ortonne JP. Pseudomonas aeruginosa O-11 folliculitis. Development into ecthyma gangrenosum in immunosuppressed patients. Arch Dermatol. 1985;121(7):873-6. doi:10.1001/archderm.121.7.873. PMID: 3925891. [Lien](https://pubmed.ncbi.nlm.nih.gov/3925891/)
-40. Jacob JS, Tschen J. Hot Tub-Associated Pseudomonas Folliculitis: A Case Report and Review of Host Risk Factors. Cureus. 2020;12(9):e10623. doi:10.7759/cureus.10623. PMID: 33123436. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7584313/)
-41. Ciprofloxacine (Ciflox 500 mg, comprimé pelliculé sécable). Base de données publique des médicaments, [résumé des caractéristiques du produit](https://base-donnees-publique.medicaments.gouv.fr/medicament/65636245/extrait) mis à jour le 13 mars 2026, fiche du 30 novembre 2026.
-42. Office fédéral de la santé publique (Suisse). Dermatite du baigneur. Fiche d'information. Août 2006, diffusée par le canton de Vaud. [PDF](https://www.vd.ch/fileadmin/user_upload/organisation/dse/scav/sire/Fiche_d_information_Dermatite_du_baigneur.pdf)
-43. Al-Jubury A, Bygum A, Tracz ES, Koch CN, Buchmann K. Cercarial Dermatitis at Public Bathing Sites (Region Zealand, Denmark): A Case Series and Literature Review. Case Rep Dermatol. 2021;13(2):360-365. doi:10.1159/000516981. PMID: 34413733. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8339491/)
-44. Daniels P, Taylor A, Lum A, Prohaska J. Seabathers Eruption. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; mise à jour du 13 décembre 2025. PMID: 29493932. [Lien](https://pubmed.ncbi.nlm.nih.gov/29493932/)
-45. Veraldi S, Tadini G, Acri MC, Ala L, Bortone G, Nazzaro G, et al. Seabather's eruption from the Mediterranean Sea. Eur J Dermatol. 2024;34(6):640-642. doi:10.1684/ejd.2024.4795. PMID: 39912470. [Lien](https://pubmed.ncbi.nlm.nih.gov/39912470/)
+27. Macháček T, Turjanicová L, Bulantová J, Hrdý J, Horák P, Mikeš L. Cercarial dermatitis: a systematic follow-up study of human cases with implications for diagnostics. Parasitol Res. 2018;117(12):3881-3895. doi:10.1007/s00436-018-6095-0. PMID: 30302587. [Lien](https://pubmed.ncbi.nlm.nih.gov/30302587/)
+28. Arrêté du 26 mai 2021 relatif aux limites et références de qualité des eaux de piscine pris en application de l'article D. 1332-2 du code de la santé publique, modifié par l'arrêté du 19 décembre 2025. Texte consolidé par AIDA (Ineris). [Lien](https://aida.ineris.fr/reglementation/arrete-260521-relatif-limites-references-qualite-eaux-piscine-pris-application)
+29. Agences régionales de santé. Auvergne-Rhône-Alpes : [Recommandations pour les responsables de piscines publiques et privées à usage collectif](https://www.auvergne-rhone-alpes.ars.sante.fr/recommandations-pour-les-responsables-de-piscines-publiques-et-privees-usage-collectif?parent=16899) et [Contrôle sanitaire des piscines](https://www.auvergne-rhone-alpes.ars.sante.fr/controle-sanitaire-des-piscines-mene-par-lars-auvergne-rhone-alpes) ; Nouvelle-Aquitaine : [Piscines et bains à remous à usage collectif sous surveillance](https://www.nouvelle-aquitaine.ars.sante.fr/piscines-et-bains-remous-usage-collectif-sous-surveillance). Pages consultées le 22 décembre 2026.
+30. Chaumont A, Voisin C, Sardella A, Bernard A. Interactions between domestic water hardness, infant swimming and atopy in the development of childhood eczema. Environ Res. 2012;116:52-7. doi:10.1016/j.envres.2012.04.013. PMID: 22591883. [Lien](https://pubmed.ncbi.nlm.nih.gov/22591883/)
+31. Bakaa L, Pernica JM, Couban RJ, Tackett KJ, Burkhart CN, Leins L, et al. Bleach baths for atopic dermatitis: A systematic review and meta-analysis including unpublished data, Bayesian interpretation, and GRADE. Ann Allergy Asthma Immunol. 2022;128(6):660-668.e9. doi:10.1016/j.anai.2022.03.024. PMID: 35367346. [Lien](https://pubmed.ncbi.nlm.nih.gov/35367346/)
+32. Société française de dermatologie, Centre de preuves en dermatologie. Recommandations françaises pour la prise en charge de la dermatite atopique. Version du 9 septembre 2025. [PDF](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)
+33. Sheehan K, Sheehan D, Margaret Noland M. Evaluating and reducing xerosis in competitive swimmers: an in vitro study and randomized controlled clinical trial. J Dermatolog Treat. 2021;32(2):215-219. doi:10.1080/09546634.2019.1638882. PMID: 31257951. [Lien](https://pubmed.ncbi.nlm.nih.gov/31257951/)
+34. Seyfarth F, Krautheim A, Schliemann S, Elsner P. Sensitization to para-amino compounds in swim fins in a 10-year-old boy. J Dtsch Dermatol Ges. 2009;7(9):770-2. doi:10.1111/j.1610-0387.2009.07056.x. PMID: 19386021. [Lien](https://pubmed.ncbi.nlm.nih.gov/19386021/)
+35. Vaswani SK, Collins DD, Pass CJ. Severe allergic contact eyelid dermatitis caused by swimming goggles. Ann Allergy Asthma Immunol. 2003;90(6):672-3. doi:10.1016/S1081-1206(10)61875-3. PMID: 12839329. [Lien](https://pubmed.ncbi.nlm.nih.gov/12839329/)
+36. Gourvellec G. Investigation de cas groupés de folliculites à Pseudomonas aeruginosa dans un hôtel de la Corse-du-Sud. Novembre 2004. Santé publique France (ex-Institut de veille sanitaire) ; 2006. 28 p. [Résumé](https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/rapportsynthese/investigation-de-cas-groupes-de-folliculites-a-pseudomonas-aeruginosa-dans-un-hotel-de-la-corse-du)
+37. Yu Y, Cheng AS, Wang L, Dunne WM, Bayliss SJ. Hot tub folliculitis or hot hand-foot syndrome caused by Pseudomonas aeruginosa. J Am Acad Dermatol. 2007;57(4):596-600. doi:10.1016/j.jaad.2007.04.004. PMID: 17658195. [Lien](https://pubmed.ncbi.nlm.nih.gov/17658195/)
+38. El Baze P, Thyss A, Caldani C, Juhlin L, Schneider M, Ortonne JP. Pseudomonas aeruginosa O-11 folliculitis. Development into ecthyma gangrenosum in immunosuppressed patients. Arch Dermatol. 1985;121(7):873-6. doi:10.1001/archderm.121.7.873. PMID: 3925891. [Lien](https://pubmed.ncbi.nlm.nih.gov/3925891/)
+39. Jacob JS, Tschen J. Hot Tub-Associated Pseudomonas Folliculitis: A Case Report and Review of Host Risk Factors. Cureus. 2020;12(9):e10623. doi:10.7759/cureus.10623. PMID: 33123436. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7584313/)
+40. Ciprofloxacine (Ciflox 500 mg, comprimé pelliculé sécable). Base de données publique des médicaments, [résumé des caractéristiques du produit](https://base-donnees-publique.medicaments.gouv.fr/medicament/65636245/extrait) mis à jour le 13 mars 2026, fiche du 30 novembre 2026.
+41. Office fédéral de la santé publique (Suisse). Dermatite du baigneur. Fiche d'information. Août 2006, diffusée par le canton de Vaud. [PDF](https://www.vd.ch/fileadmin/user_upload/organisation/dse/scav/sire/Fiche_d_information_Dermatite_du_baigneur.pdf)
+42. Al-Jubury A, Bygum A, Tracz ES, Koch CN, Buchmann K. Cercarial Dermatitis at Public Bathing Sites (Region Zealand, Denmark): A Case Series and Literature Review. Case Rep Dermatol. 2021;13(2):360-365. doi:10.1159/000516981. PMID: 34413733. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8339491/)
+43. Daniels P, Taylor A, Lum A, Prohaska J. Seabathers Eruption. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; mise à jour du 13 décembre 2025. PMID: 29493932. [Lien](https://pubmed.ncbi.nlm.nih.gov/29493932/)
+44. Veraldi S, Tadini G, Acri MC, Ala L, Bortone G, Nazzaro G, et al. Seabather's eruption from the Mediterranean Sea. Eur J Dermatol. 2024;34(6):640-642. doi:10.1684/ejd.2024.4795. PMID: 39912470. [Lien](https://pubmed.ncbi.nlm.nih.gov/39912470/)
+45. Gironi LC, Guala A, Zottarelli F, Graziola F, Zavattaro E, Esposto E, et al. Telemedicine Evaluation of Pediatric Acral Dermatitis in COVID-19 Era: A Real-Life Experience on COVID-19 Toes Versus Pool Palms and Review of the Literature on Juvenile Palmar Dermatitis. Dermatol Pract Concept. 2023;13(1):e2023052. doi:10.5826/dpc.1301a52. PMID: 36892347. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9946093/)
 46. Lacour JP. [Juvenile palmar dermatitis acquired at swimming pools]. Ann Dermatol Venereol. 1995;122(10):695-6. PMID: 8687057. [Lien](https://pubmed.ncbi.nlm.nih.gov/8687057/)
 47. Verbov J. Juvenile plantar dermatosis (JPD). Acta Derm Venereol Suppl (Stockh). 1989;144:153-4. doi:10.2340/00015555144153154. PMID: 2800901. [Lien](https://medicaljournalssweden.se/actadv/article/view/4796)
 48. Steck WD. Juvenile plantar dermatosis: the "wet and dry foot syndrome". Cleve Clin Q. 1983;50(2):145-9. doi:10.3949/ccjm.50.2.145. PMID: 6640932. [Lien](https://www.ccjm.org/content/50/2/145)
