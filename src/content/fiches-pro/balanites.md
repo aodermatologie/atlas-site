@@ -1,5 +1,5 @@
 ---
-titre: Balanites et balanoposthites
+titre: "Balanites et balanoposthites"
 famille: infections
 statut: brouillon
 chapo: "La balanite est une inflammation du gland, la balanoposthite une inflammation du gland et du prépuce. Ce n'est qu'un terme descriptif : derrière lui se trouvent des infections (Candida, streptocoques, anaérobies, IST), des dermatoses (dermite d'irritation, psoriasis, lichen scléreux, lichen plan, balanite de Zoon, érythème pigmenté fixe) et des néoplasies intraépithéliales du pénis qu'il ne faut pas manquer. L'enjeu est de faire un diagnostic précis, de limiter les antifongiques et antibiotiques prescrits à l'aveugle et de biopsier toute lésion persistante."
@@ -424,6 +424,7 @@ Dans les balanites très macérées, la SFD propose une solution de nitrate d'ar
 ### Antifongiques locaux (balanite candidosique)
 
 - Clotrimazole crème à 1 %, 2 fois par jour pendant 7 à 14 jours (1,C) ; dans l'essai randomisé de Stary (157 patients), 7 jours de clotrimazole ont la même efficacité qu'une dose unique de 150 mg de fluconazole (91 % contre 92 % de guérisons ou d'améliorations) [2, 20].
+- **Statut en France** : le clotrimazole est **hors AMM chez l'homme**, car son RCP limite l'indication génitale à la vulve ([Clotrimazole EG 1 %](https://base-donnees-publique.medicaments.gouv.fr/medicament/62633525/extrait)). Le sertaconazole crème à 2 % ([Monazol](https://base-donnees-publique.medicaments.gouv.fr/medicament/66910838/extrait)) a l'AMM « vulvite, balanite », 1 application par jour. Son RCP prévoit 21 jours pour les indications dermatologiques et 8 jours pour les indications gynécologiques, sans préciser la balanite.
 - Alternatives : miconazole crème à 2 % (2,B) ; nystatine crème à 100 000 UI/g en cas de résistance ou d'allergie aux imidazolés (2,B) ; imidazolé associé à l'hydrocortisone à 1 % si l'inflammation est marquée (2,D) [2].
 - La SFD souligne que les antifongiques locaux sont souvent plus irritants qu'efficaces sur une affection qui guérit spontanément ; elle conseille un imidazolé en lait ou en suspension plutôt qu'en crème, pour ne pas entretenir la macération [5].
 
