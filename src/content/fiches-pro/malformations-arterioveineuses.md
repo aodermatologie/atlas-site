@@ -525,7 +525,7 @@ La réponse au tramétinib semble meilleure avec une mutation somatique de *KRAS
 | **Tramétinib** | Mélanome, cancer du poumon et cancer de la thyroïde avec mutation *BRAF* V600 [77] | **Hors AMM.** Les accès précoce et compassionnel, qui concernaient d'autres maladies, sont arrêtés [78] |
 | **Cobimétinib** | Mélanome *BRAF* V600, avec le vémurafénib [79] | **Hors AMM** |
 | **Sirolimus** | Greffe de rein et lymphangioléiomyomatose [79] | **Hors AMM** ; aucune entrée au référentiel des accès dérogatoires [78] |
-| **Alpélisib** | Cancer du sein avec mutation de *PIK3CA* [79] | **Hors AMM** ; accès précoce et compassionnel arrêtés [78] |
+| **Alpélisib** | Cancer du sein avec mutation de *PIK3CA* (Piqray) [79] ; syndromes d'hypercroissance *PIK3CA* graves dès 2 ans ([Vijoice](https://www.ema.europa.eu/en/documents/overview/vijoice-epar-medicine-overview_en.pdf), AMM conditionnelle du 15 juillet 2026) | **Hors AMM** ; accès précoce et compassionnel arrêtés [78] |
 | **Bévacizumab** | Cancérologie [1] | **Hors AMM.** Le cadre de prescription compassionnelle ouvert le 12 juin 2025 et modifié le 7 janvier 2026 ne vise que les formes graves, hépatiques ou hémorragiques, de la **maladie de Rendu-Osler** [78] |
 | **Luvométinib** | Aucune AMM européenne retrouvée | Recherche |
 
