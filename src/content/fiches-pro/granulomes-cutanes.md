@@ -192,7 +192,7 @@ Une infection doit être discutée devant **tout** granulome cutané [3]. Les ge
 | **Syphilis** | Papules et nodules infiltrés, plasmocytes nombreux | Sérologie. La forme granulomateuse épargne souvent paumes et plantes, et n'implique pas une infection par le VIH [35] | Syphilis |
 | **Mycoses profondes** : sporotrichose, chromoblastomycose, histoplasmose, cryptococcose, phæohyphomycoses | Granulome suppuré, épiderme épaissi, surface verruqueuse [17] | PAS et Grocott, culture mycologique | Sporotrichose ; Chromoblastomycose ; Histoplasmose |
 | **Mycétome, actinomycose, nocardiose** | Fistules, grains | Examen des grains, culture prolongée | Mycétome ; Actinomycoses |
-| **Griffes du chat** | Papule d'inoculation puis gros ganglion | PCR *Bartonella* sur le tissu. Sérologie de sensibilité très variable selon le laboratoire : 35 % dans une série française ici, 90 % et plus ailleurs (voir la fiche dédiée) [36] | Griffes du chat (maladie des) |
+| **Griffes du chat** | Papule d'inoculation puis gros ganglion | PCR *Bartonella* sur le tissu. Sérologie de sensibilité très variable selon le laboratoire : 35 % dans une série française, 90 % ou plus dans d'autres (voir la fiche dédiée) [36] | Griffes du chat (maladie des) |
 | **Tularémie** | Ulcère nécrotique et ganglion ; lièvre ou tique [37] | Sérologie, PCR. **Prévenir le laboratoire** [38] | |
 | **Bilharziose, onchocercose** | Papules génitales, nodules sur os saillants ; séjour tropical [17] | Œufs ou vers sur la biopsie [17] | |
 | **Virus de la rubéole** | Granulomes chroniques sur déficit immunitaire | RT-PCR en laboratoire de référence [39] | Voir Situations particulières |
