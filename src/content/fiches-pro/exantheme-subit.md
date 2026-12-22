@@ -302,10 +302,11 @@ Un exanthème subit évident ne change pas ces règles : une roséole et une mé
 - **Fréquence** : 86 cas déclarés en deux ans dans une enquête nationale japonaise, soit environ 62 par an estimés [9]. Aucune estimation française n'a été retrouvée.
 - **Pronostic** : sur 81 enfants, 51 % ont guéri sans séquelle, 47 % ont gardé des séquelles neurologiques et 2 sont morts [9].
 - **LCR** : réaction cellulaire dans 7,5 % des cas seulement, ADN viral présent dans 54 % des cas. Un LCR normal n'exclut donc rien [9].
-- **Encéphalopathie aiguë à crises biphasiques** (AESD, *acute encephalopathy with biphasic seizures and late reduced diffusion*) : syndrome le plus lié à HHV-6. Âge médian de 1,3 an ; état de mal de 30 minutes ou plus dans 53 % des cas ; évolution favorable à 6 mois chez 54 % des enfants [40].
-- **Piège** : dans l'AESD, la première imagerie anormale n'est obtenue que 5 jours en médiane après le début neurologique. Une imagerie initiale normale ne rassure pas si l'enfant ne récupère pas [40].
+- **Conduite initiale** : une suspicion d'encéphalite se traite d'abord comme une encéphalite herpétique. La recommandation française de 2017, écrite pour l'adulte, demande des PCR HSV, VZV et entérovirus dans le LCR et commence l'aciclovir intraveineux sans attendre leur résultat. Elle ne cite pas HHV-6, sur lequel l'aciclovir est inactif [28, 40]. Chez l'enfant, la dose d'aciclovir suit le protocole pédiatrique du service.
+- **Encéphalopathie aiguë à crises biphasiques** (AESD, *acute encephalopathy with biphasic seizures and late reduced diffusion*) : syndrome le plus lié à HHV-6. Âge médian de 1,3 an ; état de mal de 30 minutes ou plus dans 53 % des cas ; évolution favorable à 6 mois chez 54 % des enfants [41].
+- **Piège** : dans l'AESD, la première imagerie anormale n'est obtenue que 5 jours en médiane après le début neurologique. Une imagerie initiale normale ne rassure pas si l'enfant ne récupère pas [41].
 
-> [!ALERTE] Enfant qui ne retrouve pas sa conscience normale après une crise fébrile, ou qui convulse de nouveau après une amélioration : hospitaliser, enregistrer un électroencéphalogramme et répéter l'imagerie par résonance magnétique (IRM) avec séquences de diffusion (avis d'expert, à partir de [40]).
+> [!ALERTE] Enfant qui ne retrouve pas sa conscience normale après une crise fébrile, ou qui convulse de nouveau après une amélioration : hospitaliser, enregistrer un électroencéphalogramme et répéter l'imagerie par résonance magnétique (IRM) avec séquences de diffusion (avis d'expert, à partir de [41]).
 
 ### Méningite
 
@@ -328,7 +329,7 @@ HHV-6 et HHV-7 se réactivent souvent sans conséquence. Détecter le virus ne s
 | Myélosuppression, échec de prise de greffe | HHV-6B | Modéré [11] |
 | Hépatite, pneumopathie après greffe | HHV-6B | Faible [11] |
 | DRESS | HHV-6, avec EBV et CMV | Association constante, rôle exact débattu [35] |
-| Pityriasis rosé de Gibert | HHV-7 surtout, HHV-6 à un moindre degré | Petites études comparatives ; cause non établie [41, 42] |
+| Pityriasis rosé de Gibert | HHV-7 surtout, HHV-6 à un moindre degré | Petites études comparatives ; cause non établie [42, 43] |
 
 ### DRESS
 
@@ -338,17 +339,17 @@ HHV-6 et HHV-7 se réactivent souvent sans conséquence. Détecter le virus ne s
 
 ### Pityriasis rosé de Gibert
 
-- L'ADN de HHV-7 a été trouvé dans le plasma de 39 % de 31 malades et celui de HHV-6 dans 17 %, contre aucun des témoins. Des antigènes de HHV-7 étaient présents dans la peau de 67 % des malades étudiés [41].
-- Ces données suggèrent une réactivation ; elles ne suffisent pas à établir la cause, qui reste discutée dans les revues récentes [42].
-- L'effet de l'aciclovir rapporté dans certains essais ne prouve pas le rôle de HHV-6 : les recommandations européennes de l'EBMT considèrent l'aciclovir comme inactif sur ce virus [28, 42].
+- L'ADN de HHV-7 a été trouvé dans le plasma de 39 % de 31 malades et celui de HHV-6 dans 17 %, contre aucun des témoins. Des antigènes de HHV-7 étaient présents dans la peau de 67 % des malades étudiés [42].
+- Ces données suggèrent une réactivation ; elles ne suffisent pas à établir la cause, qui reste discutée dans les revues récentes [43].
+- L'effet de l'aciclovir rapporté dans certains essais ne prouve pas le rôle de HHV-6 : les recommandations européennes de l'EBMT considèrent l'aciclovir comme inactif sur ce virus [28, 43].
 - Voir la fiche Pityriasis rosé de Gibert.
 
 ### Greffe de cellules souches hématopoïétiques
 
 - **Réactivation** : 30 à 80 % des allogreffés dans les 100 premiers jours, avec une médiane de 3 à 5 semaines. Elle peut atteindre ou dépasser 90 % après greffe de sang de cordon [12].
-- **Éruption et fièvre** : parmi 112 receveurs français ayant une réactivation précoce, 60 avaient de la fièvre, 57 une éruption et 51 une diarrhée. La réactivation était associée à un retard de prise plaquettaire et à la réaction aiguë du greffon contre l'hôte (GVH) [43].
+- **Éruption et fièvre** : parmi 112 receveurs français ayant une réactivation précoce, 60 avaient de la fièvre, 57 une éruption et 51 une diarrhée. La réactivation était associée à un retard de prise plaquettaire et à la réaction aiguë du greffon contre l'hôte (GVH) [44].
 - **Conséquence pour le dermatologue** (avis d'expert) : devant un exanthème des 6 premières semaines, discuter ensemble GVH aiguë, toxidermie et réactivation de HHV-6. L'aspect clinique ne suffit pas à trancher ; PCR plasmatique, biopsie et chronologie des médicaments sont nécessaires.
-- **Encéphalite** : 2,3 % des allogreffés à 100 jours dans le registre japonais, 5,0 % après sang de cordon [44] ; 0,45 % dans l'analyse européenne de l'EBMT [28].
+- **Encéphalite** : 2,3 % des allogreffés à 100 jours dans le registre japonais, 5,0 % après sang de cordon [45] ; 0,45 % dans l'analyse européenne de l'EBMT [28].
 
 | Encéphalite limbique à HHV-6B | À retenir |
 |---|---|
@@ -357,14 +358,14 @@ HHV-6 et HHV-7 se réactivent souvent sans conséquence. Détecter le virus ne s
 | LCR | Souvent normal ou peu modifié ; PCR HHV-6B quantitative positive [11, 12] |
 | IRM | Hypersignal des lobes temporaux internes et des hippocampes dans 60 % des cas au plus ; peut être normale au début [12] |
 | Facteurs de risque | Sang de cordon, donneur non apparenté ou incompatible, déplétion en lymphocytes T, GVH aiguë, corticoïdes [11, 12] |
-| Pronostic | Mortalité à 30 jours de 27 % et survie à 6 mois de 62 % dans la série de l'EBMT (97 malades) ; séquelles neuropsychologiques chez 57 % des malades évalués au Japon [28, 44] |
+| Pronostic | Mortalité à 30 jours de 27 % et survie à 6 mois de 62 % dans la série de l'EBMT (97 malades) ; séquelles neuropsychologiques chez 57 % des malades évalués au Japon [28, 45] |
 
 - **Cellules CAR-T** : l'encéphalite à HHV-6B y est rare (0,17 % dans une cohorte de plus de 600 malades), mais elle imite la neurotoxicité du traitement (ICANS). Il faut la chercher si les signes résistent à la prise en charge de l'ICANS [12].
 
 ### Greffe d'organe
 
 - La plupart des infections à HHV-6 et HHV-7 sont asymptomatiques. La société américaine de transplantation déconseille le dépistage, la prophylaxie et le traitement préemptif chez le malade sans symptôme [34].
-- **Enfant greffé du foie, séronégatif** : la primo-infection touchait 8 enfants sur 25, contre 2 réactivations chez 48 séropositifs. Fièvre et élévation des transaminases survenaient dans le premier mois [45].
+- **Enfant greffé du foie, séronégatif** : la primo-infection touchait 8 enfants sur 25, contre 2 réactivations chez 48 séropositifs. Fièvre et élévation des transaminases survenaient dans le premier mois [46].
 - Un greffon porteur d'un HHV-6 intégré peut positiver la PCR du receveur sans infection active (raisonnement identique à celui de la greffe de cellules souches) [11].
 
 ## Traitement symptomatique | Confort de l'enfant, paracétamol seul
@@ -382,8 +383,8 @@ Aucun traitement spécifique n'est utile chez l'enfant immunocompétent [2]. L'o
 | Médicament | Dose de l'enfant | Place et précautions |
 |---|---|---|
 | Paracétamol oral | **15 mg/kg par prise, toutes les 6 heures, 4 prises par jour au maximum**, soit 60 mg/kg/j [6, 14] | Première intention, seul. Choisir la présentation selon le poids. Ne jamais dépasser 80 mg/kg/j sous 40 kg, en comptant toutes les sources de paracétamol. Contre-indiqué en cas d'insuffisance hépatique sévère [14] |
-| Ibuprofène oral, après 3 mois | 20 à 30 mg/kg/j en 3 à 4 prises espacées d'au moins 6 heures, soit 7,5 mg/kg par prise ; maximum 30 mg/kg/j [6, 46] | Seulement si le paracétamol est contre-indiqué [6]. L'ANSM demande de privilégier le paracétamol en cas de fièvre avec infection : les AINS masquent les signes et exposent à des complications bactériennes graves [15]. Jamais en cas de varicelle [6] |
-| Acide acétylsalicylique (aspirine) | **Ne pas donner** | Risque de syndrome de Reye au cours d'une infection virale, très rare mais potentiellement mortel [6, 47] |
+| Ibuprofène oral, après 3 mois | 20 à 30 mg/kg/j en 3 à 4 prises espacées d'au moins 6 heures, soit 7,5 mg/kg par prise ; maximum 30 mg/kg/j [6, 47] | Seulement si le paracétamol est contre-indiqué [6]. L'ANSM demande de privilégier le paracétamol en cas de fièvre avec infection : les AINS masquent les signes et exposent à des complications bactériennes graves [15]. Jamais en cas de varicelle [6] |
+| Acide acétylsalicylique (aspirine) | **Ne pas donner** | Risque de syndrome de Reye au cours d'une infection virale, très rare mais potentiellement mortel [6, 48] |
 
 Exemple : nourrisson de 8 kg, 120 mg de paracétamol par prise, 4 prises par jour au maximum (480 mg/j).
 
@@ -394,7 +395,7 @@ Exemple : nourrisson de 8 kg, 120 mg de paracétamol par prise, 4 prises par jou
 ### Crise convulsive en cours
 
 - Mettre l'enfant sur le côté, ne rien placer dans sa bouche, noter l'heure de début, appeler le 15 (avis d'expert).
-- **Crise prolongée** : midazolam buccal (Buccolam), dose unique selon l'âge [48] :
+- **Crise prolongée** : midazolam buccal (Buccolam), dose unique selon l'âge [49] :
 
 | Âge | Dose de midazolam buccal |
 |---|---|
@@ -404,8 +405,8 @@ Exemple : nourrisson de 8 kg, 120 mg de paracétamol par prise, 4 prises par jou
 | 5 ans à moins de 10 ans | 7,5 mg |
 | 10 ans à moins de 18 ans | 10 mg |
 
-- L'AMM réserve l'administration par les parents aux enfants dont l'épilepsie est diagnostiquée. Si la crise persiste 10 minutes après la dose, appeler les secours ; pas de seconde dose sans avis médical [48].
-- Une ordonnance de secours après une crise fébrile n'est à discuter que si le risque de récidive prolongée est élevé : première crise avant 1 an, antécédent d'état de mal fébrile, première crise focale, développement, examen ou IRM anormaux, épilepsie familiale [21]. Elle sort alors du cadre strict de l'AMM pour l'usage par les parents [48].
+- L'AMM réserve l'administration par les parents aux enfants dont l'épilepsie est diagnostiquée. Si la crise persiste 10 minutes après la dose, appeler les secours ; pas de seconde dose sans avis médical [49].
+- Une ordonnance de secours après une crise fébrile n'est à discuter que si le risque de récidive prolongée est élevé : première crise avant 1 an, antécédent d'état de mal fébrile, première crise focale, développement, examen ou IRM anormaux, épilepsie familiale [21]. Elle sort alors du cadre strict de l'AMM pour l'usage par les parents [49].
 
 ## Traitement antiviral | Réservé aux formes graves de l'immunodéprimé
 
@@ -419,7 +420,7 @@ Les recommandations ECIL-7 restent en vigueur : la [page des recommandations de 
 |---|---|
 | Exanthème subit de l'enfant immunocompétent | Non |
 | Convulsion fébrile, état de mal fébrile sans encéphalite | Non |
-| Encéphalite de l'enfant ou de l'adulte immunocompétent | Aucune recommandation retrouvée. Décision au cas par cas avec un infectiologue et un neurologue, après avoir écarté HSV et un virus intégré (avis d'expert) |
+| Encéphalite de l'enfant ou de l'adulte immunocompétent | Aucune recommandation retrouvée : le texte français de 2017 sur les encéphalites de l'adulte ne mentionne pas HHV-6 [40]. Décision au cas par cas avec un infectiologue et un neurologue, après avoir écarté HSV et un virus intégré (avis d'expert) |
 | Encéphalite à HHV-6B après greffe de cellules souches | Oui, en urgence, dès la forte suspicion et sans attendre la PCR [12, 28] |
 | Autre atteinte d'organe après greffe de cellules souches | Données insuffisantes pour recommander (ECIL) ; discussion avec un infectiologue (ASTCT) [11, 12] |
 | Virémie sans symptôme | Non ; ni dépistage systématique, ni prophylaxie, ni traitement préemptif [11, 12, 34] |
@@ -435,13 +436,13 @@ Doses pour une fonction rénale normale, dans l'encéphalite à HHV-6B du greff�
 | **Foscarnet** (Foscavir) | **90 mg/kg toutes les 12 heures** (ECIL, ASTCT, EBMT) ou 60 mg/kg toutes les 8 heures (ASTCT, EBMT), soit 180 mg/kg/j [11, 12, 28] | AIIu (ECIL), AII (ASTCT) | Avant la prise de greffe, en cas de cytopénie | Néphrotoxicité : hydratation impérative, créatinine tous les 2 jours. Calcium et magnésium avant et pendant le traitement. Crises et allongement du QT par troubles ioniques. Ulcérations génitales : toilette après chaque miction [18] |
 | **Ganciclovir** (Cymevan) | **5 mg/kg toutes les 12 heures** (ECIL, ASTCT, EBMT) [11, 12, 28] | AIIu (ECIL), AII (ASTCT) | Après la prise de greffe, en cas de risque rénal | Myélotoxicité : ne pas débuter si neutrophiles < 500/µL, plaquettes < 25 000/µL ou hémoglobine < 8 g/dL ; numération tous les 2 jours pendant 14 jours. Potentiellement tératogène et cancérogène [19] |
 | **Foscarnet + ganciclovir** | Doses de chaque molécule | CIII (ECIL, ASTCT) | Forme grave ou réfractaire | Toxicités cumulées [11, 12] |
-| **Cidofovir** | 5 mg/kg une fois par semaine pendant 2 semaines, puis toutes les 2 semaines (ASTCT) [12, 49] | CIII (ASTCT) ; données insuffisantes pour l'ECIL [11] | Dernier recours ; faible passage dans le système nerveux central | Néphrotoxicité : probénécide et hydratation obligatoires ; contre-indiqué si clairance ≤ 55 mL/min, protéinurie ≥ 2+ ou autre médicament néphrotoxique, dont le foscarnet [49] |
+| **Cidofovir** | 5 mg/kg une fois par semaine pendant 2 semaines, puis toutes les 2 semaines (ASTCT) [12, 50] | CIII (ASTCT) ; données insuffisantes pour l'ECIL [11] | Dernier recours ; faible passage dans le système nerveux central | Néphrotoxicité : probénécide et hydratation obligatoires ; contre-indiqué si clairance ≤ 55 mL/min, protéinurie ≥ 2+ ou autre médicament néphrotoxique, dont le foscarnet [50] |
 
 - **Durée** : au moins 3 semaines, et jusqu'à disparition de l'ADN viral du sang et, si possible, du LCR [11, 12].
 - **Relais oral** : le valganciclovir n'a pas été étudié dans cette indication. L'ASTCT l'envisage en relais (CIII), sans préciser de dose [12].
 - **Mesure associée** : réduire l'immunosuppression si possible (BIII) [11].
-- **Dose pleine** : au Japon, le taux de réponse était meilleur à dose pleine, avec 180 mg/kg/j ou plus de foscarnet (93 % contre 74 %) ou 10 mg/kg/j ou plus de ganciclovir (84 % contre 58 %) [44].
-- **Association** : dans un registre japonais de 289 encéphalites après greffe de sang de cordon, l'association était liée à une meilleure survie que le foscarnet seul (HR 0,60 ; IC 95 % 0,38-0,95). Le bénéfice s'inversait avant la prise de greffe (survie à 1 an de 34 % contre 55 %). Étude rétrospective, donc sujette aux biais d'indication [50].
+- **Dose pleine** : au Japon, le taux de réponse était meilleur à dose pleine, avec 180 mg/kg/j ou plus de foscarnet (93 % contre 74 %) ou 10 mg/kg/j ou plus de ganciclovir (84 % contre 58 %) [45].
+- **Association** : dans un registre japonais de 289 encéphalites après greffe de sang de cordon, l'association était liée à une meilleure survie que le foscarnet seul (HR 0,60 ; IC 95 % 0,38-0,95). Le bénéfice s'inversait avant la prise de greffe (survie à 1 an de 34 % contre 55 %). Étude rétrospective, donc sujette aux biais d'indication [51].
 - **Délai** : un traitement débuté dans les 48 heures va de pair avec une meilleure récupération neurologique [28].
 
 > [!PRECAUTION] Adapter le foscarnet et le ganciclovir à la fonction rénale selon le tableau du RCP. Ne pas compter sur l'aciclovir, le létermovir ni le maribavir : l'aciclovir est inactif sur HHV-6, le létermovir ne protège pas contre ce virus et le maribavir pénètre mal dans le système nerveux central [18, 19, 28].
@@ -450,7 +451,7 @@ Doses pour une fonction rénale normale, dans l'encéphalite à HHV-6B du greff�
 
 - **Foscarnet** : AMM limitée au CMV (greffe de cellules souches, sida) et à l'herpès résistant à l'aciclovir. Efficacité et sécurité non établies chez l'enfant. Réservé à l'usage hospitalier [18].
 - **Ganciclovir** : AMM limitée au CMV de l'immunodéprimé ; traitement curatif à partir de 12 ans [19].
-- **Cidofovir** : AMM limitée à la rétinite à CMV de l'adulte atteint de sida [49]. Le cadre de prescription compassionnelle du 23 juin 2025 couvre l'adénovirus, le CMV et HSV, pas HHV-6 [51].
+- **Cidofovir** : AMM limitée à la rétinite à CMV de l'adulte atteint de sida [50]. Le cadre de prescription compassionnelle du 23 juin 2025 couvre l'adénovirus, le CMV et HSV, pas HHV-6 [52].
 
 ## Stratégie et suivi | Du nourrisson bien portant au greffé
 
@@ -482,26 +483,26 @@ Le guide du HCSP de 2012 est le texte français de référence. Une page du HCSP
 ### Grossesse
 
 - Une femme enceinte exposée à un enfant atteint a presque toujours été infectée dans l'enfance. Aucune mesure spécifique n'est prévue par le HCSP [17]. La priorité est de vérifier que l'éruption n'est pas une rubéole, une rougeole ou une infection à parvovirus B19 (avis d'expert).
-- **HHV-6 intégré et grossesse** : une association a été rapportée avec les fausses couches répétées et avec la prééclampsie, y compris quand le virus vient du père. Les auteurs jugent ces données insuffisantes pour modifier les pratiques [52]. Aucun dépistage n'est recommandé.
+- **HHV-6 intégré et grossesse** : une association a été rapportée avec les fausses couches répétées et avec la prééclampsie, y compris quand le virus vient du père. Les auteurs jugent ces données insuffisantes pour modifier les pratiques [53]. Aucun dépistage n'est recommandé.
 - **Antiviraux** : le ganciclovir est à éviter pendant la grossesse sauf si le bénéfice pour la mère l'emporte. Contraception efficace pendant le traitement et 30 jours après chez la femme ; préservatif pendant le traitement et 90 jours après chez l'homme. Allaitement contre-indiqué [19].
 
 ### Transmission congénitale
 
-- Environ 1 % des nouveau-nés ont une infection congénitale à HHV-6. Dans 86 % des cas, il s'agit d'un virus intégré hérité d'un parent, et dans 14 % d'un passage par le placenta [53, 54].
-- Les six mères d'enfants infectés par voie transplacentaire étudiées portaient toutes un virus intégré, ce qui suggère qu'il peut se réactiver pendant la grossesse. HHV-7 n'a jamais été trouvé dans plus de 2 000 sangs de cordon [54].
-- **À la naissance** : aucun tableau clinique évident chez 57 nouveau-nés infectés [55].
-- **Développement** : à 12 mois, score mental de Bayley inférieur de 4,3 points en moyenne (IC 95 % 0,4-8,1) chez les enfants infectés, sans différence sur les autres tests. La portée clinique n'est pas établie [55].
+- Environ 1 % des nouveau-nés ont une infection congénitale à HHV-6. Dans 86 % des cas, il s'agit d'un virus intégré hérité d'un parent, et dans 14 % d'un passage par le placenta [54, 55].
+- Les six mères d'enfants infectés par voie transplacentaire étudiées portaient toutes un virus intégré, ce qui suggère qu'il peut se réactiver pendant la grossesse. HHV-7 n'a jamais été trouvé dans plus de 2 000 sangs de cordon [55].
+- **À la naissance** : aucun tableau clinique évident chez 57 nouveau-nés infectés [56].
+- **Développement** : à 12 mois, score mental de Bayley inférieur de 4,3 points en moyenne (IC 95 % 0,4-8,1) chez les enfants infectés, sans différence sur les autres tests. La portée clinique n'est pas établie [56].
 - Conduite : ni dépistage, ni traitement, ni suivi particulier recommandés. Une PCR HHV-6 très positive chez un nouveau-né malade doit d'abord faire penser à un virus intégré et ne pas faire arrêter la recherche d'une autre cause (avis d'expert).
 
 ### Nourrisson de moins de 6 mois
 
 - Avant 3 mois, toute fièvre relève de l'hôpital [6]. Avant 6 mois, un avis médical est nécessaire [16].
-- L'ibuprofène n'est pas indiqué avant 3 mois [6, 46].
+- L'ibuprofène n'est pas indiqué avant 3 mois [6, 47].
 
 ### Enfant immunodéprimé
 
-- La primo-infection peut être fébrile et prolongée, avec hépatite ou cytopénie. La PCR plasmatique se justifie dès les premiers symptômes [12, 45].
-- L'infection survient malgré une prophylaxie du CMV à dose préventive [45].
+- La primo-infection peut être fébrile et prolongée, avec hépatite ou cytopénie. La PCR plasmatique se justifie dès les premiers symptômes [12, 46].
+- L'infection survient malgré une prophylaxie du CMV à dose préventive [46].
 
 ## Éducation et prévention | Ce qu'il faut dire aux parents
 
@@ -528,7 +529,7 @@ Il n'existe pas de vaccin, et la contamination est quasi inévitable avant 2 ans
 - Éruption qui apparaît alors que la fièvre continue, yeux ou lèvres rouges, mains ou pieds gonflés [32].
 - Enfant immunodéprimé [20].
 
-## Références | 55 références
+## Références | 56 références
 
 1. Tesini BL, Epstein LG, Caserta MT. Clinical impact of primary infection with roseoloviruses. Curr Opin Virol. 2014;9:91-6. doi:10.1016/j.coviro.2014.09.013. PMID: 25462439. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4267952/)
 2. Leung AK, Lam JM, Barankin B, Leong KF, Hon KL. Roseola Infantum: An Updated Review. Curr Pediatr Rev. 2024;20(2):119-128. doi:10.2174/1573396319666221118123844. PMID: 36411550. [Lien](https://pubmed.ncbi.nlm.nih.gov/36411550/)
@@ -569,19 +570,20 @@ Il n'existe pas de vaccin, et la contamination est quasi inévitable avant 2 ans
 37. Pandey U, Greninger AL, Levin GR, Jerome KR, Anand VC, Dien Bard J. Pathogen or Bystander: Clinical Significance of Detecting Human Herpesvirus 6 in Pediatric Cerebrospinal Fluid. J Clin Microbiol. 2020;58(5). doi:10.1128/JCM.00313-20. PMID: 32102858. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7180253/)
 38. Yeom JS, Kim YS, Park JS, Park ES, Seo JH, Lim JY, et al. Clinical significance of human herpesvirus 6 detected in cerebrospinal fluid: a 10-year retrospective study in children. Turk J Pediatr. 2025;67(6):829-840. doi:10.24953/turkjpediatr.2025.6969. PMID: 41636183. [Lien](https://pubmed.ncbi.nlm.nih.gov/41636183/)
 39. Jee SH, Long CE, Schnabel KC, Sehgal N, Epstein LG, Hall CB. Risk of recurrent seizures after a primary human herpesvirus 6-induced febrile seizure. Pediatr Infect Dis J. 1998;17(1):43-8. doi:10.1097/00006454-199801000-00010. PMID: 9469394. [Lien](https://pubmed.ncbi.nlm.nih.gov/9469394/)
-40. Eyre M, Han VX, Thomas T, Sakuma H, Mohammad SS, Jones HF, et al. Infection-triggered encephalopathy syndromes: a meta-analysis of clinical characteristics and outcomes in 1946 cases. EClinicalMedicine. 2026;99:104163. doi:10.1016/j.eclinm.2026.104163. PMID: 42699010. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13543797/)
-41. Broccolo F, Drago F, Careddu AM, Foglieni C, Turbino L, Cocuzza CE, et al. Additional evidence that pityriasis rosea is associated with reactivation of human herpesvirus-6 and -7. J Invest Dermatol. 2005;124(6):1234-40. doi:10.1111/j.0022-202X.2005.23719.x. PMID: 15955099. [Lien](https://pubmed.ncbi.nlm.nih.gov/15955099/)
-42. Mashoudy KD, Kim S, Farhadi L, Elman SA. Beyond the Herald Patch: Exploring the Complex Landscape of Pityriasis Rosea. Am J Clin Dermatol. 2025;26(2):237-250. doi:10.1007/s40257-024-00915-7. PMID: 39798062. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11850427/)
-43. Dulery R, Salleron J, Dewilde A, Rossignol J, Boyle EM, Gay J, et al. Early human herpesvirus type 6 reactivation after allogeneic stem cell transplantation: a large-scale clinical study. Biol Blood Marrow Transplant. 2012;18(7):1080-9. doi:10.1016/j.bbmt.2011.12.579. PMID: 22212513. [Lien](https://pubmed.ncbi.nlm.nih.gov/22212513/)
-44. Ogata M, Oshima K, Ikebe T, Takano K, Kanamori H, Kondo T, et al. Clinical characteristics and outcome of human herpesvirus-6 encephalitis after allogeneic hematopoietic stem cell transplantation. Bone Marrow Transplant. 2017;52(11):1563-1570. doi:10.1038/bmt.2017.175. PMID: 28783148. [Lien](https://pubmed.ncbi.nlm.nih.gov/28783148/)
-45. Mysore KR, Phan TL, Himes RW, Schady D, Eldin KW, Prusty BK, et al. Human Herpesvirus 6 Infection in Pediatric Liver Transplantation: Single-Center Study of Incidence, Outcomes, and Management. J Pediatric Infect Dis Soc. 2021;10(5):599-606. doi:10.1093/jpids/piaa166. PMID: 33491073. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8163056/)
-46. Résumé des caractéristiques du produit : ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon (ibuprofène). Base de données publique des médicaments, RCP mis à jour le 19 juin 2025. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/61902232/extrait)
-47. Résumé des caractéristiques du produit : ASPEGIC NOURRISSONS 100 mg, poudre pour solution buvable en sachet-dose (acide acétylsalicylique). Base de données publique des médicaments, RCP mis à jour le 22 juillet 2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/66769394/extrait)
-48. Commission européenne, registre communautaire des médicaments. BUCCOLAM (midazolam, solution buccale), annexe I : résumé des caractéristiques du produit. 22 mai 2024. [Lien](https://ec.europa.eu/health/documents/community-register/2024/20240522162803/anx_162803_fr.pdf)
-49. Résumé des caractéristiques du produit : CIDOFOVIR TILLOMED 75 mg/mL, solution à diluer pour perfusion. Base de données publique des médicaments, RCP mis à jour le 5 décembre 2025. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/67633828/extrait)
-50. Terao T, Kitamura W, Fujino T, Haruyama T, Okazoe Y, Uchida N, et al. Impact of antiviral therapies on survival in patients with HHV-6B encephalitis after cord blood transplantation: a real-world study. Bone Marrow Transplant. 2026;61(6):732-739. doi:10.1038/s41409-026-02856-7. PMID: 41981081. [Lien](https://pubmed.ncbi.nlm.nih.gov/41981081/)
-51. Agence nationale de sécurité du médicament et des produits de santé (ANSM). Cidofovir : cadre de prescription compassionnelle établi le 23 juin 2025. Page actualisée le 2 juillet 2026. [Lien](https://ansm.sante.fr/tableau-acces-derogatoire/cidofovir)
-52. Komaroff AL, Rizzo R, Ecker JL. Human Herpesviruses 6A and 6B in Reproductive Diseases. Front Immunol. 2021;12:648945. doi:10.3389/fimmu.2021.648945. PMID: 33841432. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8027340/)
-53. Hall CB, Caserta MT, Schnabel K, Shelley LM, Marino AS, Carnahan JA, et al. Chromosomal integration of human herpesvirus 6 is the major mode of congenital human herpesvirus 6 infection. Pediatrics. 2008;122(3):513-20. doi:10.1542/peds.2007-2838. PMID: 18762520. [Lien](https://pubmed.ncbi.nlm.nih.gov/18762520/)
-54. Hall CB, Caserta MT, Schnabel KC, Shelley LM, Carnahan JA, Marino AS, et al. Transplacental congenital human herpesvirus 6 infection caused by maternal chromosomally integrated virus. J Infect Dis. 2010;201(4):505-7. doi:10.1086/650495. PMID: 20088693. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC2811319/)
-55. Caserta MT, Hall CB, Canfield RL, Davidson P, Lofthus G, Schnabel K, et al. Early developmental outcomes of children with congenital HHV-6 infection. Pediatrics. 2014;134(6):1111-8. doi:10.1542/peds.2014-0886. PMID: 25367540. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4243068/)
+40. Stahl JP, Azouvi P, Bruneel F, De Broucker T, Duval X, Fantin B, et al. Guidelines on the management of infectious encephalitis in adults. Med Mal Infect. 2017;47(3):179-194. doi:10.1016/j.medmal.2017.01.005. PMID: 28412044. [Lien](https://pubmed.ncbi.nlm.nih.gov/28412044/)
+41. Eyre M, Han VX, Thomas T, Sakuma H, Mohammad SS, Jones HF, et al. Infection-triggered encephalopathy syndromes: a meta-analysis of clinical characteristics and outcomes in 1946 cases. EClinicalMedicine. 2026;99:104163. doi:10.1016/j.eclinm.2026.104163. PMID: 42699010. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13543797/)
+42. Broccolo F, Drago F, Careddu AM, Foglieni C, Turbino L, Cocuzza CE, et al. Additional evidence that pityriasis rosea is associated with reactivation of human herpesvirus-6 and -7. J Invest Dermatol. 2005;124(6):1234-40. doi:10.1111/j.0022-202X.2005.23719.x. PMID: 15955099. [Lien](https://pubmed.ncbi.nlm.nih.gov/15955099/)
+43. Mashoudy KD, Kim S, Farhadi L, Elman SA. Beyond the Herald Patch: Exploring the Complex Landscape of Pityriasis Rosea. Am J Clin Dermatol. 2025;26(2):237-250. doi:10.1007/s40257-024-00915-7. PMID: 39798062. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11850427/)
+44. Dulery R, Salleron J, Dewilde A, Rossignol J, Boyle EM, Gay J, et al. Early human herpesvirus type 6 reactivation after allogeneic stem cell transplantation: a large-scale clinical study. Biol Blood Marrow Transplant. 2012;18(7):1080-9. doi:10.1016/j.bbmt.2011.12.579. PMID: 22212513. [Lien](https://pubmed.ncbi.nlm.nih.gov/22212513/)
+45. Ogata M, Oshima K, Ikebe T, Takano K, Kanamori H, Kondo T, et al. Clinical characteristics and outcome of human herpesvirus-6 encephalitis after allogeneic hematopoietic stem cell transplantation. Bone Marrow Transplant. 2017;52(11):1563-1570. doi:10.1038/bmt.2017.175. PMID: 28783148. [Lien](https://pubmed.ncbi.nlm.nih.gov/28783148/)
+46. Mysore KR, Phan TL, Himes RW, Schady D, Eldin KW, Prusty BK, et al. Human Herpesvirus 6 Infection in Pediatric Liver Transplantation: Single-Center Study of Incidence, Outcomes, and Management. J Pediatric Infect Dis Soc. 2021;10(5):599-606. doi:10.1093/jpids/piaa166. PMID: 33491073. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8163056/)
+47. Résumé des caractéristiques du produit : ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon (ibuprofène). Base de données publique des médicaments, RCP mis à jour le 19 juin 2025. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/61902232/extrait)
+48. Résumé des caractéristiques du produit : ASPEGIC NOURRISSONS 100 mg, poudre pour solution buvable en sachet-dose (acide acétylsalicylique). Base de données publique des médicaments, RCP mis à jour le 22 juillet 2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/66769394/extrait)
+49. Commission européenne, registre communautaire des médicaments. BUCCOLAM (midazolam, solution buccale), annexe I : résumé des caractéristiques du produit. 22 mai 2024. [Lien](https://ec.europa.eu/health/documents/community-register/2024/20240522162803/anx_162803_fr.pdf)
+50. Résumé des caractéristiques du produit : CIDOFOVIR TILLOMED 75 mg/mL, solution à diluer pour perfusion. Base de données publique des médicaments, RCP mis à jour le 5 décembre 2025. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/67633828/extrait)
+51. Terao T, Kitamura W, Fujino T, Haruyama T, Okazoe Y, Uchida N, et al. Impact of antiviral therapies on survival in patients with HHV-6B encephalitis after cord blood transplantation: a real-world study. Bone Marrow Transplant. 2026;61(6):732-739. doi:10.1038/s41409-026-02856-7. PMID: 41981081. [Lien](https://pubmed.ncbi.nlm.nih.gov/41981081/)
+52. Agence nationale de sécurité du médicament et des produits de santé (ANSM). Cidofovir : cadre de prescription compassionnelle établi le 23 juin 2025. Page actualisée le 2 juillet 2026. [Lien](https://ansm.sante.fr/tableau-acces-derogatoire/cidofovir)
+53. Komaroff AL, Rizzo R, Ecker JL. Human Herpesviruses 6A and 6B in Reproductive Diseases. Front Immunol. 2021;12:648945. doi:10.3389/fimmu.2021.648945. PMID: 33841432. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8027340/)
+54. Hall CB, Caserta MT, Schnabel K, Shelley LM, Marino AS, Carnahan JA, et al. Chromosomal integration of human herpesvirus 6 is the major mode of congenital human herpesvirus 6 infection. Pediatrics. 2008;122(3):513-20. doi:10.1542/peds.2007-2838. PMID: 18762520. [Lien](https://pubmed.ncbi.nlm.nih.gov/18762520/)
+55. Hall CB, Caserta MT, Schnabel KC, Shelley LM, Carnahan JA, Marino AS, et al. Transplacental congenital human herpesvirus 6 infection caused by maternal chromosomally integrated virus. J Infect Dis. 2010;201(4):505-7. doi:10.1086/650495. PMID: 20088693. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC2811319/)
+56. Caserta MT, Hall CB, Canfield RL, Davidson P, Lofthus G, Schnabel K, et al. Early developmental outcomes of children with congenital HHV-6 infection. Pediatrics. 2014;134(6):1111-8. doi:10.1542/peds.2014-0886. PMID: 25367540. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4243068/)
