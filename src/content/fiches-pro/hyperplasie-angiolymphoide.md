@@ -12,7 +12,7 @@ sources:
   - titre: "Maladie de Kimura (fiche thématique, comparaison avec l'hyperplasie angiolymphoïde)"
     organisme: "Annales de dermatologie et de vénéréologie, site de la Société française de dermatologie"
     annee: 2011
-    url: "https://www.sfdermato.org/upload/groupe/bloc/file/kimura-8be7f648c92afa33f888c9a0b002ecee.pdf"
+    url: "https://doi.org/10.1016/j.annder.2011.01.036"
   - titre: "The 2026 World Health Organization Classification of Tumors of Soft Tissue and Bone: 6th Edition"
     organisme: "Hornick et al., American Journal of Surgical Pathology"
     annee: 2026
@@ -501,7 +501,7 @@ Ces résultats concernent la maladie de Kimura, pas la HALE. Vérifier l'histolo
 
 - **Preuve** : cas publiés, sans groupe témoin. Les échecs sont sans doute sous-déclarés.
 - **Omalizumab** (anti-IgE) : résultats contradictoires [34].
-- **Autres traitements de Kimura** : récidive de 30,5 % après chirurgie, 45 % sous traitement général et 60 % après radiothérapie dans une méta-analyse [6]. En France, 60 % de rechute après exérèse dans une série de 25 patients [32].
+- **Autres traitements de Kimura** : récidive de 30,5 % après chirurgie, 45 % sous traitement général et 60 % après radiothérapie dans une méta-analyse (une autre revue donne 11 % en médiane après radiothérapie : voir *Kimura (maladie de)*) [6]. En France, 60 % de rechute après exérèse dans une série de 25 patients [32].
 - **Rein** : la corticothérapie garde sa place en cas d'atteinte rénale [6]. Avis néphrologique.
 
 ## Stratégie thérapeutique et suivi | Choisir selon le nombre, le siège et le vaisseau
@@ -580,7 +580,7 @@ Aucun rythme n'est validé. Celui-ci tient compte de la survie sans maladie apr�
 
 ## Références | 50 références
 
-1. Sass U. [Kimura disease] (article en français). Ann Dermatol Venereol. 2011;138(8-9):629-31. doi:10.1016/j.annder.2011.01.036. PMID: 21893240. [Lien](https://www.sfdermato.org/upload/groupe/bloc/file/kimura-8be7f648c92afa33f888c9a0b002ecee.pdf)
+1. Sass U. [Kimura disease] (article en français). Ann Dermatol Venereol. 2011;138(8-9):629-31. doi:10.1016/j.annder.2011.01.036. PMID: 21893240. [Lien](https://doi.org/10.1016/j.annder.2011.01.036)
 2. International Society for the Study of Vascular Anomalies. ISSVA Classification & Glossary for Vascular Anomalies (2025). © ISSVA. Consulté le 22 décembre 2026. [Lien](https://www.issva.org/classification)
 3. Zhang J, Li Y, Wen G, Deng Y, Yao H. Novel Application of (32)P Brachytherapy: Treatment of Angiolymphoid Hyperplasia with Eosinophilia in the Right Auricle with 8-Year Follow-Up. Cancer Biother Radiopharm. 2018;33(7):282-284. doi:10.1089/cbr.2018.2468. PMID: 29957026. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148720/)
 4. Drayne R, Treacy S, Sheahan K, Ryan A. An Unusual Vascular Proliferation Presenting a Clinicopathological Challenge. Dermatopathology (Basel). 2026;13(4):51. doi:10.3390/dermatopathology13040051. PMID: 43081321. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13797568/)
