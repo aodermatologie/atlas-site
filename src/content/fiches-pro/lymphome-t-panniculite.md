@@ -467,12 +467,12 @@ On traite l'inflammation, le déclencheur et le lymphome en même temps. La déc
 | **1 bis. Forme sévère** | Méthylprednisolone IV 10 à 30 mg/kg/j, 1 g/j au plus, 1 à 3 jours [10] | Puis relais aux doses de l'étape 1 |
 | **2. En association précoce** | Anakinra 5 à 10 mg/kg/j IV ou SC [10] ; immunoglobulines IV 0,4 à 1 g/kg/j, 2 à 5 jours chez l'adulte [10] | Peu immunosuppresseurs ; ne gênent pas la recherche d'un lymphome [10] |
 | **3. Traitement de fond** | Ciclosporine 2 à 7 mg/kg/j chez l'adulte, 3 à 5 mg/kg/j chez l'enfant [10] | Au-delà de 5 mg/kg/j, on dépasse le RCP. Attention au rein et à la pression artérielle |
-| **4. Échec ou défaillance d'organe** | Étoposide 50 à 100 mg/m² une fois par semaine, avec un corticoïde [42] | Traitement usuel des SAM graves liés à un lymphome [42] ; place moins nette dans cette maladie [7] |
+| **4. Échec ou défaillance d'organe** | Étoposide 50 à 100 mg/m² une fois par semaine, avec un corticoïde [42] | Traitement usuel des SAM graves liés à un lymphome [42]. Toutes causes réunies, l'EULAR et l'ACR citent 50 à 150 mg/m² par dose, 1 ou 2 fois par semaine [10] ; place moins nette dans cette maladie [7] |
 | **4 bis. Alternative** | Ruxolitinib 2,5 à 20 mg × 2/j [10] | À préférer tôt si *HAVCR2* est muté (avis de rédaction) |
 | **5. Réfractaire ou récidivant** | Allogreffe | Tester le donneur familial |
 
 - **Statut** : anakinra, ruxolitinib et ciclosporine sont hors AMM dans le SAM [58, 64]. L'étoposide a l'AMM dans le lymphome non hodgkinien, en association, chez l'adulte et l'enfant [58].
-- **Émapalumab** (anti-interféron gamma) : AMM refusée en Europe en 2020 dans la forme primitive de l'enfant [64].
+- **Émapalumab** (anti-interféron gamma) : AMM refusée en Europe en 2020 dans la forme primitive de l'enfant [64]. Nouvelle demande à l'étude depuis janvier 2026 pour les formes secondaires, et accès compassionnel en France : voir « Still (maladie de) ».
 - **Chimiothérapie : les avis divergent.** Le GFELC l'indique dans les formes avec SAM [9]. Les données sur *HAVCR2* plaident pour contrôler d'abord l'inflammation, sans cytotoxique si possible [2, 6]. La décision revient à l'hématologue et à la RCP.
 - **Corticoïde seul ou associé ?** Dans la revue de 63 cas, la rechute était plus fréquente sous corticoïde seul que sous association (67 % contre 0 %, petits effectifs). Contrôler le SAM avant la chimiothérapie donnait plus de réponses (90,5 % contre 61,5 %) [29].
 - **Prévention des infections** : pneumocystose et champignons [10]. Voir « Anguillulose (strongyloïdose) » avant les corticoïdes si séjour en zone d'endémie.
