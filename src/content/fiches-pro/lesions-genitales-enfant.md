@@ -240,7 +240,7 @@ La plupart des infections génitales de l'enfant viennent de la gorge, du tube d
 | **Oxyurose** | Prurit de l'anus et de la vulve, surtout la nuit ; vulvite qui récidive | Voir les vers le soir ou au réveil ; test à la cellophane adhésive le matin, avant la toilette | Flubendazole, toute la famille |
 | **Candidose** | Enfant sous couche ou après la puberté ; rouge vif, pustules à distance | Clinique | Fiches « Dermites du siège du nourrisson » et « Candidoses cutanéo-muqueuses » |
 | **Impétigo, folliculite** | Croûtes jaunes, bulles flasques, pustules | Prélèvement si étendu ou récidivant | Fiche « Impétigo » |
-| **Molluscums** | Petites papules rosées, brillantes, à centre déprimé ; autres lésions du tronc et des cuisses | Clinique, dermoscopie | Abstention ou curetage sous anesthésie locale ; fiche « Molluscum contagiosum » |
+| **Molluscums** | Petites papules rosées, brillantes, à centre déprimé ; autres lésions du tronc et des cuisses | Clinique, dermoscopie | Abstention d'abord ; curetage par exception, en milieu spécialisé (crème EMLA non évaluée sur la peau génitale avant 12 ans) ; fiche « Molluscum contagiosum » |
 | **Gale** | Nodules rouge brun du scrotum, du pénis, des aisselles ; prurit familial | Dermoscopie du sillon | Traiter tout l'entourage le même jour ; fiche « Gale » |
 | **Varicelle, zona** | Vésicules d'âges différents, ou en bande d'un seul côté | PCR si doute avec un herpès | Fiches « Varicelle » et « Zona » |
 | **Syndrome pied-main-bouche** | Vésicules et érosions des fesses, des mains, des pieds, de la bouche | Clinique | Soins locaux |
