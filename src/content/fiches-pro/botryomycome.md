@@ -307,6 +307,8 @@ Le laser à colorant pulsé seul ne fournit pas d'histologie ; il se discute pou
 
 Dans les formes buccales multiples ou récidivantes, un protocole associe des injections de triamcinolone acétonide 10 mg/mL (0,1 mL en 5 points, sans dépasser 0,5 mL) et du propionate de clobétasol 0,05 % local pendant 2 semaines (cas isolés) [2].
 
+> [!PRECAUTION] Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle à la tête, après des cas de cécité. L'usage est ici hors AMM : le réserver à l'échec de l'exérèse et du laser, par un opérateur entraîné, après information du patient (avis de rédaction). Voir la fiche « Mucocèle ».
+
 ### Bêtabloquants topiques (timolol, propranolol)
 
 - **Rationnel** : comme l'hémangiome infantile, le botryomycome exprime des récepteurs bêta-adrénergiques ; les bêtabloquants agissent par vasoconstriction et sur les cytokines angiogéniques [30, 31].
