@@ -236,7 +236,12 @@ Aucun médicament n'est approuvé dans la CCCA [45] ; en France (décembre 2026)
 
 ### Injections intralésionnelles de triamcinolone
 
-> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
 
 - **Schéma.** Triamcinolone acétonide diluée à 5 à 10 mg/mL, injectée chaque mois en périphérie de la plaque, en général pendant 6 mois au plus [1]. L'AAD indique 6 à 8 mois [42]. La concentration de 5 mg/mL est la plus utilisée [16].
 - **Preuve.** Avis d'experts ; cohérent avec le consensus Delphi [16].
