@@ -26,7 +26,14 @@ import Page from '../layouts/Page.astro';
     <p>Notre hébergeur, Clever Cloud, enregistre pour la sécurité du site l'adresse IP, la date et la page demandée. Ces journaux sont conservés <span class="aod-a-completer">[À compléter : durée]</span>. Pour limiter les essais de code au coffre-fort, notre serveur garde aussi l'adresse IP en mémoire 15 minutes au plus, sans l'écrire sur disque.</p>
 
     <h2>Lupus, l'assistant</h2>
-    <p>Quand il sera disponible, Lupus ne conservera pas les conversations. N'y indiquez jamais de donnée permettant d'identifier un patient.</p>
+    <p>Ces règles s'appliquent dès que Lupus est ouvert, essai compris. N'indiquez jamais à Lupus de donnée permettant d'identifier un patient.</p>
+    <ul>
+      <li>Votre navigateur retire d'abord ce qu'il reconnaît : noms, dates, téléphones, numéros, hôpitaux, âge exact d'un adulte. Ce tri ne repère pas tout.</li>
+      <li>Le message nettoyé est lu par notre serveur, puis peut être transmis à notre service de recherche et à un modèle de langage, celui d'Anthropic (États-Unis), qui choisit la fiche à ouvrir. <span class="aod-a-completer">[À compléter : durée de conservation chez le fournisseur, base légale et encadrement du transfert hors de l'Union européenne]</span></li>
+      <li>Atlas ne conserve ni les questions ni les réponses. La discussion disparaît quand vous quittez la page.</li>
+      <li>Pour limiter les abus, le serveur garde l'adresse IP en mémoire 10 minutes au plus, sans l'écrire sur disque.</li>
+      <li>Le texte préparé pour un autre assistant (Claude, ChatGPT, Gemini) ne part que si vous le copiez vous-même : les règles de cet assistant s'appliquent alors.</li>
+    </ul>
 
     <h2>Patients photographiés</h2>
     <p>Un patient photographié dans le service peut retirer à tout moment son consentement à la publication de sa photographie : elle est alors retirée du site. Contact : <a href="mailto:webmaster@aodermatologie.org">webmaster@aodermatologie.org</a>.</p>

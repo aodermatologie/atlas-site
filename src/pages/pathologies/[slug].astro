@@ -215,7 +215,14 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
 
   // Lien direct vers une section (#clinique…) : on l'ouvre dans la version affichée.
   const ancre = location.hash && location.hash !== '#detaillee' ? decodeURIComponent(location.hash.slice(1)) : '';
-  const cible = ancre ? document.querySelector<HTMLElement>(`.aod-fiche:not([hidden]) [id="${CSS.escape(ancre)}"]`) : null;
+  // Lupus renvoie vers des passages de la version détaillée : si l'ancre n'existe que là, on affiche cette version.
+  const chercher = () => (ancre ? document.querySelector<HTMLElement>(`.aod-fiche:not([hidden]) [id="${CSS.escape(ancre)}"]`) : null);
+  let cible = chercher();
+  if (ancre && !cible && document.querySelector(`.aod-fiche[data-contenu="detaillee"] [id="${CSS.escape(ancre)}"]`)) {
+    montrer('detaillee');
+    cible = chercher();
+  }
   cible?.closest('details')?.setAttribute('open', '');
+  cible?.scrollIntoView();
   majTout();
 </script>

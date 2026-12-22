@@ -49,7 +49,7 @@ app.get('/api/sante', (req, res) => res.json({ ok: true }));
 app.use('/_astro', express.static('dist/client/_astro', { immutable: true, maxAge: '1y', fallthrough: false }));
 // Pages et fichiers publics.
 app.use(express.static('dist/client', { maxAge: '10m', extensions: ['html'] }));
-// Routes dynamiques (/api/coffre, /api/photos/…).
+// Routes dynamiques (/api/coffre, /api/photos/…, /api/lupus).
 app.use(astro);
 // Tout le reste : page 404 d'Atlas.
 const PAGE_404 = fileURLToPath(new URL('./dist/client/404.html', import.meta.url));
@@ -61,4 +61,8 @@ app.use((err, req, res, next) => {
   res.status(500).type('text/plain').send('Erreur du serveur');
 });
 
-app.listen(PORT, HOST, () => console.log(`Atlas en ligne sur http://${HOST}:${PORT}`));
+app.listen(PORT, HOST, () => {
+  console.log(`Atlas en ligne sur http://${HOST}:${PORT}`);
+  // Lupus : charge les fiches et transmet leurs passages au service de recherche dès le démarrage.
+  if (['coffre', 'oui'].includes(process.env.LUPUS_ACTIF ?? '')) fetch(`http://127.0.0.1:${PORT}/api/lupus`).catch(() => {});
+});

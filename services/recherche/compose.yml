@@ -1,0 +1,28 @@
+# Sur le VPS : le service de recherche, derrière Caddy qui fournit le certificat HTTPS.
+services:
+  recherche:
+    build:
+      context: .
+      args:
+        AVEC_EDS_PSEUDO: ${EDS_PSEUDO:-0}
+    restart: unless-stopped
+    environment:
+      LUPUS_RECHERCHE_JETON: ${LUPUS_RECHERCHE_JETON:?à remplir dans .env}
+      PRECISION: ${PRECISION:-float32}
+      EDS_PSEUDO: ${EDS_PSEUDO:-0}
+      HF_TOKEN: ${HF_TOKEN:-}
+    volumes:
+      - vecteurs:/donnees
+    mem_limit: 5g
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAINE: ${DOMAINE:?à remplir dans .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificats:/data
+volumes:
+  vecteurs:
+  certificats:

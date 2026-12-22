@@ -1,6 +1,6 @@
 # Atlas, ouvert de dermatologie
 
-Le site aodermatologie.org : fiches de pathologies, atlas photo, dermoscopie et coffre-fort. Lupus, l'assistant, viendra plus tard. Sa page annonce son arrivée.
+Le site aodermatologie.org : fiches de pathologies, atlas photo, dermoscopie et coffre-fort. Lupus, l'assistant, ouvre la bonne fiche ou la bonne dose ; il reste fermé tant que `LUPUS_ACTIF` vaut `non`.
 
 ## Architecture
 
@@ -9,14 +9,15 @@ Navigateur ──► Express (server.mjs) : en-têtes de sécurité (CSP, HSTS�
                  ├─ pages HTML générées à l'avance (dist/client) ─ rapides, sans base de données
                  ├─ /api/coffre        : vérifie le code, ouvre ou ferme la session
                  ├─ /api/photos        : légendes des photos verrouillées      ┐ seulement avec
-                 └─ /api/photos/:id    : relaie une photo verrouillée          ┘ une session valide
+                 ├─ /api/photos/:id    : relaie une photo verrouillée          ┘ une session valide
+                 └─ /api/lupus         : la chaîne de Lupus ──► petit modèle (API) et service de recherche (VPS)
                                               │
 Bucket S3 PUBLIC  ◄── photos libres et floutées (lues directement par le navigateur)
 Bucket S3 PRIVÉ   ◄── photos verrouillées (lues uniquement par le serveur)
 ```
 
 - **Astro 7** génère toutes les pages au moment de la construction. Seules les routes `/api/*` tournent sur le serveur.
-- **Aucune base de données** pour l'instant. Le contenu est fait de fichiers texte versionnés dans Git. Une base Postgres (avec pgvector) arrivera avec Lupus.
+- **Aucune base de données** pour l'instant. Le contenu est fait de fichiers texte versionnés dans Git. Lupus n'en a pas besoin non plus : ses passages sont refaits à chaque construction, ses vecteurs sont gardés par le service de recherche.
 - **React** uniquement pour les parties interactives : recherche, liste, mur de photos, visionneuse, formulaire du coffre-fort.
 - Les composants viennent du kit du design system (`src/kit`). Les couleurs, les polices et le mode sombre viennent de `src/styles/tokens.css`.
 
@@ -32,7 +33,9 @@ src/
   kit/                       composants du design system
   lib/coffre.mjs             code, session, limite d'essais
   lib/stockage.mjs           lecture des photos privées (dossier local ou S3)
+  lib/lupus/                 la chaîne de Lupus (nettoyage, urgences, recherche, doses, modèle)
   plugins/rehype-fiche.mjs   sections repliables et encadrés des fiches
+services/recherche/          recherche par le sens, à installer sur un VPS
 scripts/                     préparation des photos, empreinte du code
 tests/                       tests automatiques (npm test)
 ```
@@ -167,6 +170,46 @@ Fonctionnement :
 - **Changer de code** : générez une nouvelle empreinte et augmentez `COFFRE_VERSION`. Toutes les sessions ouvertes se ferment.
 
 Le compteur d'essais est gardé en mémoire. Si un jour le site tourne sur plusieurs serveurs en parallèle, il faudra le déplacer dans Redis ou Postgres.
+
+## Lupus
+
+```
+message ─► nettoyage (navigateur, puis serveur)
+        ─► urgences, première lecture : règles et constantes ──────────────► alerte
+        ─► recherche : mots-clés + sens (VPS), verrou sur les médicaments ─► 15 candidats
+        ─► petit modèle (Haiku) : choisit un numéro, et relit le message pour les urgences
+        ─► le site affiche le passage de la fiche ou la ligne de dose, tels quels
+           sinon : fiche de situation clinique, ou texte à copier dans un grand modèle
+```
+
+- Le modèle n'écrit jamais de texte affiché, sauf le nom d'une urgence repérée à la seconde lecture.
+- Une dose choisie est vérifiée par les règles (âge, rein, grossesse). Une dose non relue n'est jamais montrée en accès public.
+- Sans clé de modèle, sans VPS ou au-delà du plafond du jour, Lupus continue par règles et mots-clés.
+- Rien n'est conservé. Le journal ne note que des noms de liste : « sans fiche : gale », « sans ligne de dose : bisoprolol ».
+
+| `LUPUS_ACTIF` | Qui | Doses non relues |
+|---|---|---|
+| `non` (par défaut) | personne : la page annonce l'arrivée de Lupus | invisibles |
+| `coffre` | qui a saisi le code du coffre-fort | visibles, avec « Pas encore relu » |
+| `oui` | tout le monde | invisibles |
+
+Mise en service, dans l'ordre :
+
+1. Clé API : créez-la sur [platform.claude.com](https://platform.claude.com), avec un plafond de dépense mensuel, puis saisissez `ANTHROPIC_API_KEY` chez Clever Cloud.
+2. `LUPUS_ACTIF=coffre`, puis redémarrez : Lupus marche déjà, par mots-clés et avec Haiku.
+3. Service de recherche : voir [services/recherche](services/recherche/README.md).
+4. Doses : prenez vos décisions dans le tableau, téléchargez-le en CSV, puis `npm run lupus:doses -- posologies.csv`.
+5. Avant `LUPUS_ACTIF=oui`, voir la liste ci-dessous.
+
+Où changer quoi : `src/lib/lupus/urgences.mjs` (seuils, signes), `cas.mjs` (situations, questions du contexte), `donnees/alias-maladies.json` (abréviations et synonymes), `modele.mjs` (consignes du modèle).
+
+À faire avant d'ouvrir Lupus à tous :
+
+- [ ] Règles et seuils d'urgence relus par un médecin ; seuils de l'enfant écrits.
+- [ ] Doses relues.
+- [ ] Essai sur de vraies questions d'internes, sans donnée de patient.
+- [ ] Page Confidentialité relue, contrat du fournisseur du modèle et durée de conservation vérifiés avec le DPO.
+- [ ] Statut de dispositif médical vérifié : Lupus renvoie à des fiches et ne propose pas de diagnostic.
 
 ## Mise en ligne chez Clever Cloud
 
