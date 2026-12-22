@@ -41,14 +41,14 @@ const modeleFiche = z.object({
 });
 
 const fiches = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches' }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/fiches', retainBody: false }),
   schema: modeleFiche,
 });
 
 // Version détaillée (« pro ») : même identifiant que la fiche courte, mêmes statuts
 // (« brouillon » est publiée avec le bandeau « En relecture »).
 const fichesPro = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro' }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro', retainBody: false }),
   schema: modeleFiche,
 });
 
