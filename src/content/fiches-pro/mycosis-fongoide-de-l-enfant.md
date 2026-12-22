@@ -111,7 +111,7 @@ Le MF de l'enfant se présente surtout par des taches (patchs) ou des plaques fi
 
 Le GFELC informe les familles qu'aucune de ces présentations n'est, en elle-même, plus grave qu'une autre chez l'enfant [10]. Deux réserves : dans la cohorte israélienne suivie 9,2 ans en moyenne, les deux seules progressions vers un stade avancé sont survenues dans des formes folliculotropes [5], et les formes granulomateuses ont un pronostic plus réservé [3].
 
-La mucinose folliculaire est un point discuté. Le MF folliculotrope de l'enfant est décrit avec ou sans mucine par certains auteurs [2]. Des pathologistes français estiment au contraire que les mucinoses folliculaires bénignes de l'enfant n'évoluent pas vers un MF et n'ont jamais observé de MF folliculotrope avec mucinose à cet âge [20]. En pratique, une mucinose folliculaire persistante de l'enfant justifie une relecture spécialisée et un suivi.
+La mucinose folliculaire est un point discuté. Le MF folliculotrope de l'enfant est décrit avec ou sans mucine par certains auteurs [2]. Des pathologistes français estiment au contraire que les mucinoses folliculaires bénignes de l'enfant n'évoluent pas vers un MF et n'ont jamais observé de MF folliculotrope avec mucinose à cet âge [20]. En pratique, une mucinose folliculaire persistante de l'enfant justifie une relecture spécialisée et un suivi. Des cas sont pourtant publiés : deux enfants suivis à Lille, avec une lésion unique ([Pollyn-Millot, 2024](https://pubmed.ncbi.nlm.nih.gov/39615082/), titre seul lu), et trois mycosis fongoïdes parmi les jeunes de 11 à 19 ans de la [série de la Mayo Clinic](https://pubmed.ncbi.nlm.nih.gov/23278316/). Voir la fiche « Mucinose folliculaire de Pinkus ».
 
 ### Peaux foncées (phototypes IV à VI)
 
