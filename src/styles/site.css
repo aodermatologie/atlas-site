@@ -79,32 +79,29 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-famille__lien--a-venir { color: var(--aod-inactif); border-style: dashed; }
 .aod-famille__lien--a-venir small { flex: 0 0 auto; white-space: nowrap; font-size: 11px; }
 
-/* Urgences : titre en néon, comme une enseigne de devanture : police des titres, lettres lumineuses en relief,
-   sans panneau ni contour. Le jour, lettres rose-rouge avec un halo discret, sans relief ; la nuit, cœur blanc et halo rouge. */
+/* Urgences : le jour, titre rouge uni (le rouge du liseré des fiches) ; la nuit, enseigne néon (cœur blanc, halo rouge)
+   qui grésille une fois à l'ouverture. */
 .aod-urgences { display: flex; flex-direction: column; gap: 24px; }
 @media (max-width: 760px) { .aod-urgences { gap: 20px; } }
 .aod-enseigne { margin: 0; padding: 4px 0 2px; }
 .aod-enseigne__neon {
   display: inline-block; font-family: var(--aod-font-titre); font-weight: 600; font-size: 38px; line-height: 1.1;
-  font-variation-settings: 'opsz' 144; letter-spacing: 0.01em; color: #FF2E63;
-  text-shadow:
-    0 0 4px rgba(255, 46, 99, 0.3), 0 0 10px rgba(255, 31, 85, 0.16);
-  animation: aod-neon 2.6s ease-out 1 both;
+  font-variation-settings: 'opsz' 144; letter-spacing: 0.01em; color: #E0003C; text-shadow: none;
 }
 :root[data-theme="dark"] .aod-enseigne__neon {
-  color: #FFE3EA;
+  color: #FFE3EA; animation: aod-neon 2.6s ease-out 1 both;
   text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 40px #E0003C, 2px 5px 6px rgba(0, 0, 0, 0.6);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .aod-enseigne__neon {
-    color: #FFE3EA;
+    color: #FFE3EA; animation: aod-neon 2.6s ease-out 1 both;
     text-shadow: 0 0 1px #FFF, 0 0 5px #FF8FA8, 0 0 11px #FF3D6E, 0 0 22px #FF1F55, 0 0 40px #E0003C, 2px 5px 6px rgba(0, 0, 0, 0.6);
   }
 }
 @keyframes aod-neon {
   0%, 6% { opacity: 0.15; } 8% { opacity: 1; } 11% { opacity: 0.3; } 14%, 100% { opacity: 1; }
 }
-@media (prefers-reduced-motion: reduce) { .aod-enseigne__neon { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .aod-enseigne__neon, :root .aod-enseigne__neon { animation: none !important; } }
 @media (max-width: 760px) { .aod-enseigne__neon { font-size: 34px; } }
 /* Titres de famille à la même taille que l'enseigne « Urgences ». */
 .aod-famille__titre {
