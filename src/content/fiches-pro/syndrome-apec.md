@@ -262,7 +262,7 @@ Devant un exanthème de l'enfant, la cause est le plus souvent virale. Les argum
 | Scarlatine | Enfant de 5 à 10 ans ; angine, fièvre à 39–40 °C, exanthème granité accentué dans les plis, langue framboisée, desquamation en lambeaux ; streptocoque β-hémolytique au prélèvement de gorge [13] |
 | Maladie de Kawasaki | Fièvre > 38,5 °C plus de 5 jours, conjonctivite bilatérale, chéilite, érythème et œdème des mains et des pieds, adénopathie cervicale > 1–2 cm, syndrome inflammatoire ; urgence (risque d'anévrismes coronaires) [13] |
 | Syndrome de Gianotti-Crosti | Papules monomorphes de 1 à 10 mm, symétriques, sur au moins trois des quatre sites suivants : joues, fesses, faces d'extension des avant-bras et des jambes ; atteinte étendue du tronc absente [10] |
-| Mononucléose infectieuse | Fièvre, angine, asthénie, adénopathies, splénomégalie ; éruption quasi constante après aminopénicilline [13] |
+| Mononucléose infectieuse | Fièvre, angine, asthénie, adénopathies, splénomégalie ; éruption fréquente, mais non constante, après aminopénicilline (fiche « Mononucléose infectieuse ») [13] |
 
 ## Complications et associations | Aucune complication propre décrite
 
