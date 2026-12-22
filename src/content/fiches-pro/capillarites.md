@@ -270,7 +270,7 @@ La dermoscopie retrouve des signes constants, dont la reproductibilité entre ob
 | NFS avec plaquettes, frottis sanguin | Tous les patients | Éliminer une thrombopénie [1, 9] |
 | TP, TCA | Purpura atypique ou saignements | Éliminer un trouble de la coagulation [1, 62] |
 | Facteur rhumatoïde, anticorps antinucléaires, sérologies VHB et VHC | Selon le contexte | Purpura de maladie auto-immune ou d'hépatite [1] ; les hépatites B et C ne sont pas plus fréquentes que chez les témoins [52] |
-| Électrophorèse des protéines, VS | Poussées pétéchiales avec brûlures et œdème, signes de syndrome sec | Purpura hypergammaglobulinémique de Waldenström [1, 60] |
+| Électrophorèse des protéines | Poussées pétéchiales avec brûlures et œdème, signes de syndrome sec | Purpura hypergammaglobulinémique de Waldenström [1, 60] |
 | Glycémie, bilan lipidique | Proposés par certains auteurs | Comorbidités fréquentes, plus nombreuses dans les formes étendues [4, 11] |
 | Écho-Doppler veineux des membres inférieurs | Varices, œdème, forme étendue, foncée, ancienne ou résistante | Reflux superficiel accessible à un traitement [10, 12] |
 | Tests épicutanés (batterie standard et textile) | Topographie calquée sur les vêtements, eczématide-like purpura | Dermatite de contact purpurique [58, 59, 62] |

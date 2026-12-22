@@ -35,7 +35,7 @@ misAJour: 2026-12-17
 - Le diagnostic est clinique : alopécie non cicatricielle de topographie typique (golfes et vertex chez l'homme, élargissement de la raie centrale chez la femme), confirmée au besoin par la trichoscopie (hétérogénéité du diamètre des cheveux, prédominance frontale) [1, 3].
 - Les classifications usuelles sont Hamilton-Norwood (I à VII) chez l'homme, Ludwig (I à III), Olsen (sapin de Noël) et Sinclair (1 à 5) chez la femme [4].
 - Chez la femme, il faut toujours chercher une hyperandrogénie (hirsutisme, acné, troubles du cycle) ; un bilan hormonal n'est utile qu'en présence de signes d'appel. Une AAG isolée avec androgènes normaux n'est pas un signe d'hyperandrogénie [2, 5].
-- Le minoxidil topique est le traitement de première intention dans les deux sexes (5 % chez l'homme ; 2 % deux fois par jour ou mousse 5 % une fois par jour chez la femme). Son effet s'évalue à 6 mois et disparaît à l'arrêt [1].
+- Le minoxidil topique est le traitement de première intention dans les deux sexes (5 % chez l'homme ; 2 % deux fois par jour ou mousse 5 % une fois par jour chez la femme ; en France, le RCP de la solution à 5 % la contre-indique chez la femme). Son effet s'évalue à 6 mois et disparaît à l'arrêt [1].
 - Le finastéride 1 mg est recommandé chez l'homme par la recommandation européenne. En France, l'ANSM juge son rapport bénéfice/risque défavorable dans l'alopécie (troubles psychiatriques, idées suicidaires, troubles sexuels parfois persistants) [1, 6].
 - Depuis le 16 avril 2026, toute initiation de finastéride 1 mg exige une attestation annuelle d'information partagée, signée par le médecin et le patient et présentée au pharmacien (renouvellements : depuis le 16 juin 2026) [7].
 - Le minoxidil oral à faible dose (hors AMM) est de plus en plus prescrit : 1,25 mg/j chez la femme et 2,5 mg/j chez l'homme pour débuter, selon un consensus international de 2025. Son principal effet indésirable est l'hypertrichose [8, 9].
@@ -288,7 +288,7 @@ L'AAG est associée au syndrome métabolique et à la maladie coronarienne, avec
 - femme de plus de 18 ans : solution à 2 % (1 mL) deux fois par jour ou demi-bouchon de mousse à 5 % une fois par jour, recommandé ;
 - évaluer la réponse à 6 mois, et poursuivre si elle est favorable.
 
-**Statut en France.** Le minoxidil topique est un médicament d'accès libre ; la solution à 5 % est exonérée de la réglementation des substances vénéneuses depuis 2012. Son utilisation à 5 % chez la femme est hors AMM, de même que l'usage avant 18 ans et sur la barbe ou les sourcils ; l'usage après 65 ans est conforme à l'AMM européenne la plus récente [42].
+**Statut en France.** Le minoxidil topique est un médicament d'accès libre ; la solution à 5 % est exonérée de la réglementation des substances vénéneuses depuis 2012. Chez la femme, les RCP français de 2026 indiquent la solution à 2 % et **contre-indiquent la solution à 5 %** (voir la fiche « Effluvium télogène »), alors que les recommandations internationales admettent la mousse à 5 % une fois par jour : cet écart est à expliquer à la patiente. Est aussi hors AMM l'usage avant 18 ans et sur la barbe ou les sourcils ; l'usage après 65 ans est conforme à l'AMM européenne la plus récente [42]. RCP consultés : [Minoxidil Bailleul 5 %, 9 mars 2026, et Minoxidil Biogaran Conseil 5 %, 13 février 2026](https://base-donnees-publique.medicaments.gouv.fr/medicament/64960867/extrait).
 
 **Mode d'emploi** [1] :
 

@@ -333,7 +333,7 @@ Sources : RCP de la base de données publique des médicaments consultés le 19 
 ### Suivi
 
 - Aucun suivi systématique n'est nécessaire pour une urticaire aiguë isolée qui guérit ; le patient est revu si l'urticaire persiste ou récidive [1, 2].
-- Une durée de plus de 6 semaines définit l'urticaire chronique et justifie un bilan minimal (numération formule sanguine, vitesse de sédimentation ou protéine C réactive ; IgG anti-thyroperoxydase et IgE totales en milieu spécialisé) et la prise en charge correspondante [1].
+- Une durée de plus de 6 semaines définit l'urticaire chronique et justifie un bilan minimal (numération formule sanguine, protéine C réactive ; IgG anti-thyroperoxydase et IgE totales en milieu spécialisé) et la prise en charge correspondante [1].
 - Les épisodes aigus récidivants, un antécédent personnel d'épisode ou un antécédent familial d'urticaire chronique spontanée exposent davantage à la chronicité et justifient de prévoir une réévaluation [31].
 
 ### Avis allergologique : quand ?

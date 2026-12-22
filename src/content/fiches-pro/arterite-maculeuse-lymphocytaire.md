@@ -205,7 +205,7 @@ Aucun bilan n'est codifié [6]. Le bilan ci-dessous reprend celui des séries pu
 
 | Examen | Pourquoi | Quand |
 | --- | --- | --- |
-| Hémogramme, CRP, vitesse de sédimentation, créatinine, bilan hépatique, bandelette urinaire et protéinurie | Rechercher une atteinte systémique ; la VS est élevée dans 12 cas publiés [6, 8, 16] | Au diagnostic |
+| Hémogramme, CRP, créatinine, bilan hépatique, bandelette urinaire et protéinurie | Rechercher une atteinte systémique ; la VS est élevée dans 12 cas publiés [6, 8, 16] | Au diagnostic |
 | Anticorps antinucléaires (± anti-ADN, anti-ENA), facteur rhumatoïde, complément, ANCA, cryoglobulinémie, électrophorèse des protéines | Connectivite, vascularite à ANCA, cryoglobulinémie ; des AAN positifs sont rapportés chez 20 patients sans connectivite [6, 16, 41] | Au diagnostic |
 | Anticoagulant circulant de type lupique, anticardiolipine IgG et IgM, anti-β2-glycoprotéine I IgG et IgM | Anticorps présents chez 4 des 5 patientes de Lee ; recherche d'un syndrome des antiphospholipides ; contrôle à au moins 12 semaines si positifs [2, 16, 53] | Au diagnostic, puis à 12 semaines |
 | Sérologies VHB, VHC, VIH | Cas associés au VIH et au VHB ; causes de PANc [5, 16, 31] | Au diagnostic |
@@ -282,7 +282,7 @@ Aucun médicament n'a d'AMM dans l'AML et aucun essai contrôlé n'existe ; tout
 
 ### Bilan préthérapeutique et surveillance
 
-- **Dapsone** : dosage de la G6PD (médicament déconseillé en cas de déficit) ; contre-indiquée en cas d'anémie (hémoglobine < 9 g/dl) ; hémogramme avec réticulocytes chaque semaine le premier mois, chaque mois les 5 mois suivants, puis tous les 3 mois ; méthémoglobinémie chaque semaine le premier mois ; bilan hépatique et rénal à 1 mois puis tous les 3 mois ; syndrome d'hypersensibilité à redouter les 2 premiers mois [58].
+- **Dapsone** : dosage de la G6PD avant traitement ; contre-indiquée en cas de **déficit sévère en G6PD** (RCP du 15 septembre 2026), d'anémie (hémoglobine < 9 g/dl) ou de méthémoglobinémie ; hémogramme avec réticulocytes chaque semaine le premier mois, chaque mois les 5 mois suivants, puis tous les 3 mois ; méthémoglobinémie chaque semaine le premier mois ; bilan hépatique et rénal à 1 mois puis tous les 3 mois ; syndrome d'hypersensibilité à redouter les 2 premiers mois [58].
 - **Hydroxychloroquine** : bilan ophtalmologique (questionnaire, champ visuel, tomographie en cohérence optique) avant ou dans les premières semaines d'un traitement prolongé, puis surveillance adaptée à la dose et à la durée ; dose quotidienne inférieure à 6,5 mg/kg de poids idéal [57].
 - **Antithrombotiques** : évaluer le risque hémorragique ; le recul publié sous anticoagulant oral direct dans cette indication se limite à 4 mois [20].
 
@@ -407,5 +407,5 @@ Le traitement est proportionné à la gêne et aux complications : l'abstention 
 55. Base de données publique des médicaments. PENTOXIFYLLINE EG LP 400 mg, comprimé pelliculé à libération prolongée : indications, disponibilité et service médical rendu (avis de la Commission de la transparence du 02/11/2011). Mise à jour du 30/11/2026, consultée le 18/12/2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/68156358/extrait)
 56. Micieli R, Alavi A. Treatment for Livedoid Vasculopathy: A Systematic Review. JAMA Dermatol. 2018;154(2):193-202. doi:10.1001/jamadermatol.2017.4374. PMID: 29141075. [Lien](https://pubmed.ncbi.nlm.nih.gov/29141075/)
 57. ANSM. PLAQUENIL 200 mg, comprimé pelliculé : résumé des caractéristiques du produit, mis à jour le 01/07/2023 (rubriques 4.1 à 4.6). Répertoire des spécialités pharmaceutiques, consulté le 18/12/2026. [Lien](https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0406204.htm)
-58. ANSM. DISULONE (dapsone 100 mg, oxalate ferreux 200 mg), comprimé sécable : résumé des caractéristiques du produit (rubriques 4.1 à 4.8). Répertoire des spécialités pharmaceutiques, consulté le 18/12/2026. [Lien](https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0312719.htm)
+58. ANSM. DISULONE (dapsone 100 mg, oxalate ferreux 200 mg), comprimé sécable : résumé des caractéristiques du produit (rubriques 4.1 à 4.8). Base de données publique des médicaments, mis à jour le 15/09/2026, consulté le 22/12/2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/67654911/extrait)
 59. Bettuzzi T, Jachiet M, Sbidian E, Frumholtz L, Cordoliani F, Mouthon L, et al. Efficacy and safety of treatments in cutaneous polyarteritis nodosa: A French observational retrospective study. J Am Acad Dermatol. 2022;86(5):1035-1041. doi:10.1016/j.jaad.2021.06.872. PMID: 34224771. [Lien](https://pubmed.ncbi.nlm.nih.gov/34224771/)

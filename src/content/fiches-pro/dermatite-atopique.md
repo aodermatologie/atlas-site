@@ -238,6 +238,8 @@ Les dermocorticoïdes sont recommandés en première intention, avec le tacrolim
 
 *La numérotation des classes (I à IV) s'inverse selon les classifications : mieux vaut nommer le niveau d'activité.*
 
+*Butyrate d'hydrocortisone (Locoid) : fort dans cette classification, mais **modéré** dans son [résumé des caractéristiques du produit](https://base-donnees-publique.medicaments.gouv.fr/medicament/66841235/extrait) du 20 avril 2026.*
+
 - **Poussée** : 1 application par jour jusqu'à disparition des lésions, sans décroissance progressive (avis d'experts) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 - **Quantité** : règle de l'unité phalangette, soit la quantité qui couvre la surface de deux paumes de main d'adulte (suggéré) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf), [18](https://www.sfdermato.org/upload/groupe/bloc/annexe-9-boite-a-outils-reco-da.pdf)\].
 - **Seuil d'alerte** : plus de 4 tubes de 30 g par mois de dermocorticoïde fort chez l'adulte justifient un avis spécialisé et font discuter un traitement systémique \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].

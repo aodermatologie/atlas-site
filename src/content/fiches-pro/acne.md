@@ -202,7 +202,7 @@ Source : [20].
 <!-- Photo à insérer : acné fulminans du thorax et du dos, nodules ulcérés et croûtes hémorragiques nécrotiques chez un adolescent. -->
 ### Bilan
 
-- Numération formule sanguine, CRP ou VS ; bilan hépatique et lipidique avant l'isotrétinoïne [14, 22].
+- Numération formule sanguine, CRP ; bilan hépatique et lipidique avant l'isotrétinoïne [14, 22].
 - Imagerie osseuse orientée par les douleurs, à la recherche de lésions ostéolytiques [46].
 - Recherche d'un syndrome associé (SAPHO, PAPA, PASH) et d'une prise d'androgènes [21, 35, 44].
 
@@ -267,7 +267,7 @@ La biopsie n'est utile qu'en cas de doute diagnostique, par exemple devant une �
 | Évaluation du SOPK selon les critères internationaux | Femme avec signes d'hyperandrogénie et troubles des règles | Diagnostic et prise en charge du SOPK [33] |
 | Prélèvement bactériologique ou mycologique | Suspicion de folliculite | Diagnostic différentiel [6] |
 | Transaminases, bilan lipidique à jeun, test de grossesse | Avant isotrétinoïne | Bilan préthérapeutique [14] |
-| NFS, VS ou CRP ; imagerie osseuse si douleurs | Acné fulminans | Syndrome inflammatoire ; ostéolyse [22, 46] |
+| NFS, CRP ; imagerie osseuse si douleurs | Acné fulminans | Syndrome inflammatoire ; ostéolyse [22, 46] |
 | Biopsie cutanée | Éruption atypique ou résistante | Lymphome, granulomatose, folliculite [6] |
 
 ## Évaluation de la sévérité
