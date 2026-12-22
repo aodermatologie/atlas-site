@@ -278,7 +278,7 @@ Le dermocorticoïde d'activité forte, appliqué dès le début de la poussée, 
 - Série de 25 enfants : dermocorticoïdes sous occlusion efficaces [14].
 - Observation d'un nourrisson de 9 mois : furoate de mométasone en pommade sous bandage tubulaire humide (Tubifast), 3 à 4 heures deux fois par jour ; blanchiment en 3 jours, puis 2 jours de traitement suffisaient à chaque nouvelle poussée [15].
 - Les premières publications décrivaient une absence d'efficacité des dermocorticoïdes [1, 2] ; les séries ultérieures utilisant des molécules plus puissantes ont conduit à les placer en première intention [6].
-- Classification française (exemples) : activité forte = bétaméthasone valérate (Betneval), bétaméthasone dipropionate (Diprosone), diflucortolone valérate (Nérisone), fluticasone propionate (Flixovate), hydrocortisone butyrate (Locoïd) ; activité très forte = clobétasol propionate (Dermoval) [52].
+- Classification française (exemples) : activité forte = bétaméthasone valérate (Betneval), bétaméthasone dipropionate (Diprosone), diflucortolone valérate (Nérisone), fluticasone propionate (Flixovate), hydrocortisone butyrate (Locoid, classé modéré dans son RCP d'avril 2026) ; activité très forte = clobétasol propionate (Dermoval) [52].
 - Modalités proposées (avis d'experts, non évaluées en essai) : activité forte, une application par jour sur les lésions dès les premières vésicules, pendant 5 à 7 jours ; activité très forte réservée aux poussées palmoplantaires résistantes, en cure courte. Une application quotidienne suffit en général ; une unité phalangette (0,5 g) couvre la surface de deux paumes [52].
 - Par prudence (avis d'experts), l'occlusion est limitée à la peau épaisse des paumes et des plantes et à quelques jours par poussée.
 
