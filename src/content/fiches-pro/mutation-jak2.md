@@ -41,7 +41,7 @@ misAJour: 2026-12-22
 - Le ruxolitinib soulage le prurit, mais les carcinomes cutanés survenant sous ce traitement sont agressifs : dans une cohorte, la mortalité par carcinome métastatique dépassait celle de la myélofibrose [6, 15].
 - Examen cutané complet avant tout traitement par hydroxyurée ou ruxolitinib, puis régulier, avec photoprotection [13, 14, 16].
 - Des papules ou nodules infiltrés chez un patient connu imposent une biopsie : syndrome de Sweet, hématopoïèse extramédullaire ou leucémide n'ont ni le même traitement ni le même pronostic [17, 18].
-- Les nécroses cutanées liées à la thrombocytose ne sont pas traitées ici : elles le seront dans la fiche « Nécroses et ischémies digitales » (à venir). Pour la démarche devant une nécrose, voir « Lésions nécrotiques : démarche diagnostique ».
+- Les nécroses cutanées liées à la thrombocytose ne sont pas traitées ici : voir la fiche « Nécroses et ischémies digitales ». Pour la démarche devant une nécrose, voir « Lésions nécrotiques : démarche diagnostique ».
 
 ## Définition, épidémiologie, histoire naturelle | Trois hémopathies chroniques, un même gène
 
@@ -183,7 +183,7 @@ L'érythermalgie associe rougeur, chaleur et brûlure des extrémités, par acc�
 - **Seuil** : elle survient dès que les plaquettes dépassent 400 G/L. Une thrombocytose modeste ne l'écarte pas [9].
 - **Siège** : avant-pied et orteils dans 28 cas, pulpe des doigts dans 9, paume dans 2, dans une série de 50 patients [9].
 - **Piège** : des plaques rouges, chaudes, indurées et douloureuses des cuisses ont été prises pour des thromboses veineuses superficielles chez 7 de ces 50 patients [9].
-- **Évolution sans traitement** : acrocyanose, puis ischémie d'un orteil ou d'un doigt [7, 9]. La prise en charge des nécroses sera traitée dans la fiche « Nécroses et ischémies digitales » (à venir).
+- **Évolution sans traitement** : acrocyanose, puis ischémie d'un orteil ou d'un doigt [7, 9]. La prise en charge des nécroses est traitée dans la fiche « Nécroses et ischémies digitales ».
 - **Test à l'aspirine** : la douleur disparaît rapidement sous aspirine, ce qui a une valeur diagnostique [7, 19].
 - **Histologie** : inflammation artériolaire, prolifération fibromusculaire de l'intima et thrombus [7].
 
