@@ -201,7 +201,7 @@ La biopsie est utile dans trois cas : forme diffuse, doute avec une alopécie ci
 | Alopécies cicatricielles (lichen plan pilaire, alopécie frontale fibrosante, lupus discoïde, alopécie centrale centrifuge, folliculite décalvante) | Disparition des orifices folliculaires, érythème et squames périfolliculaires, atrophie, télangiectasies ou pustules selon la cause ; biopsie [1] |
 | Alopécie de traction | Lisière fronto-temporale, coiffures serrées, réversible au début [1] |
 | Alopécie triangulaire temporale | Congénitale ou de l'enfant ; zone temporale triangulaire ou lancéolée, fixe, couverte de duvets [1] |
-| Mucinose folliculaire, mycosis fongoïde pilotrope | Adulte ; plaques infiltrées, papules folliculaires, prurit ; biopsie [2] |
+| Mucinose folliculaire, mycosis fongoïde pilotrope | Mucinose bénigne : enfant ou adulte jeune ; mycosis fongoïde : surtout l'adulte, l'enfant aussi ; plaques infiltrées, papules folliculaires, prurit ; biopsie [2] |
 | Cheveux anagènes caducs ou courts | Jeune enfant ; cheveux fins, indisciplinés, qui ne poussent pas [1] |
 | Atrichie congénitale papuleuse, hypotrichoses | Alopécie universelle du nourrisson, sans repousse ; papules. Gènes *HR* ou *VDR*, transmission récessive [1] |
 | Alopécie médicamenteuse | Chronologie, traitement antiprolifératif [2] |
