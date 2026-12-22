@@ -225,7 +225,7 @@ Trois maladies partagent les grandes cellules CD30+ et changent tout le traiteme
 | Prurit | 24 % [37] | Possible [49] | 87 % [37] | Variable |
 | Histologie | Nappes de grandes cellules, CD30 au moins 75 % [1] | Infiltrat mixte (type A) ; le type C, en nappes, ressemble au LAGC cutané [1, 2] | Épidermotropisme plus net, CD30 variable [37] | Identique au LAGC cutané |
 | ALK | Négatif, sauf 2 % [8] | Négatif en règle [6] | — | Positif dans 45 à 60 % des cas [10] |
-| Survie | Spécifique à 5 ans : 95 % [2] | Spécifique à 5 ans : 99 % [2] | À 5 ans : moins de 20 % après transformation selon des séries [37] | Globale à 5 ans : 70 à 90 % si ALK+, 40 à 60 % si ALK− [10] |
+| Survie | Spécifique à 5 ans : 95 % [2] | Spécifique à 5 ans : 99 % [2] | À 5 ans : moins de 20 % après transformation selon des séries [37] ; 32 % si elle reste cutanée et 8 % sinon dans une série de 2000 (fiche « Mycosis fongoïde et syndrome de Sézary ») | Globale à 5 ans : 70 à 90 % si ALK+, 40 à 60 % si ALK− [10] |
 | Traitement initial | Exérèse ou radiothérapie [1] | Abstention possible [1] | Voir la fiche « Mycosis fongoïde et syndrome de Sézary » | Polychimiothérapie avec brentuximab védotine [50] |
 
 - **Atteinte cutanée secondaire** : dans la série néerlandaise de 2000, la survie spécifique à 5 ans n'était que de 24 % [11].
