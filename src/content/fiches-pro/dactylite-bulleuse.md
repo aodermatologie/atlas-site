@@ -81,7 +81,7 @@ Le SGA était l'agent des premiers cas ; *S. aureus*, décrit depuis 1992, est d
 ### D'où vient le germe
 
 - **Auto-inoculation** depuis la gorge, le nez, les conjonctives ou l'anus, y compris à partir d'une infection peu visible [1, 5].
-- **Transmission d'une personne à l'autre** : rapportée dans une lettre de 1994 [18]. Sa fréquence n'est pas connue.
+- **Transmission d'une personne à l'autre** : rapportée dans une lettre de 1994, connue ici par son seul titre [18]. Sa fréquence n'est pas connue.
 - **Morsure d'animal** : un cas [5].
 
 ### Facteurs favorisants
