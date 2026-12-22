@@ -154,7 +154,7 @@ Les fréquences issues de cas publiés (« publiés ») surestiment le lien. Cel
 | Prurit chronique sur peau saine | Excoriations, prurigo | Hodgkin, autres hémopathies, voies biliaires | 1,6 hémopathie et 0,3 cancer biliaire pour 1 000 personnes-années [13] | Hémogramme, bilan hépatique, aires ganglionnaires |
 | **LIEN DISCUTÉ** | | | | |
 | Pemphigoïde bulleuse | Bulles tendues, prurit | Hémopathies possibles [40] | Pas d'excès global [40] | Rien de systématique |
-| Érythème annulaire centrifuge | Anneaux à squame interne | Lymphomes, leucémies [41] | 13 % de 66 cas (série), lien non prouvé [42] | Examen, hémogramme |
+| Érythème annulaire centrifuge | Anneaux à squame interne | Lymphomes, leucémies [41] | Cancer dans 13 % des 48 cas avec affection associée, sur une série de 66 ; lien non prouvé [42] | Examen, hémogramme |
 | Sclérodermie systémique | Sclérose des doigts | Poumon, hémopathies, col de l'utérus [43] | Risque × 1,66 (cohortes) [43] | Ciblé si anti-ARN polymérase III [44] |
 | Vitiligo | Macules achromiques | Aucun ; cas particulier du mélanome | Pas d'excès démontré [45] | Examen de la peau |
 
@@ -335,7 +335,7 @@ Pour ces dermatoses, l'examen clinique et les dépistages recommandés pour l'â
 | Dermatose | Données | Position proposée |
 | --- | --- | --- |
 | Pemphigoïde bulleuse | Aucune association avec l'ensemble des cancers dans une méta-analyse, hémopathies possiblement plus fréquentes [40]. Une autre trouve un excès (OR 2,08), sans ajustement sur les facteurs de confusion [56]. Taux comparable à la population générale en Israël, mais plus de mélanomes (10,7 % contre 4,3 %) [57] | Pas de bilan étendu ; examiner toute la peau. Le bilan listé par le PNDS de 2020 ne comporte pas de recherche de cancer [58]. Chercher une prise d'anti-PD-1 |
-| Érythème annulaire centrifuge | Formes liées aux lymphomes et leucémies, qui rechutent avec eux [41]. Cancer chez 13 % de 66 patients, contre 48 % de mycoses superficielles, sans preuve de causalité [42] | Chercher une mycose et un médicament ; hémogramme. Aller plus loin si formes étendues, récidivantes ou signes généraux |
+| Érythème annulaire centrifuge | Formes liées aux lymphomes et leucémies, qui rechutent avec eux [41]. Dans une série de 66 patients, 48 avaient une affection associée : cancer dans 13 % de ces cas, mycose superficielle dans 48 %, sans preuve de causalité [42] | Chercher une mycose et un médicament ; hémogramme. Aller plus loin si formes étendues, récidivantes ou signes généraux |
 | Sclérodermie systémique | Risque de cancer multiplié par 1,66, surtout poumon, hémopathies et col de l'utérus, avec un délai moyen de 7 ans [43]. Les anti-ARN polymérase III marquent les formes contemporaines du cancer (OR 7,4) [44] | Dépistage au diagnostic puis suivi rapproché si anti-ARN polymérase III [44]. Voir la fiche Sclérodermie systémique |
 | Vitiligo | Pas d'excès démontré de lymphome, de mélanome ni de carcinome cutané ; intervalles de confiance larges [45]. Dépigmentation chez 3,4 % des mélanomes avancés sous immunothérapie, associée à une meilleure survie [59] | Aucun bilan. Chercher un mélanome si début tardif, atypique, ou antécédent de mélanome (avis d'experts) |
 | Urticaire | Sur 87 507 patients danois, sur-risque de 49 % la première année, puis de 6 % ; risque absolu de 0,7 % la première année [60] | Pas de bilan de cancer. Revoir le diagnostic si fièvre, lésions fixes ou CRP élevée |
