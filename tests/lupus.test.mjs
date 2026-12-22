@@ -125,7 +125,11 @@ test('modèle : Mistral, avec ou sans réflexion', async () => {
     const r = await choisit(c, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: async (u, i) => { corps = JSON.parse(i.body); return { ok: true, json: async () => ({ choices: [{ message: { content } }] }) }; } });
     assert.deepEqual(r.choix, [0]);
     assert.equal(corps.reasoning_effort, 'none');
+    assert.equal(corps.temperature, 0);
   }
+  let nano;
+  await choisit({ ...c, modele: 'mistral-5-nano', effort: '' }, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: async (u, i) => { nano = JSON.parse(i.body); return { ok: true, json: async () => ({ choices: [{ message: { content: json } }] }) }; } });
+  assert.ok(!('temperature' in nano) && !('reasoning_effort' in nano));
 });
 
 test('modèle : un numéro hors liste ou une réponse coupée est refusé', async () => {

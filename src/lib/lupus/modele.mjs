@@ -35,7 +35,8 @@ export async function demande(config, { consigne, message, schema }, { fetch: ap
       : { 'content-type': 'application/json', authorization: `Bearer ${config.cle}` },
     body: JSON.stringify(claude
       ? { model: config.modele, max_tokens: 2000, system: consigne, messages: [{ role: 'user', content: message }], output_config: { effort: config.effort, format: { type: 'json_schema', schema } } }
-      : { model: config.modele, max_tokens: 4000, temperature: 0, ...(config.effort ? { reasoning_effort: config.effort } : {}), messages: [{ role: 'system', content: consigne }, { role: 'user', content: message }], response_format: { type: 'json_schema', json_schema: { name: 'reponse', strict: true, schema } } }),
+      : { model: config.modele, max_tokens: 4000, ...(/^mistral-5/.test(config.modele) ? {} : { temperature: 0 }), // Mistral 5 règle lui-même la température
+          ...(config.effort ? { reasoning_effort: config.effort } : {}), messages: [{ role: 'system', content: consigne }, { role: 'user', content: message }], response_format: { type: 'json_schema', json_schema: { name: 'reponse', strict: true, schema } } }),
   });
   if (!r.ok) throw new Error(`modèle : réponse ${r.status}`);
   const d = await r.json();
