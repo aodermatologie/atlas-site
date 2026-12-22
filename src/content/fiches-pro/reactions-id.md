@@ -153,6 +153,8 @@ En pratique :
 2. **Doute persistant** : avis dermatologique rapide, biopsie, contrôle de l'hémogramme et du bilan hépatique. Dans un cas japonais, la terbinafine a été suspendue par précaution puis remplacée par l'itraconazole ; le test de stimulation lymphocytaire à la terbinafine était négatif [29].
 3. **Signe de gravité** : arrêt immédiat. Le résumé des caractéristiques de la terbinafine impose l'arrêt définitif devant un érythème généralisé fébrile avec pustules, et signale des nécrolyses épidermiques (rares) et des DRESS (fréquence indéterminée) [9].
 
+> [!PRECAUTION] Le résumé des caractéristiques de la terbinafine demande aussi d'interrompre le traitement et de consulter au plus vite devant une atteinte cutanée rapidement extensive ou disséminée [9]. Une dermatophytide étendue peut répondre à cette description : poursuivre la terbinafine suppose donc un examen médical qui a écarté une toxidermie, et une réévaluation rapprochée.
+
 ### Autres ides infectieuses
 
 - **Bactérides.** Les intertrigos à bacilles à Gram négatif, où *Pseudomonas aeruginosa* domine, se compliquent fréquemment d'une auto-sensibilisation, selon une revue systématique de 7 articles [27]. Une panniculite lobulaire neutrophilique stérile des jambes, d'apparition brutale, a été décrite chez 10 patients après une infection non tuberculeuse, avec guérison sous antibiotiques ou drainage [30].
