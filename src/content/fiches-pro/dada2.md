@@ -221,7 +221,7 @@ Le bilan est le même pour toutes les formes, y compris présymptomatiques [4].
 | Domaine | Examens recommandés par le consensus [4] | Intérêt |
 | --- | --- | --- |
 | Clinique | Arbre généalogique, examen complet, pression artérielle, examen ophtalmologique | HTA précoce, atteinte rétinienne ou du nerf optique |
-| Sang | NFS, réticulocytes, VS, CRP, bilan hépatique, fonction rénale, bandelette ou examen des urines | Inflammation, cytopénies, atteinte rénale |
+| Sang | NFS, réticulocytes, CRP, bilan hépatique, fonction rénale, bandelette ou examen des urines | Inflammation, cytopénies, atteinte rénale |
 | Immunité | IgG, IgA, IgM ; numération des lymphocytes T, B et NK | Déficit immunitaire |
 | Cerveau | IRM et angio-IRM cérébrales | Lacunes, hémorragies, anévrismes ; AVC silencieux |
 | Abdomen | Échographie avec Doppler | Foie, rate, flux portal |
@@ -371,7 +371,7 @@ La maladie contrôlée se suit au moins tous les 3 à 6 mois dans un centre exp�
 | Organe ou domaine | Examen | Rythme |
 | --- | --- | --- |
 | État général, peau, système nerveux | Examen clinique, pression artérielle, croissance chez l'enfant | Tous les 3 à 6 mois [4] |
-| Sang et inflammation | NFS, VS, CRP, bilan hépatique, fonction rénale | Tous les 3 à 6 mois [4] |
+| Sang et inflammation | NFS, CRP, bilan hépatique, fonction rénale | Tous les 3 à 6 mois [4] |
 | Immunité | IgG, IgA, IgM | Au diagnostic [4], puis à répéter : une hypogammaglobulinémie est apparue sous anti-TNF chez huit patients du NIH [5] |
 | Cerveau | IRM, angio-IRM | Au diagnostic, puis sans délai devant tout signe neurologique ; pas de rythme consensuel [4] |
 | Foie et rate | Échographie-Doppler, plaquettes, élastographie | Au diagnostic [4] ; tous les ans dans la cohorte du NIH [32] |

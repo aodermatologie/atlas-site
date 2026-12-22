@@ -338,7 +338,7 @@ Les séries de la pandémie ont recherché : anticorps antinucléaires (positifs
 | Engelures typiques, régressives | Aucun, ou PCR et sérologie si contexte évocateur | Rassurer ; le résultat ne change pas la prise en charge cutanée [5, 12] |
 | Engelures atypiques ou persistantes | Biopsie, anticorps antinucléaires, cryoglobulinémie, agglutinines froides, antiphospholipides, parvovirus B19 | Éliminer un lupus, une vasculite, une cryopathie [8, 49] |
 | Purpura rétiforme, livedo fixe | Biopsie avec immunofluorescence, D-dimères, fibrinogène, plaquettes, recherche de thrombose profonde ou d'embolie pulmonaire | Coagulopathie, thromboses [15, 52] |
-| Suspicion de PIMS | Niveau 1 : NFS, ionogramme, bilan hépatique, VS, CRP, PCR ou sérologie ; niveau 2 si CRP ou VS élevée avec lymphopénie, thrombopénie, hyponatrémie ou hypoalbuminémie : échocardiographie, ECG, troponine, BNP, D-dimères, ferritine, procalcitonine, LDH | Atteinte cardiaque, orientation [89] |
+| Suspicion de PIMS | Niveau 1 : NFS, ionogramme, bilan hépatique, CRP, PCR ou sérologie ; niveau 2 si CRP ou VS élevée avec lymphopénie, thrombopénie, hyponatrémie ou hypoalbuminémie : échocardiographie, ECG, troponine, BNP, D-dimères, ferritine, procalcitonine, LDH | Atteinte cardiaque, orientation [89] |
 
 ## Évaluation de la sévérité | Le tableau cutané renseigne sur la gravité
 

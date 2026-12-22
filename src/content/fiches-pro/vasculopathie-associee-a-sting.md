@@ -203,7 +203,7 @@ L'EULAR, l'ACR et le PNDS préfèrent le séquençage à haut débit (panel de g
 
 ### Examens complémentaires du bilan initial
 
-- **Biologie** : NFS, VS, CRP, transaminases, ionogramme, créatininémie, calcium, phosphore, 25-OH-vitamine D, protidémie, protéinurie, CPK, bilan thyroïdien ; AAN, anti-ADN, facteur rhumatoïde, anti-CCP, antiphospholipides et ANCA selon le contexte ; immunophénotypage lymphocytaire (une lymphopénie CD4 justifie une prévention des infections opportunistes) [2].
+- **Biologie** : NFS, CRP, transaminases, ionogramme, créatininémie, calcium, phosphore, 25-OH-vitamine D, protidémie, protéinurie, CPK, bilan thyroïdien ; AAN, anti-ADN, facteur rhumatoïde, anti-CCP, antiphospholipides et ANCA selon le contexte ; immunophénotypage lymphocytaire (une lymphopénie CD4 justifie une prévention des infections opportunistes) [2].
 - **Bilan immunitaire minimal** pour tous : histoire des infections, sous-populations lymphocytaires et dosage des immunoglobulines [8].
 - **Poumon** : scanner thoracique basse dose et EFR (volumes, DLCO), test de marche de 6 minutes, oxymétrie diurne et nocturne ; le lavage broncho-alvéolaire et la biopsie pulmonaire ne sont pas nécessaires au diagnostic et se discutent selon la gravité [2, 8].
 - **Cœur** : échocardiographie à la recherche d'une hypertension pulmonaire [2, 8].
@@ -240,7 +240,7 @@ Le suivi est pluridisciplinaire et coordonné par un centre de référence ou de
 
 | Organe ou domaine | Examen | Rythme | Références |
 | --- | --- | --- | --- |
-| Inflammation, hématologie | VS, CRP, NFS ; signature interféron si disponible | À chaque visite | [8] |
+| Inflammation, hématologie | CRP, NFS ; signature interféron si disponible | À chaque visite | [8] |
 | Poumon | EFR avec DLCO ; scanner thoracique basse dose ; avis pneumologique si signes de PID | EFR tous les 3 à 6 mois ; scanner au diagnostic puis selon l'évolution | [2, 8] |
 | Poumon (gravité) | Test de marche de 6 minutes, oxymétrie diurne et nocturne | Selon l'atteinte | [2] |
 | Cœur | Échocardiographie (hypertension pulmonaire secondaire) | Au diagnostic, puis surveillance rapprochée si PID | [8] |

@@ -191,7 +191,7 @@ Cet aspect n'est pas spécifique : il se voit aussi dans la maladie de Still, le
 | Examen | Résultat attendu | Intérêt |
 | --- | --- | --- |
 | Hémogramme | Hyperleucocytose à neutrophiles (75 %), anémie (63 %), parfois thrombocytose [1, 2] | Une leucopénie ou une thrombopénie orientent vers un VEXAS ou une hémopathie [33] |
-| CRP, VS, SAA | CRP ou VS élevée dans 97 % des cas [2] | À répéter pendant une poussée : elles peuvent être normales entre les crises [7] |
+| CRP, SAA | CRP ou vitesse de sédimentation élevée dans 97 % des cas [2] | À répéter pendant une poussée : elles peuvent être normales entre les crises [7] |
 | Électrophorèse **et immunofixation** des protéines sériques | IgM kappa (85 %), IgM lambda (8 %), IgG (environ 7 %) ; chaîne kappa dans 89 % des cas [2] | Pic non quantifiable dans 42 % des cas et > 5 g/L dans 25 % seulement à Nantes : l'électrophorèse seule est insuffisante [7] |
 | Dosage pondéral des IgG, IgA, IgM | IgM < 10 g/L au diagnostic chez deux patients sur trois [1] | Une IgM élevée fait rechercher une maladie de Waldenström [1, 5] |
 | Complément (C3, C4) | Normal ou élevé [1] | Un complément bas oriente vers une vascularite urticarienne hypocomplémentémique ou une cryoglobulinémie [1] |

@@ -226,7 +226,7 @@ Ces deux signes proviennent d'une comparaison de 51 morphées et 35 lichens scl�
 
 ### Biologie
 
-- Avant un traitement général, ou dans les formes étendues ou profondes : hémogramme, CRP, vitesse de sédimentation, LDH, CPK (suspicion de myosite), bilans rénal et hépatique [7].
+- Avant un traitement général, ou dans les formes étendues ou profondes : hémogramme, CRP, LDH, CPK (suspicion de myosite), bilans rénal et hépatique [7].
 - Une éosinophilie accompagne les formes généralisées actives et doit faire chercher une fasciite à éosinophiles [4, 7].
 - Le facteur rhumatoïde se dose en cas d'atteinte articulaire. Il est positif chez 16 % des enfants [6, 7].
 - Les anticorps antinucléaires sont positifs chez 42 % des enfants, sans valeur diagnostique [6]. L'EDF ne recommande pas leur recherche systématique ; une revue de 2025 l'inclut dans le bilan initial, à adapter au tableau clinique [7, 22].

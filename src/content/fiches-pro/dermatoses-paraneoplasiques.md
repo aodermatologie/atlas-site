@@ -251,7 +251,7 @@ Le risque de cancer est multiplié par 4,7 par rapport à la population généra
 | Modéré | 1 facteur élevé, ou au moins 2 facteurs intermédiaires | Bilan de base et bilan renforcé | Rien de systématique |
 | Standard | Autres cas | Bilan de base | Rien de systématique |
 
-- **Bilan de base** : interrogatoire, examen complet, hémogramme, bilan hépatique, VS, CRP, électrophorèse et chaînes légères libres, examen des urines, radiographie du thorax [7].
+- **Bilan de base** : interrogatoire, examen complet, hémogramme, bilan hépatique, CRP, électrophorèse et chaînes légères libres, examen des urines, radiographie du thorax [7].
 - **Bilan renforcé** : scanner du cou, du thorax, de l'abdomen et du pelvis, frottis cervical, mammographie, PSA, CA-125, échographie pelvienne, recherche de sang dans les selles [7].
 - **TEP et endoscopies** : à envisager si le risque est haut et le bilan négatif. La TEP peut suffire en un seul examen en cas d'anti-TIF1-gamma, de début après 40 ans et d'un autre signe clinique de haut risque [7].
 - **PNDS de 2016, antérieur** : scanner thoraco-abdomino-pelvien pour tous les adultes, avec examen des seins et examen gynécologique. TEP et endoscopies après 50 ans, ou si anti-TIF1-gamma, anti-NXP2 ou nécrose. Pas de marqueurs tumoraux en règle générale [16].
@@ -308,7 +308,7 @@ Le prurit touche environ 30 % des lymphomes de Hodgkin [55], mais une hémopathi
 
 - **Chiffres** : risque multiplié par 4,4 pour le lymphome de Hodgkin et par 2,4 pour le lymphome non hodgkinien et le myélome dans l'année [14]. En valeur absolue, une hémopathie survient chez 1,6 patient sur 1 000 par an [13].
 - **Autres cancers** : pas d'excès global sur 8 744 patients ; seuls les hémopathies et les cancers des voies biliaires étaient augmentés [13].
-- **Premier bilan européen** : hémogramme, VS, CRP, ferritine, créatinine, bilan hépatique, LDH, TSH, glycémie. Si le prurit persiste : radiographie du thorax et échographie abdominale [55]. La LDH n'aide pas à repérer une hémopathie [14].
+- **Premier bilan européen** : hémogramme, CRP, ferritine, créatinine, bilan hépatique, LDH, TSH, glycémie. Si le prurit persiste : radiographie du thorax et échographie abdominale [55]. La LDH n'aide pas à repérer une hémopathie [14].
 - **Signaux** : prurit nocturne généralisé avec frissons, fatigue, amaigrissement et sueurs ; prurit au contact de l'eau, évocateur de maladie de Vaquez [55]. Voir la fiche Prurit chronique et prurigo nodulaire.
 
 ## Dermatoses des gammapathies monoclonales | Un clone petit, une peau bruyante

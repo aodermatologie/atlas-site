@@ -21,7 +21,7 @@ misAJour: 2026-12-02
 - **Définition** : papules ortiées, angioedème ou les deux, survenant spontanément, chaque jour ou presque, depuis plus de 6 semaines. Une personne sur 200, les femmes deux fois plus souvent, avec un pic entre 20 et 40 ans.
 - **Évolution** : 1 à 4 ans le plus souvent, mais certains patients sont encore symptomatiques après 10 ans.
 - **Mécanisme** : maladie du mastocyte, auto-immune dans plus de la moitié des cas (type I autoallergique à IgE, type IIb à IgG).
-- **Diagnostic clinique** : papule fugace, de moins de 24 h, sans trace. Bilan minimal : NFS et CRP (± VS) ; IgE totales et IgG anti-TPO en milieu spécialisé. Pas de bilan allergologique systématique.
+- **Diagnostic clinique** : papule fugace, de moins de 24 h, sans trace. Bilan minimal : NFS et CRP ; IgE totales et IgG anti-TPO en milieu spécialisé. Pas de bilan allergologique systématique.
 - **Signaux d'alerte** : lésion fixe plus de 24 h, purpura ou pigmentation résiduelle, brûlure, fièvre ou arthralgies (vascularite urticarienne, maladie auto-inflammatoire). Angioedème sans papule : penser à l'angioedème bradykinique (IEC, gliptines, forme héréditaire).
 - **Mesurer** : UAS7 pour l'activité, UCT pour le contrôle (contrôlée si ≥ 12/16). Objectif : contrôle complet (UAS7 = 0, UCT = 16).
 - **Première ligne** : anti-H1 de 2e génération chaque jour, en continu, puis jusqu'à 4 fois la dose (hors AMM). Pas d'anti-H1 de 1re génération, pas d'association de deux anti-H1, pas de corticoïdes au long cours. Arrêter les AINS s'ils aggravent.

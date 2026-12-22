@@ -205,7 +205,7 @@ Aucun bilan n'est codifié [6]. Le bilan ci-dessous reprend celui des séries pu
 
 | Examen | Pourquoi | Quand |
 | --- | --- | --- |
-| Hémogramme, CRP, vitesse de sédimentation, créatinine, bilan hépatique, bandelette urinaire et protéinurie | Rechercher une atteinte systémique ; la VS est élevée dans 12 cas publiés [6, 8, 16] | Au diagnostic |
+| Hémogramme, CRP, créatinine, bilan hépatique, bandelette urinaire et protéinurie | Rechercher une atteinte systémique ; la VS est élevée dans 12 cas publiés [6, 8, 16] | Au diagnostic |
 | Anticorps antinucléaires (± anti-ADN, anti-ENA), facteur rhumatoïde, complément, ANCA, cryoglobulinémie, électrophorèse des protéines | Connectivite, vascularite à ANCA, cryoglobulinémie ; des AAN positifs sont rapportés chez 20 patients sans connectivite [6, 16, 41] | Au diagnostic |
 | Anticoagulant circulant de type lupique, anticardiolipine IgG et IgM, anti-β2-glycoprotéine I IgG et IgM | Anticorps présents chez 4 des 5 patientes de Lee ; recherche d'un syndrome des antiphospholipides ; contrôle à au moins 12 semaines si positifs [2, 16, 53] | Au diagnostic, puis à 12 semaines |
 | Sérologies VHB, VHC, VIH | Cas associés au VIH et au VHB ; causes de PANc [5, 16, 31] | Au diagnostic |

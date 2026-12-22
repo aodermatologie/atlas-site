@@ -243,8 +243,8 @@ Précisions par sous-type :
 
 | Sous-type | Examens recommandés (international, 2022) | Position française (urticaire au froid) |
 | --- | --- | --- |
-| Urticaire au froid | NFS, VS ou CRP ; écarter d'autres maladies, surtout infectieuses [7] | NFS et CRP (grade C) ; cryoglobulines et agglutinines froides seulement en cas de point d'appel (arthralgies, purpura, neuropathie périphérique) ; pas de tryptase basale en routine (grade C) [6] |
-| Dermographisme symptomatique | NFS, VS ou CRP [7] | – |
+| Urticaire au froid | NFS, CRP ; écarter d'autres maladies, surtout infectieuses [7] | NFS et CRP (grade C) ; cryoglobulines et agglutinines froides seulement en cas de point d'appel (arthralgies, purpura, neuropathie périphérique) ; pas de tryptase basale en routine (grade C) [6] |
+| Dermographisme symptomatique | NFS, CRP [7] | – |
 | Urticaire solaire | Écarter les autres photodermatoses [7] | – |
 | Autres sous-types | Aucun examen systématique [7] | – |
 
@@ -264,7 +264,7 @@ Précisions par sous-type :
 | Syndrome familial auto-inflammatoire au froid et autres CAPS (*NLRP3*) | Transmission autosomique dominante ; éruption urticarienne, arthralgies, fièvre, conjonctivite après exposition **générale** au froid [34] ; CRP ou SAA élevées plus au moins 2 de 6 signes (éruption urticarienne, épisodes déclenchés par le froid, surdité de perception, atteinte ostéo-articulaire, méningite aseptique chronique, anomalies squelettiques), sensibilité 81 %, spécificité 94 % [8] ; début dans l'enfance, à évoquer surtout chez l'enfant [1] |
 | PLAID (*PLCG2*) | Urticaire au froid familiale autosomique dominante avec déficit de l'immunité humorale, infections, auto-immunité, éruption granulomateuse [35] |
 | Syndrome auto-inflammatoire urticarien au froid lié au facteur XII (*F12*) | Éruption urticarienne au froid, arthralgies, frissons, céphalées, malaise, transmission autosomique dominante ; amélioration par icatibant ou anakinra [36] |
-| Syndrome de Schnitzler et autres maladies auto-inflammatoires acquises | Papules sans angiœdème avec fièvre récurrente inexpliquée, douleurs articulaires ou osseuses, malaise : CRP, VS, recherche d'une paraprotéine chez l'adulte, biopsie (infiltrat riche en neutrophiles) [1, 7] |
+| Syndrome de Schnitzler et autres maladies auto-inflammatoires acquises | Papules sans angiœdème avec fièvre récurrente inexpliquée, douleurs articulaires ou osseuses, malaise : CRP, recherche d'une paraprotéine chez l'adulte, biopsie (infiltrat riche en neutrophiles) [1, 7] |
 | Vascularite urticarienne | Papules durant en moyenne plus de 24 heures ; biopsie montrant une atteinte des petits vaisseaux du derme [7] |
 | Cryoglobulinémie, agglutinines froides | Urticaire au froid secondaire ; purpura, arthralgies, neuropathie périphérique [6] |
 | Lucite polymorphe | Papules, vésicules ou plaques prurigineuses apparaissant **quelques heures** après l'exposition UV, non en quelques minutes [29, 45] |

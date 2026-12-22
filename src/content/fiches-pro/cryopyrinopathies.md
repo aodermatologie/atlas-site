@@ -213,7 +213,7 @@ La biopsie est utile en cas de doute, sur une lésion récente [1].
 
 | Examen | Résultat attendu | Intérêt |
 | --- | --- | --- |
-| CRP, VS, hémogramme | CRP élevée en poussée et souvent en dehors ; neutrophilie, anémie inflammatoire, parfois thrombocytose | Première étape ; à faire pendant une poussée **et** à distance [1, 2] |
+| CRP, hémogramme | CRP élevée en poussée et souvent en dehors ; neutrophilie, anémie inflammatoire, parfois thrombocytose | Première étape ; à faire pendant une poussée **et** à distance [1, 2] |
 | SAA | Élevée : 141 mg/L en médiane avant traitement, contre 38 mg/L pour la CRP, dans une série de 22 patients [6] | Suivi du risque d'amylose AA [1] |
 | Protéinurie sur créatininurie, créatininémie | Normales sans amylose | Dépistage de l'amylose, dès le diagnostic si l'inflammation est ancienne [4] |
 | Immunofixation sérique et urinaire chez l'adulte | Négative | Écarter un syndrome de Schnitzler [3] |
@@ -387,7 +387,7 @@ Le suivi est fixé par la gravité. Le PNDS prévoit une consultation en centre 
 | Organe ou but | Examen | Rythme |
 | --- | --- | --- |
 | Activité | Éruption, fièvre, douleurs, céphalées, AIDAI, évaluation globale, jours d'école ou de travail perdus | Chaque visite [4] |
-| Inflammation | Hémogramme, CRP ou VS, SAA si disponible | Chaque visite [4] ; tous les 3 mois sous biothérapie selon le PNDS [1] |
+| Inflammation | Hémogramme, CRP, SAA si disponible | Chaque visite [4] ; tous les 3 mois sous biothérapie selon le PNDS [1] |
 | Rein, amylose AA | Protéinurie sur créatininurie, créatininémie | Tous les 6 mois [1, 4] |
 | Audition | Audiogramme avec hautes fréquences | Tous les 3 à 6 mois jusqu'à stabilité, puis tous les 6 à 12 mois [4] |
 | Œil | Acuité, lampe à fente, fond d'œil | Tous les 6 à 12 mois [4] |

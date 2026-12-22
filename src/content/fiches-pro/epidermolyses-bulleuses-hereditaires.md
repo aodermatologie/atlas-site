@@ -237,7 +237,7 @@ La piqûre au talon étant à éviter, le dépistage néonatal se fait en pratiq
 
 ### Bilan initial
 
-Hémogramme, ionogramme, urée, vitesse de sédimentation, CRP, protides, albumine, fer et ferritine sont demandés dans le premier mois. Écouvillonner les seules lésions d'allure infectée. Ne pas répéter le bilan sans nécessité [2].
+Hémogramme, ionogramme, urée, CRP, protides, albumine, fer et ferritine sont demandés dans le premier mois. Écouvillonner les seules lésions d'allure infectée. Ne pas répéter le bilan sans nécessité [2].
 
 ### Antisepsie et topiques
 

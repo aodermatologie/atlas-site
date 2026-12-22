@@ -236,7 +236,7 @@ La biopsie ne fait pas le diagnostic. Elle sert à écarter une autre cause et �
 
 | Examen | Quand | Interprétation |
 | --- | --- | --- |
-| NFS, VS, CRP, et SAA si disponible | Pendant l'accès, puis à distance | CRP très élevée en accès (médiane 157 à 163 mg/L), parfois encore augmentée entre les accès dans les formes sévères [1, 4]. La SAA peut rester élevée alors que la CRP est normale [8] |
+| NFS, CRP, et SAA si disponible | Pendant l'accès, puis à distance | CRP très élevée en accès (médiane 157 à 163 mg/L), parfois encore augmentée entre les accès dans les formes sévères [1, 4]. La SAA peut rester élevée alors que la CRP est normale [8] |
 | **Séquençage de *MVK*** | D'emblée si le tableau est évocateur | Examen clé : tous les exons, par séquençage Sanger ou à haut débit, puis recherche de délétion ou duplication si négatif [8] |
 | Panel de gènes auto-inflammatoires | Tableau peu spécifique | À préférer quand plusieurs fièvres récurrentes sont possibles [8] |
 | **Acide mévalonique urinaire** | Urines recueillies **pendant la fièvre** | Sensibilité 92 %, spécificité 90 %, valeur prédictive positive 71 %, négative 98 % (61 patients, un seul centre) [9]. Élevé en permanence dans l'acidurie mévalonique [1] |

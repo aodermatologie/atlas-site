@@ -373,7 +373,7 @@ Conséquence : une dermatomyosite classique qui débute après 40 ans est toujou
 
 | Bilan | Contenu [8] |
 | --- | --- |
-| **De base** | Interrogatoire et examen complets, NFS, bilan hépatique, VS et CRP, électrophorèse des protéines et chaînes légères libres, examen des urines, radiographie du thorax |
+| **De base** | Interrogatoire et examen complets, NFS, bilan hépatique, CRP, électrophorèse des protéines et chaînes légères libres, examen des urines, radiographie du thorax |
 | **Renforcé** | Scanner du cou, du thorax, de l'abdomen et du pelvis ; frottis cervical ; mammographie ; PSA ; CA-125 ; échographie pelvienne ou endovaginale ; recherche de sang dans les selles |
 | **TEP-scanner** | Haut risque avec bilan négatif. Peut aussi être l'examen unique si anti-TIF1-gamma, début après 40 ans et au moins un autre critère clinique de haut risque |
 | **Endoscopies haute et basse** | Haut risque avec bilan négatif |
