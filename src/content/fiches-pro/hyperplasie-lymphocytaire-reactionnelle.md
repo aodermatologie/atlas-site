@@ -359,7 +359,7 @@ Ces deux proliférations clonales ont l'allure d'un lymphome au microscope et l'
 - **Imagerie** : normale chez les 81 patients explorés de la série londonienne. Aucun décès lié à la maladie en 20 ans [42].
 - **Injection à la tête** : ces lésions siègent surtout au visage, au cou et à l'oreille. Le consensus propose le corticoïde intralésionnel [60], alors que le RCP français le déconseille à la tête [11]. Lire l'encadré de prudence de la section « Traitements locaux et procédures ».
 - **Échec local** : la dose de radiothérapie peut être portée à 20-24 Gy [60].
-- **Prudence** : lésions multiples, croissance rapide ou ulcération ne sont pas typiques et imposent un avis en RCP (avis de rédaction, d'après [9, 42]).
+- **Prudence** : lésions multiples, ulcération, ou croissance rapide d'une lésion de 5 cm ou plus ne sont pas typiques et imposent un avis en RCP. Un petit nodule T CD4+ peut, lui, apparaître en quelques jours (avis de rédaction, d'après [9, 42]).
 
 ## Bilan et conduite pratique | Interroger, biopsier, relire, puis explorer selon le contexte
 
