@@ -353,7 +353,7 @@ Traiter la cause est la mesure principale. Ce principe est commun à toutes les 
 
 > [!PRECAUTION] Les infections fongiques, bactériennes, virales et parasitaires primitives et les lésions ulcérées contre-indiquent le dermocorticoïde [43]. L'appliquer sur l'éruption à distance, pas seul sur le foyer. Exception encadrée : l'association locale antifongique et corticoïde pendant environ 7 jours dans les teignes très inflammatoires, proposée par la recommandation allemande [3].
 
-**Molluscum et corticoïde.** Les auteurs divergent. Pour les uns, le corticoïde peut freiner la réponse antivirale : le limiter aux enfants gênés, en cure courte [19]. Dans la série la plus large, le nombre de molluscums augmentait à 3 mois chez 23,4 % des enfants dont la dermatite était traitée par corticoïde, contre 33,3 % des enfants non traités, ce qui plaide pour traiter l'eczéma prurigineux [12]. Cette comparaison est rétrospective et non randomisée.
+**Molluscum et corticoïde.** Les auteurs divergent. Pour les uns, le corticoïde peut freiner la réponse antivirale : le limiter aux enfants gênés, en cure courte [19]. Dans la série la plus large, le nombre de molluscums augmentait à 3 mois chez 23,4 % des enfants dont la dermatite était traitée par corticoïde, contre 33,3 % des enfants non traités, ce qui plaide pour traiter l'eczéma prurigineux [12]. Cette comparaison est rétrospective et non randomisée. En juillet 2026, la [Société française de dermatologie](https://www.sfdermato.org/upload/presse/260721014940_sfd-cp-molluscum-contagiosum-enfant-vdef.pdf) a pris position : traiter l'eczéma, dermocorticoïde compris, qui ne favorise pas la dissémination (fiche « Molluscum contagiosum »).
 
 ## Traitements systémiques | Corticothérapie courte dans les formes étendues
 
