@@ -232,7 +232,7 @@ Le tableau clinique seul trompe parfois. Parmi 97 enfants brésiliens ayant une 
 | Entérovirus, adénovirus, parainfluenza | Tableau possible de roséole ; en faveur de l'entérovirus : contage, saison chaude, vésicules des mains, des pieds ou de la bouche (avis d'expert) [26] |
 | Exanthème maculopapuleux médicamenteux | Médicament pris dans les 21 jours, prurit, éruption qui s'étend sans lien avec la chute de la fièvre [31] |
 | DRESS | Médicament introduit 2 à 8 semaines plus tôt, œdème du visage, fièvre persistante, éosinophilie, atteinte d'organe (voir la fiche Toxidermies) [35] |
-| Mononucléose infectieuse (EBV) | Adolescent ou adulte ; angine, asthénie, splénomégalie, syndrome mononucléosique. Éruption quasi constante si de l'amoxicilline est prise [31] |
+| Mononucléose infectieuse (EBV) | Adolescent ou adulte ; angine, asthénie, splénomégalie, syndrome mononucléosique. Éruption fréquente, mais non constante, si de l'amoxicilline est prise (fiche « Mononucléose infectieuse ») [31] |
 | Primo-infection par le VIH | Adolescent ou adulte ; éruption du tronc, paumes et plantes possibles, ulcérations buccales ou génitales. Sérologie de dépistage devant une éruption fébrile inexpliquée [31] |
 | Méningite ou infection invasive | Altération de l'état général, purpura, fontanelle bombée, troubles hémodynamiques. Urgence [6] |
 
