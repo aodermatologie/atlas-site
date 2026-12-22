@@ -450,7 +450,7 @@ Les antiseptiques et les antibiotiques ne font pas partie du traitement d'une ir
 
 - **Pourquoi pas l'amoxicilline seule dans l'anite.** Les récidives atteignent 37,4 % après pénicilline ou amoxicilline. Le rapport de cotes est de 2,4 face à un antibiotique résistant aux bêtalactamases (intervalle de confiance à 95 % : 1,2 à 4,8) [12]. Ce sont surtout des études rétrospectives.
 - **Allergie grave aux bêtalactamines** : la mise au point ne donne pas d'alternative propre à l'anite. Demander un avis.
-- **Autorisation** : certaines molécules proposées n'ont pas d'AMM dans les infections cutanées de l'enfant [11].
+- **Autorisation** : l'amoxicilline-acide clavulanique a l'AMM dans les infections de la peau et des tissus mous de l'enfant, à 40 à 80 mg/kg/j en 3 prises ([RCP d'Augmentin enfants](https://base-donnees-publique.medicaments.gouv.fr/medicament/66853013/extrait)). Le cefpodoxime n'est pas autorisé pour la peau chez l'enfant : hors AMM. D'autres molécules proposées sont aussi hors AMM [11].
 - **Récidive** : refaire le test, examiner la gorge de l'enfant et de la famille, rappeler le lavage des mains avant et après le change.
 
 ### Stratégie par paliers
