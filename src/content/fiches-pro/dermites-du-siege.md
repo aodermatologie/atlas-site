@@ -444,7 +444,7 @@ Les antiseptiques et les antibiotiques ne font pas partie du traitement d'une ir
 | Situation | Traitement | Alternative |
 | --- | --- | --- |
 | **Anite streptococcique**, test rapide positif | **Amoxicilline-acide clavulanique 80 mg/kg/j** en 2 ou 3 prises, maximum 3 g/j, **10 jours** | Cefpodoxime 8 mg/kg/j en 2 prises, maximum 400 mg/j, 10 jours |
-| **Impétigo localisé** : moins de 2 % de la surface corporelle et moins de 5 lésions | Mupirocine, 3 fois par jour, 7 jours | Acide fusidique, 3 fois par jour, 7 jours |
+| **Impétigo localisé** : moins de 2 % de la surface corporelle et moins de 6 lésions, sans extension rapide | Eau et savon, puis mupirocine 2 à 3 fois par jour, **5 jours** ([HAS, juillet 2024](https://www.has-sante.fr/jcms/p_3282449/fr/choix-et-durees-d-antibiotherapies-prise-en-charge-de-l-impetigo-de-l-adulte-et-de-l-enfant)) ; la mise au point de 2024 indique 3 fois par jour, 7 jours | Acide fusidique, 3 fois par jour, 7 jours |
 | **Impétigo étendu** : plus de 5 sites, extension rapide ou immunodépression | Amoxicilline-acide clavulanique 80 mg/kg/j, 7 jours | Céfalexine 50 mg/kg/j en 2 prises, 7 jours |
 | **Épidermolyse staphylococcique**, décollement de moins de 20 %, signes généraux modérés ou absents | Amoxicilline-acide clavulanique 80 mg/kg/j, 10 jours | Céfalexine 50 mg/kg/j, 7 à 10 jours |
 
