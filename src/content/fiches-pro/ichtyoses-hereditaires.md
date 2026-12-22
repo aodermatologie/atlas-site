@@ -547,7 +547,7 @@ Pour les paumes et les plantes : protéger les fissures par de la vaseline, puis
 
 ### Rétinoïdes locaux
 
-**Aucun n'a d'AMM dans l'ichtyose** [1]. La trétinoïne ou l'adapalène peuvent servir sur une zone épaisse limitée, hors AMM. Ils irritent les plis, le visage et les formes rouges. Contre-indiqués pendant la grossesse et en cas de projet de grossesse [1]. Le tazarotène, le plus étudié contre l'ectropion, n'est pas commercialisé en France [1].
+**La trétinoïne à 0,05 % (Effederm crème) a une AMM dans les « troubles de la kératinisation résistant aux émollients »** ([RCP du 1er août 2024](https://base-donnees-publique.medicaments.gouv.fr/medicament/67020138/extrait)), avec un service médical rendu jugé insuffisant dans cette indication. Aucun rétinoïde local n'a d'AMM qui nomme l'ichtyose [1], et l'adapalène y est hors AMM. Les réserver à une zone épaisse limitée. Ils irritent les plis, le visage et les formes rouges. Contre-indiqués pendant la grossesse et en cas de projet de grossesse [1]. Le tazarotène, le plus étudié contre l'ectropion, n'est pas commercialisé en France [1].
 
 ### Ce qu'il ne faut pas faire
 
