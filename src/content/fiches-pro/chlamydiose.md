@@ -229,7 +229,7 @@ Le diagnostic de toute infection à *C. trachomatis* repose sur un test d'amplif
 | Diagnostic | Éléments distinctifs |
 |---|---|
 | Gonococcie | Urétrite en général plus intense que l'urétrite à *C. trachomatis* ; diplocoques à Gram négatif intracellulaires à l'examen direct ; co-infection *C. trachomatis* dans 10 à 20 % des urétrites gonococciques [2, 19, 25] |
-| *Mycoplasma genitalium* | Urétrite non gonococcique persistante ; TAAN spécifique ; résistance croissante aux macrolides ; co-infection avec *C. trachomatis* dans 3 à 15 % des cas [4, 30] |
+| *Mycoplasma genitalium* | Urétrite non gonococcique, aiguë ou persistante ; TAAN spécifique ; résistance croissante aux macrolides ; co-infection avec *C. trachomatis* dans 3 à 15 % des cas [4, 30] |
 | *Trichomonas vaginalis* | Urétrite persistante ; TAAN si la prévalence locale chez les femmes symptomatiques dépasse 2 % [30] |
 
 **Ulcération génitale et adénopathie inguinale**
@@ -354,7 +354,7 @@ Grades de la recommandation française : A (preuve établie), B (présomption sc
 | TAAN rectal positif, homme ou femme | Doxycycline 7 jours ; génotypage si symptômes (HAS) ou chez tout HSH (IUSTI) | Azithromycine 1 g, avec contrôle de guérison | Contrôle de guérison si azithromycine [2, 4] |
 | Ano-rectite symptomatique d'un HSH, génotype en attente | Doxycycline, à poursuivre 21 jours si LGV | Avis spécialisé | Contrôle de guérison si schéma alternatif ou génotypage impossible [2, 25] |
 | LGV confirmée ou suspectée (bubon) | Doxycycline 21 jours ; ponction des bubons fluctuants | Azithromycine 1 g par semaine pendant 3 semaines | Contrôle de guérison au moins 4 semaines après un schéma alternatif ; sérologies IST à 3 mois [2, 8] |
-| Urétrite, cervicite ou ano-rectite purulente, tests indisponibles | Confirmer l'urétrite et prélever ; traitement présomptif de *C. trachomatis*, associé à celui du gonocoque selon l'épidémiologie locale | Adapter aux résultats (gonocoque, *M. genitalium*) | Recherche de *M. genitalium* si symptômes persistants [4, 30] |
+| Urétrite, cervicite ou ano-rectite purulente, tests indisponibles | Confirmer l'urétrite et prélever ; traitement présomptif de *C. trachomatis*, associé à celui du gonocoque selon l'épidémiologie locale | Adapter aux résultats (gonocoque, *M. genitalium*) | Recherche de *M. genitalium* devant une urétrite ou une cervicite (HAS 2025 ; fiche « Mycoplasmose génitale »), et si une ano-rectite persiste [4, 30] |
 | Grossesse | Doxycycline au 1er trimestre, azithromycine ensuite | Érythromycine | Contrôle de guérison 4 semaines après la fin du traitement, puis nouveau dépistage à 3 mois [2, 21] |
 | Infection génitale haute | Association antibiotique incluant la doxycycline 10 à 14 jours | Selon CNGOF-SPILF | Prélèvement vaginal de contrôle 3 à 6 mois après [2, 20] |
 
