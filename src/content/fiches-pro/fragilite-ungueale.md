@@ -8,7 +8,7 @@ sources:
   - titre: "Fragilité unguéale (fiche thématique, pathologie unguéale)"
     organisme: "Groupe Ongle de la Société française de dermatologie, Annales de dermatologie et de vénéréologie - FMC"
     annee: 2022
-    url: "https://www.sfdermato.org/upload/groupe/bloc/file/fragilite-ungueale.pdf"
+    url: "https://doi.org/10.1016/j.fander.2022.03.006"
   - titre: "Contrôle de marché relatif à l'interférence de la biotine avec les dispositifs médicaux de diagnostic in vitro"
     organisme: ANSM
     annee: 2019
@@ -372,7 +372,7 @@ Les paliers et les délais sont une proposition de pratique : aucune recommandat
 1. van de Kerkhof PC, Pasch MC, Scher RK, Kerscher M, Gieler U, Haneke E, et al. Brittle nail syndrome: a pathogenesis-based approach with a proposed grading system. J Am Acad Dermatol. 2005;53(4):644-51. PMID [16198786](https://pubmed.ncbi.nlm.nih.gov/16198786/). DOI 10.1016/j.jaad.2004.09.002.
 2. Lubach D, Cohrs W, Wurzinger R. Incidence of brittle nails. Dermatologica. 1986;172(3):144-7. PMID [3699216](https://pubmed.ncbi.nlm.nih.gov/3699216/). DOI 10.1159/000249319.
 3. Lee DK, Lipner SR. Optimal diagnosis and management of common nail disorders. Ann Med. 2022;54(1):694-712. PMID [35238267](https://pubmed.ncbi.nlm.nih.gov/35238267/). DOI 10.1080/07853890.2022.2044511.
-4. Baran R, Richert B. Fragilité unguéale. Ann Dermatol Venereol FMC. 2022;2(6):492-495. DOI [10.1016/j.fander.2022.03.006](https://doi.org/10.1016/j.fander.2022.03.006). [PDF, Groupe Ongle de la SFD](https://www.sfdermato.org/upload/groupe/bloc/file/fragilite-ungueale.pdf).
+4. Baran R, Richert B. Fragilité unguéale. Ann Dermatol Venereol FMC. 2022;2(6):492-495. DOI [10.1016/j.fander.2022.03.006](https://doi.org/10.1016/j.fander.2022.03.006).
 5. Stern DK, Diamantis S, Smith E, Wei H, Gordon M, Muigai W, et al. Water content and other aspects of brittle versus normal fingernails. J Am Acad Dermatol. 2007;57(1):31-6. PMID [17412454](https://pubmed.ncbi.nlm.nih.gov/17412454/). DOI 10.1016/j.jaad.2007.02.004.
 6. Société française de dermatologie. Onychomycoses : modalités de diagnostic et prise en charge (recommandations). Ann Dermatol Venereol. 2007;134:5S7-16. [PDF](https://www.sfdermato.org/upload/recommandations/onychomycoses-ea897f8482d176d93ec53661dbea2561.pdf).
 7. Haute Autorité de santé. Suspicion de carence en fer : quels examens prescrire ? 14 juin 2011. [Page](https://www.has-sante.fr/jcms/c_1062859/fr/suspicion-de-carence-en-fer-quels-examens-prescrire).
