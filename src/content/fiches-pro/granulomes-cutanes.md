@@ -220,7 +220,7 @@ Elles ne se retiennent qu'après avoir discuté l'infection [3].
 | **Nodule rhumatoïde** | Nodules fermes des zones d'appui, polyarthrite | Jusqu'à 25 % des polyarthrites séropositives [3] | |
 | **Dermatite interstitielle granulomateuse** et forme neutrophilique palissadique | Plaques ou cordons du tronc, papules des coudes | Maladie auto-immune ; hémopathie, surtout myéloïde [24] | Dermatite interstitielle granulomateuse |
 | **Maladie de Crohn** | Œdème génital, fissures, ulcères des plis | Atteinte digestive trouvée chez près de 80 % des formes anogénitales, y compris **sans symptôme digestif** [41] | MICI : manifestations cutanées ; Granulomatoses orofaciales |
-| **Rosacée granulomateuse**, lupus miliaire | Papules brun-rouge du visage | Granulomes **périfolliculaires** à couronne de lymphocytes, avec une nécrose centrale dans jusqu'à 11 % des cas [1] | Rosacée granulomateuse ; Lupus miliaire disséminé de la face |
+| **Rosacée granulomateuse**, lupus miliaire | Papules brun-rouge du visage | Granulomes **périfolliculaires** à couronne de lymphocytes, avec une nécrose centrale dans jusqu'à 11 % des cas [1] dans la rosacée granulomateuse, et chez 38 à 76 % des malades dans les séries de lupus miliaire (voir cette fiche) | Rosacée granulomateuse ; Lupus miliaire disséminé de la face |
 | **Corps étranger** | Cicatrice, métier manuel, épine | Lumière polarisée [1] | |
 | **Silice** | Nodules sur d'anciennes plaies, longtemps après | Latence longue ; imite la sarcoïdose [42] | |
 | **Tatouage** | Relief limité à l'encre, surtout noire | Œil rouge ou vision trouble : **uvéite possible**, avec ou sans sarcoïdose [43] | Tatouages et leurs complications |
@@ -375,7 +375,7 @@ Ces deux maladies dominent la discussion devant des granulomes épithélioïdes.
 - **Avec quoi** : culture et PCR sur la peau, radiographie thoracique et, si possible, prélèvement respiratoire pour toute forme hors poumon [7].
 - **IGRA négatif** : n'exclut ni l'infection latente ni la maladie [11].
 - **IGRA positif** : ne distingue pas une infection ancienne d'une infection récente. Faux positif possible avec *M. marinum*, *M. kansasii* et *M. szulgai* : la HAS cite les possesseurs d'aquarium [11].
-- **Remboursement** : en octobre 2025, l'IGRA n'était remboursé que pour quatre situations de dépistage, dont l'infection par le VIH et le bilan avant anti-TNF ou anti-JAK [11]. Explorer un granulome n'en fait pas partie.
+- **Remboursement** : en octobre 2025, l'IGRA n'était remboursé que pour quatre situations de dépistage, dont l'infection par le VIH et le bilan avant anti-TNF ou anti-JAK [11]. Explorer un granulome n'en fait pas partie. Un second avis de la HAS (mai 2026) propose d'étendre la liste aux patients immunodéprimés ou avant un traitement immunosuppresseur ([HAS](https://www.has-sante.fr/jcms/p_4015118/fr/actualisation-des-indications-des-tests-de-detection-de-l-infection-tuberculeuse-latente-par-mesure-de-la-production-d-interferon-gamma-tests-igra-patients-immunodeprimes-ou-avant-instauration-d-un-traitement-immunosuppresseur)).
 - **Preuve impossible et suspicion forte** : décision avec un infectiologue. Dans la série parisienne, les malades traités sans preuve guérissaient moins souvent (67 % contre 97 %) : un autre diagnostic était probable chez une partie d'entre eux [31].
 
 ### Examens inutiles ou mal utilisés
