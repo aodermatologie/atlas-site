@@ -12,7 +12,7 @@ sources:
   - titre: "Histomycologie unguéale : apport dans le diagnostic de l'onychomycose"
     organisme: Groupe ongle de la SFD
     annee: 2021
-    url: "https://www.sfdermato.org/upload/groupe/bloc/file/histomyco-ungueale.pdf"
+    url: "https://doi.org/10.1016/j.fander.2020.07.005"
   - titre: "Evaluation and diagnosis of longitudinal melanonychia: a clinical review by a nail expert group"
     organisme: Groupe international d'experts de l'ongle, J Am Acad Dermatol
     annee: 2025
@@ -580,7 +580,7 @@ Un ongle se juge sur sa repousse : prévoir la réévaluation à 3 ou 4 mois aux
 29. Benati E, Ribero S, Longo C, Piana S, Puig S, Carrera C, et al. Clinical and dermoscopic clues to differentiate pigmented nail bands: an International Dermoscopy Society study. J Eur Acad Dermatol Venereol. 2017;31(4):732-736. PMID [27696528](https://pubmed.ncbi.nlm.nih.gov/27696528/). DOI 10.1111/jdv.13991.
 30. Kim TR, Bae KN, Son JH, Shin K, Kim HS, Ko HC, et al. Onychopapilloma: its clinical, dermoscopic and pathologic features. J Eur Acad Dermatol Venereol. 2022;36(11):2235-2240. PMID [35869667](https://pubmed.ncbi.nlm.nih.gov/35869667/). DOI 10.1111/jdv.18461.
 31. Di Chiacchio N, Hirata SH, Enokihara MY, Michalany NS, Fabbrocini G, Tosti A. Dermatologists' accuracy in early diagnosis of melanoma of the nail matrix. Arch Dermatol. 2010;146(4):382-7. PMID [20404227](https://pubmed.ncbi.nlm.nih.gov/20404227/). DOI 10.1001/archdermatol.2010.27.
-32. Zaraa I, Moulonguet I, pour le Groupe ongle de la Société française de dermatologie. Histomycologie unguéale : apport dans le diagnostic de l'onychomycose. Ann Dermatol Venereol FMC. 2021;1:253-257. DOI [10.1016/j.fander.2020.07.005](https://doi.org/10.1016/j.fander.2020.07.005). [PDF](https://www.sfdermato.org/upload/groupe/bloc/file/histomyco-ungueale.pdf).
+32. Zaraa I, Moulonguet I, pour le Groupe ongle de la Société française de dermatologie. Histomycologie unguéale : apport dans le diagnostic de l'onychomycose. Ann Dermatol Venereol FMC. 2021;1:253-257. DOI [10.1016/j.fander.2020.07.005](https://doi.org/10.1016/j.fander.2020.07.005).
 33. Grover C, Bansal S. Nail Biopsy: A User's Manual. Indian Dermatol Online J. 2018;9(1):3-15. PMID [29441291](https://pubmed.ncbi.nlm.nih.gov/29441291/). DOI 10.4103/idoj.IDOJ_268_17.
 34. Ricardo JW, Bellet JS, Jellinek N, Lee D, Miller CJ, Piraccini BM, et al. Evaluation and diagnosis of longitudinal melanonychia: A clinical review by a nail expert group. J Am Acad Dermatol. 2025;93(1):176-187. PMID [40023404](https://pubmed.ncbi.nlm.nih.gov/40023404/). DOI 10.1016/j.jaad.2025.02.075.
 35. Goettmann S, Zaraa I, Moulonguet I. Nail lichen planus: epidemiological, clinical, pathological, therapeutic and prognosis study of 67 cases. J Eur Acad Dermatol Venereol. 2012;26(10):1304-9. PMID [22049906](https://pubmed.ncbi.nlm.nih.gov/22049906/). DOI 10.1111/j.1468-3083.2011.04288.x.
