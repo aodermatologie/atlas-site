@@ -39,7 +39,7 @@ misAJour: 2026-12-22
 - **Papules jaune-brun confluentes des plis et des paupières** : xanthome disséminé. Chercher un diabète insipide (23 % des cas publiés) et une atteinte laryngée [11, 12].
 - **Hémopathie associée** : à chercher chez l'adulte devant une histiocytose à cellules indéterminées, une histiocytose éruptive généralisée, des xanthogranulomes multiples ou un Erdheim-Chester [4, 13-15].
 - **Fièvre, cytopénies, grosse rate et éruption** : doser la ferritine le jour même. La lymphohistiocytose hémophagocytaire est une urgence vitale [16].
-- **Traitement** : abstention pour les formes qui régressent, exérèse pour les lésions limitées. Aucun essai randomisé n'a été trouvé, hors lymphohistiocytose hémophagocytaire. Presque toutes les prescriptions sont hors AMM.
+- **Traitement** : abstention pour les formes qui régressent, exérèse pour les lésions limitées. Aucun résultat d'essai randomisé n'a été trouvé, hors lymphohistiocytose hémophagocytaire. Presque toutes les prescriptions sont hors AMM.
 - **Inhibiteurs de BRAF et de MEK** : ils sont efficaces, mais aucun des quatre médicaments vérifiés n'a d'indication européenne dans une histiocytose en décembre 2026 [17-19]. La décision se prend en réunion de concertation pluridisciplinaire (RCP) nationale [20].
 - **PNDS** : aucun protocole national ne couvre encore ces maladies. Celui des « histiocytoses de l'adulte » est en cours de rédaction [20].
 
@@ -455,7 +455,7 @@ La RCP nationale des histiocytoses se réunit deux fois par mois, le lundi de 12
 
 ## Traitement | Abstention, exérèse, puis traitements hors AMM
 
-Aucun essai randomisé n'a été trouvé pour ces maladies (recherche PubMed du 22 décembre 2026, hors lymphohistiocytose hémophagocytaire). Les données viennent de cas, de séries et de quelques essais sans comparateur.
+Aucun résultat d'essai randomisé n'a été trouvé pour ces maladies (recherche PubMed du 22 décembre 2026, hors lymphohistiocytose hémophagocytaire). Un essai français, COBRAH (cobimétinib contre placebo), s'est terminé en 2022 sans résultat publié à notre connaissance : voir *Erdheim-Chester (maladie d')*. Les données viennent de cas, de séries et de quelques essais sans comparateur.
 
 ### Principes
 
@@ -525,6 +525,7 @@ La triamcinolone intralésionnelle est parfois utilisée dans le Rosai-Dorfman c
 - **Cobimétinib** : 60 mg/jour, 21 jours sur 28, dans l'essai et le libellé américain ; 18 malades sur 26 sont passés à 40 mg et 5 à 20 mg [75]. La cohorte internationale, conduite en partie en France, a utilisé 20 mg deux fois par jour, 21 jours sur 28 [77]. **Hors AMM.**
 - **Tramétinib** : 2 mg/jour dans la même cohorte [77] ; 0,5 à 1 mg/jour ont suffi chez la plupart des 26 malades d'une série américaine [80]. **Hors AMM.**
 - **Vémurafénib** : 960 mg deux fois par jour dans l'Erdheim-Chester *BRAF* V600. Les 22 malades de l'essai ont tous dû baisser à 720 mg ou à 480 mg deux fois par jour, sans perte d'efficacité [78]. **Hors AMM.**
+- **Pénurie de vémurafénib** : depuis octobre 2026, l'[ANSM](https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zelboraf-240-mg-comprime-pellicule-vemurafenib) demande de ne débuter aucun nouveau traitement par vémurafénib. Les stocks sont réservés aux malades déjà traités ; une rupture est attendue de mars à septembre 2027.
 
 ### Surveillance
 
