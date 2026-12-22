@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node --max-old-space-size=1024 node_modules/astro/bin/astro.mjs build",
     "start": "node server.mjs",
     "check": "astro check",
     "test": "node --test \"tests/*.test.mjs\"",

@@ -40,6 +40,8 @@ const modeleFiche = z.object({
   misAJour: z.coerce.date().optional(),
 });
 
+// retainBody: false : le texte source des fiches n'est lu par aucune page. Le garder doublait la mémoire de la construction
+// (échecs chez Clever Cloud le 22/12/2026, au-delà de 106 fiches détaillées).
 const fiches = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/fiches', retainBody: false }),
   schema: modeleFiche,
