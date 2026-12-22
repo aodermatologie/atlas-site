@@ -319,6 +319,8 @@ Elle est légitime dans une forme récente et limitée, si le patient l'accepte 
 > - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
 > - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
 
+**Pourquoi le geste n'est pas abandonné dans la pelade.** Le RCP français écrit « non recommandée » dans les mises en garde : ce n'est pas une contre-indication. Les cas publiés sont peu nombreux, et la [recommandation britannique](https://cdn.bad.org.uk/uploads/2021/12/09094658/Alopecia-areata-living-guideline-Presentation.pdf) garde ces injections parmi les options de première intention de l'adulte atteint d'une forme limitée à modérée. La décision se prend donc au cas par cas, avec un patient informé et une trace dans le dossier. L'abstention surveillée et le dermocorticoïde de classe IV sont des choix légitimes, à préférer en région temporale, chez un patient qui n'a qu'un œil fonctionnel ou s'il refuse le risque (avis de rédaction).
+
 Elles sont le traitement de choix des plaques limitées de l'adulte pour les consensus espagnol et asiatique [8, 27] ; la recommandation allemande les propose dans les formes légères et modérées, avec une recommandation faible [11]. Elles ne préviennent pas l'apparition d'autres plaques et ne conviennent pas aux formes rapidement extensives, totales ou universelles [1].
 
 | Paramètre | Recommandation |
