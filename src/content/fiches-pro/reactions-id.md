@@ -217,7 +217,7 @@ Le tableau commun est une éruption aiguë, très prurigineuse et symétrique, �
 | **Type Gianotti-Crosti** | Papules et plaques prurigineuses | Coudes, genoux, tendons d'Achille | Molluscum contagiosum [13] |
 | **Autres** | Érythème polymorphe, urticaire, scarlatiniforme, psoriasiforme, érysipéloïde, syndrome de Sweet | Variable | Dermatophytose, infection bactérienne ou virale [1, 3] |
 
-Le lien entre érythème annulaire centrifuge et mycose reste incertain : une mycose cutanée était l'affection associée la plus fréquente (48 %) dans une série coréenne de 66 patients, mais les auteurs n'ont pas pu établir de causalité [38].
+Le lien entre érythème annulaire centrifuge et mycose reste incertain : une mycose cutanée était l'affection associée la plus fréquente dans une série coréenne de 66 patients (48 % des 48 patients ayant une affection associée, d'après le résumé), mais les auteurs n'ont pas pu établir de causalité [38].
 
 ### Topographie
 
