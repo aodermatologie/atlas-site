@@ -320,6 +320,8 @@ Les corticoïdes locaux et intralésionnels sont le traitement de base des papul
 
 ### Triamcinolone intralésionnelle
 
+> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+
 C'est le traitement de référence des papules de plus de 3 mm, des nodules et des petites plaques, sur la foi de séries de cas [14, 28].
 
 - **Concentration.** 5 à 40 mg/mL selon l'épaisseur. Une forte concentration agit plus vite mais expose davantage à l'atrophie et à l'hypopigmentation [1, 14]. Une revue réserve les concentrations de plus de 20 mg/mL aux lésions de plus de 3 cm [13].

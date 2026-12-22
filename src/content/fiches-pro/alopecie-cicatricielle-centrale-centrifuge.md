@@ -236,6 +236,8 @@ Aucun médicament n'est approuvé dans la CCCA [45] ; en France (décembre 2026)
 
 ### Injections intralésionnelles de triamcinolone
 
+> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+
 - **Schéma.** Triamcinolone acétonide diluée à 5 à 10 mg/mL, injectée chaque mois en périphérie de la plaque, en général pendant 6 mois au plus [1]. L'AAD indique 6 à 8 mois [42]. La concentration de 5 mg/mL est la plus utilisée [16].
 - **Preuve.** Avis d'experts ; cohérent avec le consensus Delphi [16].
 - **Tolérance.** Atrophie et plages hypopigmentées ; réserver aux surfaces limitées [17].

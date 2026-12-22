@@ -276,6 +276,8 @@ Les traitements locaux soulagent mais ne contrôlent pas seuls la maladie. Les p
 
 ### Injections intralésionnelles de corticoïdes
 
+> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+
 - **Usage.** Triamcinolone acétonide dans les nodules inflammatoires, pour une action rapide sur la douleur et la suppuration [3, 4]. Elles sont probablement plus utilisées que publiées : seuls 2 patients étaient rapportés dans la revue systématique de 2023 [4].
 - **Posologie.** Non standardisée ; 10 mg/ml toutes les 4 semaines dans une observation de jumeaux, associée à l'isotrétinoïne [28].
 - **Effets indésirables.** Atrophie cutanée ; récidive à distance [4].

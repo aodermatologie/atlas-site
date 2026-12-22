@@ -327,6 +327,8 @@ Trétinoïne topique, dithranol à 1 % et antihistaminiques topiques ne sont pas
 
 ### Injections intralésionnelles de corticoïdes
 
+> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+
 - **Indication.** Formes actives (érythème, squames, test de traction positif) ou progression documentée même sans inflammation visible, au stade initial plutôt qu'au stade cicatriciel (consensus SOFFIA). Pour le consensus espagnol, en cas d'inflammation modérée ou sévère, en plus du traitement local [9, 10].
 - **Produit.** Acétonide de triamcinolone, préféré pour son efficacité [10].
 - **Concentrations : divergence entre consensus.**

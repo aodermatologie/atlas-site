@@ -305,6 +305,8 @@ Aucun traitement n'a fait l'objet d'un essai randomisé dans l'AT ; les données
 
 ### Injections intralésionnelles de triamcinolone
 
+> [!PRECAUTION] **Injection à la tête (cuir chevelu, visage, lèvres).** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) signale plusieurs cas de cécité après injection intralésionnelle à la tête et **ne recommande pas cette voie**. Son indication cutanée se limite aux chéloïdes. Les recommandations et les séries citées ici l'emploient pourtant : geste hors AMM, décidé au cas par cas, après information écrite du patient, par un opérateur entraîné. Pour limiter le risque (avis d'expert) : aspirer avant d'injecter, injecter lentement de petites quantités, rester à distance de l'œil, arrêter à la moindre douleur vive ou pâleur. Toute baisse de vision est une urgence ophtalmologique. Spécialité en tension d'approvisionnement en ville en décembre 2026.
+
 - Indication : AT précoce à intermédiaire avec inflammation, sur de petites surfaces [16, 18].
 - Protocole publié : triamcinolone acétonide 5 mg/mL dans les zones de faible densité de la lisière fronto-temporale, toutes les 6 à 8 semaines, 3 séances [18].
 - Résultat : augmentation visible de la densité chez les 6 patientes après la première ou la deuxième séance, sans effet indésirable grave (série rétrospective de 6 femmes afro-américaines) [18].
