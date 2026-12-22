@@ -8,7 +8,7 @@ sources:
   - titre: "Chéilite de Miescher (fiche thématique, Annales de dermatologie et de vénéréologie)"
     organisme: "Plantier F., en accès libre sur le site de la SFD"
     annee: 2016
-    url: https://www.sfdermato.org/upload/groupe/bloc/file/cheleite-de-miescher.pdf
+    url: https://doi.org/10.1016/j.annder.2016.03.005
   - titre: "Thalidomide : cadre de prescription compassionnelle"
     organisme: ANSM
     annee: 2025
@@ -428,7 +428,7 @@ Il n'existe pas de recommandation internationale [7]. Ce tableau est une proposi
 
 ## Références | 60 références
 
-1. Plantier F. Chéilite de Miescher. Ann Dermatol Venereol. 2016;143(6-7):486-9. doi:10.1016/j.annder.2016.03.005. PMID: 27259394. [Texte intégral, site de la SFD](https://www.sfdermato.org/upload/groupe/bloc/file/cheleite-de-miescher.pdf)
+1. Plantier F. Chéilite de Miescher. Ann Dermatol Venereol. 2016;143(6-7):486-9. doi:10.1016/j.annder.2016.03.005. PMID: 27259394. [Lien](https://doi.org/10.1016/j.annder.2016.03.005)
 2. Centre de référence des angiœdèmes (CREAK), filière MaRIH. Angioedème héréditaire : diagnostic et prise en charge chez l'adulte et chez l'enfant. Protocole national de diagnostic et de soins (PNDS). Février 2024. Consulté le 22 décembre 2026. [HAS](https://has-sante.fr/jcms/p_3297816/fr/angioedemes-hereditaires-diagnostic-et-prise-en-charge-de-l-adulte-et-de-l-enfant) ; [PDF](https://www.has-sante.fr/upload/docs/application/pdf/2024-06/pnds_angioedeme_2024-070524pretenvoijuincorr.pdf)
 3. Wiesenfeld D, Ferguson MM, Mitchell DN, MacDonald DG, Scully C, Cochran K, et al. Oro-facial granulomatosis--a clinical and pathological analysis. Q J Med. 1985;54(213):101-13. PMID: 3975343. [Lien](https://pubmed.ncbi.nlm.nih.gov/3975343/)
 4. Troiano G, Dioguardi M, Giannatempo G, Laino L, Testa NF, Cocchi R, et al. Orofacial granulomatosis: clinical signs of different pathologies. Med Princ Pract. 2015;24(2):117-22. doi:10.1159/000369810. PMID: 25592641. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5588207/)
