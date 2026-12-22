@@ -320,6 +320,7 @@ Les pourcentages viennent de séries dermatologiques de 42 et 185 patients, où 
 ### Photosensibilité du vémurafénib
 
 - **Fréquence** : 35 à 63 % des patients, avec environ 10 % de grade 3 (bulles) [9]. Elle est exceptionnelle avec le dabrafénib (0,8 %) [36].
+- **Pénurie** : depuis octobre 2026, l'[ANSM](https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zelboraf-240-mg-comprime-pellicule-vemurafenib) demande de ne débuter aucun nouveau traitement par vémurafénib. Les stocks sont réservés aux malades déjà traités ; une rupture est attendue de mars à septembre 2027.
 - **Mécanisme** : phototoxicité aux UVA, qui traversent les vitres. Érythème douloureux dans les heures qui suivent une exposition même brève, y compris à travers la vitre d'une voiture [9, 10].
 - **Prévention** : écran à large spectre UVA-UVB et baume à lèvres d'indice au moins 30 selon le RCP, 50 selon la SFD ; vêtements couvrants, éviction de 11 h à 16 h [7, 10].
 - **Conduite** : grade 1, renforcer la photoprotection ; grade 2, dermocorticoïde, et adaptation de la dose si l'atteinte est intolérable ; grade 3, suspension et corticothérapie orale courte [7, 21]. En cas de récidive, une association sans vémurafénib se discute avec l'oncologue.
