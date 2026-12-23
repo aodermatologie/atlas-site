@@ -314,7 +314,7 @@ La confusion est réelle. Huit membres d'une ferme turque atteints d'orf avaient
 
 1. **Gants**, hygiène des mains, précautions standard. Pas de transmission entre humains documentée.
 2. **Prélever**, en prévenant le laboratoire : la manipulation expose le personnel. Hémocultures en cas de fièvre.
-3. **Commencer l'antibiotique sans attendre.** Adulte, forme cutanée sans gravité, par voie orale : ciprofloxacine 500 mg toutes les 12 heures, **ou** doxycycline 100 mg toutes les 12 heures. Femme enceinte : ciprofloxacine, même dose. Enfant : ciprofloxacine 10 à 15 mg/kg toutes les 12 heures, sans dépasser 1 g/j. Les deux médicaments ont le charbon dans leur AMM [53]. Durée à fixer avec l'infectiologue.
+3. **Commencer l'antibiotique sans attendre.** Adulte, forme cutanée sans gravité, par voie orale : ciprofloxacine 500 mg toutes les 12 heures, **ou** doxycycline 100 mg toutes les 12 heures. Femme enceinte : ciprofloxacine, même dose. Enfant : ciprofloxacine 10 à 15 mg/kg toutes les 12 heures, sans dépasser 1 g/j. Les deux médicaments ont le charbon dans leur AMM [53]. Durée de la forme simple : 7 à 10 jours, à confirmer avec l'infectiologue. Voir **Charbon cutané**.
 4. **Signaler à l'ARS sans délai**, dès la suspicion.
 5. **Appeler le CNR Charbon** : 06 30 55 70 15.
 6. **Fièvre, œdème du visage ou du cou, sepsis** : centre 15, hôpital, voie veineuse en association.
