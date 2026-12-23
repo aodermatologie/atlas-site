@@ -406,11 +406,11 @@ Sources : [8, 19] et avis de rédaction.
 
 - **Reconnaître** : femme, atteinte des deux jambes, pieds respectés, douleur ou sensibilité, ecchymoses faciles, pas de godet, pas de signe de Stemmer [39]. Aucun examen ne le confirme à lui seul [62].
 - **Fréquence** : inconnue en France ; les estimations vont de moins de 1 % à 12 % des femmes [62].
-- **Traitement** : activité physique, compression pour la douleur, contrôle du poids. Le drainage et la compression n'enlèvent pas la graisse [62].
+- **Traitement** : activité physique, compression pour la douleur, prise en charge d'une obésité associée sans promesse sur la forme des jambes. Le drainage et la compression n'enlèvent pas la graisse [62].
 - **Liposuccion** : dans un essai randomisé allemand de 410 femmes, la douleur avait baissé d'au moins 2 points sur 10 à un an chez 68 % des opérées, contre 8 % sans chirurgie. Les événements graves étaient plus fréquents (8 contre 3 %) [63].
 - **En France** : pas de prise en charge spécifique par l'assurance maladie en décembre 2026. Une aide individuelle peut être demandée à la caisse, et un dossier à la maison départementale des personnes handicapées. Un lymphœdème doit être écarté avant toute liposuccion [64].
 
-Le lipœdème n'a pas encore de fiche dans l'Atlas.
+Voir **Lipœdème**.
 
 ## Œdèmes médicamenteux | Regarder l'ordonnance avant d'ajouter un diurétique
 
