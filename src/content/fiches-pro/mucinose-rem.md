@@ -267,7 +267,7 @@ Aucune recommandation n'existe. Ce tableau est un avis de rédaction. Il reprend
 | **TSH** | Tous | Association la mieux étayée, examen simple |
 | **Créatinine, protéinurie sur échantillon** | Tous | Néphrite lupique ; dose d'hydroxychloroquine |
 | **Transaminases** | Avant un traitement général | Base de comparaison |
-| **Glycémie à jeun ou HbA1c** | Facteurs de risque, corticoïde prévu, peau cartonnée du dos | Diabète, sclérœdème |
+| **Glycémie à jeun** | Facteurs de risque, corticoïde prévu, peau cartonnée du dos | Diabète, sclérœdème |
 | **Électrophorèse et immunofixation** | Peau épaissie, papules cireuses, neuropathie | Scléromyxœdème, sclérœdème |
 | **CPK** | Faiblesse ou myalgies | Myosite |
 | **Sérologie VIH** | À proposer à tout adulte jamais testé ; formes étendues | Cas publiés |
