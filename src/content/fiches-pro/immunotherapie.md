@@ -253,7 +253,7 @@ Le prurit est l'une des toxicités cutanées les plus fréquentes ; il est isol�
 | Grade (CTCAE v5.0) | Conduite de l'EADV [1] | Immunothérapie |
 | --- | --- | --- |
 | 1 | Émollient sans parfum ; dermocorticoïde très fort ou fort (classe IV ou III) sur les zones atteintes ; antihistaminique non sédatif (cétirizine 10 mg ou loratadine 10 mg/j) | Poursuivre |
-| 2 | Idem ; remplacer l'antihistaminique par la gabapentine (100 à 300 mg, 3 fois par jour) ou la prégabaline (50 à 100 mg, 3 fois par jour), à dose progressive | Poursuivre |
+| 2 | Idem ; remplacer l'antihistaminique par la gabapentine (100 à 300 mg, 3 fois par jour) ou la prégabaline (50 à 100 mg, 3 fois par jour), à dose progressive, en commençant bas : 100 à 300 mg le soir pour la première, 25 à 75 mg le soir pour la seconde (voir « Prurit chronique et prurigo nodulaire ») | Poursuivre |
 | 2 persistant | Aprépitant (125 mg à J1, 80 mg à J3 et J5 ; niveau V, grade C) ou omalizumab 300 mg toutes les 4 semaines (niveau IV, grade B) | Poursuivre |
 | 3 | Prednisone 0,5 à 1 mg/kg/j sur 14 jours dégressifs, gabapentinoïde ; omalizumab en cas d'échec | Suspendre jusqu'au grade ≤ 1 |
 
