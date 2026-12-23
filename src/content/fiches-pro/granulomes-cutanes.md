@@ -338,7 +338,7 @@ Donner en échange l'âge, le siège, la durée, les voyages, les traitements et
 | Papules nécrotiques, signes ORL, pulmonaires ou rénaux | ANCA, bandelette urinaire, créatinine |
 | Douleurs articulaires, dermatite interstitielle | Facteur rhumatoïde, anti-CCP, anticorps antinucléaires |
 | Lésions anogénitales ou orales, signes digestifs | Calprotectine fécale, avis gastro-entérologique |
-| Tibias, plaques jaunes | Glycémie à jeun ou HbA1c |
+| Tibias, plaques jaunes | Glycémie à jeun (HAS 2025 : l'HbA1c n'est pas recommandée pour dépister) |
 | Plaques jaunes des paupières | Immunofixation, avis hématologique si pic |
 | Infections à répétition, enfant | Dosage des immunoglobulines, phénotypage lymphocytaire, avis d'immunologie |
 
