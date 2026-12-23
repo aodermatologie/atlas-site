@@ -212,7 +212,7 @@ Le diagnostic est clinique : érosions, macération, enduit jaune-vert, odeur, �
 | Examen | Quand |
 |---|---|
 | **Aucun** | Forme localisée, sans fièvre ni terrain à risque |
-| **Glycémie ou HbA1c** | Forme récidivante ou sévère ; diabète non dépisté |
+| **Glycémie à jeun** | Forme récidivante ou sévère ; diabète non dépisté |
 | **NFS** | Fièvre, nécrose, immunodépression : recherche d'une neutropénie |
 | **CRP, créatinine** | Dermohypodermite sévère, hospitalisation, avant une fluoroquinolone |
 | **Radiographie du pied** | Suspicion d'ostéite. À refaire à 2 à 4 semaines si le premier cliché est normal et le doute fort [27] |
