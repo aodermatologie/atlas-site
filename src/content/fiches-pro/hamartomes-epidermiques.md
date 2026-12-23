@@ -384,7 +384,7 @@ L'acitrétine réduit l'hyperkératose des formes étendues tant qu'elle est pri
 | --- | --- | --- | --- | --- |
 | **Sirolimus topique** | mTOR ; formes *FGFR3*, *HRAS*, ILVEN | 0,1 à 1 %, une à deux fois par jour | Huit patients publiés, tous améliorés en 2 semaines à 3 mois ; effet insuffisant chez l'un d'eux, relayé par l'évérolimus topique ; une irritation [19, 58]. Cas isolés, biais de publication probable | Hors AMM. Hyftor, gel à 0,2 %, a une AMM limitée aux angiofibromes de la sclérose tubéreuse dès 6 ans [14] |
 | **Sirolimus oral** | mTOR ; syndrome *HRAS* | Non précisée dans le résumé lu | Un enfant de 10 ans : fermeture des paupières restaurée [38] | Hors AMM [14] |
-| **Alpélisib oral** | PI3Kα ; **PROS grave** | Dès 2 ans : 50 mg par jour ; possible 125 mg par jour dès 6 ans après 24 semaines ; adulte 250 mg par jour (schéma américain) [59] | Réponse radiologique à 24 semaines chez 27 % de 37 patients (étude à un bras) [59] | **AMM européenne conditionnelle du 15 juillet 2026**, formes graves ou menaçant la vie, dès 2 ans [14]. Doses à vérifier dans le RCP européen, non consulté pour cette fiche |
+| **Alpélisib oral** | PI3Kα ; **PROS grave** | Dès 2 ans : 50 mg par jour ; possible 125 mg par jour dès 6 ans après 24 semaines ; adulte 250 mg par jour : mêmes doses dans le résumé européen, vérifié pour la fiche « PROS » [59] | Réponse radiologique à 24 semaines : 27 % de 37 patients pour l'agence américaine, qui exige une confirmation [59] ; 12 sur 32 (37,5 %) dans le résumé européen. Étude sans témoin ; l'essai contre placebo a manqué son critère principal | **AMM européenne conditionnelle du 15 juillet 2026**, formes graves ou menaçant la vie, dès 2 ans [14]. Détail et surveillance : fiche PROS |
 | **Tramétinib topique** | MEK ; *KRAS* p.Gly12Asp | Crème à 1 %, deux fois par jour, 16 mois | Un enfant : moins de prurit, lésions amincies [51]. Effet minime chez une patiente *EGFR* [28] | Préparation hors AMM |
 | **Tramétinib oral** | MEK ; *HRAS* avec hypophosphatémie sévère | 0,025 mg/kg par jour | Un enfant : phosphatémie normalisée, aspect de la peau amélioré [46] | Hors AMM [14] |
 | **Sélumétinib oral** | MEK ; *KRAS* p.Gly12Asp | Dose pédiatrique de la neurofibromatose 1 | Un enfant suivi plus de 2 ans : lésions plus claires, plus plates et plus petites [60] | Hors AMM ; Koselugo est réservé aux neurofibromes plexiformes [14] |
@@ -398,7 +398,7 @@ L'acitrétine réduit l'hyperkératose des formes étendues tant qu'elle est pri
 
 - L'indication européenne vise les manifestations graves du spectre PROS, pas une lésion cutanée isolée mutée sur *PIK3CA* [14].
 - En France, le médicament a d'abord été fourni par accès dérogatoire dès 2015. Au 12 novembre 2025, 323 patients étaient inclus dans le programme, dont 180 enfants. Les effets indésirables les plus fréquents étaient cutanés (20,1 %), digestifs (19,0 %) et métaboliques (18,5 %) [61]. Surveiller la glycémie.
-- Le remboursement de Vijoice n'est pas établi à la date de cette fiche : aucun avis de la HAS n'a été trouvé.
+- Le programme d'accès compassionnel français a pris fin le 7 décembre 2026. Aucun avis de la HAS, prix ni remboursement n'a été trouvé au 23 décembre 2026 : demander le circuit au centre de référence.
 
 ### Inhibiteurs de MEK : surveillance
 
