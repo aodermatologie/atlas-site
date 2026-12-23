@@ -204,7 +204,7 @@ Une métastase est suspectée avant l'histologie dans 58 % des cas dans un servi
 | **Angiosarcome** | Plaque ecchymotique du cuir chevelu ou du sein irradié | CD31, ERG, cytokératines. Fiche « Angiosarcomes cutanés » |
 | **Pelade, alopécie cicatricielle** | Plaque indurée, télangiectasies, antécédent de cancer du sein | Trichoscopie, biopsie au bord. Fiche « Alopécie areata » |
 | **Chéloïde, granulome sur fil** | Nodule qui grossit après 6 mois ou à distance de la cicatrice | Biopsie. Fiche « Chéloïdes et cicatrices hypertrophiques » |
-| **Endométriose de cicatrice** | Cicatrice de césarienne, douleur au moment des règles | Échographie, histologie |
+| **Endométriose de cicatrice** | Cicatrice de césarienne ; douleur souvent, mais pas toujours, rythmée par les règles. Voir **Endométriose cutanée** | Échographie, histologie |
 | **Érythème annulaire centrifuge** | Anneaux fixes du thorax, infiltrés | Biopsie avec D2-40 |
 | **Lymphangiectasies** | Pseudo-vésicules sur sein opéré | Biopsie. Fiche « Malformations lymphatiques kystiques » |
 | **Eczéma du mamelon ou de l'aréole** | Unilatéral, résiste au dermocorticoïde | Biopsie. Fiche « Paget mammaire et extramammaire (maladie de) » |
