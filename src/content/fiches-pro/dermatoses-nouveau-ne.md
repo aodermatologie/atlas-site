@@ -360,7 +360,7 @@ Un purpura néonatal impose un hémogramme le jour même. Des papules et des nod
 | Étape | Examens |
 | --- | --- |
 | **Le jour même** | Hémogramme avec frottis et réticulocytes, groupe sanguin et test de Coombs direct, coagulation, bilan hépatique |
-| **Dans les 48 heures** | PCR du cytomégalovirus dans l'urine, avant 3 semaines de vie (voir la fiche « Infections à CMV : manifestations cutanéo-muqueuses ») ; sérologies de la mère et de l'enfant : syphilis, toxoplasmose, rubéole |
+| **Dans les 48 heures** | PCR du cytomégalovirus dans l'urine, avant 3 semaines de vie (voir la fiche « Infections à CMV : manifestations cutanéo-muqueuses ») ; sérologies de la mère et de l'enfant : syphilis (le jour même si elle est suspectée, fiche « Syphilis »), toxoplasmose, rubéole |
 | **Dans la semaine** | **Biopsie d'un nodule** avec immunohistochimie, échographie de l'abdomen, catécholamines urinaires |
 | **Selon le résultat** | Myélogramme, imagerie, oncologue pédiatre |
 
