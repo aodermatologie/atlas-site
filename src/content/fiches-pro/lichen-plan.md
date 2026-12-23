@@ -683,7 +683,7 @@ Quand la peau guérit et que la bouche persiste, traiter la bouche pour elle-mê
 
 **Candidose** : 14 % des malades en font une sous corticoïde buccal. La prévention systématique ne change rien dans une étude de 315 dossiers [95] ; un petit essai montre l'inverse avec le miconazole : aucun cas contre 5 sur 15 [96]. **Avis de rédaction** : pas de prévention pour tous. Prévenir le malade, traiter dès que la bouche brûle à nouveau ; prévention chez le porteur de prothèse, le diabétique ou l'immunodéprimé. Le miconazole en gel buccal est contre-indiqué avec les antivitamines K [60]. Doses : voir **Candidoses cutanéo-muqueuses**.
 
-**Douleur** : lidocaïne en crème buccale à 2 % (Dynexan), 0,5 g, 4 fois par jour au plus, avant les repas ; AMM, remboursée à 30 % [60]. Risque de morsure et de fausse route. Voir **Lésions buccales**.
+**Douleur** : lidocaïne en crème buccale à 2 % (Dynexan), 0,5 g, 4 fois par jour au plus, à distance des repas ; AMM, remboursée à 30 % [60]. Risque de morsure et de fausse route. Voir **Lésions buccales**.
 
 ### Lichen génital
 
