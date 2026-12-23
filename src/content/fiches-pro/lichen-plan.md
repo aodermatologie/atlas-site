@@ -591,6 +591,7 @@ C'est le seul traitement général de la peau à disposer d'un essai positif con
 - **Une seule prise par semaine, jour écrit en toutes lettres** : la prise quotidienne par erreur peut tuer.
 - Acide folique, hémogramme, bilan hépatique et rénal. Contraception pendant le traitement et 6 mois après chez la femme, 3 mois après chez l'homme [78].
 - Contre-indiqué avec l'acitrétine [6].
+- **Bouche ulcérée** : le RCP contre-indique le méthotrexate en cas de stomatite ou d'ulcères actifs de la bouche [78]. Son emploi dans le lichen buccal érosif s'en écarte donc : avis spécialisé, bénéfice et risque notés dans le dossier.
 
 ### Hydroxychloroquine
 
