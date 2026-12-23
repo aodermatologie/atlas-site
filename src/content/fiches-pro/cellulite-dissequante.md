@@ -199,7 +199,7 @@ La trichoscopie aide au diagnostic précoce, oriente la biopsie et précise le s
 |---|---|
 | Teigne inflammatoire (kérion) | Enfant, mais aussi adolescent et adulte jeune ; examen mycologique positif (*Trichophyton tonsurans*) ; guérison sans cicatrice sous antifongique [12, 44] |
 | Folliculite décalvante | Autre alopécie cicatricielle neutrophilique, souvent du vertex ; pustules folliculaires, croûtes et touffes de cheveux (signe trichoscopique le plus distinctif), rôle de *S. aureus* ; pas de nodules abcédés ni de fistules interconnectées [1] |
-| Nodule alopéciant et aseptique (pseudokyste) | Nodule unique ou peu nombreux de l'occiput, alopécie non cicatricielle, ponction aseptique, guérison sous doxycycline 100 mg/j en 3 mois [39] |
+| Nodule alopéciant et aseptique (pseudokyste) | Nodule unique ou peu nombreux de l'occiput, alopécie non cicatricielle, ponction aseptique, guérison sous doxycycline 100 mg/j pendant 3 mois chez 8 malades sur 15 [39] |
 | Acné chéloïdienne de la nuque | Papules et plaques fibreuses de la nuque et de la lisière occipitale ; pas d'abcès profond ni de fistule ; peut coexister avec la CD [1, 38] |
 | Kyste épidermoïde ou trichilemmal | Nodule isolé, non inflammatoire ; l'échographie distingue le kyste des collections reliées aux follicules [36, 42] |
 | Lichen plan pilaire, lupus discoïde, alopécie cicatricielle centrale centrifuge | Pas de pustule ni de suppuration ; infiltrat lymphocytaire en histologie [1] |
