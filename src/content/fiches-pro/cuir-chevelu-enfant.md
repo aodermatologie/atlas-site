@@ -256,6 +256,7 @@ Ce n'est pas une maladie mais une réaction du cuir chevelu. Dans une série de 
 - **Traitement** : seuls les enfants porteurs de poux vivants sont traités. Diméticone en lotion, avec peigne fin, et nouvelle application entre J7 et J10 [47]. Le malathion n'est plus commercialisé depuis 2018 [46] et aucune pyréthrine anti-poux ne figure dans la base publique des médicaments en décembre 2026. Échec prouvé, dose et statut de l'ivermectine : fiche « Pédiculoses ».
 - **École** : pas d'éviction ; examiner la fratrie et les camarades (fiche « Pédiculoses »).
 - Devant un impétigo de la nuque, chercher des poux.
+- **« Lentes » qui résistent à un traitement anti-poux bien fait** : penser à la piedra blanche, surtout chez la fille aux cheveux longs. Le nodule entoure la tige, et l'examen direct du cheveu fait le diagnostic (fiche « Piedra blanche »).
 
 ### Pustulose éosinophilique du nourrisson
 
