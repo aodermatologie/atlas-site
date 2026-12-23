@@ -723,7 +723,7 @@ Certains allèles HLA de classe I multiplient le risque de toxidermie grave. Un 
 - **Allopurinol en Europe** : 55 % des patients d'origine européenne atteints d'une nécrolyse due à l'allopurinol portaient HLA-B\*58:01 (étude RegiSCAR). Un test négatif n'exclut donc pas le risque [74].
 - **Oxcarbazépine** : le PNDS recommande aussi HLA-B\*15:02 dans les populations à risque [2].
 - **Remboursement** : les PNDS signalent que les dépistages HLA-B\*15:02 et HLA-B\*58:01 ne sont pas remboursés en ville [2, 3].
-- **Prévention par la dose** : allopurinol, début à 100 mg/j, augmentation tous les 1 à 2 mois [10] ; lamotrigine chez l'adulte, 25 mg/j pendant 2 semaines puis 50 mg/j pendant 2 semaines, à réduire de moitié avec le valproate (12,5 puis 25 mg/j) [22].
+- **Prévention par la dose** : allopurinol, début à 100 mg/j (50 mg/j si le débit de filtration est de 30 à 60 mL/min, à éviter en dessous de 30 [86]), augmentation tous les 1 à 2 mois [10] ; lamotrigine chez l'adulte, 25 mg/j pendant 2 semaines puis 50 mg/j pendant 2 semaines, à réduire de moitié avec le valproate (12,5 puis 25 mg/j) [22].
 
 ## Prévenir la récidive | Contre-indication, carte, déclaration
 
@@ -782,7 +782,7 @@ L'érythème est moins visible sur une peau de phototype V ou VI. Il paraît vio
 
 - L'incidence de la nécrolyse est de 13,7 par million après 65 ans, contre 3,9 entre 20 et 64 ans (France, 2003-2016) [19]. L'âge est un facteur indépendant de décès [6].
 - L'érythème pigmenté fixe bulleux généralisé est une maladie du grand âge en Europe [15].
-- Avant l'allopurinol, vérifier la fonction rénale et l'indication, et débuter à 100 mg/j [10].
+- Avant l'allopurinol, vérifier la fonction rénale et l'indication, et débuter à 100 mg/j, ou 50 mg/j si le débit de filtration est de 30 à 60 mL/min [10, 86].
 - Polymédication : relire toute l'ordonnance et supprimer ce qui n'est plus utile.
 - Une pemphigoïde chez un sujet âgé diabétique fait chercher une gliptine [63].
 
@@ -820,7 +820,7 @@ Tous les cas : déclaration, courrier au médecin traitant, carte d'allergie si 
 - **Associations** : Amalyste pour les patients atteints de Stevens-Johnson et de Lyell [2].
 - **Droits** : prise en charge à 100 % hors liste et indemnisation de l'accident médicamenteux à évoquer dès la sortie, car les délais sont courts [23].
 
-## Références | 85 références
+## Références | 86 références
 
 1. Ingen-Housz-Oro S. Identification des toxidermies médicamenteuses. Rev Prat. 2023;73(3):307-13. [Lien](https://www.larevuedupraticien.fr/article/identification-des-toxidermies-medicamenteuses)
 2. Centre de référence des dermatoses bulleuses toxiques et toxidermies graves TOXIBUL. Nécrolyse épidermique de l'adulte (syndromes de Stevens-Johnson et de Lyell). Protocole national de diagnostic et de soins (PNDS), mise à jour 2023. [PNDS](https://www.has-sante.fr/upload/docs/application/pdf/2023-11/pnds_lyell_2023_version_finale_has.pdf) ; [page HAS](https://www.has-sante.fr/jcms/c_1012735/fr/necrolyse-epidermique-de-l-adulte-syndromes-de-stevens-johnson-et-de-lyell)
@@ -907,3 +907,4 @@ Tous les cas : déclaration, courrier au médecin traitant, carte d'allergie si 
 83. Grewal A, Pei S, Kuraitis D. Generalized fixed drug eruptions in skin of color. Int J Womens Dermatol. 2025;11(3):e231. doi:10.1097/JW9.0000000000000231. PMID: 41058611. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC12499741/)
 84. Base de données publique des médicaments. Résumé des caractéristiques du produit : Mynocine 100 mg (minocycline), gélule. Consulté le 22 décembre 2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/60929447/extrait)
 85. Sharma AN, Hedayati B, Mesinkovska NA, Worswick S. Stevens-Johnson syndrome and toxic epidermal necrolysis in pregnant patients: A systematic review. Int J Womens Dermatol. 2020;6(4):239-247. doi:10.1016/j.ijwd.2020.04.002. PMID: 33015279. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7522894/)
+86. Agence nationale de sécurité du médicament et des produits de santé (ANSM). Fébuxostat 80 mg (Adenuric et génériques) : recommandations pour l'ajustement des traitements. 30 janvier 2026, mis à jour le 2 avril 2026, consulté le 24 décembre 2026. [PDF](https://ansm.sante.fr/actualites/impression/5663)
