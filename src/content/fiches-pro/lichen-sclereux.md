@@ -405,7 +405,7 @@ Les cicatrices sont fréquentes, les sténoses sont évitables, le cancer est ra
 | **À 10 ans, avec VIN associée** | 18,8 % | [7] |
 | **À 10 ans selon l'âge au diagnostic** | 1,8 % avant 50 ans ; 3 % de 50 à 70 ans ; 5,9 % à 70 ans ou plus | [7] |
 | **Par rapport à la population générale** | 16 fois plus au Danemark ; 34 fois plus en Finlande, chez des femmes hospitalisées | [12, 60] |
-| **VIN différenciée** | 50 % à 10 ans | [61] |
+| **VIN différenciée** | 50 % à 10 ans, sur 12 femmes seulement | [61] |
 
 - **Dit simplement** : sur 100 femmes sans précancer suivies 10 ans, environ 3 auront un cancer de la vulve.
 - **La VIN différenciée est l'étape intermédiaire.** Plaque unique, épaisse ou érodée, sur un lichen scléreux. Elle s'opère, sans laser ni imiquimod [50]. Voir **Lésions génitales de la femme**.
