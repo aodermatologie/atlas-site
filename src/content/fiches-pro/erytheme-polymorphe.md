@@ -320,7 +320,7 @@ L'IFD n'est pas spécifique : corps apoptotiques marqués, C3 granuleux à la jo
 | **Aphtose** | Ulcérations rondes à fond jaune et halo rouge, sans phase bulleuse ni atteinte du versant externe des lèvres ; peau normale. Voir « Aphtes » |
 | **Éruption polymorphe solaire** | Lésions prurigineuses, y compris en cocarde, quelques heures à 2 jours après une exposition, zones découvertes, muqueuses intactes [51]. Voir « Lucite estivale bénigne et lucite polymorphe » |
 | **Syphilis secondaire** | Lésions des paumes, des plantes et des organes génitaux, évolution de plusieurs semaines, plasmocytes à l'histologie [42]. Sérologie au moindre doute |
-| **Syndrome pied-main-bouche de l'adulte** | Vésicules ovales des paumes et des plantes, contage ; PCR entérovirus |
+| **Syndrome pieds-mains-bouche de l'adulte** | Vésicules ovales des paumes et des plantes, contage ; PCR entérovirus |
 
 ## Complications et séquelles | Rares dans l'EP herpétique, fréquentes après une forme à mycoplasme
 
