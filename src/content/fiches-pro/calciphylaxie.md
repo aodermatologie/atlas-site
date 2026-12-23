@@ -346,7 +346,7 @@ misAJour: 2026-12-18
 ### Thiosulfate de sodium intralésionnel
 
 - Injection hebdomadaire de 1 à 3 mL d'une solution à 250 mg/mL dans les lésions actives, chez les patients qui ne tolèrent pas la voie intraveineuse [1, 7]. Quatre patients ainsi traités ont cicatrisé, avec une gêne transitoire à l'injection [59]. Les données d'efficacité restent limitées [1].
-- En France, l'accès compassionnel ne prévoit la voie intralésionnelle (solution à 10 %, au plus 10 g par administration) que pour les calcinoses sous-cutanées ; dans la calciphylaxie, elle sort de ce cadre [13].
+- En France, l'accès compassionnel ne prévoit la voie intralésionnelle (solution à 10 %, au plus 10 g par administration) que pour les calcinoses sous-cutanées de l'adulte et de l'adolescent de plus de 15 ans ; dans la calciphylaxie, elle sort de ce cadre [13].
 
 ### Prévention des traumatismes
 
