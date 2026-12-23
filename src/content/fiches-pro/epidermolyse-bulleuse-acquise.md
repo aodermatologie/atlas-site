@@ -159,7 +159,7 @@ Une pemphigoïde de la tête et du cou qui laisse des cicatrices vise le plus so
 - **Fréquence** : médiane de 7 ans, avec deux pics, la petite enfance et la préadolescence ou l'adolescence [2].
 - **Formes** : inflammatoires dans environ 70 % des cas, avec atteinte muqueuse dans 80 % [2].
 - **Sites** : visage, pourtour de la bouche, plis (aisselles, aines, cou, nombril) et faces d'extension des membres [23].
-- **Confusion** : impétigo, varicelle, herpès, pied-main-bouche, dermatose à IgA linéaire [2].
+- **Confusion** : impétigo, varicelle, herpès, pieds-mains-bouche, dermatose à IgA linéaire [2].
 
 ### Peaux foncées (phototypes V et VI)
 
