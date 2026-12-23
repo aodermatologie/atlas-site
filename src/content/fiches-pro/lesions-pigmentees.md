@@ -456,7 +456,7 @@ L'exérèse complète est l'examen de référence. Elle donne au pathologiste to
 | **Protocole national Xeroderma pigmentosum, 2021** (lésion pigmentée douteuse) | 1 à 2 mm | Non précisée [57] |
 | **Europe (EADO), 2024** | 1 à 3 mm | Lésion entière [12] |
 
-**Deux millimètres** est la cible proposée ici : cette valeur est commune aux trois textes. Aucun texte français ouvert n'impose ce chiffre unique. Ne pas prendre plus large d'emblée : la marge définitive dépend de l'épaisseur mesurée au microscope. Voir la fiche Mélanome.
+**Deux millimètres** est la cible proposée ici : cette valeur est commune aux trois textes. Le cours du Collège des enseignants de dermatologie (2010-2011) la retient pour tout nævus (fiche « Nævus »). Ne pas prendre plus large d'emblée : la marge définitive dépend de l'épaisseur mesurée au microscope. Voir la fiche Mélanome.
 
 ### Geste
 
