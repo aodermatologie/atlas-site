@@ -185,6 +185,7 @@ D'après Limandjaja 2021, le consensus japonais 2018, Lawera 2024 et Walsh 2023 
 |---|---|
 | Dermatofibrosarcome protubérant | Plaque ou nodule ferme d'aspect chéloïdien ; croissance rapide ou absence de plaie cohérente : biopsie [2] |
 | Carcinome épidermoïde, mélanome achromique | Aspect parfois proche d'une chéloïde ou d'une cicatrice hypertrophique ; croissance rapide : biopsie [2] |
+| Endométriose de l'ombilic ou d'une cicatrice de césarienne | Nodule brun ou violet, douloureux, parfois rythmé par les règles ; une « chéloïde » de l'ombilic sans piercing ni cicatrice se biopsie avant toute injection de corticoïde. Voir **Endométriose cutanée** |
 | Pseudolymphome | Peut simuler une chéloïde, en particulier du lobule de l'oreille ; biopsie [2] |
 | Tumeur mixte de la peau, xanthogranulome, léiomyome, dermatofibrome | Nodule ferme sans contexte de plaie cohérent ; biopsie si doute [2] |
 | Sarcoïdose sur cicatrice | Infiltration papuleuse ou nodulaire de cicatrices anciennes, souvent au début d'une sarcoïdose systémique ; observée chez 5,8 % des patients atteints de sarcoïdose dans une série de 728 patients ; granulomes à la biopsie, corps étrangers dans 62 % des cas biopsiés [40] |
