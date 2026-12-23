@@ -207,7 +207,7 @@ Elle montre des zones blanches ou orangées sans structure et des vaisseaux lin�
 |---|---|
 | **Abcès, furoncle** (fiche Abcès cutanés) | Douleur, chaleur, évolution en jours. Échographie : collection lobulée de l'hypoderme, parfois cloisonnée [7] |
 | **Chalazion, orgelet** | Chalazion : nodule du tarse ; en échographie, aspect de kyste à paroi épaisse. Orgelet : douleur aiguë. Un chalazion peut coexister avec le granulome [19, 26] |
-| **Pilomatricome** (fiche Tumeurs annexielles) | Nodule très dur, à facettes, mobile, signe de la tente. Calcifications et cône d'ombre en échographie [7, 18]. Souvent méconnu avant l'exérèse [27] |
+| **Pilomatricome** (voir la fiche) | Nodule très dur, à facettes, mobile, signe de la tente. Calcifications et cône d'ombre en échographie [7, 18]. Souvent méconnu avant l'exérèse [27] |
 | **Kyste épidermoïde** | Nodule arrondi, avec renforcement postérieur et sans flux interne ; flux périphérique s'il est rompu [7] |
 | **Kyste dermoïde** | Petite masse indolore, visible dès la naissance ou la petite enfance [17]. Imagerie avant chirurgie [25] |
 | **Hémangiome infantile** (fiche Hémangiomes infantiles) | Apparition dans les premières semaines de vie, croissance rapide, flux dense et diffus [18] |
