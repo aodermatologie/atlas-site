@@ -122,7 +122,7 @@ La mucinose folliculaire est un point discuté. Le MF folliculotrope de l'enfant
 ### Associations
 
 - **Papulose lymphomatoïde** : présente chez 18 % des enfants d'une série britannique de MF [17]. À l'inverse, 4 des 73 enfants suivis pour une papulose lymphomatoïde dans une cohorte européenne avaient aussi un MF [31]. Voir la fiche *Papulose lymphomatoïde*.
-- **Pityriasis lichénoïde** : associé à 3 des 46 MF pédiatriques de Singapour [8]. Voir la fiche *Pityriasis lichénoïde*.
+- **Pityriasis lichénoïde** : associé à 3 des 46 MF pédiatriques de Singapour [8]. Voir la fiche « Pityriasis lichénoïde (PLEVA, forme chronique) et parapsoriasis ».
 - **Transplantation d'organe** : un antécédent de greffe était associé à une évolution défavorable, à la limite de la signification (HR 10,15 ; IC 95 % 0,98-105) [3].
 
 ## Forme hypopigmentée | La plus fréquente, phénotype CD8, évolution lente
