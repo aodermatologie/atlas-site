@@ -462,7 +462,7 @@ L'imputabilité repose sur la chronologie et la régression à l'arrêt : l'hist
 
 ### Goutte
 
-La panniculite goutteuse est un dépôt d'urate dans l'hypoderme. Elle peut précéder les crises articulaires, et l'uricémie peut être normale [25].
+La panniculite goutteuse est un dépôt d'urate dans l'hypoderme. Elle peut précéder les crises articulaires, et l'uricémie peut être normale [25]. Voir **Goutte : manifestations cutanées (tophus)**.
 
 - **Clinique** : plaques indurées des jambes, parfois des bras, qui évoluent sur des années puis s'ulcèrent et laissent couler un matériel blanc [25].
 - **Terrain** : insuffisance rénale, hypertension, diurétiques [25].
@@ -647,7 +647,7 @@ La dapsone est le premier choix. Les perfusions d'alpha-1-antitrypsine sont plus
 ### Goutte
 
 - **Baisser l'uricémie** sous 300 µmol/L (50 mg/L), à défaut sous 360 [93].
-- **Allopurinol** : commencer à 100 mg/j, augmenter tous les 1 à 2 mois, adapter au rein [73]. Prévenir du risque de toxidermie grave. AMM.
+- **Allopurinol** : commencer à 100 mg/j, ou 50 mg/j si le débit de filtration est de 30 à 60 mL/min ; à éviter en dessous de 30 [99]. Augmenter tous les 1 à 2 mois [73]. Voir **Goutte : manifestations cutanées (tophus)**. Prévenir du risque de toxidermie grave. AMM.
 - **Prévention des crises** : colchicine à faible dose pendant au moins 6 mois [93], soit 0,5 à 1 mg/j [73].
 - Dans la petite série disponible, les lésions reviennent quand le traitement est oublié [25].
 
@@ -735,7 +735,7 @@ Ces délais sont des propositions de rédaction.
 10. Injecter un corticoïde dans une panniculite lupique ou un lymphome.
 11. Laisser sortir un nouveau-né atteint de cytostéatonécrose sans calendrier de dosage du calcium.
 
-## Références | 98 références
+## Références | 99 références
 
 1. Requena L, Yus ES. Panniculitis. Part I. Mostly septal panniculitis. J Am Acad Dermatol. 2001;45(2):163-83; quiz 184-6. doi:10.1067/mjd.2001.114736. PMID: 11464178. [Lien](https://pubmed.ncbi.nlm.nih.gov/11464178/)
 2. Velter C, Lipsker D. [Cutaneous panniculitis]. Rev Med Interne. 2016;37(11):743-750. doi:10.1016/j.revmed.2016.05.008. PMID: 27321570. [Lien](https://pubmed.ncbi.nlm.nih.gov/27321570/)
@@ -835,3 +835,4 @@ Ces délais sont des propositions de rédaction.
 96. Shumer DE, Thaker V, Taylor GA, Wassner AJ. Severe hypercalcaemia due to subcutaneous fat necrosis: presentation, management and complications. Arch Dis Child Fetal Neonatal Ed. 2014;99(5):F419-21. doi:10.1136/archdischild-2014-306069. PMID: 24907163. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4134364/)
 97. Torrelo A, Noguera-Morel L, Hernández-Martín A, Clemente D, Barja JM, Buzón L, et al. Recurrent lipoatrophic panniculitis of children. J Eur Acad Dermatol Venereol. 2017;31(3):536-543. doi:10.1111/jdv.13858. PMID: 27515780. [Lien](https://pubmed.ncbi.nlm.nih.gov/27515780/)
 98. Turner DN, Cortez JL, Garchar ES, Elwood H, Konstantinov NK. Idiopathic lobular panniculitis of pregnancy with resolution following delivery. JAAD Case Rep. 2023;40:126-128. doi:10.1016/j.jdcr.2023.08.031. PMID: 37771353. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10522936/)
+99. Agence nationale de sécurité du médicament et des produits de santé (ANSM). Fébuxostat 80 mg (Adenuric et génériques) : recommandations pour l'ajustement des traitements. 30 janvier 2026, mis à jour le 2 avril 2026, consulté le 24 décembre 2026. [PDF](https://ansm.sante.fr/actualites/impression/5663)
