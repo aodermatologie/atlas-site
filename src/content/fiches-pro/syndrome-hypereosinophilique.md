@@ -610,7 +610,7 @@ Le dermatologue la rencontre plus souvent que le SHE lui-même. Aucune recommand
 
 | Situation | Conduite proposée (avis de rédaction, d'après [87, 94]) |
 | --- | --- |
-| **Avant le traitement** | Hémogramme. Au-dessus de 1 G/L : sérologies parasitaires et selles [24]. Au-dessus de 1,5 G/L : comprendre d'abord |
+| **Avant le traitement** | Hémogramme en cas de séjour tropical, d'eczéma atypique ou d'asthme ; pas de façon systématique. Au-dessus de 1 G/L : sérologies parasitaires et selles [24]. Au-dessus de 1,5 G/L : comprendre d'abord |
 | **Moins de 1,5 G/L, aucun signe** | Poursuivre. Pas de contrôle systématique dans l'eczéma |
 | **1,5 à 5 G/L, aucun signe** | Poursuivre. Interroger (essoufflement, fourmillements, fièvre), examiner la peau. Contrôle à 2 semaines |
 | **Hausse continue, ou plus de 5 G/L** | Troponine, ECG, créatinine, bilan hépatique, CRP, ANCA. Suspendre et demander un avis |
