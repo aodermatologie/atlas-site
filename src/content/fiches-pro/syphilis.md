@@ -407,8 +407,8 @@ Le panel du CNR réunit des sérums de malades déjà diagnostiqués : dans les 
 | **Herpès** | Vésicules puis érosions en bouquet, à contours polycycliques, douleur ; récidives. PCR. « Herpès cutanéo-muqueux » |
 | **Mpox** | Lésions ombiliquées, œdème, fièvre, exposition. PCR. « Mpox (variole du singe) » |
 | **LGV** | Ulcère fugace, puis **bubon qui fistulise**, ou rectite. « Lymphogranulomatose vénérienne » |
-| **Chancre mou** | Ulcères multiples, sales, très douloureux, ganglion inflammatoire ; voyage [11] |
-| **Donovanose** | Ulcère granuleux peu douloureux, extensif ; séjour en zone tropicale [11] |
+| **Chancre mou** | Ulcère le plus souvent unique, parfois multiple, sale, très douloureux, ganglion inflammatoire ; voyage [11]. Voir **Chancre mou et donovanose** |
+| **Donovanose** | Ulcère granuleux peu douloureux, extensif ; séjour en zone tropicale [11]. Voir **Chancre mou et donovanose** |
 | **Aphte, maladie de Behçet** | Ulcère creusant douloureux, aphtes buccaux récidivants. « Aphtes et aphtoses », « Maladie de Behçet » |
 | **Érythème pigmenté fixe, nicorandil** | Prise médicamenteuse, récidive au même endroit. « Toxidermies » |
 | **Carcinome épidermoïde** | Ulcère induré **de plus d'un mois** : biopsie. « Lésions génitales de l'homme », « Lésions génitales de la femme » |
