@@ -54,7 +54,7 @@ La classification usuelle compte quatre types. Beaucoup d'auteurs ajoutent la ca
 | **Dystrophique** (le plus fréquent) | Tissu abîmé avant le dépôt | Normaux | Dermatomyosite, sclérodermie, panniculites, pilomatricome, kystes, piqûres au talon (classées iatrogènes par certains [19]). Fiches « Dermatomyosite », « Sclérodermie systémique », « Nécroses de l'hypoderme » |
 | **Métastatique** | Trop de calcium ou de phosphate, peau saine au départ | Anormaux | Insuffisance rénale, hyperparathyroïdie, excès de vitamine D |
 | **Iatrogène** | Produit riche en calcium ou en phosphate | Le plus souvent normaux | Extravasation de gluconate de calcium, pâte d'électrodes [20]. Anti-FGFR : fiche « Thérapies ciblées : présentation et toxicités cutanées » |
-| **Idiopathique** | Aucune cause trouvée | Normaux | **Nodule calcifié sous-épidermique**, forme « milia-like », calcinose du scrotum (fiche « Lésions génitales de l'homme »), calcinose tumorale à phosphate normal |
+| **Idiopathique** | Aucune cause trouvée | Normaux | **Nodule calcifié sous-épidermique**, forme « milia-like », calcinose du scrotum (fiche « Lésions génitales de l'homme »), calcinose tumorale à phosphate normal. Voir **Calcinoses cutanées** |
 | **Calciphylaxie** | Calcification des petits vaisseaux, nécrose | Variables | Fiche « Calciphylaxie » |
 
 Sources du tableau : [1, 13, 21].
@@ -203,8 +203,8 @@ Les données viennent de cas isolés : elles orientent, elles ne prouvent pas.
 | **Tophus goutteux** | Adulte, goutte ancienne ; matière blanche pâteuse. Prélever dans l'**alcool** : le formol dissout les cristaux [19] | — |
 | **Corps étranger** | Plaie ou jeu avec du sable, du verre, du crayon ; échographie | — |
 | **Chondrodermatite de l'oreille** | Adulte, nodule croûteux **douloureux la nuit**. Exceptionnelle chez l'enfant : un des premiers cas avait une dermatomyosite [19, 49] | « Nodule douloureux de l'oreille » |
-| **Ostéome cutané** | Os dans la peau : plaque ou nodules pierreux ; nourrisson : *GNAS* [16] | — |
-| **Calcinose tumorale** | Grosses masses près des hanches, des coudes, des épaules ; **phosphate élevé** dans la forme familiale ; début dans les vingt premières années [50] | — |
+| **Ostéome cutané** | Os dans la peau : plaque ou nodules pierreux ; nourrisson : *GNAS* [16]. Voir **Calcinoses cutanées** | — |
+| **Calcinose tumorale** | Grosses masses près des hanches, des coudes, des épaules ; **phosphate élevé** dans la forme familiale ; début dans les vingt premières années [50]. Voir **Calcinoses cutanées** | — |
 | **Chéloïde de l'oreille** | Ferme, élastique, déborde une plaie ou un piercing | « Chéloïdes et cicatrices hypertrophiques » |
 | **Xanthomes, xanthélasma** | Plaques ou papules jaunes, souples ; bilan lipidique | « Xanthomes et xanthélasma » |
 | **Calcinose de dermatomyosite** | Nodules ou plaques multiples, faiblesse musculaire, papules des doigts | « Dermatomyosite » |
