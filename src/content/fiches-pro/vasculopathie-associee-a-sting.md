@@ -348,7 +348,7 @@ Les paliers ci-dessous sont une synthèse des propositions du PNDS et de l'EULAR
 ### Rythme et contenu du suivi
 
 - Consultations au moins tous les 3 mois selon l'EULAR et l'ACR [8] ; une à deux fois par an en période stable selon le PNDS, plus souvent en cas de poussée ou sous inhibiteur de JAK [2].
-- À chaque visite : fièvre, examen cutané (vasculopathie acrale, lésions dystrophiques), signes respiratoires (dyspnée, tachypnée, hippocratisme), fatigue, croissance, pression artérielle, VS, CRP, NFS, analyse d'urine, signature interféron si disponible [8].
+- À chaque visite : fièvre, examen cutané (vasculopathie acrale, lésions dystrophiques), signes respiratoires (dyspnée, tachypnée, hippocratisme), fatigue, croissance, pression artérielle, CRP, NFS, analyse d'urine, signature interféron si disponible [8].
 - Poumon : EFR avec DLCO tous les 3 à 6 mois, scanner basse dose selon l'évolution, échocardiographie à la recherche d'une hypertension pulmonaire [8].
 - Sous inhibiteur de JAK : NFS, bilan hépatique, fonction rénale, charge virale BK sang et urines à chaque visite, bilan lipidique, interrogatoire sur les infections [2, 8].
 - Toute modification d'un traitement immunosuppresseur pendant une infection se fait avec le centre expert, car l'arrêt expose à une poussée [8].
