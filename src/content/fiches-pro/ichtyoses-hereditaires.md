@@ -405,6 +405,7 @@ Tableau d'après [1].
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | **Xérose** (dermatite atopique, sujet âgé) | Sécheresse sans vraie squame adhérente, début tardif ou eczéma associé. Voir les fiches « Dermatite atopique » et « Eczéma craquelé » |
+| **Syndrome de Blau** | Petites papules parfois prises pour une ichtyose avant 5 ans, avec arthrite ou œil rouge ; biopsie : granulomes. Examen des yeux sans attendre. Voir « Blau (syndrome de) » |
 | **Ichtyose acquise** | Début à l'âge adulte, pas d'antécédent familial. Voir ci-dessous |
 | **Kératodermie palmoplantaire** | Atteinte limitée aux paumes et aux plantes [1] |
 | **Épidermolyse bulleuse, épidermolyse staphylococcique** (nouveau-né) | Pas d'hyperkératose ; histologie, prélèvements. Voir les fiches correspondantes |
