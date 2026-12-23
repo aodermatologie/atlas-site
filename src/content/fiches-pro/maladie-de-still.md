@@ -285,7 +285,7 @@ Dans une étude de 100 adultes fébriles avec éruption, la maladie de Still ét
 |---|---|---|
 | **Schnitzler (syndrome de)** | Éruption ortiée, fièvre, même histologie | IgM ou IgG monoclonale, douleurs osseuses. Pas de pharyngite ni de ferritine très élevée [30] |
 | **Cryopyrinopathies (CAPS)** | Éruption ortiée, fièvre, CRP élevée | Début dans l'enfance, crises au froid, surdité, œil rouge [41] |
-| **TRAPS** | Fièvre longue, éruption, myalgies | Accès de plus de 7 jours, plaques douloureuses et migratrices des membres, œdème autour des yeux [41]. Fiche « TRAPS (syndrome périodique associé au récepteur du TNF) » |
+| **TRAPS** | Fièvre longue, éruption, myalgies | Accès le plus souvent plus de 7 jours (un tiers sont plus courts), plaques douloureuses et migratrices des membres, œdème autour des yeux [41]. Fiche « TRAPS (syndrome périodique associé au récepteur du TNF) » |
 | **Déficit en mévalonate kinase, fièvre méditerranéenne familiale** | Accès fébriles, arthralgies | Antécédents familiaux, accès depuis l'enfance ; panel génétique après avis d'un centre de référence [3]. Fiches dédiées |
 | **VEXAS (syndrome)** | Fièvre, neutrophiles dans la peau | Homme d'âge mûr, cytopénies, chondrite, vacuoles dans la moelle, mutation *UBA1* [42] |
 | **Sweet (syndrome de)** | Fièvre, polynucléose | Plaques douloureuses et fixes, d'installation brutale. Infiltrat **dense** de neutrophiles [43] |
