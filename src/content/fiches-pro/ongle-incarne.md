@@ -428,7 +428,7 @@ L'alcool dilue le phénol et l'entraîne ; il ne le neutralise pas. Un premier l
 - **Dermocorticoïde du nourrisson** : deux rémissions durables sur quatre enfants en poussée ; le résumé ne donne ni produit ni dose [84]. Prescription par le dermatologue, quelques jours, sans occlusion. Le clobétasol est contre-indiqué avant 2 ans [42].
 - **Anesthésie** : peser l'enfant, écrire la dose avant d'aspirer (3 mg/kg avant 12 ans [10]). Crème anesthésiante avant la piqûre, à compter dans le total. Anesthésie générale si le geste ne peut pas être fait dans le calme.
 - **Avant d'opérer un enfant qui récidive** : radiographie, chaussures, démarche, transpiration.
-- **Mauvais alignement congénital du gros orteil** : ongle triangulaire, épais, dévié en dehors. Ce n'est pas un ongle incarné ; il se corrige seul une fois sur deux [1]. Voir **Pathologie unguéale de l'adulte et de l'enfant**.
+- **Mauvais alignement congénital du gros orteil** : ongle triangulaire, épais, dévié en dehors. Ce n'est pas un ongle incarné ; il se corrige seul une fois sur deux [1], chiffre nuancé par une série de 2026. Voir **Pathologie unguéale de l'adulte et de l'enfant**.
 
 ## Prévenir et informer | Cinq gestes, une feuille
 
