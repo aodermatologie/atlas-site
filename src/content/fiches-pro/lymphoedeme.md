@@ -267,7 +267,7 @@ Pour la HAS, un lymphœdème limité au pied ou à la main est modéré. Un lymp
 | **Bilan cardiaque, hépatique, thyroïdien** | Selon les signes | Œdème bilatéral [1, 3] |
 | **Scanner abdomino-pelvien** (ou échographie) | Forme sans cause de l'adulte, atteinte proximale | Masse, adénopathies [3] |
 | **TEP-scanner, endoscopies** | Forte suspicion de cancer malgré un scanner normal | Récidive, tumeur digestive, linite gastrique [3, 26] |
-| **Lymphoscintigraphie** | Forme primaire à confirmer, doute avec un lipœdème, signe de Stemmer absent | Fixation inguinale ou axillaire absente ou faible, reflux dermique [2, 3] |
+| **Lymphoscintigraphie** | Forme primaire à confirmer, doute avec un lipœdème, signe de Stemmer absent | Fixation inguinale ou axillaire absente ou faible, reflux dermique [2, 3]. Dans le lipœdème, elle peut être un peu anormale sans vrai lymphœdème |
 | **IRM, lympho-IRM** | Malformation, excès de croissance, projet chirurgical | Cartographie des tissus et des lymphatiques [1, 3] |
 | **Lymphographie au vert d'indocyanine** | Centre expert, avant anastomose | Lymphatiques superficiels en temps réel, sans irradiation [1] |
 | **Biopsie cutanée** | Lésion violacée, nodule, ulcère, verrucosité atypique | Angiosarcome, Kaposi, carcinome [6] |
@@ -314,7 +314,7 @@ Pour la HAS, un lymphœdème limité au pied ou à la main est modéré. Un lymp
 
 Dans une étude espagnole de 249 malades, trois signes suffisaient à classer tous les cas : ecchymoses, disproportion entre le haut et le bas du corps, pieds respectés [39]. Ce résultat attend une validation externe.
 
-- **Les deux peuvent coexister** : un lipœdème évolué ou une obésité massive finit par léser les lymphatiques [1].
+- **Les deux peuvent coexister** : un lipœdème évolué ou une obésité massive peut léser les lymphatiques selon le consensus international de 2023 [1]. Le consensus mondial de 2026 juge ce lien non établi pour le lipœdème seul : l'obésité associée peut suffire. Voir **Lipœdème**.
 - **Nature du lipœdème** : le PNDS y voit une entité clinique plutôt qu'une maladie [3]. La recommandation allemande de 2024 le traite comme une maladie à part entière, avec 60 recommandations de prise en charge [41].
 
 > [!ALERTE] **Avant une liposuccion pour « lipœdème »**, examiner les pieds et chercher un signe de Stemmer. Un lymphœdème méconnu relève d'une technique et d'un suivi différents [1].
