@@ -243,7 +243,7 @@ La plupart des infections génitales de l'enfant viennent de la gorge, du tube d
 | **Molluscums** | Petites papules rosées, brillantes, à centre déprimé ; autres lésions du tronc et des cuisses | Clinique, dermoscopie | Abstention d'abord ; curetage par exception, en milieu spécialisé (crème EMLA non évaluée sur la peau génitale avant 12 ans) ; fiche « Molluscum contagiosum » |
 | **Gale** | Nodules rouge brun du scrotum, du pénis, des aisselles ; prurit familial | Dermoscopie du sillon | Traiter tout l'entourage le même jour ; fiche « Gale » |
 | **Varicelle, zona** | Vésicules d'âges différents, ou en bande d'un seul côté | PCR si doute avec un herpès | Fiches « Varicelle » et « Zona » |
-| **Syndrome pied-main-bouche** | Vésicules et érosions des fesses, des mains, des pieds, de la bouche | Clinique | Soins locaux |
+| **Syndrome pieds-mains-bouche** | Vésicules et érosions des fesses, des mains, des pieds, de la bouche | Clinique | Soins locaux |
 
 ### Trois pièges
 
