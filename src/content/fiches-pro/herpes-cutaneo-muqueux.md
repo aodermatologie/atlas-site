@@ -314,7 +314,7 @@ Culture et recherche d'antigènes en routine, cytodiagnostic de Tzanck si la PCR
 | **Aphtes** | Ulcération ronde à fond jaune et halo rouge, sans vésicule, sur muqueuse souple ; pas de gingivite ni de fièvre. Voir la fiche Aphtes et aphtoses | PCR HSV si doute |
 | **Zona** | Un seul métamère, unilatéral, douleur neuropathique, en général un seul épisode | PCR virus varicelle-zona |
 | **Syphilis primaire** | Ulcération unique, indurée, propre, peu ou pas douloureuse [44] ; peut être multiple et douloureuse, surtout à l'anus [8] | PCR *Treponema pallidum*, sérologie |
-| **Chancre mou** | Ulcérations douloureuses, molles, à bord irrégulier et fond purulent, adénopathie inguinale douloureuse d'un côté [44] | PCR *Haemophilus ducreyi* [7] |
+| **Chancre mou** | Ulcérations douloureuses, molles, à bord irrégulier et fond purulent, adénopathie inguinale douloureuse d'un côté [44] | PCR *Haemophilus ducreyi* [7]. Voir **Chancre mou et donovanose** |
 | **Lymphogranulomatose vénérienne** | Ulcération fugace, puis adénopathie ou rectite [8] | PCR *C. trachomatis*, génotype L |
 | **Mpox** | Pustules ombiliquées fermes, peu nombreuses, anogénitales ou buccales, fièvre, adénopathies, exposition. Coexistence possible | PCR mpox |
 | **Impétigo** | Croûtes jaunes, bulles fragiles, tailles variées, peu douloureux, contage chez l'enfant | PCR HSV si doute ; bactériologie |
