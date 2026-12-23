@@ -156,7 +156,7 @@ Microangiopathie non inflammatoire avec infarcissement artériolaire, chez la fe
 ### Pyoderma gangrenosum
 
 - Le diagnostic repose sur un critère majeur (biopsie de bordure montrant un infiltrat neutrophilique) et 8 critères mineurs : exclusion d'une infection, pathergie, antécédent de maladie inflammatoire de l'intestin ou de rhumatisme inflammatoire, papule ou pustule qui s'ulcère en moins de 4 jours, érythème périphérique avec bordure décollée et douloureuse, ulcérations multiples dont au moins une sur la face antérieure de jambe, cicatrices cribriformes, diminution de taille dans le mois suivant un immunosuppresseur. Quatre critères mineurs sur 8 donnent une sensibilité de 86 % et une spécificité de 90 % [15].
-- Le score PARACELSUS (progression rapide, évaluation des diagnostics différentiels, bordure rouge violacé ; puis amélioration sous immunosuppresseurs, forme irrégulière, douleur > 4/10, siège sur un traumatisme ; puis suppuration histologique, bords décollés, maladie systémique associée) distingue le pyoderma gangrenosum de l'ulcère veineux quand il atteint 10 points [24].
+- Le score PARACELSUS (progression rapide, évaluation des diagnostics différentiels, bordure rouge violacé ; puis amélioration sous immunosuppresseurs, forme irrégulière, douleur > 4/10, siège sur un traumatisme ; puis suppuration histologique, bords décollés, maladie systémique associée) distingue le pyoderma gangrenosum de l'ulcère veineux quand il atteint 10 points [24]. Une étude de 2026 sur 1 403 plaies propose « plus de 10 », plus spécifique (voir « Pyoderma gangrenosum »).
 - Le pyoderma gangrenosum représentait 3 % des ulcères de jambe de la série allemande ; environ 70 % des pyoderma gangrenosum siègent aux jambes [5, 14].
 - Pièges : des pustules stériles périphériques prises pour une surinfection ; des prélèvements négatifs, l'absence de réponse aux antibiotiques et l'aggravation après détersion ou chirurgie doivent faire évoquer le diagnostic [14].
 - La détersion mécanique ou chirurgicale peut déclencher une pathergie ; elle n'est envisageable qu'une fois l'inflammation contrôlée par l'immunosuppression. Sinon, on préfère une détersion atraumatique (hydrogels, enzymes, larves). Les corticoïdes systémiques sont le traitement de première intention ; la ciclosporine a un bon niveau de preuve ; les anti-TNF sont une alternative en cas de maladie inflammatoire de l'intestin ou de rhumatisme associé [14].
@@ -472,7 +472,7 @@ Source du tableau : [2].
 | Cause | Traitement de la cause | Source |
 | --- | --- | --- |
 | Angiodermite nécrotique | Contrôle de l'HTA et du diabète, arrêt des antivitamines K, nécrosectomie, pression négative, greffe précoce sous antibiotiques ; voir la fiche dédiée | [13] |
-| Pyoderma gangrenosum | Corticoïdes systémiques en première intention, ciclosporine ; anti-TNF si maladie inflammatoire de l'intestin ou rhumatisme associé ; détersion atraumatique | [14] |
+| Pyoderma gangrenosum | Corticoïde général ou ciclosporine, à égalité dans le seul grand essai (voir « Pyoderma gangrenosum ») ; anti-TNF si maladie inflammatoire de l'intestin ou rhumatisme associé ; détersion atraumatique | [14] |
 | Vasculopathie livédoïde | Anticoagulants le plus souvent (séries de cas) | [28] |
 | Ulcère sous hydroxyurée | Arrêt ou substitution, en concertation avec l'hématologue | [14, 22, 25] |
 | Drépanocytose | Soins locaux, contention, surélévation, repos ; discussion d'une baisse ou d'un arrêt provisoire de l'hydroxycarbamide, transfusion si anémie importante et retard de cicatrisation | [25] |
