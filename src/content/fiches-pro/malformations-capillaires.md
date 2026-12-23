@@ -193,7 +193,7 @@ Elle n'est pas nécessaire au diagnostic d'un angiome plan typique. Elle aide da
 | **Nodules et épaississement** | Papules violettes, aspect en pavé, après 20 ans le plus souvent [24] | Laser à plus grande longueur d'onde ou chirurgie |
 | **Hypertrophie de la lèvre, de la joue ou de la gencive** | Asymétrie, fuite salivaire, gencive qui saigne [1, 13] | Dentiste, chirurgien maxillofacial |
 | **Vésicules noires ou claires, suintement** | Composante lymphatique sur une tache géographique [10] | Voir **Malformations lymphatiques kystiques** |
-| **Taches roses ou violettes aux deux pieds, chez l'adulte** | Pas un angiome plan : acroangiodermatite, ou pseudo-Kaposi | Voir **Kaposi (maladie ou sarcome de)** |
+| **Taches roses ou violettes aux deux pieds, chez l'adulte** | Pas un angiome plan : acroangiodermatite, ou pseudo-Kaposi | Voir **Insuffisance veineuse chronique et dermite de stase** et **Kaposi (maladie ou sarcome de)** |
 
 > [!ALERTE] Une tache qui devient chaude, qui bat, qui s'épaissit vite ou qui s'ulcère n'est pas un angiome plan jusqu'à preuve du contraire. Faire un écho-Doppler avant tout laser et avant toute biopsie.
 
