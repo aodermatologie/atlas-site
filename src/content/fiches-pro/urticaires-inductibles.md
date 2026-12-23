@@ -342,7 +342,7 @@ Le traitement associe la réduction de l'exposition au stimulus et un traitement
 
 ### Antihistaminiques H1 de deuxième génération
 
-- **Première intention dans toutes les urticaires** (recommandation forte), à la dose de l'AMM : bilastine 20 mg, cétirizine 10 mg, desloratadine 5 mg, ébastine 10 à 20 mg, fexofénadine 180 mg, lévocétirizine 5 mg, loratadine 10 mg, mizolastine 10 mg ou rupatadine 10 mg par jour chez l'adulte [1, 6, 16]. Aucune molécule n'a fait la preuve de sa supériorité [1, 6].
+- **Première intention dans toutes les urticaires** (recommandation forte), à la dose de l'AMM : bilastine 20 mg, cétirizine 10 mg, desloratadine 5 mg, ébastine 10 mg, fexofénadine 180 mg, lévocétirizine 5 mg, loratadine 10 mg, mizolastine 10 mg ou rupatadine 10 mg par jour chez l'adulte [1, 6, 16]. Aucune molécule n'a fait la preuve de sa supériorité [1, 6].
 - **Prise continue ou préventive** : dans l'UCInd, la décision dépend de la présence et de la prévisibilité du stimulus (par exemple la saison dans l'urticaire au froid) ; une prise ponctuelle avant une exposition prévue est possible [1, 6]. Les formes très actives justifient un traitement continu [1].
 - **Augmentation jusqu'à 4 fois la dose** (hors AMM) si le contrôle est insuffisant, avant tout autre traitement (recommandation forte) ; ne pas dépasser 4 fois et ne pas associer plusieurs antihistaminiques [1]. L'efficacité maximale est atteinte en 1 à 2 semaines, la saturation des récepteurs étant complète en 1 semaine [1].
 - **Antihistaminiques de première génération** : non recommandés (sédation, effets anticholinergiques, surdosages mortels) [1] ; la SFD ne les recommande pas dans l'urticaire au froid (grade A) [6].
@@ -434,7 +434,7 @@ La stratégie suit l'algorithme commun à toutes les urticaires chroniques, adap
 ### Enfant
 
 - Même démarche diagnostique, avec des tests adaptés à la capacité de coopération de l'enfant ; écarter en particulier un syndrome périodique associé à la cryopyrine (CAPS) [1].
-- Même algorithme, avec prudence (statut d'AMM, expérience, doses adaptées au poids et à l'âge) [1]. Les antihistaminiques de 2e génération disposent de formes pédiatriques : desloratadine dès 1 an, cétirizine, lévocétirizine, loratadine et rupatadine dès 2 ans, bilastine et ébastine dès 6 ans (âges indiqués par la SFD) [6]. Pour l'augmentation de dose, la SFD privilégie la desloratadine, étudiée à double, triple et quadruple dose dans l'UCS de l'enfant [6, 43].
+- Même algorithme, avec prudence (statut d'AMM, expérience, doses adaptées au poids et à l'âge) [1]. Les antihistaminiques de 2e génération disposent de formes pédiatriques : desloratadine dès 1 an, cétirizine dès 2 ans, bilastine dès 2 ans et 15 kg, lévocétirizine dès 6 ans, loratadine dès 6 ans et plus de 30 kg ; ébastine, fexofénadine et rupatadine dès 12 ans (âges des résumés des caractéristiques du produit au 23/12/2026 ; ceux de la SFD sont parfois plus bas [6]). Voir « Urticaire ». Pour l'augmentation de dose, la SFD privilégie la desloratadine, étudiée à double, triple et quadruple dose dans l'UCS de l'enfant [6, 43].
 - L'omalizumab a l'AMM dans l'asthme dès 6 ans et dans l'UCS dès 12 ans ; la SFD applique les mêmes recommandations à l'enfant dans l'urticaire au froid [6]. Les données pédiatriques sont limitées à des séries [15, 61].
 - L'anaphylaxie au froid concerne près d'un enfant sur cinq ayant une urticaire au froid, surtout à la baignade [21, 26].
 
@@ -447,7 +447,7 @@ La stratégie suit l'algorithme commun à toutes les urticaires chroniques, adap
 
 ### Sujet âgé
 
-Préférer un antihistaminique peu anticholinergique (lévocétirizine, desloratadine) ; adapter la dose de cétirizine et de lévocétirizine si la clairance de la créatinine est inférieure à 80 mL/min, et celle de la desloratadine, bilastine, ébastine, rupatadine et fexofénadine si elle est inférieure à 60 mL/min [43].
+Préférer un antihistaminique peu anticholinergique (lévocétirizine, desloratadine) ; adapter la dose de cétirizine et de lévocétirizine sous 60 mL/min de clairance (contre-indiquées sous 15) ; rupatadine non recommandée en cas d'insuffisance rénale ; pas d'adaptation pour la bilastine et l'ébastine chez l'adulte, prudence avec la desloratadine et la fexofénadine (résumés des caractéristiques du produit au 23/12/2026 ; la SFD de 2019 retient des seuils plus larges [43]). Voir « Urticaire ».
 
 ### Anesthésie et chirurgie (urticaire au froid)
 
