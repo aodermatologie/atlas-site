@@ -112,7 +112,7 @@ Ces lésions se reconnaissent à l'œil chez un enfant qui tète bien, n'a pas d
 | État | Aspect | Fréquence et évolution |
 | --- | --- | --- |
 | **Grains de milium** | Papules blanches de 1 à 2 mm, nez, menton, front ; présentes dès la naissance, à la différence de l'acné [29] | 8 à 17 % [4, 32] ; disparaissent en quelques semaines |
-| **Perles d'Epstein** | Milium du palais, sur la ligne médiane, ou des gencives | 89 % dans une série indienne [33] |
+| **Perles d'Epstein** | Milium du palais, sur la ligne médiane ; aux gencives, on parle de nodules de Bohn ou de kystes de la lame dentaire | 89 % dans une série indienne [33] |
 | **Hyperplasie sébacée** | Points jaunes groupés du nez et de la lèvre supérieure | 35 à 43 % [4, 32] ; régresse en 2 à 3 mois [6] |
 
 ### Pustules et vésicules bénignes
