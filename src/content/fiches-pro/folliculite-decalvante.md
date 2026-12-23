@@ -213,7 +213,7 @@ Dans une série du Centre Sabouraud (26 malades), l'hyperplasie de l'épiderme i
 | Lupus érythémateux discoïde | Inflammation au **centre** de la plaque, bouchons cornés, atrophie, télangiectasies ; membrane basale épaissie, mucine, immunofluorescence directe [5]. Voir la fiche Lupus cutané |
 | Teigne inflammatoire | Cheveux cassés, en virgule en trichoscopie ; examen direct et culture positifs ; repousse complète sous antifongique dans un cas adulte à *Microsporum canis* pris pour une FD [41]. Voir la fiche Teignes |
 | Folliculite fibrosante de la nuque | Papules et pustules fibreuses de la nuque et de l'occiput bas, sans abcès profonds [25]. Voir la fiche |
-| Dermatose pustuleuse érosive | Sujet âgé ; érosions et croûtes sur peau atrophique ; pas de centrage folliculaire en histologie [5]. Voir la fiche Pustulose érosive du scalp |
+| Dermatose pustuleuse érosive | Sujet âgé ; érosions et croûtes sur peau atrophique ; pas de centrage folliculaire en histologie le plus souvent [5] ; deux séries italiennes décrivent pourtant une atteinte du follicule en zone chevelue. Voir la fiche Pustulose érosive du scalp |
 | Acné nécrotique | Papules ombiliquées qui se nécrosent et laissent des cicatrices varioliformes ; infiltrat lymphocytaire puis nécrose folliculaire [5] |
 | Pseudopelade de Brocq | Petites plaques non inflammatoires, « traces de pas dans la neige », sans pustules ni squames ; souvent stade final d'un lichen plan pilaire ou d'un lupus [5] |
 | Alopécie cicatricielle centrale centrifuge | Extension centrifuge du vertex, peu ou pas de pustules [25]. Voir la fiche |
