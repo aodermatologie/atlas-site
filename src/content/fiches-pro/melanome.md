@@ -497,9 +497,9 @@ L'EADO cite aussi les TIL parmi les options après échec d'un anti-PD-1 seul (g
 
 ### Traitements locaux des métastases cutanées et en transit
 
-- **T-VEC (talimogène laherparépvec)**, virus oncolytique intralésionnel : dans OPTiM (436 patients), réponse durable 16,3 % contre 2,1 % avec le GM-CSF ; survie globale 23,3 contre 18,9 mois (p = 0,051) ; efficacité surtout aux stades IIIB, IIIC et IV M1a et chez les patients non prétraités [56]. Associé au pembrolizumab, il n'apporte pas de bénéfice supplémentaire [8]. Statut de remboursement en France non vérifié pour cette fiche.
+- **T-VEC (talimogène laherparépvec)**, virus oncolytique intralésionnel : dans OPTiM (436 patients), réponse durable 16,3 % contre 2,1 % avec le GM-CSF ; survie globale 23,3 contre 18,9 mois (p = 0,051) ; efficacité surtout aux stades IIIB, IIIC et IV M1a et chez les patients non prétraités [56]. Associé au pembrolizumab, il n'apporte pas de bénéfice supplémentaire [8]. Le produit (Imlygic) ne figure pas dans la base publique des médicaments au 30/11/2026.
 - **Perfusion de membre isolé** (melphalan ± TNF) ou infusion de membre isolé : option pour les métastases en transit non opérables des membres [7, 8] ; la SFD (2016) ne la recommandait pas en pratique courante [10].
-- **Électrochimiothérapie, cryothérapie, laser** : options pour les satellites et métastases en transit, sans essai randomisé [7].
+- **Électrochimiothérapie, cryothérapie, laser** : options pour les satellites et métastases en transit [7]. Aucun essai randomisé ne les compare à un autre traitement ; un petit essai a comparé deux produits d'électrochimiothérapie, calcium et bléomycine [71].
 
 ## Métastases cérébrales | Nivolumab-ipilimumab d'emblée, stéréotaxie, plus d'encéphale in toto
 
@@ -725,7 +725,7 @@ Jusqu'à 50 % des patients développent des métastases, hépatiques dans 90 % d
 - Sujets à haut risque (nævus nombreux ou atypiques, antécédent personnel ou familial, prédisposition génétique) : examen dermatologique régulier, photographie corporelle totale et dermoscopie numérique séquentielle (EADO, grade B) [5].
 - La dermoscopie fait partie de l'examen de surveillance de ces patients ; la HAS a évalué son intérêt pour la surveillance cutanée en 2007 [10].
 
-## Références | 70 références
+## Références | 71 références
 
 1. Santé publique France. Cancers de la peau : données. Mis à jour le 13/07/2023. Consulté le 21/12/2026. [Lien](https://www.santepubliquefrance.fr/cancers-de-la-peau/donnees)
 2. Gandini S, Sera F, Cattaruzza MS, Pasquini P, Abeni D, Boyle P, et al. Meta-analysis of risk factors for cutaneous melanoma: I. Common and atypical naevi. Eur J Cancer. 2005;41(1):28-44. doi:10.1016/j.ejca.2004.10.015. PMID: 15617989. [Lien](https://pubmed.ncbi.nlm.nih.gov/15617989/)
@@ -797,3 +797,4 @@ Jusqu'à 50 % des patients développent des métastases, hépatiques dans 90 % d
 68. Haute Autorité de santé (HAS), Commission de la transparence. KIMMTRAK (tébentafusp) – Mélanome de l'uvée. Avis du 4 janvier 2023. [Lien](https://has-sante.fr/jcms/p_3412130/fr/kimmtrak-tebentafusp-melanome-de-l-uvee)
 69. Cordoro KM, Gupta D, Frieden IJ, McCalmont T, Kashani-Sabet M. Pediatric melanoma: results of a large cohort study and proposal for modified ABCD detection criteria for children. J Am Acad Dermatol. 2013;68(6):913-25. doi:10.1016/j.jaad.2012.12.953. PMID: 23395590. [Lien](https://pubmed.ncbi.nlm.nih.gov/23395590/)
 70. Ferrari A, Lopez Almaraz R, Reguerre Y, Cesen M, Bergamaschi L, Indini A, et al. Cutaneous melanoma in children and adolescents: The EXPeRT/PARTNER diagnostic and therapeutic recommendations. Pediatr Blood Cancer. 2021;68 Suppl 4:e28992. doi:10.1002/pbc.28992. PMID: 34174159. [Lien](https://pubmed.ncbi.nlm.nih.gov/34174159/)
+71. Ágoston D, Baltás E, Ócsai H, Rátkai S, Lázár PG, Korom I, et al. Evaluation of Calcium Electroporation for the Treatment of Cutaneous Metastases: A Double Blinded Randomised Controlled Phase II Trial. Cancers (Basel). 2020;12(1):179. doi:10.3390/cancers12010179. PMID: 31936897. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7017133/)
