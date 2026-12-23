@@ -233,7 +233,7 @@ Ils sont indiqués chez tout patient, car une allergie de contact associée est 
 - **Batterie européenne** (2013) : surtout des filtres solaires et des AINS topiques, à compléter par une liste étendue et par les produits du patient [31].
 - **Technique** : deux ou trois séries identiques, l'une témoin, l'une irradiée en UVA à 5 J/cm², la troisième, en France, en UVB ou en spectre total à 0,75 DEM [26, 30].
 - **Durée d'occlusion** : préférer 48 h avant l'irradiation. Avec 24 h, 53 % des réactions aux filtres solaires et 36 % des réactions aux AINS étaient manquées dans l'étude européenne de 2026 [32].
-- **Conditions** : peau du dos saine depuis au moins 2 semaines. Mesurer d'abord la DEM UVA avec la même source. Si elle est inférieure à 5 J/cm², l'irradiation seule donne déjà une réaction : le test devient difficile, voire impossible, à interpréter [26].
+- **Conditions** : peau du dos saine depuis au moins 2 semaines, sans dermocorticoïde depuis 7 jours (activité faible ou modérée) ou 14 jours (forte ou très forte) ; délais complets dans la fiche « Photoallergie ». Mesurer d'abord la DEM UVA avec la même source. Si elle est inférieure à 5 J/cm², l'irradiation seule donne déjà une réaction : le test devient difficile, voire impossible, à interpréter [26].
 
 À Dundee, 34 des 74 patients testés avaient une réaction à un filtre solaire, mais 26 avaient une allergie de contact simple, sans composante photoallergique [4]. Une crème solaire peut donc entretenir l'eczéma même sans lumière.
 
