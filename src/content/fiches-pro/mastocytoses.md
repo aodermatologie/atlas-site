@@ -342,6 +342,7 @@ Il faut réunir : des signes typiques et récidivants, une hausse de la tryptase
 | **Pityriasis versicolor** | Macules brunes du tronc | Squame au grattage, levures à l'examen direct [6] |
 | **Lichen plan pigmentogène, dermatose cendrée** (fiche « Dermatose cendrée ») | Macules grises ou brunes | Teinte grise, pas de signe de Darier ; biopsie [6] |
 | **Pityriasis lichénoïde chronique, parapsoriasis en petites plaques** | Papules ou macules brun-rouge du tronc | Squame fine [6] |
+| **Syringomes éruptifs** | Petites papules brunes du cou et du tronc, sujet jeune | Ne gonflent pas au frottement en règle ; la biopsie montre des canaux sudoraux. Voir « Syringomes » |
 | **Histiocytose langerhansienne** | Papules disséminées du nourrisson | Croûtes, purpura, plis et cuir chevelu ; biopsie avec CD1a et CD207 [5] |
 | **Télangiectasies essentielles** | Ressemblent à la forme télangiectasique | Pas d'excès de mastocytes à la biopsie [6] |
 
