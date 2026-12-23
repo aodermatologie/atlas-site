@@ -180,7 +180,7 @@ L'ulcère génital de l'homme est une syphilis ou un herpès jusqu'à preuve du 
 | **Mpox** | Papules ou pustules ombiliquées, ulcères croûteux, œdème | Fréquents (56 %) | 528 cas de 2022 : lésions anogénitales 73 %, fièvre 62 %, autre IST 29 % [34] | PCR sur la lésion |
 | **Chancre mou** | Un ou plusieurs ulcères creusants, sales, très douloureux, mous | Bubon dans près de 50 % des cas, fistulisé en un seul pertuis | Afrique, Amérique latine ; exceptionnel en France | PCR ou culture d'*Haemophilus ducreyi* [1] |
 | **Lymphogranulomatose vénérienne** | Papule ou érosion fugace, souvent passée inaperçue | Bubon à plusieurs pertuis « en pomme d'arrosoir » | Homme ayant des rapports avec des hommes ; surtout rectite, forme génitale rare [1, 35] | PCR *C. trachomatis* puis typage L |
-| **Donovanose** | Ulcère bourgeonnant, propre, indolore, qui s'étend sur des mois | Absents | Papouasie, Afrique du Sud, Inde, Brésil, Australie [36] | Corps de Donovan sur frottis, histologie |
+| **Donovanose** | Ulcère bourgeonnant, propre, indolore, qui s'étend sur des mois | Absents | Papouasie, Afrique du Sud, Inde, Brésil, Australie [36] | Corps de Donovan sur frottis, histologie. Voir **Chancre mou et donovanose** |
 | **Aphte, maladie de Behçet** | Ulcère profond, douloureux, du **scrotum** plus que de la verge ; laisse une cicatrice dépigmentée | Absents | Aphtes buccaux récidivants, œil, thrombose. Aphtes génitaux chez 60 à 65 % des malades [37] | Clinique, après PCR HSV et syphilis |
 | **Médicament** | Voir ci-dessous | Absents | Chronologie | Arrêt |
 | **Traumatisme, pathomimie** | Frein déchiré, morsure, fermeture éclair ; bords géométriques | Absents | Récit | Clinique |
