@@ -140,7 +140,6 @@ Les fréquences issues de cas publiés (« publiés ») surestiment le lien. Cel
 | Ichtyose acquise | Squames polygonales des jambes et du tronc | Lymphome de Hodgkin surtout [28] | Non chiffrée ; 167 cas publiés [28] | Hémogramme, aires ganglionnaires, scanner si pas d'autre cause |
 | Réticulohistiocytose multicentrique | Nodules des doigts, arthrite destructrice | Variés | Environ 25 % (publiés) [29] | Scanner, dépistages de l'âge |
 | Ostéoarthropathie hypertrophiante secondaire | Hippocratisme digital, périostose | Cancer bronchique [30], œsophage, nasopharynx [31] | Non chiffrée | Scanner thoracique |
-| Ongles jaunes (syndrome des) | Ongles jaunes, épais, qui ne poussent plus ; lymphœdème, atteinte respiratoire | Variés, cas isolés | Lien non établi | Dépistage raisonné ; voir « Ongles jaunes (syndrome des) » |
 | Vascularite cutanée | Purpura infiltré | Hémopathies surtout [21] | 3,8 % des adultes (série) [21] | Hémogramme, électrophorèse |
 | Papuloérythrodermie d'Ofuji | Papules épargnant les plis | Variés | 6 sur 11 (série) [32] | Scanner, recherche de lymphome |
 | Fasciite palmaire avec polyarthrite | Mains « de bois », douloureuses | Ovaire, sein, tube digestif [33] | Non chiffrée ; 100 cas publiés en 2014 [33] | Imagerie pelvienne, scanner |
@@ -158,6 +157,7 @@ Les fréquences issues de cas publiés (« publiés ») surestiment le lien. Cel
 | Érythème annulaire centrifuge | Anneaux à squame interne | Lymphomes, leucémies [41] | Cancer dans 13 % des 48 cas avec affection associée, sur une série de 66 ; lien non prouvé [42] | Examen, hémogramme |
 | Sclérodermie systémique | Sclérose des doigts | Poumon, hémopathies, col de l'utérus [43] | Risque × 1,66 (cohortes) [43] | Ciblé si anti-ARN polymérase III [44] |
 | Vitiligo | Macules achromiques | Aucun ; cas particulier du mélanome | Pas d'excès démontré [45] | Examen de la peau |
+| Ongles jaunes (syndrome des) | Ongles jaunes, épais, qui ne poussent plus ; lymphœdème, atteinte respiratoire | Variés, cas isolés | Lien non établi | Dépistage raisonné ; voir « Ongles jaunes (syndrome des) » |
 
 ## Entités à lien fort | Sept tableaux à explorer d'emblée, un signe contesté
 
