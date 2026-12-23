@@ -463,7 +463,7 @@ Le traitement est celui de la cause : anticoagulation au long cours par AVK dans
 
 ### Thrombose veineuse superficielle
 
-- Thrombose d'au moins 5 cm, ou symptômes persistants malgré un traitement symptomatique : fondaparinux 2,5 mg/j ; alternatives : rivaroxaban 10 mg/j ou HBPM préventive (énoxaparine 40 mg/j) ; à moins de 3 cm d'une jonction avec une veine profonde : anticoagulation curative [27].
+- Thrombose d'au moins 5 cm, ou symptômes persistants malgré un traitement symptomatique : fondaparinux 2,5 mg/j ; alternatives : rivaroxaban 10 mg/j (**jamais si un SAPL est connu ou suspecté**) ou HBPM préventive (énoxaparine 40 mg/j) ; à moins de 3 cm d'une jonction avec une veine profonde : anticoagulation curative [27].
 - Bas de compression et anti-inflammatoires non stéroïdiens pour les formes limitées [27].
 
 ### Autres thrombophilies acquises
