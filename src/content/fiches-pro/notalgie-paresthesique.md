@@ -361,7 +361,7 @@ Aucune recommandation ne porte sur la seule notalgie. Les conseils ci-dessous cr
 
 - **Contre-indications** : clairance de la créatinine inférieure à 30 mL/min, insuffisance hépatique, hypertension non équilibrée, IMAO, fluvoxamine, ciprofloxacine, énoxacine [59].
 - **Surveiller** la tension le premier mois et la natrémie chez le sujet âgé.
-- **Juger l'effet à 2 mois**, réévaluer tous les 3 mois. Arrêt progressif sur 2 semaines au moins [59].
+- **Juger l'effet à 2 mois**, réévaluer tous les 3 mois. Arrêt progressif sur une à deux semaines au moins [59].
 - La marque Cymbalta n'est plus commercialisée selon la base publique (30/11/2026) ; les génériques le sont [47].
 
 ### Ce qui n'est pas utile en première intention
