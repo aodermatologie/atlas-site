@@ -374,7 +374,7 @@ Avant de changer de traitement, vérifier la prise de la dapsone, refaire l'IFD 
 | **Adalimumab** | 40 mg toutes les 2 semaines [30] | Trois malades en échec de plusieurs traitements : effet en 3 à 4 semaines, nette amélioration en 4 et 6 mois chez deux d'entre eux. Rechute à la baisse de dose chez l'un d'eux [30, 57, 58] | Hors AMM pour la peau ; AMM dans la rectocolite et la maladie de Crohn [59] |
 | **Infliximab** | 5 mg/kg, chaque mois puis toutes les 6 à 8 semaines [24] | Un malade avec rectocolite, sous azathioprine et prednisolone : aucune lésion nouvelle depuis plus de 20 mois [24] | Hors AMM pour la peau ; AMM dans la rectocolite [59] |
 | **Mycophénolate mofétil** | 1,5 à 3 g/jour dans les autres pemphigus [9] | Un succès [60], un succès avec l'adalimumab [57], un échec ou une intolérance à 2 g/jour [16] | Hors AMM [50] |
-| **Azathioprine** | — | Jugée peu efficace [1] ; abandonnée chez trois malades, par échec ou intolérance [16] | Statut à vérifier avant prescription |
+| **Azathioprine** | — | Jugée peu efficace [1] ; abandonnée chez trois malades, par échec ou intolérance [16] | L'AMM cite le pemphigus sévère, sans préciser la forme à IgA (fiche « Pemphigus herpétiforme ») |
 | **Photothérapie UVB à spectre étroit** | 2 séances par semaine | Une adolescente : guérison en 36 séances et 4 mois, dapsone poursuivie [33] | — |
 | **Immunoglobulines intraveineuses** | 2 à 3 g/kg sur 3 jours toutes les 2 à 6 semaines dans les autres pemphigus [9] | Un cas favorable [61] | Statut à vérifier avant prescription |
 | **Aprémilast** | Non précisée dans la notice | Un cas [62] | Hors AMM [59] |
