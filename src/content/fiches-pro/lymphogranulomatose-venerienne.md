@@ -256,8 +256,8 @@ Le TAAN courant détecte *C. trachomatis* sans distinguer les génotypes. Une se
 | **Syphilis** | Chancre propre, induré, indolore ; ganglion satellite qui ne fistulise pas [5]. Fiche **Syphilis** | PCR *T. pallidum*, sérologie |
 | **Herpès** | Vésicules puis érosions en bouquet, douleur, récidives [5]. Fiche **Herpès cutanéo-muqueux** | PCR HSV |
 | **Mpox** | Pustules ombiliquées, fièvre 62 %, ganglions 56 %, douleur anorectale, première cause d'hospitalisation [53]. Fiche **Mpox (variole du singe)** | PCR sur la lésion |
-| **Chancre mou** | Incubation courte, ulcère creusant, sale, très douloureux ; bubon à un seul orifice ; voyage [5] | PCR ou culture d'*Haemophilus ducreyi* |
-| **Donovanose** | Ulcère bourgeonnant, indolore, sans ganglion ; voyage [5] | Corps de Donovan (frottis, biopsie) |
+| **Chancre mou** | Incubation courte, ulcère creusant, sale, très douloureux ; bubon à un seul orifice ; voyage [5] | PCR ou culture d'*Haemophilus ducreyi*. Voir **Chancre mou et donovanose** |
+| **Donovanose** | Ulcère bourgeonnant, indolore, sans ganglion ; voyage [5] | Corps de Donovan (frottis, biopsie). Voir **Chancre mou et donovanose** |
 | **Gonocoque** | Urétrite purulente ; co-infection dans un tiers des LGV [2]. Fiche **Gonococcie** | TAAN et culture |
 | **Griffes du chat** | Chat, griffure de la jambe, ganglion sensible [54]. Fiche **Griffes du chat (maladie des)** | Sérologie ou PCR *Bartonella henselae* |
 | **Tuberculose** | Ganglion froid qui fistulise, terrain, signe de la poulie possible [33]. Fiche **Tuberculoses cutanées** | Culture, PCR, histologie |
