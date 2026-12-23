@@ -495,7 +495,7 @@ Les rythmes sans appel de référence sont une proposition de la fiche : le parc
 
 ### Adulte
 
-- **HEK et angiome en touffes** : diagnostic histologique. Aucun Kasabach-Merritt n'est rapporté dans les HEK débutés à l'âge adulte, d'après une revue de 2026 [12].
+- **HEK et angiome en touffes** : diagnostic histologique. Aucun Kasabach-Merritt n'est rapporté dans les HEK débutés à l'âge adulte, d'après une revue de 2026 [12] ; un cas a pourtant été publié la même année (fiche « Kasabach-Merritt (phénomène de) »).
 - **NICH** : consultation pour douleur, gêne esthétique ou croissance tardive ; biopsie si l'aspect a changé.
 
 ## Information de la famille et centres experts | Savoir quand revenir, savoir où adresser
