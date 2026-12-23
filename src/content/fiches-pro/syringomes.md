@@ -120,7 +120,7 @@ La plupart des malades sont en bonne santé. Une forme isolée des paupières ne
 | --- | --- | --- |
 | **Trisomie 21** | 23 % de 61 malades vivant en institution, 42 % des femmes [6] ; 6 % de 100 enfants, 11 ans en moyenne [27] | Rassurer. Pas de biopsie si l'aspect est typique |
 | **Diabète et cellules claires** | 8 cas sur 9 dans une série de 1984 [7], environ 80 % des cas publiés selon une revue de 2024 [8]. Mais 18 formes à cellules claires n'avaient rien de particulier cliniquement à Strasbourg [2] | Glycémie veineuse à jeun une fois si le compte rendu mentionne des cellules claires |
-| **Calcinose** | Petits grains calcaires des mains ou des genoux ; calcémie et phosphatémie normales [28] | Voir « Nodule calcifié sous-épidermique » |
+| **Calcinose** | Petits grains calcaires des mains ou des genoux ; calcémie et phosphatémie normales [28] | Voir « Calcinoses cutanées » |
 | **Brooke-Spiegler** | Syringomes exceptionnellement décrits. Les associations à un syndrome tumoral sont rares, malgré les listes des manuels [1] | Chercher cylindromes et trichoépithéliomes. Voir « Brooke-Spiegler (syndrome de) » |
 | **Nicolau-Balus** | Syringomes éruptifs, grains de milium et atrophodermie vermiculée des joues ; cas familiaux [29] | Avis de génétique. Ne pas prendre les lésions des joues pour un carcinome annexiel [30] |
 
