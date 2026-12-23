@@ -318,7 +318,7 @@ Le traitement des tuberculoses cutanées, tuberculides comprises, est celui de l
 
 | Molécule | Posologie quotidienne | Effets indésirables principaux | Précautions |
 | --- | --- | --- | --- |
-| Isoniazide | 5 mg/kg/j [41] | Hépatite (plus fréquente après 35 ans), neuropathie périphérique [38] | Pyridoxine ; augmente les taux de phénytoïne [38] |
+| Isoniazide | 5 mg/kg/j [41] | Hépatite (plus fréquente après 35 ans), neuropathie périphérique [38] ; pellagre possible, même sous pyridoxine (fiche « Pellagre ») | Pyridoxine ; augmente les taux de phénytoïne [38] |
 | Rifampicine | 8 à 12 mg/kg/j [41] | Hépatite, cholestase, troubles de la coagulation, hyperbilirubinémie transitoire ; coloration orange à rouge-brun des urines, de la sueur et des larmes [38] | Inducteur enzymatique puissant (CYP 1A2, 2B6, 2C8, 2C9, 2C19, 3A4, UGT, glycoprotéine P) : contraceptifs hormonaux, antivitamines K, anticonvulsivants, antirétroviraux, etc. [38] |
 | Pyrazinamide | Selon le poids, en combinaison fixe (Rifater, voir ci-dessous) [38] | Hépatite, hyperuricémie, arthralgies [38] | Contre-indiqué en cas d'insuffisance hépatique, d'hyperuricémie ou d'insuffisance rénale ; arrêt si arthralgies persistantes ou goutteuses [38] |
 | Éthambutol | 15 à 20 mg/kg/j, jusqu'à 25 mg/kg/j dans certains cas [39] | Névrite optique (baisse d'acuité, rétrécissement du champ visuel, dyschromatopsie rouge-vert) [39] | Examen ophtalmologique préalable ; adaptation à la fonction rénale (insuffisance rénale et surdosage favorisent la névrite) [39] |
