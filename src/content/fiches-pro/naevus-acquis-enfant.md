@@ -368,7 +368,7 @@ Dans une série californienne de 70 malades, 60 % des moins de 11 ans et 40 % de
 | **Nævus congénital** | Présent à la naissance ou peu après, souvent plus grand, poils, surface mamelonnée | Nævus congénital |
 | **Éphélides** (taches de rousseur) | Petites, claires, nombreuses, zones exposées ; foncent l'été, pâlissent l'hiver | Lentigines et lentiginoses |
 | **Lentigines** | Petites taches brunes stables, sans variation avec les saisons. Très nombreuses, ou sur les lèvres : chercher un syndrome | Lentigines et lentiginoses |
-| **Tache café-au-lait** | Plane, brun clair uniforme, bord net, sans globules au dermoscope. Six ou plus : neurofibromatose de type 1 | Taches café-au-lait |
+| **Tache café-au-lait** | Plane, brun clair uniforme, bord net, sans globules au dermoscope. Six ou plus : évoquer une neurofibromatose de type 1 ; syndrome de Legius possible | Taches café-au-lait |
 | **Xanthogranulome juvénile** | Nourrisson, papule jaune orangé. Au dermoscope : fond jaune orangé ou rose, « soleil couchant » dans un tiers des cas [70] | Xanthogranulome juvénile |
 | **Mastocytome** | Plaque brun-jaune du jeune enfant qui **gonfle et rougit au frottement** (signe de Darier) | Mastocytoses |
 | **Botryomycome** (granulome pyogénique) | Rouge vif, pédiculé, collerette, saigne au moindre contact. Aucun signe de dermoscopie ne remplace l'histologie quand des vaisseaux sont visibles [71] | Botryomycome |
