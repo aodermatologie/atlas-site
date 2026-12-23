@@ -1,5 +1,5 @@
 ---
-titre: Aphtes et aphtoses
+titre: "Aphtes et aphtoses"
 famille: inflammatoires
 statut: brouillon
 chapo: "L'aphte est une ulcération buccale douloureuse, ronde, à fond jaune et halo rouge, qui guérit spontanément. L'aphtose buccale récidivante idiopathique touche environ une personne sur cinq ; l'enjeu est de reconnaître les aphtoses secondaires (maladie de Behçet, entéropathies, carences, VIH, médicaments, PFAPA) et de proposer un traitement proportionné à la gêne : local d'abord, puis colchicine, aprémilast ou thalidomide dans les formes sévères."
@@ -448,8 +448,8 @@ Le traitement s'adapte à la fréquence, à la taille et au nombre des aphtes et
 - L'aprémilast n'a l'AMM dans la maladie de Behçet que chez l'adulte [66].
 - **Maladie de Behçet pédiatrique** : traitement topique en première intention ; cures courtes de corticoïdes (1 mg/kg pendant 5 jours au plus) en cas de poussée sévère ; colchicine 0,5 à 2 mg/j selon l'âge si les poussées se répètent ; le thalidomide est efficace mais la surveillance de la neuropathie est difficile chez l'enfant ; anti-TNF en cas de résistance à la colchicine [5].
 - **Syndrome PFAPA** : 
-  - accès : prednisolone 1 à 2 mg/kg ou bétaméthasone 0,1 à 0,2 mg/kg en dose unique (deuxième dose le lendemain si besoin) : la fièvre cède en quelques heures chez 85 à 95 % des enfants, mais les accès peuvent se rapprocher [19] ;
-  - prévention : colchicine 0,5 à 1 mg/j (réduction de la fréquence des accès en 1 mois environ dans une revue systématique de 2026) ou cimétidine [19, 83, 84] ;
+  - accès : prednisolone 1 mg/kg (60 mg au plus) ou bétaméthasone 0,1 mg/kg en dose unique, hors AMM, avec une deuxième dose le lendemain si besoin (fiche « PFAPA (syndrome) » ; des auteurs vont jusqu'au double) : la fièvre cède en quelques heures chez 85 à 95 % des enfants, mais les accès peuvent se rapprocher [19] ;
+  - prévention : colchicine 0,5 à 1 mg/j (réduction de la fréquence des accès en 1 mois environ dans une revue systématique de 2026) [19, 83, 84] ; la cimétidine figure dans les plans américains, mais le PNDS de 2019 ne la recommande pas (fiche « PFAPA (syndrome) ») ;
   - amygdalectomie : dans la revue Cochrane (2 essais, 67 enfants), moins d'accès et des accès moins sévères après chirurgie ; risque relatif de résolution complète 4,38 (IC 95 % 0,64-30,11), nombre de sujets à traiter 2. Des aphtes isolés peuvent persister après l'intervention [19, 85].
 
 ### Grossesse et allaitement
