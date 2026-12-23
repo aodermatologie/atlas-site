@@ -155,7 +155,7 @@ Les fréquences ci-dessous sont celles du flush **chez les malades**, et non la 
 | **Inhibiteurs de PDE5** (sildénafil) | Fréquent (1 à 10 %) [19] | Prise parfois non avouée : poser la question |
 | **Tamoxifène** | Bouffées de chaleur très fréquentes (10 % ou plus) [19] | Voir Situations particulières |
 | **Diméthyl fumarate** | 34 % contre 4 % sous placebo ; arrêt pour ce motif chez 3 % [16] | Surtout le premier mois. Prendre pendant un repas |
-| **Acide nicotinique** | Attendu à dose élevée : 500 mg ont servi à le provoquer dans un essai [31] | Aucun médicament à base d'acide nicotinique dans la base publique en décembre 2026 [12] ; penser aux compléments alimentaires et aux achats en ligne. Le nicotinamide n'est pas en cause (avis de rédaction) |
+| **Acide nicotinique** | Attendu à dose élevée : 500 mg ont servi à le provoquer dans un essai [31] | Aucun médicament à base d'acide nicotinique dans la base publique en décembre 2026 [12] ; penser aux compléments alimentaires et aux achats en ligne. Le nicotinamide en donne beaucoup moins : ses RCP signalent un flush à fortes doses ou par voie injectable (fiche « Pellagre ») |
 | **Vancomycine** | Fréquent (1 à 10 %) [19] | Rougeur du haut du corps et prurit pendant la perfusion : elle est trop rapide |
 | **Opioïdes** (morphine) | Fréquence indéterminée [19] | Histaminolibération : flush, prurit, urticaire |
 | **Produits de contraste iodés** | Sensation de chaleur peu fréquente (0,1 à 1 %) selon le RCP de l'iohexol [19] | Chaleur brève et isolée : bénigne. Avec urticaire ou malaise : hypersensibilité immédiate |
