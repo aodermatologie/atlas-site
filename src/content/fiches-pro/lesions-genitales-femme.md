@@ -226,7 +226,7 @@ Une érosion est superficielle ; un ulcère creuse le derme. Commencer toujours 
 | **Maladie de Behçet** | Aphtes de la bouche **et** des organes génitaux, cicatrices, pseudofolliculite, œil rouge | Critères internationaux : aphtes génitaux 2 points, aphtes buccaux 2, atteinte oculaire 2, peau 1, vaisseaux 1, système nerveux 1. Diagnostic à partir de 4 points [38] |
 | **Maladie de Crohn** | **Œdème asymétrique**, ulcères et fissures des plis, lésions hypertrophiques ; douleur | Biopsie : granulomes. Avis digestif, même sans signe digestif [39, 40] |
 | **Mpox** | Vésiculo-pustules puis ulcères des muqueuses, fièvre | PCR sur la lésion ; isolement [41] |
-| **Chancre mou, lymphogranulomatose vénérienne, donovanose** | Voyage ou partenaire en zone d'endémie, ganglion qui suppure | PCR ciblées, avis spécialisé [10] |
+| **Chancre mou, lymphogranulomatose vénérienne, donovanose** | Voyage ou partenaire en zone d'endémie ; ganglion qui suppure dans les deux premières, absent dans la donovanose | PCR ciblées, frottis pour la donovanose, avis spécialisé [10]. Voir **Chancre mou et donovanose** |
 | **Médicaments** | Érythème pigmenté fixe (récidive au même endroit), nécrolyse épidermique | Chronologie de toutes les prises [28] |
 | **Lichen plan érosif, maladies bulleuses** | Érosions chroniques, synéchies, bouche ou œil atteints | Biopsie pour histologie **et** immunofluorescence directe [14] |
 | **Réaction du greffon contre l'hôte** | Après allogreffe ; 27 à 66 % des femmes, parfois sans plainte | Gynécologue ; atteinte de la peau et de la bouche [42] |
