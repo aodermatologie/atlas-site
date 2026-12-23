@@ -483,7 +483,7 @@ Les inhibiteurs de mTOR donnent une stomatite aphtoïde, les inhibiteurs de PI3K
 
 ## Inhibiteurs de FGFR | Onycholyse, stomatite et calcinose cutanée
 
-Les anti-FGFR touchent l'ongle, la bouche et les cheveux presque en même temps, 1 à 2 mois après le début. La calcinose cutanée est rare mais impose l'arrêt [18].
+Les anti-FGFR touchent l'ongle, la bouche et les cheveux presque en même temps, 1 à 2 mois après le début. La calcinose cutanée est rare et fait le plus souvent arrêter le traitement [18, 66].
 
 | Atteinte | Fréquence selon les études [18] | Prise en charge [18] |
 | --- | --- | --- |
@@ -497,7 +497,7 @@ Les anti-FGFR touchent l'ongle, la bouche et les cheveux presque en même temps,
 
 - **Particularité de l'atteinte des mains et des pieds** : érythème douloureux des pulpes et des bords latéraux, avec onycholyse et paronychie, plus proche de la toxicité des taxanes que de celle des antiangiogéniques [18].
 - **Trichomégalie** : décrite avec les anti-FGFR sélectifs [18].
-- **Calcinose cutanée** : dépôts calciques de la peau et de l'hypoderme, indurés et douloureux, parfois ulcérés, chez un patient en hyperphosphatémie. L'hyperphosphatémie est un effet attendu, par blocage du FGFR tubulaire rénal. Surveiller le phosphore et le calcium, biopsier la lésion. L'arrêt est recommandé, car les ulcérations peuvent s'étendre vite et une calciphylaxie est possible (fiche Calciphylaxie) ; thiosulfate de sodium local ou intralésionnel et chélateurs du phosphore proposés [18].
+- **Calcinose cutanée** : dépôts calciques de la peau et de l'hypoderme, indurés et douloureux, parfois ulcérés, presque toujours avec une hyperphosphatémie (10 des 11 cas publiés) [66]. L'hyperphosphatémie est un effet attendu, par blocage du FGFR tubulaire rénal. Surveiller le phosphore et le calcium, biopsier la lésion. L'arrêt est la règle, à décider avec l'oncologue, car les ulcérations peuvent s'étendre vite et une calciphylaxie est possible (fiche Calciphylaxie). Deux malades sur onze l'ont poursuivi sous chélateur du phosphate, sans aggravation [66] ; thiosulfate de sodium local ou intralésionnel et chélateurs du phosphore proposés [18].
 - **Dose** : grades 1 et 2, poursuivre ; grade 3, suspendre jusqu'au grade 1 puis reprendre au palier inférieur ; quatrième récidive de grade 3, arrêt définitif [18].
 
 ## Inhibiteurs de CDK4/6 | Alopécie, lésions de type vitiligo, lupus cutané
@@ -731,7 +731,7 @@ Un patient informé avant le début du traitement signale plus tôt ses lésions
 
 **Appeler l'équipe sans attendre** en cas de fièvre avec éruption, de peau douloureuse ou qui se décolle, de plaies de la bouche avec atteinte des yeux ou des organes génitaux, de pus ou de croûtes jaunes, de douleur empêchant de marcher ou de manger, ou de lésion nouvelle qui grossit.
 
-## Références | 65 références
+## Références | 66 références
 
 1. Lacouture M, Sibaud V. Toxic Side Effects of Targeted Therapies and Immunotherapies Affecting the Skin, Oral Mucosa, Hair, and Nails. Am J Clin Dermatol. 2018;19(Suppl 1):31-39. doi:10.1007/s40257-018-0384-3. PMID: 30374901. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6244569/)
 2. Lacouture ME, Sibaud V, Gerber PA, van den Hurk C, Fernández-Peñas P, Santini D, et al. Prevention and management of dermatological toxicities related to anticancer agents: ESMO Clinical Practice Guidelines(☆). Ann Oncol. 2021;32(2):157-170. doi:10.1016/j.annonc.2020.11.005. PMID: 33248228. [Lien](https://pubmed.ncbi.nlm.nih.gov/33248228/)
@@ -798,3 +798,4 @@ Un patient informé avant le début du traitement signale plus tôt ses lésions
 63. Liu D, Flory J, Lin A, Offin M, Falcon CJ, Murciano-Goroff YR, et al. Characterization of on-target adverse events caused by TRK inhibitor therapy. Ann Oncol. 2020;31(9):1207-1215. doi:10.1016/j.annonc.2020.05.006. PMID: 32422171. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8341080/)
 64. Fakih MG, Salvatore L, Esaki T, Modest DP, Lopez-Bravo DP, Taieb J, et al. Sotorasib plus Panitumumab in Refractory Colorectal Cancer with Mutated KRAS G12C. N Engl J Med. 2023;389(23):2125-2139. doi:10.1056/NEJMoa2308795. PMID: 37870968. [Lien](https://pubmed.ncbi.nlm.nih.gov/37870968/)
 65. Tran NH, Nguyen PL, Martin NA, Asiedu G, Le-Rademacher JG, Jatoi A. "It's Like You Stuck a Pin in It:" African American/Black Patients Describe Cutaneous Toxicity From Epidermal Growth Factor Receptor Inhibitors. Am J Hosp Palliat Care. 2023;40(3):337-340. doi:10.1177/10499091221092698. PMID: 35442101. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11005108/)
+66. Ghimire B, Gor D, Abbas O, Diab M. Calcinosis Cutis With Selective Fibroblast Growth Factor Receptor Inhibitors: A Case Report and Review of Literature. Cureus. 2025;17(5):e83773. doi:10.7759/cureus.83773. PMID: 40486452. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC12145569/)
