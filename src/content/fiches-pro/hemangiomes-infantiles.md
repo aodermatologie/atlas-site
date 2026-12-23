@@ -333,6 +333,7 @@ Elle précise une extension orbitaire ou profonde et cherche les malformations a
 | **Malformation artérioveineuse** | Chaleur, frémissement, souffle ; fistules au Doppler |
 | **Gliome nasal** | Masse ferme de la racine du nez, présente à la naissance, qui ne régresse pas. **IRM avant tout geste** [46] |
 | **Encéphalocèle** | Masse médiane molle qui gonfle aux cris. **IRM avant tout geste** [46] |
+| **Pilomatricome** | Nodule **dur comme une pierre**, bleuté ou rouge, à facettes quand on tend la peau ; après la première année le plus souvent. Voir **Pilomatricome** |
 | **Kyste dermoïde** | Nodule ferme, couleur de peau, queue du sourcil ou ligne médiane ; pertuis ou poil |
 | **Sarcome** (fibrosarcome infantile, rhabdomyosarcome), neuroblastome métastatique | Masse dure, parfois congénitale, croissance continue, ulcération, saignement [47] |
 | **Botryomycome** | Petite papule acquise, souvent pédiculée, qui saigne au moindre contact ; GLUT1 négatif [23]. Voir **Botryomycome** |
