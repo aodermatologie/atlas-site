@@ -317,6 +317,7 @@ Une lésion cutanée survient chez 20 à 29 % des malades sous anti-TNF [10, 12]
 | **Limité, supportable** | Garder l'anti-TNF. Dermocorticoïde fort, analogue de la vitamine D, émollient ; contrôle à 4 à 8 semaines | Réponse au dermocorticoïde chez 78 % [11] |
 | **Étendu, MICI bien contrôlée** | Garder l'anti-TNF et ajouter une photothérapie ou un traitement général du psoriasis | Proposé par l'ECCO ; preuves faibles [2] |
 | **Sévère, pustuleux, alopéciant, ou échec** | Changer de classe : ustékinumab en premier | ECCO [2] ; un autre anti-TNF fait récidiver 57 à 60 % des malades [11, 12] |
+| **Pustules stériles et érosions des plis, cultures stériles** | Ce n'est pas un psoriasis : évoquer une pustulose amicrobienne des plis. Biopsie, puis **changer de classe** (ustékinumab le plus souvent) avec le gastroentérologue | Cas publiés. Voir « Pustulose amicrobienne des plis » |
 | **Arrêt décidé** | Commencer la nouvelle biothérapie dans les 3 mois | 181 malades : peau plus souvent guérie (rapport de 1,6) ; 86 % sans rechute digestive à 1 an contre 59 % [13] |
 
 Le délai de contrôle est une proposition de rédaction.
