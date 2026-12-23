@@ -97,7 +97,7 @@ La maladie est due à des IgA dirigées contre des protéines qui attachent l'é
 | BP180 entier ou domaine NC16A | Protéine des hémidesmosomes | 30 à 40 % des sérums [1] |
 | BP230 | Protéine intracellulaire des hémidesmosomes | 10 à 20 % [1] ; 26 % en Italie [18] |
 | Collagène VII | Fibrilles d'ancrage | Classé à part : épidermolyse bulleuse acquise à IgA [1] |
-| Laminine 332, antigène p200 | Lamina densa et sa partie supérieure | Cas isolés [1, 19] |
+| Laminine 332, antigène p200 | Partie basse de la lamina lucida, au contact de la lamina densa | Cas isolés [1, 19] |
 
 - La coupure de BP180 crée des épitopes nouveaux que les IgA reconnaissent. Dans la pemphigoïde bulleuse, les IgG visent surtout le domaine NC16A de la protéine entière [1].
 - Un même sérum peut reconnaître plusieurs antigènes, par extension de la réponse immunitaire [1].
