@@ -257,7 +257,7 @@ Devant un exanthème de l'enfant, la cause est le plus souvent virale. Les argum
 | Rougeole | Enfant non vacciné, contage 10 à 15 jours avant ; catarrhe oculo-nasal, fièvre à 39–40 °C, toux, signe de Köplik ; éruption descendante en une poussée, débutant derrière les oreilles [13] |
 | Rubéole | Exanthème pâle et fugace (2 à 3 jours), adénopathies cervicales postérieures ; risque fœtal en cas de contage d'une femme enceinte non immune [13] |
 | Exanthème subit (roséole, HHV-6 ou HHV-7) | Nourrisson de 6 mois à 2 ans ; éruption discrète et transitoire du tronc après 3 jours de fièvre à 39–40 °C [13] |
-| Mégalérythème épidémique (parvovirus B19) | Enfant de 5 à 10 ans ; joues « souffletées », exanthème en dentelle des membres, durée de quelques heures à quelques jours [13] |
+| Mégalérythème épidémique (parvovirus B19) | Enfant de 5 à 10 ans ; joues « souffletées », exanthème en dentelle des membres, qui s'efface et revient pendant 1 à 3 semaines (fiche « Parvovirus B19 : manifestations cutanées ») [13] |
 | Infections à entérovirus, adénovirus | Éruption fugace, énanthème, syndrome pieds-mains-bouche ; atteinte adéno-pharyngo-conjonctivale et exanthème de 2 à 3 jours pour l'adénovirus [13] |
 | Scarlatine | Enfant de 5 à 10 ans ; angine, fièvre à 39–40 °C, exanthème granité accentué dans les plis, langue framboisée, desquamation en lambeaux ; streptocoque β-hémolytique au prélèvement de gorge [13] |
 | Maladie de Kawasaki | Fièvre > 38,5 °C plus de 5 jours, conjonctivite bilatérale, chéilite, érythème et œdème des mains et des pieds, adénopathie cervicale > 1–2 cm, syndrome inflammatoire ; urgence (risque d'anévrismes coronaires) [13] |
