@@ -38,7 +38,7 @@ misAJour: 2026-12-22
 - **Lichen scléreux** : dermocorticoïde très fort pendant 3 mois, puis entretien. Dans une cohorte de 507 femmes, aucun cancer ni précancer chez celles qui suivaient le traitement, contre 4,7 % chez les autres [8].
 - **Tout ulcère anogénital est une syphilis jusqu'à preuve du contraire** ; la PCR HSV et la sérologie de la syphilis sont systématiques [9, 10].
 - **Ulcère aigu très douloureux de l'adolescente**, avec fièvre, sans rapport sexuel : ulcère de Lipschütz. Il guérit en 3 semaines au plus dans la plupart des cas [11].
-- **Deux précancers à ne pas confondre** : la HSIL (HPV, femme plus jeune, 9,7 % de cancers à 10 ans) et la VIN différenciée (lichen scléreux, femme âgée, 50 % à 10 ans). La seconde s'opère toujours [5, 12].
+- **Deux précancers à ne pas confondre** : la HSIL (HPV, femme plus jeune, 9,7 % de cancers à 10 ans) et la VIN différenciée (lichen scléreux, femme âgée, 33 à 86 % selon de petites études). La seconde s'opère toujours [5, 12, 58].
 - **Suspicion de carcinome** : biopsie au punch, pas d'exérèse complète d'emblée, photo ou schéma, puis équipe de gynécologie oncologique [3]. Exception : une petite lésion pigmentée s'enlève en entier [5].
 - **Douleur sans lésion depuis 3 mois** : vulvodynie. C'est un diagnostic clinique ; antifongiques et corticoïdes à l'aveugle retardent la prise en charge [13, 14].
 - **À chaque consultation** : dépistage du col à jour, vaccin HPV jusqu'à 26 ans révolus, question sur la sexualité et sur les violences [15-17].
@@ -347,7 +347,7 @@ HSIL et VIN différenciée n'ont ni la même cause, ni le même risque, ni le m�
 | Aspect | Lésions souvent **multiples**, surélevées, à bord net, blanches, rouges ou brunes | Lésion **unique**, mal limitée, épaisse, rugueuse ou érodée, sur un lichen scléreux |
 | Siège | Petites lèvres, orifice vaginal, périnée, anus | Petites lèvres, clitoris, périnée |
 | Immunohistochimie | p16 en bloc, p53 normal | p16 non en bloc, p53 anormal |
-| Cancer à 10 ans | **9,7 %** | **50,0 %** |
+| Cancer à 10 ans | **9,7 %** | **50,0 %** (12 femmes seulement ; 33 à 86 % selon les études [58]) |
 | Délai médian jusqu'au cancer | 4,1 ans | 1,4 an |
 | Récidive | 50 % | 63 % (VIN sans HPV, tous types) |
 | Traitement | Exérèse, laser ou imiquimod | **Exérèse seulement** |
@@ -661,7 +661,7 @@ Environ 125 000 femmes adultes mutilées vivaient en France au début des année
 
 - **Schéma en France** : entre 11 et 14 ans, 2 doses à 5 à 13 mois d'intervalle ; de 15 à **26 ans révolus**, 3 doses à 0, 2 et 6 mois. Le vaccin Gardasil 9 est remboursé à 65 % jusqu'à 26 ans depuis le 12 décembre 2025 [16].
 - **Efficacité** : 100 % sur les lésions vulvaires et vaginales dues aux types du vaccin, chez des femmes jamais infectées [88]. En vie réelle, au Danemark, la vaccination avant 17 ans réduit de 78 % les précancers et cancers de la vulve ; l'effet est presque nul quand elle est faite entre 17 et 26 ans [89].
-- **Elle ne traite pas** une HSIL présente. Vacciner après le traitement pourrait réduire les récidives : la preuve manque et un essai randomisé est en cours [10, 90].
+- **Elle ne traite pas** une HSIL présente. Vacciner après le traitement n'a pas réduit les récidives dans l'essai VIVA (185 adultes, HSIL anale ou vulvaire, arrêt pour futilité) [96], alors que la recommandation britannique de 2024 l'envisageait [10]. Un autre essai, limité à la vulve, est en cours [90].
 - **La vaccination ne protège pas contre la VIN différenciée**, qui n'est pas due aux HPV.
 
 ### Dépistages
@@ -692,7 +692,7 @@ Environ 125 000 femmes adultes mutilées vivaient en France au début des année
 | Mélanose biopsiée | Photos comparées à chaque consultation de gynécologie ou de dermatologie, biopsie si changement [19] |
 | Eczéma, lichen simplex | À 4 semaines si la forme est sévère, puis à la demande |
 
-## Références | 95 références
+## Références | 96 références
 
 1. International Society for the Study of Vulvovaginal Disease. Current ISSVD terminology and classification of vulvar diseases. Clinical diagnosis. Mise à jour du 23 janvier 2016. [Lien](https://www.issvd.org/download_file/force/307/610)
 2. Lynch PJ, Moyal-Barracco M, Scurry J, Stockdale C. 2011 ISSVD Terminology and classification of vulvar dermatological disorders: an approach to clinical diagnosis. J Low Genit Tract Dis. 2012;16(4):339-44. doi:10.1097/LGT.0b013e3182494e8c. PMID: 22622341. [Lien](https://pubmed.ncbi.nlm.nih.gov/22622341/)
@@ -789,3 +789,4 @@ Environ 125 000 femmes adultes mutilées vivaient en France au début des année
 93. Stier EA, Clarke MA, Deshmukh AA, Wentzensen N, Liu Y, Poynten IM, et al. International Anal Neoplasia Society's consensus guidelines for anal cancer screening. Int J Cancer. 2024;154(10):1694-1702. doi:10.1002/ijc.34850. PMID: 38297406. [Lien](https://pubmed.ncbi.nlm.nih.gov/38297406/)
 94. Spindler L, Etienney I, Abramowitz L, de Parades V, Pigot F, Siproudhis L, et al. Screening for precancerous anal lesions linked to human papillomaviruses: French recommendations for clinical practice. Tech Coloproctol. 2024;28(1):23. doi:10.1007/s10151-023-02899-8. PMID: 38198036. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10781838/)
 95. Samimi M, Quereux G, Ly S, pour le groupe MAG de la Société française de dermatologie. Lichen plan vulvaire. [Lien](https://www.sfdermato.org/upload/fiche/260719021742_lichen-plan-vulvaire.pdf)
+96. Stankiewicz Karita HC, Magaret AS, Doody DR, Schouten JT, Mao C, Huh WK, et al. Nonavalent HPV vaccine to prevent recurrent anal or vulvar high-grade squamous intraepithelial lesions (VIVA trial): a randomized, double-blind, placebo-controlled trial. Int J Cancer. 2026;158(11):2983-2994. doi:10.1002/ijc.70366. PMID: 41685810. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13047244/)
