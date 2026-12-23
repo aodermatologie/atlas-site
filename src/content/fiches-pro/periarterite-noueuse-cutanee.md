@@ -420,7 +420,7 @@ Ces taux **ne se comparent pas** : les malades n'étaient pas tirés au sort et 
 - **Une prise par semaine**, jour écrit en toutes lettres. Une prise quotidienne par erreur peut tuer [75].
 - **Acide folique** : 10 mg par semaine, 48 heures après la prise [17].
 - **Contre-indications** : grossesse, allaitement, clairance sous 30 mL/min, atteinte sévère du foie, cytopénie, infection active [75].
-- **Association déconseillée** : cotrimoxazole [17].
+- **Jamais avec le cotrimoxazole** : le RCP de Bactrim contre-indique l'association ; le PNDS la dit seulement déconseillée [17].
 - **Fièvre, aphtes, toux ou essoufflement** : arrêt et hémogramme le jour même.
 
 ### Traitements de recours
