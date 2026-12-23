@@ -293,7 +293,7 @@ Un nodule ombilical ferme et non réductible se biopsie ou s'enlève, parce que 
 
 | Diagnostic | Arguments | Dermoscopie | Conduite |
 | --- | --- | --- | --- |
-| **Métastase** (nodule de Sœur Marie-Joseph) | Nodule rouge, ferme et fixé (93 %), suintant (50 %), ulcéré (37 %), satellites (27 %) [43] | Vaisseaux polymorphes, zones blanches ou rouge laiteux [18, 43] | Biopsie, puis scanner et avis d'oncologie |
+| **Métastase** (nodule de Sœur Marie-Joseph) | Nodule ferme et fixé (93 %), rouge (67 %), suintant (50 %), ulcéré (37 %), satellites (27 %) [43] | Vaisseaux polymorphes, zones blanches ou rouge laiteux [18, 43] | Biopsie, puis scanner et avis d'oncologie |
 | **Endométriose** (nodule de Villar) | Femme en âge de procréer ; nodule rouge, violet ou noir de 0,5 à 3 cm ; douleur, gonflement ou saignement avec les règles [11] | Globules rouges, aspect polypoïde, rouge homogène qui s'efface au bord [18] | Biopsie ou exérèse ; gynécologue |
 | **Mélanome** | Lésion pigmentée ou suintante, vue tard | Réseau atypique, fond bleu-gris ; un cas pris d'abord pour une omphalite [18] | Exérèse ; voir la fiche « Mélanome » |
 | **Carcinome basocellulaire** | Moins de 20 cas publiés [18] | Nids ovoïdes bleu-gris, vaisseaux arborescents [18] | Exérèse ; voir la fiche « Carcinome basocellulaire » |
