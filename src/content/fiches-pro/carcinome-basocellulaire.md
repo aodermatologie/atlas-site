@@ -549,9 +549,10 @@ La grande majorité des CBC ne justifie pas de décision en RCP. Les formes les 
 
 ### Génétique et épidémiologie
 
-- **Prévalence** : 1 sur 31 000 à 1 sur 256 000 selon les études ; 1 sur 40 000 à 60 000 selon la recommandation européenne ; incidence de 1 sur 18 976 naissances [2, 28].
+- **Prévalence** : 1 sur 31 000 à 1 sur 256 000 selon les études ; 1 sur 40 000 à 60 000 selon la recommandation européenne ; 1 naissance sur 14 963 dans l'étude anglaise d'origine (le chiffre de 1 sur 18 976, souvent repris, concerne une autre maladie). Voir « Gorlin-Goltz (syndrome de) » [2, 28].
 - **Gènes** : variant pathogène de *PTCH1* chez 50 à 70 % des patients ayant un diagnostic clinique, de *SUFU* chez environ 4 % ; plus rarement *PTCH2* ou *SMO* [2, 28].
 - **Transmission** : autosomique dominante, risque de transmission de 50 % ; mutation de novo chez 20 à 40 % des patients. Un mosaïcisme postzygotique peut être démontré en retrouvant la même mutation dans au moins deux CBC [28].
+- ***SUFU* et inhibiteurs de Hedgehog** : le vismodégib et le sonidégib agissent en amont de cette anomalie ; aucune réponse n'est attendue.
 - **Corrélations génotype-phénotype** : les porteurs d'un variant de *SUFU* ont plus de médulloblastomes, de méningiomes et de fibromes ovariens, et moins de kératokystes, que les porteurs d'un variant de *PTCH1* [62].
 
 ### Critères diagnostiques
