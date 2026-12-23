@@ -622,7 +622,7 @@ Doser la TPMT avant [79]. Maximum de 150 mg/jour. **Allopurinol et fébuxostat s
 > [!ALERTE] **Le RCP du méthotrexate contre-indique son emploi en cas de stomatite ou d'ulcères actifs de la bouche** [79]. La recommandation européenne le place pourtant en première ligne des formes légères, souvent buccales [9]. Le réserver aux malades **sans érosion buccale active**, surtout pour l'œil, ou en décider en réunion de concertation avec une information écrite. Devant une bouche qui se dégrade sous méthotrexate, penser d'abord à la toxicité : hémogramme en urgence.
 
 - **Une seule prise par semaine**, jour écrit sur l'ordonnance, avec acide folique ; moitié de dose si la clairance de la créatinine est entre 30 et 59 ml/min, interdit en dessous [79].
-- **Associations** : les sulfamides (dont la dapsone et la sulfasalazine), le cotrimoxazole et les cyclines peuvent augmenter sa toxicité [79]. Hémogramme rapproché ; ne pas y ajouter de cotrimoxazole (avis d'expert).
+- **Associations** : les sulfamides (dont la dapsone et la sulfasalazine), le cotrimoxazole et les cyclines peuvent augmenter sa toxicité [79]. Hémogramme rapproché. **Jamais de cotrimoxazole** : le RCP de Bactrim contre-indique l'association.
 - **Efficacité à l'œil** : 10 malades contrôlés sur 12 [9].
 
 ### Cyclophosphamide
