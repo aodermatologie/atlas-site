@@ -141,7 +141,7 @@ L'absence d'éruption est l'un des huit critères Eurofever/PRINTO [5]. En prati
 | --- | --- |
 | Placard rouge et chaud de la cheville ou du dos du pied, 1 à 3 jours | « Fièvre méditerranéenne familiale » |
 | Éruption maculopapuleuse ou polymorphe, diarrhée, début avant 1 an | « Déficit en mévalonate kinase » |
-| Plaque qui migre sur un membre douloureux, paupières gonflées, accès de plus de 7 jours | « TRAPS (syndrome périodique associé au récepteur du TNF) » |
+| Plaque qui migre sur un membre douloureux, paupières gonflées, accès souvent de plus de 7 jours | « TRAPS (syndrome périodique associé au récepteur du TNF) » |
 | Lésions urticariennes peu prurigineuses, yeux rouges, déclenchement par le froid | « Cryopyrinopathies (CAPS) » |
 | Ulcères génitaux, aphtes profonds ou cicatriciels, folliculites | « Haploinsuffisance de A20 (HA20) », « Maladie de Behçet » |
 | Ulcérations profondes, gingivite, cellulite périanale, cycles de 21 jours | Neutropénie cyclique |
@@ -213,7 +213,7 @@ Pas en routine : le test ne confirme pas le PFAPA et un variant de signification
 | --- | --- |
 | Début dans les 6 premiers mois, diarrhée, cassure de la courbe de croissance [1] | Déficit en mévalonate kinase : *MVK*, avec ou sans dosage préalable de l'acide mévalonique (voir la fiche « Déficit en mévalonate kinase ») |
 | Accès de moins de 3 jours, douleur abdominale ou thoracique intense, origine à risque | *MEFV* (voir la fiche « Fièvre méditerranéenne familiale ») |
-| Accès de plus de 7 jours, myalgies, œdème des paupières, parent atteint | *TNFRSF1A* |
+| Accès le plus souvent plus de 7 jours (un tiers sont plus courts), myalgies, œdème des paupières, parent atteint | *TNFRSF1A* |
 | Éruption urticarienne, surdité, déclenchement par le froid | *NLRP3* |
 | Ulcères génitaux, colite, auto-immunité, cas familiaux dominants | *TNFAIP3* |
 | Neutropénie pendant les accès | *ELANE* [28] |
@@ -231,7 +231,7 @@ Pas en routine : le test ne confirme pas le PFAPA et un variant de signification
 | **Neutropénie cyclique** (*ELANE*, dominante) | Cycle de 21 jours environ, neutrophiles au-dessous de 0,5 G/L, ulcérations profondes, gingivite, cellulite notamment périanale, cas familiaux [11, 28] |
 | **Fièvre méditerranéenne familiale** (*MEFV*) | Accès de 1 à 3 jours, péritonite, douleur thoracique, arthrite, pseudo-érysipèle, pas de signe ORL [1, 11]. **Les deux peuvent coexister** : 51 des 270 enfants PFAPA d'une série israélienne avaient aussi une FMF [36] |
 | **Déficit en mévalonate kinase** (*MVK*) | Début avant 1 an, diarrhée, vomissements, éruption, accès irréguliers déclenchés par un vaccin [1, 11]. La réponse au corticoïde est souvent partielle [16] |
-| **TRAPS** (*TNFRSF1A*) | Accès de plus de 7 jours, myalgies, éruption migratrice, œdème autour des yeux [16] |
+| **TRAPS** (*TNFRSF1A*) | Accès le plus souvent plus de 7 jours (un tiers sont plus courts), myalgies, éruption migratrice, œdème autour des yeux [16] |
 | **Cryopyrinopathies** (*NLRP3*) | Inflammation continue plus qu'accès, éruption urticarienne, conjonctivite, surdité [11] |
 | **Haploinsuffisance de A20** (*TNFAIP3*) | Fièvre non périodique, ulcères buccaux et génitaux, atteinte digestive, uvéite, antécédents familiaux [1, 16] |
 | **Fièvre récurrente indifférenciée (SURF)** | Accès avec CRP élevée, sans critères de PFAPA ni diagnostic génétique [37]. Douleurs abdominales, arthralgies, fatigue, éruption ; guérison plus tardive [25, 38] |
