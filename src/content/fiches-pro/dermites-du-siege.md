@@ -73,7 +73,7 @@ Série prospective de 300 patients d'un hôpital universitaire thaïlandais, d'�
 | Hémangiome | 4 % |
 | Psoriasis | 3,3 % |
 | Impétigo | 3 % |
-| Syndrome pied-main-bouche | 2,3 % |
+| Syndrome pieds-mains-bouche | 2,3 % |
 | Acrodermatite entéropathique ; épidermolyse staphylococcique | 2 % chacune |
 | Histiocytose langerhansienne ; gale | 1,7 % chacune |
 | Purpura rhumatoïde | 1,3 % |
@@ -239,7 +239,7 @@ Une bulle ou une ulcération n'est jamais une irritation banale. L'état génér
 | **Impétigo bulleux** | Bulles flasques, érosions en collerette, croûtes jaunes ; enfant en bon état | Prélever, lavage à l'eau et au savon, antibiotique local ou oral | Impétigo |
 | **Épidermolyse staphylococcique (SSSS)** | Rougeur douloureuse des plis et du visage, décollement superficiel au frottement, fièvre possible | Hospitalisation, sauf décollement limité chez un enfant en bon état ; antibiotique, voir « Antibiotiques » | Épidermolyse staphylococcique aiguë |
 | **Herpès** | Vésicules groupées, érosions à bord en arcs, douleur | PCR sur le fond d'une vésicule. **Avant 1 mois : urgence**, hospitalisation et aciclovir sans attendre | Herpès néonatal ; Herpès cutanéo-muqueux |
-| **Syndrome pied-main-bouche** | Vésicules et érosions des fesses, des mains, des pieds et de la bouche ; forme étendue chez 41,5 % de 89 enfants français [29] | Soins locaux, surveillance de l'hydratation | Aucune |
+| **Syndrome pieds-mains-bouche** | Vésicules et érosions des fesses, des mains, des pieds et de la bouche ; forme étendue chez 41,5 % de 89 enfants français [29] | Soins locaux, surveillance de l'hydratation | Aucune |
 | **Ecthyma gangrenosum** | Tache purpurique, bulle hémorragique, puis ulcération noire à halo rouge | **Urgence** : hémocultures, numération, antibiotique contre *Pseudomonas aeruginosa* | Ecthyma gangrenosum |
 | **Laxatif au séné** | Rougeur puis bulles des fesses, une quinzaine d'heures après l'ingestion [30] | Arrêt, change répété, pâte protectrice | Aucune |
 | **Hémangiome ulcéré** | Plaque rouge, parfois discrète, ulcération très douloureuse | Voir « Hémangiome ulcéré » | Hémangiomes infantiles |
