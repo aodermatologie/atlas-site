@@ -284,6 +284,7 @@ Un clone petit et stable peut provoquer une maladie cutanée grave : on parle de
 | *Erythema elevatum diutinum* | Plaques rouge-brun fermes des coudes, genoux, dos des mains | IgA le plus souvent [6] | Myélodysplasie, VIH | *Erythema elevatum diutinum* |
 | *Pyoderma gangrenosum* | Ulcère à bord décollé | IgA (41 %), IgG (28 %) [16] | Cancer ultérieur 28 %, contre 6 % sans gammapathie [16] | *Pyoderma gangrenosum* |
 | Pustulose sous-cornée | Pustules flasques des plis | IgA [6] | Myélome | Pustulose sous-cornée de Sneddon-Wilkinson |
+| Pemphigus à IgA | Même aspect, pustules annulaires ; dépôts d'IgA en immunofluorescence directe | IgA, dans un cas sur dix environ | Myélome, parfois des années plus tard | Pemphigus à IgA |
 | Déficit acquis en C1-inhibiteur | Angiœdème sans urticaire, crises abdominales | Auto-anticorps ou consommation | Lymphome B ou gammapathie ; aucune hémopathie chez 15 à 20 % [28] | Angiœdèmes non histaminiques |
 | Histiocytose à cristaux (*crystal-storing*) | Plaque ou nodule rosé, induré ; très rare | Kappa ou lambda, en cristaux dans les histiocytes | Néoplasie lymphoplasmocytaire à chercher [56] | Cette fiche |
 | Agglutinines froides | Acrocyanose, Raynaud ; nécrose dans moins de 2 % des cas | IgM [26] | Hémolyse, thromboses | Acrosyndromes vasculaires |
