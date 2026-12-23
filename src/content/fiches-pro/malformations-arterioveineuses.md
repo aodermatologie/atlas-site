@@ -222,7 +222,7 @@ C'est une prolifération réactionnelle de petits vaisseaux de la peau, provoqu�
 
 - **Aspect** : macules, papules puis plaques violettes, brunes ou cuivrées, parfois verruqueuses ou ulcérées, d'**un seul** pied ou d'une seule jambe [13, 43].
 - **Terrain** : enfant, adolescent ou adulte jeune [43]. Quatre des cinq patients d'une série avaient une MAV congénitale, le cinquième une fistule après thrombose [13].
-- **Autre cause** : l'acroangiodermatite de Mali, due à l'insuffisance veineuse, touche plutôt les deux jambes du sujet âgé [43]. Voir **Ulcères de jambe**.
+- **Autre cause** : l'acroangiodermatite de Mali, due à l'insuffisance veineuse, touche plutôt les deux jambes du sujet âgé [43]. Voir **Insuffisance veineuse chronique et dermite de stase**.
 - **Examen clé** : écho-Doppler puis angio-IRM [13]. Toute suspicion de Kaposi avant 30 ans doit faire chercher une MAV ; un patient a été irradié à tort [12].
 - **Si une biopsie a été faite** : capillaires dilatés, hématies extravasées, dépôts de fer, fibrose. HHV-8 négatif [43] ; pas de cellules CD34 positives autour des vaisseaux, contrairement au Kaposi [44].
 - **Traitement** : celui du shunt, avec compression, soins locaux et surélévation.
