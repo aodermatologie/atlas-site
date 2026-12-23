@@ -240,7 +240,7 @@ Le diagnostic de toute infection à *C. trachomatis* repose sur un test d'amplif
 | Syphilis primaire | Chancre classiquement unique, induré, indolore, superficiel et propre ; adénopathie satellite qui ne fistulise pas ; sérologie indispensable pour la distinguer d'une LGV [23, 31] |
 | Herpès génital | Bouquet de vésiculo-pustules évoluant vers des érosions confluentes à contours polycycliques, douloureuses ; adénopathie sensible dans la moitié des cas [32] |
 | Chancre mou (*Haemophilus ducreyi*) | Incubation de 3 à 7 jours ; ulcération de plus de 1 cm, non indurée, profonde, sale, douloureuse ; bubon dans la moitié des cas, fistulisant classiquement par un seul orifice ; signe de la poulie possible [9, 33] |
-| Donovanose | Ulcération granulomateuse indolore, chronique, à bords en relief, sans adénopathie satellite ; voyage en zone d'endémie [34] |
+| Donovanose | Ulcération granulomateuse indolore, chronique, à bords en relief, sans adénopathie satellite ; voyage en zone d'endémie [34]. Voir **Chancre mou et donovanose** |
 
 **Ano-rectite**
 
