@@ -187,6 +187,8 @@ Le PNDS le juge pathognomonique [3]. Les études avec lymphoscintigraphie sont p
 | | Signe absent : lymphoscintigraphie anormale chez 10 malades sur 23, surtout au stade I et à poids normal |
 | **436 jambes gonflées explorées** [32] | Un tiers des jambes avec signes cliniques avait une lymphoscintigraphie normale. L'obstruction veineuse en était la première cause |
 
+- **Myxœdème prétibial** : le signe peut aussi y être présent sans lymphœdème, chez un malade atteint de maladie de Basedow (fiche « Myxœdème prétibial »).
+
 > [!RETENIR] **Présent, le signe de Stemmer oriente fortement. Absent, il n'écarte rien** : lymphœdème débutant, ou lymphœdème de la cuisse après cancer du pelvis [4, 26].
 
 ### Stades (Société internationale de lymphologie, ISL)
