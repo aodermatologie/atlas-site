@@ -372,7 +372,7 @@ Dans une série californienne de 70 malades, 60 % des moins de 11 ans et 40 % de
 | **Xanthogranulome juvénile** | Nourrisson, papule jaune orangé. Au dermoscope : fond jaune orangé ou rose, « soleil couchant » dans un tiers des cas [70] | Xanthogranulome juvénile |
 | **Mastocytome** | Plaque brun-jaune du jeune enfant qui **gonfle et rougit au frottement** (signe de Darier) | Mastocytoses |
 | **Botryomycome** (granulome pyogénique) | Rouge vif, pédiculé, collerette, saigne au moindre contact. Aucun signe de dermoscopie ne remplace l'histologie quand des vaisseaux sont visibles [71] | Botryomycome |
-| **Pilomatricome** | Nodule **dur comme une pierre**, bleuté ou rouge, visage, cou, bras. Aspect trompeur dans 21 % des 58 lésions d'une série pédiatrique [72] | Tumeurs annexielles |
+| **Pilomatricome** | Nodule **dur comme une pierre**, bleuté ou rouge, visage, cou, bras. Aspect trompeur dans 21 % des 58 lésions d'une série pédiatrique [72] | Pilomatricome |
 | **Verrue** | Surface rugueuse, points noirs (vaisseaux thrombosés), interrompt les plis de la peau | Verrues |
 | **Angiokératome** | Papule rouge foncé à noire, un peu rugueuse. Au dermoscope : lacunes sombres (94 %) et voile blanchâtre (91 %) [73] | Pas de fiche dédiée |
 | **Hémangiome infantile** | Rouge vif, apparaît dans les premières semaines, grossit puis régresse | Hémangiomes infantiles |
