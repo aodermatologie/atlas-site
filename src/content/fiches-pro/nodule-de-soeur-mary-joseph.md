@@ -452,14 +452,14 @@ Les soins visent le confort et non la cicatrisation, et commencent sans attendre
 | **Saignement qui résiste** | **Adrénaline à 1 mg/ml (1 pour 1 000)** : compresse imbibée [48, 55], laissée 10 minutes [48] | **Hors AMM** par cette voie [9] | Usage discuté, avec prudence [41] ; éviter en cas de maladie coronaire ou de trouble du rythme (avis d'auteur) |
 | **Douleur du soin** | **Lidocaïne-prilocaïne, crème à 5 %** : 1 à 2 g pour 10 cm², **10 g au plus**, 30 à 60 minutes sous film occlusif. Dose des ulcères de jambe, donnée à titre indicatif par l'Afssaps pour les métastases cutanées nécrosées [9, 57] | **Hors AMM** : le RCP exclut les plaies ouvertes autres que les ulcères de jambe [9] | Accord professionnel de 2010. Risque de méthémoglobinémie |
 | **Douleur du soin** | **MEOPA**, avec un soignant formé | AMM ; recommandé par la HAS (grade B) [58] | **Contre-indiqué en cas de distension gazeuse de l'abdomen** [9], donc d'occlusion |
-| **Douleur de la plaie entre les soins** | **Gel de morphine à environ 0,1 %** : 10 mg de morphine injectable dans 8 g d'hydrogel [59], ou 20 mg dans 15 g ; le mélange se garde 24 heures au plus [60] | **Hors AMM** | Aucun essai dans les plaies tumorales [61]. À réserver à un avis spécialisé ; ne remplace pas l'antalgique général |
+| **Douleur de la plaie entre les soins** | **Gel de morphine à environ 0,1 %** : 10 mg de morphine injectable dans 8 g d'hydrogel [59] ; préparation du jour (avis de rédaction) | **Hors AMM** | Aucun essai dans les plaies tumorales [60]. À réserver à un avis spécialisé ; ne remplace pas l'antalgique général |
 
 > [!ALERTE] **Métronidazole oral et chimiothérapie : attention au fluoro-uracile et à la capécitabine.** Le métronidazole réduit l'élimination du fluoro-uracile et augmente sa toxicité [9]. Ces deux médicaments traitent les cancers digestifs, qui donnent beaucoup de ces nodules. Demander l'accord de l'oncologue. Pas d'alcool ; contrôler l'INR sous antivitamine K ; surveiller les signes de neuropathie si le traitement dure.
 
 - **Quantité de gel** : l'essai utilisait en moyenne 0,23 g par cm² et par application [52], soit environ 2 g pour une plaie de 10 cm². Le gel sec blesse la tumeur : le mouiller avant de changer le pansement.
 - **Comprimés de métronidazole écrasés sur la plaie** : les sources se contredisent. L'EWMA les déconseille, car ils irritent [41] ; les Hôpitaux universitaires de Genève les proposent [59]. Préférer le gel.
 - **Acide tranexamique** : le RCP contre-indique la forme injectable en cas de thrombose aiguë, d'antécédent de convulsions ou d'insuffisance rénale grave [9]. Aucune donnée n'a été trouvée sur le passage dans le sang à partir d'une compresse : garder la même prudence.
-- **Fréquence des saignements graves** : 19 % des 90 malades suivis à l'Institut Curie pour une plaie tumorale de plus de 10 cm² ; les pansements hémostatiques ont suffi dans 71 % des cas [62]. Si le risque existe, laisser à domicile des pansements hémostatiques, des serviettes foncées et un numéro à appeler.
+- **Fréquence des saignements graves** : 19 % des 90 malades suivis à l'Institut Curie pour une plaie tumorale de plus de 10 cm² ; les pansements hémostatiques ont suffi dans 71 % des cas [61]. Si le risque existe, laisser à domicile des pansements hémostatiques, des serviettes foncées et un numéro à appeler.
 - **Au-delà** : radiothérapie, puis exérèse de confort.
 - **Pièce et entourage** : aérer, changer le linge, éviter les parfums forts, qui se mêlent à l'odeur (avis d'auteur).
 
@@ -467,7 +467,7 @@ Les pansements et la douleur des plaies chroniques sont détaillés dans la fich
 
 ## Soins palliatifs et soutien | Dès le diagnostic, avec le traitement
 
-Un cancer avancé justifie l'intervention précoce d'une équipe spécialisée, en même temps que le traitement anticancéreux : c'est la recommandation américaine de 2024 [63]. Demander cette équipe ne veut pas dire arrêter les traitements.
+Un cancer avancé justifie l'intervention précoce d'une équipe spécialisée, en même temps que le traitement anticancéreux : c'est la recommandation américaine de 2024 [62]. Demander cette équipe ne veut pas dire arrêter les traitements.
 
 - **Demander l'équipe** dès l'annonce si le malade souffre, vomit, a une ascite, est fatigué au point de rester couché, ou si sa famille s'épuise.
 - **Symptômes du ventre** : douleur, ascite, nausées, constipation, occlusion. Ils pèsent souvent plus que le nodule.
@@ -531,15 +531,15 @@ La première décision dépend de deux faits : le cancer est-il connu, et la mas
 
 ### Affection de longue durée
 
-- **ALD 30** : un cancer prouvé par l'histologie ouvre droit à la prise en charge à 100 % pour 5 ans, renouvelable. La demande est faite par le médecin traitant [64].
-- **Ce que l'ALD ne couvre pas** : les dépassements d'honoraires, la participation forfaitaire et les franchises [64] ; depuis le 1er octobre 2026, les médicaments remboursés à 15 % [65].
+- **ALD 30** : un cancer prouvé par l'histologie ouvre droit à la prise en charge à 100 % pour 5 ans, renouvelable. La demande est faite par le médecin traitant [63].
+- **Ce que l'ALD ne couvre pas** : les dépassements d'honoraires, la participation forfaitaire et les franchises [63] ; depuis le 1er octobre 2026, les médicaments remboursés à 15 % [64].
 - **Médicament prescrit hors AMM** : en règle générale il n'est pas remboursé, même en ALD. C'est le cas du gel de métronidazole contre l'odeur. En prévenir le malade et le signaler sur l'ordonnance.
 
 ### Dans la famille
 
 Un cancer de l'ovaire, du pancréas, du sein ou du côlon, surtout avant 50 ans ou répété dans la famille, fait demander une consultation d'oncogénétique (avis d'auteur).
 
-## Références | 65 références
+## Références | 64 références
 
 1. Hugen N, Kanne H, Simmer F, van de Water C, Voorham QJ, Ho VK, et al. Umbilical metastases: Real-world data shows abysmal outcome. Int J Cancer. 2021;149(6):1266-1273. doi:10.1002/ijc.33684. PMID: 33990961. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8361932/)
 2. Chalya PL, Mabula JB, Rambau PF, McHembe MD. Sister Mary Joseph's nodule at a University teaching hospital in northwestern Tanzania: a retrospective review of 34 cases. World J Surg Oncol. 2013;11:151. doi:10.1186/1477-7819-11-151. PMID: 23826688. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3710260/)
@@ -600,9 +600,8 @@ Un cancer de l'ovaire, du pancréas, du sein ou du côlon, surtout avant 50 ans 
 57. Agence française de sécurité sanitaire des produits de santé (Afssaps, devenue ANSM). Douleur rebelle en situation palliative avancée chez l'adulte : modalités d'utilisation, notamment hors AMM, de certains médicaments. Recommandations de bonne pratique ; juin 2010. [PDF](https://ansm.sante.fr/uploads/2022/04/21/rbp-palliatifs.pdf)
 58. Haute Autorité de santé (HAS). Antalgie des douleurs rebelles et pratiques sédatives chez l'adulte : prise en charge médicamenteuse en situations palliatives jusqu'en fin de vie. Recommandation validée le 29 janvier 2020. [Présentation](https://has-sante.fr/jcms/p_3150631/fr/antalgie-des-douleurs-rebelles-et-pratiques-sedatives-chez-l-adulte-prise-en-charge-medicamenteuse-en-situations-palliatives-jusqu-en-fin-de-vie), [texte](https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/11/Guide-HAS-janvier-2020.pdf)
 59. Hôpitaux universitaires de Genève. Plaie oncologique, soins de plaies. Aide-mémoire de soins palliatifs destiné aux soignants, consulté le 23 décembre 2026. [Lien](https://www.hug.ch/soins-palliatifs-aide-memoire-destine-aux-soignants/plaie-oncologique-soins-plaies)
-60. Plaies cancéreuses en fin de vie. La Revue du Praticien. Encadré en accès libre sur la préparation du gel de morphine à 0,1 %, consulté le 23 décembre 2026. [Lien](https://www.larevuedupraticien.fr/article/plaies-cancereuses-en-fin-de-vie)
-61. Finlayson K, Teleni L, McCarthy AL. Topical Opioids and Antimicrobials for the Management of Pain, Infection, and Infection-Related Odors in Malignant Wounds: A Systematic Review. Oncol Nurs Forum. 2017;44(5):626-632. doi:10.1188/17.ONF.626-632. PMID: 28820514. [Lien](https://pubmed.ncbi.nlm.nih.gov/28820514/)
-62. Nicodème M, Dureau S, Chéron M, Kriegel I, Trenchand M, Bauër P, et al. Frequency and Management of Hemorrhagic Malignant Wounds: A Retrospective, Single-Center, Observational Study. J Pain Symptom Manage. 2021;62(1):134-140. doi:10.1016/j.jpainsymman.2020.11.031. PMID: 33259905. [Lien](https://pubmed.ncbi.nlm.nih.gov/33259905/)
-63. Sanders JJ, Temin S, Ghoshal A, Alesi ER, Ali ZV, Chauhan C, et al. Palliative Care for Patients With Cancer: ASCO Guideline Update. J Clin Oncol. 2024;42(19):2336-2357. doi:10.1200/JCO.24.00542. PMID: 38748941. [Lien](https://pubmed.ncbi.nlm.nih.gov/38748941/)
-64. Service-public.gouv.fr. [Prise en charge d'une affection de longue durée](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068?lang=fr) (page vérifiée le 15 octobre 2026) ; Haute Autorité de santé, Institut national du cancer. [ALD n° 30 : critères médicaux d'admission (décrets de 2011)](https://www.has-sante.fr/upload/docs/application/pdf/2010-02/ald_30_lap_ksein_vd.pdf).
-65. Ordre national des pharmaciens. Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur (décret n° 2026-285 du 16 avril 2026). 2026. [Lien](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)
+60. Finlayson K, Teleni L, McCarthy AL. Topical Opioids and Antimicrobials for the Management of Pain, Infection, and Infection-Related Odors in Malignant Wounds: A Systematic Review. Oncol Nurs Forum. 2017;44(5):626-632. doi:10.1188/17.ONF.626-632. PMID: 28820514. [Lien](https://pubmed.ncbi.nlm.nih.gov/28820514/)
+61. Nicodème M, Dureau S, Chéron M, Kriegel I, Trenchand M, Bauër P, et al. Frequency and Management of Hemorrhagic Malignant Wounds: A Retrospective, Single-Center, Observational Study. J Pain Symptom Manage. 2021;62(1):134-140. doi:10.1016/j.jpainsymman.2020.11.031. PMID: 33259905. [Lien](https://pubmed.ncbi.nlm.nih.gov/33259905/)
+62. Sanders JJ, Temin S, Ghoshal A, Alesi ER, Ali ZV, Chauhan C, et al. Palliative Care for Patients With Cancer: ASCO Guideline Update. J Clin Oncol. 2024;42(19):2336-2357. doi:10.1200/JCO.24.00542. PMID: 38748941. [Lien](https://pubmed.ncbi.nlm.nih.gov/38748941/)
+63. Service-public.gouv.fr. [Prise en charge d'une affection de longue durée](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068?lang=fr) (page vérifiée le 15 octobre 2026) ; Haute Autorité de santé, Institut national du cancer. [ALD n° 30 : critères médicaux d'admission (décrets de 2011)](https://www.has-sante.fr/upload/docs/application/pdf/2010-02/ald_30_lap_ksein_vd.pdf).
+64. Ordre national des pharmaciens. Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur (décret n° 2026-285 du 16 avril 2026). 2026. [Lien](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)
