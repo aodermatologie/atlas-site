@@ -217,7 +217,7 @@ Valeurs d'une étude américaine rétrospective [8, 29]. **Comment s'en servir ?
 | **Métastase de la phalange** | Doigt gonflé, cancer connu ou non (poumon d'abord) ; la phalange distale est le siège le plus fréquent [44] | Radiographie, biopsie |
 | **Pseudokyste mucoïde** | Papule translucide près de l'ongle, liquide en gelée, gouttière de l'ongle [45]. Rompu, il peut s'infecter | Voir **Pseudokyste mucoïde** |
 | **Corps étranger** | Piqûre oubliée, granulome, écoulement chronique [8] | Échographie, radiographie |
-| **Goutte** | Articulation ou gaine rouge et brûlante, tophus, crises antérieures ; peut imiter un phlegmon [30] | Ponction, cristaux |
+| **Goutte** | Articulation ou gaine rouge et brûlante, tophus, crises antérieures ; peut imiter un phlegmon [30] | Ponction : cristaux, et culture, car ils n'éliminent pas une infection. Voir **Goutte : manifestations cutanées (tophus)** |
 | **Tendinite calcifiante** | Début brutal, pas de fièvre [8] | Radiographie |
 | **Nécrose ou ischémie du doigt** | Doigt froid, noir ou violet, pouls absents | Voir **Nécroses et ischémies digitales** |
 
