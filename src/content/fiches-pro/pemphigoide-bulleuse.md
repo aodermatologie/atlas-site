@@ -707,7 +707,7 @@ Prurit quotidien, excoriations ou plaques sans bulle suffisent (définition plus
 ### Infections
 
 - **Vaccins de tout malade de 65 ans et plus** [109] : grippe chaque année, Covid-19 (rappel de printemps possible après 80 ans ou en cas d'immunodépression), pneumocoque (une dose de vaccin conjugué 20 ou 21-valent), zona recombinant (2 doses à 2 mois), virus respiratoire syncytial à partir de 75 ans, rappel diphtérie-tétanos-poliomyélite à 65, 75 et 85 ans.
-- **Calendrier** : les faire avant un immunosuppresseur, au moins 10 jours avant le rituximab, sans retarder le clobétasol [1].
+- **Calendrier** : les faire avant un immunosuppresseur, au moins 10 jours avant le rituximab selon le PNDS de 2020 [1], 4 semaines selon son AMM (fiche « Pemphigus »), sans retarder le clobétasol.
 - **Vaccins vivants** : contre-indiqués au-delà de 10 mg/jour de prednisone pendant plus de 2 semaines [109] et sous immunosuppresseur.
 - **Pneumocystose** : 1 cas pour 801 malades atteints de maladies bulleuses auto-immunes sans prévention [110]. Pas de prévention systématique. La discuter si la prednisone reste à 20 mg/jour ou plus au-delà de 4 semaines **avec** un immunosuppresseur, sous rituximab, ou en cas de lymphopénie (avis d'expert).
 
