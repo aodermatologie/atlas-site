@@ -265,7 +265,7 @@ Le diagnostic est clinique et le traitement précède tout examen. Les examens s
 | Diagnostic | Éléments distinctifs |
 |---|---|
 | **Vascularite à IgA** (purpura rhumatoïde) | Enfant de 3 à 15 ans ; purpura déclive, douleurs articulaires et abdominales ; en général sans fièvre [39] |
-| **Œdème aigu hémorragique du nourrisson** | 6 à 24 mois ; purpura en cocarde, œdème douloureux des extrémités, fièvre, mais état général conservé [39] |
+| **Œdème aigu hémorragique du nourrisson** (fiche dédiée) | 4 à 24 mois surtout ; purpura en cocarde, œdème douloureux des extrémités, fièvre, mais état général conservé [39] |
 | **Thrombopénie immunologique** | Pétéchies et ecchymoses non infiltrées, bulles hémorragiques buccales ; état général conservé, plaquettes effondrées isolément [17, 39] |
 | **Purpura mécanique** | Pétéchies du haut du thorax après toux ou vomissements, non extensives [39] |
 | **Exanthème viral purpurique** | Parvovirus B19 (« gants et chaussettes »), virus d'Epstein-Barr, hépatites, VIH [39] |
