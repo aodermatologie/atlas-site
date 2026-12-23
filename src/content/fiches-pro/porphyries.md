@@ -404,7 +404,7 @@ Les saignées se font en établissement ou en structure de soins ; à domicile s
 
 ### Malade dialysé
 
-- **Diagnostic** : pas d'urines, donc dosage dans le **plasma**. L'insuffisance rénale seule élève un peu les porphyrines : demander leur séparation [2]. Une pseudoporphyrie est aussi fréquente sur ce terrain (avis d'expert).
+- **Diagnostic** : pas d'urines, donc dosage dans le **plasma**. L'insuffisance rénale seule élève un peu les porphyrines : demander leur séparation [2]. Une pseudoporphyrie est aussi possible sur ce terrain : 1,2 à 18 % des hémodialysés dans des séries surtout anciennes. Voir « Pseudoporphyrie ».
 - **Traitement** : l'hydroxychloroquine n'est pas retenue, car les porphyrines libérées sont mal épurées [7]. On associe érythropoïétine à dose efficace et petites saignées [64], ou un chélateur.
 - **Dialyse à haut flux** : elle épure mieux les porphyrines. La greffe de rein a guéri des cas rebelles [37].
 
