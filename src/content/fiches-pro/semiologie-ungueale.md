@@ -254,7 +254,7 @@ Une mélanonychie transversale est presque toujours médicamenteuse [10].
 
 ### Hémorragies
 
-- **Hématome sous-unguéal** : rouge, violet, puis noir. Il suit un choc, ou des microtraumatismes que le patient ne rapporte pas toujours. Il doit avancer vers le bord libre et laisser un ongle normal en proximal ; s'il ne bouge pas, éliminer un mélanome [10, 26]. Une évacuation soulage en phase aiguë quand il occupe plus de la moitié de l'ongle, ou plus du quart en cas de fracture [21].
+- **Hématome sous-unguéal** : rouge, violet, puis noir. Il suit un choc, ou des microtraumatismes que le patient ne rapporte pas toujours. Il doit avancer vers le bord libre et laisser un ongle normal en proximal ; s'il ne bouge pas, éliminer un mélanome [10, 26]. Percer l'ongle soulage un hématome aigu douloureux, quelle que soit sa taille, si l'ongle et les replis sont intacts (fiche « Onychopathies mécaniques et traumatiques »). L'ancien seuil était la moitié de l'ongle, ou le quart en cas de fracture [21].
 - **Hémorragies filiformes distales, noires, peu nombreuses**, aux premiers doigts de la main dominante : traumatisme [25]. Le psoriasis, le lichen et l'onychomatricome en donnent aussi [26, 52].
 - **Hémorragies filiformes récentes, nombreuses, pourpres, proximales, sur plusieurs doigts** : endocardite, vascularite, syndrome des antiphospholipides, hémopathie, emboles. Elles imposent un examen complet et un bilan [2, 25, 52].
 
@@ -540,7 +540,7 @@ Un ongle se juge sur sa repousse : prévoir la réévaluation à 3 ou 4 mois aux
 
 **Conseils au patient**
 
-- Couper les ongles court, droit aux orteils, sans décoller ni couper les cuticules [11, 21].
+- Couper les ongles court aux mains ; aux orteils, droit et pas trop court (fiche « Ongle incarné »), sans décoller ni couper les cuticules [11, 21].
 - Porter des gants doublés de coton pour les travaux humides ou avec des solvants, puis sécher et hydrater [10, 11].
 - Choisir des chaussures à bout large et corriger les frottements [4, 21].
 - Ne pas commencer un antifongique ou un vernis traitant avant le prélèvement : il rend l'examen ininterprétable pendant 3 mois [3].
