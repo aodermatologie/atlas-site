@@ -356,7 +356,7 @@ Les tableaux donnent l'aspect typique. **Une lésion atypique pour son diagnosti
 | Lésion **asymétrique** au dermoscope, à tout âge | Exérèse |
 | Lésion symétrique mais **nodulaire**, à tout âge | Exérèse, ou contrôle très rapproché |
 | Lésion **plane et symétrique**, avant 12 ans | Surveillance possible |
-| Lésion plane et symétrique, **à partir de 12 ans** | Exérèse de toutes ces lésions selon l'étude de 2015 ; l'algorithme international décide selon l'âge |
+| Lésion plane et symétrique, **à partir de 12 ans** | Exérèse de toutes ces lésions selon l'étude de 2015 ; l'algorithme international de 2017 la recommande aussi, avec une surveillance rapprochée pour autre option (fiche « Nævus acquis de l'enfant ») |
 
 À partir de 12 ans, 13,3 % des lésions symétriques d'aspect « Spitz » étaient des mélanomes. Ce risque atteignait 50 % ou plus après 50 ans [46].
 
@@ -467,10 +467,10 @@ L'exérèse complète est l'examen de référence. Elle donne au pathologiste to
 5. **Retirer en un bloc**, jusqu'à l'hypoderme au moins [16], sans écraser la pièce.
 6. **Repérer** un bord par un fil et le noter sur la demande.
 
-**Anesthésie locale de l'adulte** : lidocaïne 10 mg/mL avec adrénaline 0,005 mg/mL (Xylocaïne adrénaline), 0,5 à 20 mL en infiltration, soit 5 à 200 mg. La dose maximale est de 500 mg [58].
+**Anesthésie locale de l'adulte** : lidocaïne 10 mg/mL avec adrénaline 0,005 mg/mL (Xylocaïne adrénaline), 0,5 à 20 mL en infiltration, soit 5 à 200 mg. Ne pas dépasser 200 mg ni 4,5 mg/kg en infiltration, la limite retenue dans toutes les fiches du site ; le RCP admet jusqu'à 500 mg pour certains blocs [58].
 
 - **Statut** : usage conforme à l'AMM, chez l'adulte et l'enfant de plus de 1 an. Remboursement à 65 % [58].
-- **Enfant de 1 à 12 ans** : maximum de 3 à 10 mg/kg selon la technique, et adrénaline diluée à 1/400 000 au plus [58].
+- **Enfant de 1 à 12 ans** : 3 mg/kg au plus en infiltration, la limite la plus prudente (le RCP de la forme adrénalinée admet 3 à 10 mg/kg selon la technique) ; adrénaline diluée à 1/400 000 au plus [58].
 - **Contre-indications de la forme adrénalinée** : infiltration d'un doigt ou de la verge, insuffisance coronarienne, trouble du rythme ventriculaire, hypertension sévère, cardiomyopathie obstructive, hyperthyroïdie, allergie aux sulfites [58].
 
 ### Biopsie partielle : quand ?
