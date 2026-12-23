@@ -425,7 +425,7 @@ Aucun bilan systématique n'est validé. Une pigmentation localisée dont la cau
 | **Zones exposées avec bulles** | Porphyrines urinaires | Hépatites B et C, VIH, fer, *HFE* |
 | **Grise du visage ou du cou** | Biopsie, tests épicutanés et photopatch-tests | Retrait des cosmétiques |
 | **Suspicion médicamenteuse** | Chronologie, photographies | Biopsie avec Fontana-Masson et Perls |
-| **Plis veloutés** | Glycémie à jeun ou HbA1c, bilan lipidique, tension, poids | Voir la fiche « Acanthosis nigricans » |
+| **Plis veloutés** | Glycémie à jeun, bilan lipidique, tension, poids | Voir la fiche « Acanthosis nigricans » |
 | **Réticulée ou familiale** | Hémogramme, examen des ongles, de la bouche et des dents | Panel génétique, avis spécialisé |
 | **Taches café au lait multiples** | Examen de la famille, œil | Centre de référence |
 | **Nouveau-né** | Glycémie, ionogramme, 17-hydroxyprogestérone, cortisol, ACTH | Avis d'endocrinologie pédiatrique immédiat |
