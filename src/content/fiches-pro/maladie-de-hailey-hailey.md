@@ -200,6 +200,7 @@ Quatre indices orientent vers la maladie de Hailey-Hailey : fissures parallèles
 | **Intertrigo candidosique** | plis rouges, macérés, fissure du fond du pli | enduit blanchâtre, collerette et pustules satellites ; guérison en 2 à 4 semaines sous antifongique. **Une culture positive n'exclut pas Hailey-Hailey** : *Candida* surinfecte ses lésions [1] |
 | **Psoriasis inversé** | plaque rouge vif, bien limitée | surface vernissée, sans fissures parallèles ; cuir chevelu, coudes, ongles ponctués |
 | **Dermatophytose des plis (tinea)** | placard inguinal prurigineux | bordure active, fond sec, extension à la cuisse ; examen mycologique positif |
+| **Pustulose amicrobienne des plis** | pustules et érosions des grands et petits plis, cuir chevelu | femme jeune, maladie auto-immune ou anti-TNF ; culture de pustule stérile ; pas d'acantholyse à la biopsie. Voir « Pustulose amicrobienne des plis » |
 | **Érythrasma** | plaque brune des aines | pas d'érosion ; fluorescence rouge corail en lumière de Wood |
 | **Pemphigus végétant** | plaques végétantes et érosives des plis | **bouche souvent atteinte** ; immunofluorescence directe positive ; à demander aussi dans les formes vulvaires [44] |
 | **Darier (maladie de)** | plis, dominance, poussées à la chaleur | papules râpeuses des zones séborrhéiques, puits palmaires, ongles à stries rouges et blanches avec encoche ; dyskératose abondante [38] |
