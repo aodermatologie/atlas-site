@@ -116,6 +116,7 @@ misAJour: 2026-12-19
 | Pression (escarre) | Patient alité, talon, malléoles | Siège sur appui, plaie nécrotique ou fibrineuse | Clinique, recherche d'appui |
 | Neuropathique (mal perforant) | Diabète, neuropathies, alcool | Plantaire, sur appui, indolore, hyperkératose périphérique | Monofilament, examen des chaussures |
 | Vascularites, vasculopathies | Polyarthrite rhumatoïde, lupus, vascularites systémiques, cryoglobulinémie, antiphospholipides, embolies de cholestérol | Purpura palpable, purpura rétiforme, livedo racemosa, nodules ulcérés | Biopsie avec immunofluorescence directe, bilan immunologique |
+| Nécrobiose lipoïdique ulcérée | Diabète, une fois sur deux environ selon les séries | Plaque jaune et atrophique du tibia, bord rouge-brun | Aspect clinique, biopsie du bord si doute ou bourgeon ; fiche « Nécrobiose lipoïdique » |
 | Pyoderma gangrenosum | Maladie inflammatoire chronique de l'intestin, rhumatisme inflammatoire, autre maladie systémique | Ulcère très douloureux, extension rapide, bordure violacée décollée, pathergie | Critères de Delphi, score PARACELSUS, biopsie de bordure |
 | Calciphylaxie | Dialysé, AVK, obésité | Douleur, purpura rétiforme, nécrose ; voir la fiche « Calciphylaxie » | Biopsie profonde |
 | Infections | Voyage, immunodépression | Nodule, plaque ou œdème qui s'ulcère | Biopsie pour histologie et cultures (mycobactéries, champignons), PCR |
