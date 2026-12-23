@@ -231,7 +231,7 @@ Le diagnostic est le plus souvent clinique ; le prélèvement mycologique n'est 
 ### Bilan du terrain
 
 - Revue des médicaments : antibiotiques, corticoïdes systémiques ou inhalés, gliflozines, immunosuppresseurs, biothérapies anti-IL-17 [3, 34-36].
-- Glycémie, HbA1c ou glycosurie en cas de VVC récidivante, de balanite candidosique ou d'intertrigo récidivant [3, 26, 33].
+- Glycémie à jeun ou glycosurie en cas de VVC récidivante, de balanite candidosique ou d'intertrigo récidivant [3, 26, 33].
 - Hémogramme et ferritine en cas de VVC récidivante (recommandation de faible niveau) [3] ou de perlèche [2].
 - Sérologie VIH en cas de candidose buccale sans facteur favorisant ou récidivante, et en cas de balanite sévère ou persistante [11, 26].
 - Interrogatoire sur d'autres infections fongiques (bouche, peau, ongles) chez la femme atteinte de VVC récidivante, et avis immunologique si l'histoire suggère un déficit immunitaire [3]. Le dosage de la *mannose-binding lectin* peut être discuté s'il existe d'autres indices (infections ORL récidivantes, maladies auto-immunes) [3].
