@@ -351,7 +351,7 @@ La question qui sépare : **le visage redevient-il normal entre les crises ?** S
 | **Érythromélalgie** (fiche « Acrosyndromes vasculaires ») | Crises de rougeur **et de douleur** des extrémités, parfois liées à une maladie générale. Calmées par le froid. Le visage ou les oreilles peuvent être touchés |
 | **Oreilles rouges (syndrome des)** | Une ou deux oreilles, avec brûlure, chez un migraineux. Voir la fiche dédiée |
 | **Syndrome cave supérieur** | Œdème et teinte violacée du visage, circulation collatérale, aggravation en position couchée. Signe de Pemberton |
-| **Polyglobulie, syndrome de Cushing** | Pléthore permanente [2]. Polyglobulie : prurit à l'eau, érythromélalgie (fiche « Hémopathies : manifestations cutanées ») |
+| **Polyglobulie, syndrome de Cushing** | Pléthore permanente [2]. Polyglobulie : prurit à l'eau, érythromélalgie (fiches « Mutation JAK2 : manifestations cutanées » et « Hémopathies : manifestations cutanées ») |
 | **Urticaire, angiœdème** | Papules œdémateuses, fugaces et mobiles ; prurit. Après effort ou chaleur : urticaire cholinergique (fiche « Urticaires chroniques inductibles ») |
 | **Érysipèle** | Placard chaud, douloureux, d'un seul côté, fébrile |
 
