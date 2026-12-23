@@ -293,7 +293,7 @@ Des fibres élastiques calcifiées ne suffisent pas à elles seules. Des images 
 
 ### Examens à ne pas demander pour le diagnostic
 
-- **Bilan phosphocalcique** : normal dans le PXE [2]. Il sert à écarter une autre calcinose si le tableau est atypique, fiche « Nodule calcifié sous-épidermique ».
+- **Bilan phosphocalcique** : normal dans le PXE [2]. Il sert à écarter une autre calcinose si le tableau est atypique, fiche « Calcinoses cutanées ».
 - **Scanner du corps entier**, échographie des testicules, biopsie de l'estomac : pas en première intention (avis rédactionnel).
 - **Électrophorèse de l'hémoglobine** : utile si la génétique est négative, ou si l'origine familiale, une anémie ou des signes tardifs orientent [1].
 
@@ -314,7 +314,7 @@ Des fibres élastiques calcifiées ne suffisent pas à elles seules. Des images 
 | **D-pénicillamine** | Traitement prolongé (maladie de Wilson, cystinurie), parfois dès l'adolescence [66]. Souvent avec une élastose perforante serpigineuse [67]. Fibres abîmées, en règle **sans calcium** [27] | — |
 | **Autres médicaments** | Captopril, dans la suite d'une D-pénicillamine [67]. Abaloparatide : un cas, six semaines après le début, chez une porteuse d'un variant d'*ABCC6* [27] | — |
 | **Greffe de foie** | PXE apparu après la greffe chez trois patients, sans variant retrouvé [68] | — |
-| **Calcinose cutanée** | Nodules ou plaques très durs, blancs. Calcium hors des fibres élastiques | « Nodule calcifié sous-épidermique » |
+| **Calcinose cutanée** | Nodules ou plaques très durs, blancs. Calcium hors des fibres élastiques | « Calcinoses cutanées » |
 | **Calciphylaxie** | Douleur, nécrose, dialyse ou antivitamine K | « Calciphylaxie » |
 | **Acanthosis nigricans** | Plis bruns, veloutés, épais | « Acanthosis nigricans » |
 | **Dermatite atopique lichénifiée** | Prurit ancien, plis quadrillés ; réagit aux dermocorticoïdes | « Dermatite atopique » |
