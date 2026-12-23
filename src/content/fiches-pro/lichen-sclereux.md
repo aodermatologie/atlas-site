@@ -345,7 +345,7 @@ La technique est décrite dans **Lésions génitales de la femme** et **Lésions
 | --- | --- | --- |
 | **TSH** | Femme ayant des signes ou des antécédents familiaux de maladie de la thyroïde | Position du groupe MAG [16]. Voir ci-dessous |
 | **Autres auto-anticorps** | Jamais de principe | Selon les signes |
-| **Glycémie à jeun ou HbA1c** | Homme, surtout si surpoids, balanites ou candidoses répétées | Association décrite ; certains experts proposent un dépistage [2]. Proposition de la rédaction |
+| **Glycémie à jeun** | Homme, surtout si surpoids, balanites ou candidoses répétées | Association décrite ; certains experts proposent un dépistage [2]. Proposition de la rédaction |
 | **Prélèvement bactérien, mycologique, viral** | Suintement, pustules, ulcération, aggravation brutale | Inutile sans signe d'infection [2] |
 | **Débitmétrie urinaire** | Tout signe urinaire | Puis urétrographie si la courbe est anormale ou si le méat est serré [2] |
 | **Tests épicutanés** | Aggravation sous traitement | Médicaments locaux, produits personnels |
