@@ -469,8 +469,8 @@ Aucun traitement ne régénère la graisse détruite. L'objectif est de supprime
 - **Avant la compression** : vérifier l'état artériel. Les recommandations européennes exigent une pression de cheville supérieure à 60 mmHg et un index supérieur à 0,6 [11].
 - **Phase aiguë** : la douleur empêche souvent la compression. Anti-inflammatoire non stéroïdien, triamcinolone dans la lésion et capsaïcine en patch ont été proposés, sans essai [31]. Ne prescrire un anti-inflammatoire qu'après avoir écarté une infection.
 - **Bandes** : dans une série de 30 patients, la compression par bandes a fait céder tous les épisodes aigus [33].
-- **Phase chronique** : traiter l'insuffisance veineuse superficielle ou les perforantes quand l'écho-Doppler les met en cause. Pentoxifylline et colchicine n'ont pas d'efficacité démontrée [31].
-- **Stanozolol** : un essai croisé en double aveugle, sur 23 patients portant tous des bas élastiques, a montré une régression deux fois plus rapide que sous placebo [60]. Cet anabolisant ne figure pas dans les recommandations européennes de 2022 [11].
+- **Phase chronique** : traiter l'insuffisance veineuse superficielle ou les perforantes quand l'écho-Doppler les met en cause. Pentoxifylline (plus commercialisée en France) et colchicine n'ont pas d'efficacité démontrée [31].
+- **Stanozolol** : un essai croisé en double aveugle, sur 23 patients portant tous des bas élastiques, a montré une régression deux fois plus rapide que sous placebo [60]. Cet anabolisant est absent de la base publique française des médicaments et ne figure pas dans les recommandations européennes de 2022 [11].
 - **Ulcère** : voir la fiche Ulcères de jambe.
 
 ### Corriger les séquelles
