@@ -314,7 +314,7 @@ Le diagnostic repose sur la confrontation de la clinique, de la biologie et de l
 | Cryoglobulinémie de type I, cryofibrinogénémie | Purpura rétiforme nécrotique des zones exposées au froid, livedo, thromboses en histologie [11, 30] |
 | Vasculopathie livédoïde | Livedo racemosa, ulcères très douloureux péri-malléolaires, atrophie blanche ; thromboses capillaires sans vascularite [30] |
 | Nécrose aux anticoagulants (héparine, antivitamines K) | Ecchymoses et nécrose aux points d'injection (héparine) ou dans les zones adipeuses (antivitamines K) peu après l'introduction [30, 49] |
-| Emboles de cholestérol, calciphylaxie, syndrome des antiphospholipides, CIVD | Purpura rétiforme et nécrose par occlusion vasculaire, sans vascularite primitive en histologie [28, 30] (voir les fiches « Calciphylaxie » et « Thrombophilies : manifestations cutanées ») |
+| Emboles de cholestérol, calciphylaxie, syndrome des antiphospholipides, CIVD | Purpura rétiforme et nécrose par occlusion vasculaire, sans vascularite primitive en histologie [28, 30] (voir les fiches « Calciphylaxie », « Syndrome des anticorps antiphospholipides (SAPL) » et « Thrombophilies : manifestations cutanées ») |
 | Vasculopathie au lévamisole | Purpura et bulles des oreilles, leucopénie, ANCA à titre élevé chez un consommateur de cocaïne [29] |
 | Urticaire, dermatose urticarienne neutrophilique, syndrome de Wells, érythème polymorphe | Lésions de moins de 24 heures sans purpura résiduel (urticaire) ; pas de vascularite en histologie [3, 26] |
 
