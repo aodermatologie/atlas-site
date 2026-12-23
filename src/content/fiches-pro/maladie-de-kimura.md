@@ -211,7 +211,7 @@ Une éosinophilie et des IgE élevées soutiennent le diagnostic. Leur absence n
 | **CRP** | Normale ou un peu élevée [19] | Une CRP nettement élevée fait chercher un lymphome, une infection ou une vascularite |
 | **IgG4 sériques** | Élevées chez 19 % des patients avec atteinte salivaire [35] | Ne suffisent pas à parler de maladie associée aux IgG4 |
 
-- **Seuil de 1,5 G/L à deux reprises, à un mois d'intervalle** : c'est une hyperéosinophilie. Appliquer le bilan du PNDS, qui cite la maladie de Kimura parmi les causes avec ganglions [34]. Voir *Syndrome hyperéosinophilique*.
+- **Seuil de 1,5 G/L à deux reprises, à un mois d'intervalle** (2 semaines suffisent selon le consensus de 2022) : c'est une hyperéosinophilie. Appliquer le bilan du PNDS, qui cite la maladie de Kimura parmi les causes avec ganglions [34]. Voir *Syndrome hyperéosinophilique*.
 
 ### Imagerie
 
