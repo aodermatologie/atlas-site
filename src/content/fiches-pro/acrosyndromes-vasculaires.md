@@ -1,5 +1,5 @@
 ---
-titre: "Acrosyndromes vasculaires (Raynaud, érythermalgie, engelures)"
+titre: "Acrosyndromes vasculaires"
 famille: autres
 statut: brouillon
 chapo: "Un acrosyndrome vasculaire est un trouble circulatoire des extrémités (doigts, orteils, parfois nez, oreilles, mamelons), classé selon son caractère paroxystique ou permanent et selon l'existence de lésions trophiques."
@@ -19,7 +19,7 @@ misAJour: 2026-12-17
 - Le bosentan réduit le nombre de nouveaux ulcères digitaux de la sclérodermie (AMM européenne) mais n'accélère pas leur cicatrisation [12, 13].
 - Une ischémie digitale permanente est une urgence ; ses causes principales sont l'embolie d'origine cardiaque (18 %), la sclérodermie systémique (16 %), les formes idiopathiques (12 %), la maladie de Buerger (9 %), les causes iatrogènes (9 %) et les cancers (6 %) [7, 14].
 - L'érythermalgie associe des accès d'extrémités rouges, chaudes et douloureuses soulagés par le froid ; elle impose de rechercher un syndrome myéloprolifératif (sensible à l'aspirine) et, chez l'enfant ou en cas de forme familiale, une mutation de SCN9A [1, 15, 16].
-- Les engelures sont des lésions érythémato-violacées acrales persistant plus de 24 heures, survenant à la saison froide ; la persistance hors saison froide chez une femme doit faire rechercher un lupus engelure [17, 18]. Des engelures précoces, mutilantes ou familiales chez l'enfant font évoquer une interféronopathie (TREX1, STING1) [19, 20].
+- Les engelures sont des lésions érythémato-violacées acrales persistant plus de 24 heures, survenant à la saison froide ; la persistance hors saison froide chez une femme doit faire rechercher un lupus engelure [17, 18]. Des engelures précoces, mutilantes ou familiales chez l'enfant font évoquer une interféronopathie (TREX1, STING1, SAMHD1) [19, 20]. Voir « Aicardi-Goutières (syndrome d') ».
 - L'acrocyanose est permanente, symétrique, indolore et bénigne ; elle est fréquente dans l'anorexie mentale (21 à 40 % à l'examen) [21].
 
 ## Définition, classification, épidémiologie, histoire naturelle
@@ -258,7 +258,7 @@ Les critères plus anciens de LeRoy et Medsger (1992) exigent en outre des pouls
 | Ischémie digitale permanente | En urgence : écho-Doppler artériel si atteinte proximale suspectée ; recherche d'une cardiopathie emboligène ; NFS-plaquettes ; cryoglobulinémie, anticorps antiphospholipides ; recherche d'un cancer si âge supérieur à 50 ans ou thrombocytose | Causes curables : embolie, atteinte des gros troncs, cancer [3, 14, 45] |
 | Érythermalgie | NFS-plaquettes et recherche d'un syndrome myéloprolifératif ; glycémie ; exploration des petites fibres ; génotypage SCN9A si début précoce ou forme familiale | Formes secondaires et héréditaires [15, 22, 39] |
 | Engelures | Selon le contexte : anticorps antinucléaires, cryoglobulines, agglutinines froides, anticorps antiphospholipides, NFS ; biopsie avec immunofluorescence directe si forme atypique ou persistante | Lupus engelure, cryopathie, hémopathie ; 37 % des patients de la série Mayo avaient au moins une anomalie biologique, cryoglobulines toujours négatives (53 testés) [18, 28, 51] |
-| Engelures de l'enfant précoces, mutilantes ou familiales | Signature interféron, séquençage TREX1, STING1 | Interféronopathies [19, 20] |
+| Engelures de l'enfant précoces, mutilantes ou familiales | Signature interféron, séquençage TREX1, STING1, SAMHD1 ; examen neurologique et des yeux | Interféronopathies [19, 20]. Voir « Aicardi-Goutières (syndrome d') » |
 | Acrocyanose essentielle | Aucun | Affection bénigne [1] |
 
 ### Histologie
