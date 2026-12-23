@@ -112,7 +112,7 @@ Aucune donnée de population n'a été trouvée pour la France. Les chiffres vie
 | --- | --- | --- |
 | **Puces** du chat et du chien | Jambes, chevilles, ceinture ; animal, logement réoccupé | « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
 | **Moustiques** | Peau découverte, éléments isolés, été | « Arboviroses : manifestations cutanées » |
-| **Punaises de lit** | Au réveil, lésions en ligne ou groupées par trois | « Punaises de lit » |
+| **Punaises de lit** | Au réveil, lésions parfois en ligne ou groupées par trois : signe absent plus d'une fois sur deux | « Punaises de lit » |
 | **Acariens** : aoûtats, *Cheyletiella*, pou rouge des oiseaux | Plis et élastiques ; chat ou lapin ; nid de pigeons | « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
 | ***Pyemotes ventricosus*** | Meuble vermoulu, traînée en comète | « Dermatite à Pyemotes ventricosus » |
 | **Phlébotomes, moucherons** | Soir d'été, Sud, tropiques | « Leishmanioses cutanées » |
