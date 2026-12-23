@@ -233,7 +233,7 @@ Trois questions trient l'essentiel : est-ce douloureux à l'appui ? est-ce infil
 | **Kératose actinique** | Rugosité mal limitée, non infiltrée, sans douleur marquée. Épaisse, elle se biopsie | **Kératoses actiniques** |
 | **Kératoacanthome** | Dôme à cratère corné, beaucoup plus gros et plus rapide [2] | **Kératoacanthome** |
 | **Mélanome** | 1 à 4 % des mélanomes siègent à l'oreille, surtout sur l'hélix [41]. Tache brune irrégulière, ou nodule rose. Biopsie-exérèse | **Mélanome** |
-| **Tophus goutteux** | Papules jaunes ou blanches, fermes, multiples, peu sensibles. Dermoscopie : amas blanc-jaune, structures brillantes [42]. Goutte connue ou non | |
+| **Tophus goutteux** | Papules jaunes ou blanches, fermes, multiples, peu sensibles. Dermoscopie : amas blanc-jaune, structures brillantes [42]. Goutte connue ou non | **Goutte : manifestations cutanées (tophus)** |
 | **Nodule calcifié, calcinose** | Nodule blanc, dur comme un grain de craie, indolore ; enfant surtout | **Nodule calcifié sous-épidermique** ; **Calcinoses cutanées** |
 | **Élastose nodulaire** | Papules de l'anthélix, sur une oreille abîmée par le soleil. À l'hélix, elle imite le nodule douloureux [43] ; elle peut faire mal [14] | **Héliodermie** |
 | **Nodules d'exposition** (*weathering nodules*) | Papules blanches de 2 à 3 mm, souvent groupées sur l'hélix, indolores, qui blanchissent quand on appuie à côté [44] | |
