@@ -232,7 +232,7 @@ La forme typique associe un prurit intense et des bulles tendues sur des plaques
 | Aspect | Bulles des mains et des pieds « en grappe de raisin », visage [55] | Proche de l'adulte ; forme vulvaire isolée possible [51, 55] |
 | Évolution | Rémission chez presque tous les malades publiés [54] | Guérison en moins d'un an, rechute dans 15 % des cas [55] |
 
-Un « impétigo », une varicelle ou un pied-main-bouche qui traîne doit y faire penser [55]. Le vaccin parfois incriminé n'a pas de rôle causal démontré, et la maladie n'empêche pas de vacciner [55]. Pour les autres bulles de cet âge, voir la fiche Dermatoses du nouveau-né et du nourrisson.
+Un « impétigo », une varicelle ou un pieds-mains-bouche qui traîne doit y faire penser [55]. Le vaccin parfois incriminé n'a pas de rôle causal démontré, et la maladie n'empêche pas de vacciner [55]. Pour les autres bulles de cet âge, voir la fiche Dermatoses du nouveau-né et du nourrisson.
 
 ### Peaux foncées (phototypes V et VI)
 
