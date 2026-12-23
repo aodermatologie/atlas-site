@@ -210,6 +210,7 @@ Listes de départ : recommandation européenne [15] et revue de 2019 [27].
 | **Syringomes** | Petites papules fermes des paupières inférieures, symétriques, stables pendant des années, pleines. Fiche « Syringomes » |
 | **Carcinome basocellulaire** | Adulte, lésion unique perlée, vaisseaux **arborescents** ; ceux du molluscum restent en couronne, à la périphérie. Fiche « Carcinome basocellulaire » |
 | **Kystes éruptifs du duvet** | Papules souples, toutes semblables, du tronc et des bras, parfois familiales, stables pendant des années ; poils fins dans le kyste. Le dermoscope aide à trancher [39, 40] |
+| **Nodule calcifié sous-épidermique** | Papule blanc-jaune très dure, sans creux ; oreille, paupière, joue. Fiche « Nodule calcifié sous-épidermique » |
 | **Xanthogranulome juvénile** | Papule jaune orangé ; « soleil couchant » au dermoscope dans 85 % des cas [41]. Fiche « Xanthogranulome juvénile » |
 | **Nævus de Spitz** | Nodule rose unique de l'enfant, tête ou bras surtout ; aspect vasculaire, globulaire ou étoilé au dermoscope [42]. Avis dermatologique avant tout geste |
 | **Lichen nitidus** | Papules brillantes de 1 à 2 mm, plates. Fiche « Lichen nitidus » |
