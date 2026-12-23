@@ -92,7 +92,7 @@ Le mélanome cutané est surtout un cancer des ultraviolets : environ 95 % des m
 | Éphélides nombreuses | 2,10 [3] | |
 | Antécédent de cancer cutané ou de lésion précancéreuse | 4,28 [3] | |
 
-Selon le nombre de nævus, la présence de nævus atypiques et de lentigos actiniques, le risque individuel varie d'un facteur 1 à un facteur 150 [5]. Pour la description des nævus et des nævus congénitaux, voir les fiches **Naevus**, **Naevus congénital** et **Lentigines**.
+Selon le nombre de nævus, la présence de nævus atypiques et de lentigos actiniques, le risque individuel varie d'un facteur 1 à un facteur 150 [5]. Pour la description des nævus et des nævus congénitaux, voir les fiches **Nævus**, **Nævus congénital** et **Lentigines**.
 
 ### Prédisposition génétique constitutionnelle
 
@@ -146,8 +146,8 @@ Fréquences et descriptions : [5]. Les sous-types clinico-pathologiques ne font 
 
 ### Formes selon le terrain
 
-- **Mélanome sur nævus congénital** : voie « non solaire » de la classification OMS, souvent mutée *NRAS* [5] ; voir la fiche **Naevus congénital**. Les mélanomes de l'enfant sont traités dans la section dédiée.
-- **Mélanome de Spitz** : tumeur maligne de la lignée des nævus de Spitz, à distinguer des tumeurs de Spitz atypiques (mélanocytomes), qui n'ont pas de potentiel métastatique ; la valeur pronostique de l'épaisseur et du ganglion sentinelle y est discutée [8].
+- **Mélanome sur nævus congénital** : voie « non solaire » de la classification OMS, souvent mutée *NRAS* [5] ; voir la fiche **Nævus congénital**. Les mélanomes de l'enfant sont traités dans la section dédiée.
+- **Mélanome de Spitz** : tumeur maligne de la lignée des nævus de Spitz, à distinguer des tumeurs de Spitz atypiques (mélanocytomes), d'évolution presque toujours favorable : une atteinte ganglionnaire n'y est pas rare, des métastases à distance y sont exceptionnelles (fiches « Nævus » et « Nævus acquis de l'enfant ») ; la valeur pronostique de l'épaisseur et du ganglion sentinelle y est discutée [8].
 - **Mélanomes multiples** : 6,5 % des patients d'une cohorte ont eu plusieurs mélanomes primitifs ; les seconds mélanomes sont plus souvent in situ ou minces (56 % d'épaisseur ≤ 1 mm) et n'altèrent pas le pronostic global [5].
 - **Formes extracutanées** (muqueuses, conjonctive, uvée) : sections dédiées plus bas.
 
@@ -235,7 +235,7 @@ Sources : [5, 8, 10, 11]. Précisions :
 
 | Diagnostic | Éléments d'orientation |
 | --- | --- |
-| Nævus commun, atypique ou congénital | Lésion stable, symétrique en dermoscopie, ressemblant aux autres nævus du patient (absence de « vilain petit canard ») ; voir les fiches **Naevus** et **Naevus congénital** |
+| Nævus commun, atypique ou congénital | Lésion stable, symétrique en dermoscopie, ressemblant aux autres nævus du patient (absence de « vilain petit canard ») ; voir les fiches **Nævus** et **Nævus congénital** |
 | Nævus de Spitz ou de Reed | Enfant, adolescent ; tumeurs de Spitz atypiques à classer avec l'immunohistochimie et le NGS (voir l'enfant) [25] |
 | Kératose séborrhéique pigmentée | Lésion non mélanocytaire ; dermoscopie spécifique |
 | Lentigo actinique (solaire) | Lésion plane non mélanocytaire maligne ; voir **Lentigines** ; à distinguer du lentigo malin au visage |
