@@ -216,7 +216,7 @@ Artériolosclérose calcifiante du patient en insuffisance rénale terminale sur
 
 ### Peau périulcéreuse
 
-- **Insuffisance veineuse** : eczéma variqueux (plaques érythémato-squameuses prurigineuses, malléolaires internes), dermite ocre (dépôts d'hémosidérine indélébiles), atrophie blanche (plaques ivoirines atrophiques, douloureuses, très exposées à l'ulcération), capillarites, hypodermite aiguë (grosse jambe rouge non fébrile) ou scléreuse (lipodermatosclérose : mollet dur, en « guêtre » rétractile) [21].
+- **Insuffisance veineuse** : eczéma variqueux (plaques érythémato-squameuses prurigineuses, malléolaires internes), dermite ocre (dépôts d'hémosidérine indélébiles), atrophie blanche (plaques ivoirines atrophiques, douloureuses, très exposées à l'ulcération), capillarites, hypodermite aiguë (grosse jambe rouge non fébrile) ou scléreuse (lipodermatosclérose : mollet dur, en « guêtre » rétractile) [21]. Voir **Insuffisance veineuse chronique et dermite de stase**.
 - **Artériopathie** : peau blanche ou cyanique, froide, luisante, dépilée [21].
 - Peau périlésionnelle à évaluer à chaque visite : macération, érosion, eczéma, érythème, œdème, bulles, hyperkératose [3].
 
@@ -501,6 +501,7 @@ Source du tableau : [2].
 | Antibiotiques systémiques | Pas d'amélioration de la cicatrisation en l'absence d'infection [44] | Seulement en cas de signes cliniques d'infection [1] | Non recommandés sans infection (classe III, niveau B) [6] |
 
 - La HAS et l'ESVS divergent donc sur les veinotoniques : la HAS (2006) ne recommande pas la fraction flavonoïque, l'ESVS (2022) propose les quatre molécules en complément de la compression et des soins locaux (classe IIa, niveau A) [1, 6].
+- **En France (30/11/2026)** : la pentoxifylline n'est plus commercialisée, le sulodexide est absent de la base publique des médicaments et aucun veinotonique n'est remboursé [59].
 - Aucun traitement médicamenteux n'est recommandé pour prévenir les récidives [1].
 
 ## Douleur | La rechercher, la prévenir avant chaque soin
@@ -532,7 +533,7 @@ Source du tableau : [2].
 
 | Situation | Première intention | En cas d'échec ou alternatives |
 | --- | --- | --- |
-| Ulcère veineux, IPS 0,8 (ou 0,9) à 1,3 | Compression forte (30 à 40 mmHg selon la HAS, ≥ 40 mmHg selon l'ESVS) par bandage multitype ou inélastique, soins locaux simples, ablation endoveineuse précoce du reflux superficiel [1, 6] | Bas superposés si petit ulcère récent, dispositifs ajustables, compression pneumatique ; veinotoniques ou pentoxifylline en complément ; greffe si > 6 mois ou > 10 cm² ; biopsie si pas d'amélioration [1, 3, 6] |
+| Ulcère veineux, IPS 0,8 (ou 0,9) à 1,3 | Compression forte (30 à 40 mmHg selon la HAS, ≥ 40 mmHg selon l'ESVS) par bandage multitype ou inélastique, soins locaux simples, ablation endoveineuse précoce du reflux superficiel [1, 6] | Bas superposés si petit ulcère récent, dispositifs ajustables, compression pneumatique ; veinotonique en complément (non remboursé ; la pentoxifylline n'est plus commercialisée [59]) ; greffe si > 6 mois ou > 10 cm² ; biopsie si pas d'amélioration [1, 3, 6] |
 | Ulcère mixte, IPS 0,6 à 0,8, pression de cheville > 60 mmHg | Avis vasculaire ; compression réduite (< 30 mmHg selon la HAS, ≤ 40 mmHg selon l'ESVS) par bandes à allongement court sous surveillance ; prise en charge de l'AOMI [1, 6] | Revascularisation si la cicatrisation ne progresse pas ; traitement du reflux superficiel [6, 26] |
 | Ulcère artériel, IPS < 0,6 ou pression d'orteil < 30 mmHg | Pas de compression soutenue ; avis vasculaire en vue d'une revascularisation ; pas de débridement d'une zone ischémique [3, 6] | Après revascularisation, compression adaptée au nouvel IPS [3] |
 | IPS > 1,3 (médiacalcose) | Pression d'orteil, écho-Doppler artériel avant toute compression forte [1, 3] | Selon les résultats |
@@ -588,7 +589,7 @@ Source du tableau : [2].
 - **Patient porteur d'un ulcère artériel ou mixte** : arrêt du tabac, contrôle des facteurs de risque cardiovasculaire, savoir retirer sa compression en cas de douleur [1, 21].
 - **Prévention primaire** : traitement correct des thromboses veineuses, repérage des sujets à risque et traitement des varices avant le stade de complication [21].
 
-## Références | 58 références
+## Références | 59 références
 
 1. Haute Autorité de santé. Prise en charge de l'ulcère de jambe à prédominance veineuse hors pansement. Recommandations pour la pratique clinique. Saint-Denis : HAS ; juin 2006. [Lien](https://www.has-sante.fr/jcms/c_459541/fr/prise-en-charge-de-l-ulcere-de-jambe-a-predominance-veineuse-hors-pansement)
 2. Haute Autorité de santé. Les pansements : indications et utilisations recommandées. Synthèse du rapport d'évaluation (mise à jour juin 2009) ; fiche Bon usage des technologies de santé validée en avril 2011. Saint-Denis : HAS. [Lien](https://www.has-sante.fr/jcms/r_1438004/fr/les-pansements-indications-et-utilisations-recommandees-fiche-buts)
@@ -648,3 +649,4 @@ Source du tableau : [2].
 56. Briggs M, Nelson EA, Martyn-St James M. Topical agents or dressings for pain in venous leg ulcers. Cochrane Database Syst Rev. 2012;11(11):CD001177. doi:10.1002/14651858.CD001177.pub3. PMID: 23152206. [Lien](https://pubmed.ncbi.nlm.nih.gov/23152206/)
 57. Valois A, Waton J, Avenel-Audran M, Truchetet F, Collet E, Raison-Peyron N, et al. Contact sensitization to modern dressings: a multicentre study on 354 patients with chronic leg ulcers. Contact Dermatitis. 2015;72(2):90-6. doi:10.1111/cod.12307. PMID: 25291481. [Lien](https://pubmed.ncbi.nlm.nih.gov/25291481/)
 58. Jull A, Slark J, Parsons J. Prescribed exercise with compression vs compression alone in treating patients with venous leg ulcers: a systematic review and meta-analysis. JAMA Dermatol. 2018;154(11):1304-11. doi:10.1001/jamadermatol.2018.3281. PMID: 30285080. [Lien](https://pubmed.ncbi.nlm.nih.gov/30285080/)
+59. Base de données publique des médicaments. Fichiers téléchargeables (spécialités, présentations, compositions, avis de la HAS) et [fiche Protopic 0,1 %](https://base-donnees-publique.medicaments.gouv.fr/medicament/63213392/extrait). Mise à jour du 30 novembre 2026, consultée le 23 décembre 2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/telechargement)
