@@ -310,7 +310,7 @@ Moins de 10 % des malades de la thyroïde ou diabétiques se plaignent de prurit
 ### Hémopathies et mastocytose
 
 - **Polyglobulie, thrombocytémie, myélofibrose** : prurit aquagénique, plus bas.
-- **Lymphomes** : voir « Prurit et cancer ». **Syndrome hyperéosinophilique** : éosinophiles au-dessus de 1,5 G/L à deux reprises [8].
+- **Lymphomes** : voir « Prurit et cancer ». **Syndrome hyperéosinophilique** : éosinophiles au-dessus de 1,5 G/L à deux reprises et organe atteint [8]. Voir « Syndrome hyperéosinophilique ».
 - **Mastocytose** : flushs, malaises, macules brunes qui gonflent au frottement. Voir « Mastocytoses ».
 
 ### Infections
