@@ -542,7 +542,7 @@ Un traitement général s'ajoute au clobétasol, ou le remplace si personne ne p
 | **Dapsone** | 1 à 1,5 mg/kg/jour, 150 mg/jour au plus [2] | Un essai de 54 malades [91] | L'AMM couvre des « dermatoses bulleuses auto-immunes, telles que » trois maladies ; celle-ci n'est pas nommée [92] |
 | **Omalizumab** | 300 mg toutes les 4 semaines [6], ou schéma de l'asthme [1] | Séries, dont 100 malades français [27] | Hors AMM [89] |
 | **Dupilumab** | 600 mg puis 300 mg toutes les 2 semaines [68] | Un essai randomisé, discuté | Hors AMM [93] |
-| **Rituximab** | 1 g à J1 et J15, ou 375 mg/m² par semaine 4 fois [2] | Séries [94] | Hors AMM ; le pemphigus est dans l'AMM [89] |
+| **Rituximab** | 1 g à J1 et J15, ou 375 mg/m² par semaine 4 fois [2] | Séries [94] | Hors AMM ; seul le pemphigus vulgaire modéré à sévère de l'adulte est dans l'AMM [89] |
 | **Immunoglobulines intraveineuses** | 0,4 g/kg/jour pendant 5 jours, soit **2 g/kg par cure** [95] | Un essai japonais | Hors AMM ; absente de la hiérarchisation de l'ANSM [96] |
 
 > [!PRECAUTION] La recommandation européenne écrit par erreur « 2 g/kg **par jour** » d'immunoglobulines [2]. L'essai cité a donné 0,4 g/kg/jour pendant 5 jours [95]. Ciclosporine : non recommandée [2].
