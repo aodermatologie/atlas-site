@@ -226,7 +226,7 @@ Chez l'adulte, deux diagnostics s'éliminent en urgence devant un exanthème mac
 | **Dengue, chikungunya, Zika** | Morbilliforme ; prurigineuse et descendante dans le Zika [34] | 4 à 10 jours pour la dengue [35] | Voyage ou foyer autochtone ; thrombopénie (dengue), arthralgies (chikungunya), prurit (Zika) [35] | RT-PCR jusqu'à J7, IgM à partir de J5 [36] | Protection contre les piqûres | **Oui** |
 | **Fièvre boutonneuse** | Papules, parfois purpuriques, paumes et plantes | 1 semaine environ [2] | Été, pourtour méditerranéen, croûte noire, céphalées | Sérologie ou PCR sur la croûte ; **ne pas attendre pour traiter** | Non | Non |
 | **Maladie de Still** | Macules fugaces, avec les pics fébriles [14] | — | Arthrite, pharyngite, polynucléose | Ferritine, hémocultures négatives | Non | Non |
-| **Scarlatine, choc toxique** | Scarlatiniforme | Heures à jours | Hypotension, vomissements | Prélèvement de gorge et du foyer, hémocultures | Gouttelettes et contact si streptocoque A, 24 heures | Non |
+| **Scarlatine, choc toxique** | Scarlatiniforme | Heures à jours | Hypotension, vomissements | Prélèvement de gorge et du foyer, hémocultures | Précautions respiratoires (anciennement « gouttelettes ») et contact si streptocoque A, 24 heures | Non |
 
 Voir les fiches Toxidermies, Syphilis, Rougeole et rubéole, Arboviroses : manifestations cutanées, Fièvre boutonneuse méditerranéenne, Still (maladie de), Mononucléose infectieuse et COVID-19 : manifestations cutanées.
 
@@ -333,7 +333,7 @@ Toute éruption fébrile de la femme enceinte se voit le jour même. Deux questi
 | --- | --- | --- | --- |
 | **Rubéole** | Malformations dans 70 à 100 % des infections avant 11 SA et 15 à 80 % entre 12 et 18 SA ; presque nul ensuite [28] | IgM, IgG, séroconversion, avidité | Centre pluridisciplinaire de diagnostic prénatal ; signalement. Aucune prophylaxie recommandée après contact [28] |
 | **Parvovirus B19** | Fœtus infecté dans 25 à 30 % des cas : anémie, anasarque, mort fœtale, surtout avant 20-22 SA [47] | IgG et IgM | Échographie avec Doppler cérébral chaque semaine pendant 12 semaines, à partir de 15 SA [47] |
-| **Rougeole** | Revue de 420 cas publiés de 1941 à 2012 : pneumonie 18 %, décès maternel 4 %, prématurité 13 % [48] | RT-PCR | Hôpital prévenu, isolement air. Après un contact : immunoglobulines polyvalentes à l'hôpital dans les 6 jours, selon l'immunité [7] |
+| **Rougeole** | Revue de 420 cas publiés de 1941 à 2012 : pneumonie 18 %, décès maternel 4 %, prématurité 13 % [48] | RT-PCR | Hôpital prévenu, précautions respiratoires renforcées (anciennement « air »). Après un contact : immunoglobulines polyvalentes à l'hôpital dans les 6 jours, selon l'immunité [7] |
 | **Varicelle** | Pneumonie maternelle ; varicelle congénitale dans 1 à 2 % des cas avant 20 SA ; forme néonatale grave si l'éruption est proche de l'accouchement [46] | Clinique, PCR d'une vésicule | Avis obstétrical le jour même ; antiviral selon la gravité (voir la fiche Varicelle) |
 | **Syphilis** | Syphilis congénitale | Tests tréponémique et non tréponémique | Traiter le plus vite possible par benzathine pénicilline ; échographie si diagnostic en seconde moitié de grossesse [39] (voir la fiche Syphilis) |
 | **Primo-infection par le VIH** | Risque élevé de transmission à l'enfant, car la charge virale est très haute [5] | ARN VIH et test combiné | Traitement antirétroviral sans délai [38] |
@@ -499,7 +499,7 @@ Les seuils de cette section sont une proposition de la fiche, construite sur les
 - **À signaler aussi, selon les critères de chaque fiche Cerfa** : rubéole, dengue, chikungunya, Zika, West Nile, mpox et autres orthopoxviroses, typhoïde, leptospirose, typhus exanthématique, fièvres hémorragiques africaines, paludisme autochtone ou importé outre-mer [33].
 - **À notifier pour la surveillance** : infection par le VIH, hépatite B aiguë symptomatique [33].
 - **Non soumis au signalement** : scarlatine, parvovirus B19, exanthème subit, mononucléose, varicelle, syphilis, maladie de Kawasaki [33]. Des cas groupés de scarlatine en collectivité se discutent avec l'ARS [32].
-- **Contacts d'un cas de rougeole** : vaccin dans les 72 heures à partir de 6 mois, utile même au-delà ; immunoglobulines à l'hôpital dans les 6 jours pour la femme enceinte, l'immunodéprimé et le nourrisson non vaccinable [7]. Détail dans la fiche Rougeole et rubéole.
+- **Contacts d'un cas de rougeole** : vaccin dans les 72 heures à partir de 6 mois ; au-delà, il reste utile à partir de 12 mois, mais n'est plus indiqué de 6 à 11 mois, où l'on passe aux immunoglobulines ; immunoglobulines à l'hôpital dans les 6 jours pour la femme enceinte, l'immunodéprimé et le nourrisson non vaccinable [7]. Détail dans la fiche Rougeole et rubéole.
 
 ### Ce qu'il faut dire au malade
 
