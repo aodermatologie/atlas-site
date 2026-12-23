@@ -189,7 +189,7 @@ La calcinose est un dépôt de calcium dans la peau, l'hypoderme ou les tissus p
 | Mains de mécanicien | Hyperkératose fissuraire des bords des doigts [3] | Syndrome des antisynthétases ; aussi environ 40 % des formes anti-MDA5 [40] |
 | Œdème sous-cutané des membres | Œdème périphérique, parfois révélateur | Anti-NXP2 (35 % contre 11 %) [41] |
 | Érythrodermie | Érythème étendu | Cancer associé [2] |
-| Forme de Wong | Hyperkératose folliculaire des faces d'extension [2] | Aucune établie |
+| Forme de Wong | Hyperkératose folliculaire des faces d'extension [2], proche du pityriasis rubra pilaire | Aucune établie ; une revue de 2024 conseille la même recherche de cancer (fiche « Pityriasis rubra pilaire ») |
 | Phénomène de Raynaud | Voir la fiche Acrosyndromes vasculaires | Jusqu'à 40 % des patients, surtout syndrome des antisynthétases [2] |
 
 ### Peaux foncées (phototypes V et VI)
