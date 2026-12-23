@@ -522,7 +522,7 @@ Ce sont des pertes de graisse étendues, génétiques ou acquises, à distinguer
 | **Poussée d'insuffisance veineuse** | Rougeur des deux jambes sans fièvre ni frissons [6] |
 | **Thrombose veineuse profonde** | Mollet gonflé et douloureux. Écho-Doppler |
 | **Abcès, hématome, kyste rompu** | Lésion unique, fluctuante. Échographie |
-| **Lipome, angiolipome** | Mobile, stable, peau normale |
+| **Lipome, angiolipome** | Mobile, stable, peau normale ; l'angiolipome est souvent douloureux et multiple. Voir **Lipome** |
 | **Sarcome, métastase** | Masse unique qui grossit, profonde ou de plus de 5 cm. Imagerie avant biopsie, réseau NETSARC+ |
 | **Nodule rhumatoïde, calcinose, xanthome** | Nodule dur, terrain connu |
 | **Lipœdème, « cellulite » esthétique** | Graisse diffuse et symétrique, sans nodule inflammatoire. Voir **Œdèmes des membres inférieurs** |
