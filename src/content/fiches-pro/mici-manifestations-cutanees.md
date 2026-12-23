@@ -376,7 +376,7 @@ Une lésion autour de la stomie touche 10 à 73 % des porteurs selon les séries
 - **Facteurs associés** : sexe féminin, surpoids, ceinture de maintien [73].
 - **Intestin** : souvent calme. En Espagne, 14 des 16 malades étaient en rémission cutanée au dernier contrôle ; la plupart des formes étaient légères [4].
 - **Traitement local seul** : guérison complète chez 14 % des malades sous corticoïde et 13 % sous inhibiteur de la calcineurine, dans une cohorte de 41 cas [73]. Une série de 23 cas traités d'emblée par prednisolone écrasée mêlée à une poudre hydrocolloïde rapporte 78 % de guérisons [74]. L'écart peut tenir à la sévérité des cas.
-- **Tacrolimus à 0,3 %** : cité par les recommandations françaises [1], sur des cas isolés. C'est une préparation, hors AMM : les pommades du commerce sont moins dosées, et leur corps gras décolle la poche.
+- **Tacrolimus à 0,3 %** : cité par les recommandations françaises [1], sur des cas isolés. C'est une préparation, hors AMM : les pommades du commerce sont moins dosées, et leur corps gras décolle la poche. Le RCP du tacrolimus pommade le **déconseille** nommément dans le *pyoderma gangrenosum* (passage dans le sang) et l'exclut sous immunosuppresseur : préférer le clobétasol en lotion ou en mousse. Voir « Pyoderma gangrenosum ».
 - **Anti-TNF** : guérison complète chez 63 % [73].
 - **Chirurgie** : fermer la stomie, ou la refaire, guérit 80 à 100 % des malades [2, 73]. Une autre série trouve pourtant 35 % de récidives à 30 jours, sans facteur prédictif [75] : à programmer une fois l'inflammation contrôlée.
 
