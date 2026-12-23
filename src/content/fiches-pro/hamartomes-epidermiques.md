@@ -423,7 +423,7 @@ La première consultation répond à quatre questions : quel type, quelle étend
 | Lésion étendue verruqueuse | Émollients et kératolytiques sur les zones gênantes ; laser par étapes | Acitrétine à faible dose ; sirolimus topique ; thérapie ciblée selon le gène en centre de référence |
 | Forme épidermolytique | Émollients, prévention des infections, **consultation de génétique** | Calcipotriol et bétaméthasone ; acitrétine à très faible dose |
 | ILVEN | Dermocorticoïde, seul ou avec calcipotriol, en cure évaluée à 4 semaines | Génotypage puis sirolimus topique, laser ou exérèse d'une lésion limitée, ustékinumab hors AMM |
-| ILVEN reclassé CHILD ou porokératose linéaire | Statine et cholestérol topiques [26, 43] | Voir la fiche Porokératoses |
+| ILVEN reclassé CHILD ou porokératose linéaire | Statine et cholestérol topiques [26, 43] ; effet faible dans la porokératose linéaire | Voir la fiche Porokératoses |
 | Syndrome *PIK3CA* grave | Centre de référence, alpélisib | Sirolimus, chirurgie, radiologie interventionnelle |
 | Nodule ou ulcération | Exérèse et histologie | Aucune |
 
