@@ -397,7 +397,7 @@ La plupart des taches sont bénignes. Le nombre, la taille et la disposition rep
 | Tache | Aspect | Quand explorer | Fiche |
 | --- | --- | --- | --- |
 | **Tache mongolique** | Bleu-gris, plane, bas du dos et fesses | Taches **étendues, foncées ou hors du bas du dos** : maladie de surcharge, surtout gangliosidose à GM1 et maladie de Hurler [61] | Mélanocytoses dermiques |
-| **Nævus congénital** | Brun, bords nets, souvent pileux | **Deux nævus ou plus à la naissance**, ou taille adulte prévue de plus de 20 cm : avis dermatologique [56] ; IRM si deux ou plus [62] | Nævus congénital |
+| **Nævus congénital** | Brun, bords nets, souvent pileux | **Deux nævus ou plus à la naissance**, ou taille adulte prévue de plus de 20 cm : avis dermatologique [56] ; IRM à discuter à partir de deux [62] | Nævus congénital |
 | **Taches café-au-lait** | Brun clair, homogènes | 2 % des nouveau-nés en ont une [32]. Plusieurs taches : recompter à chaque visite | Taches café-au-lait |
 | **Taches brunes à collerette** | Petites, front, dos, fesses | Mélanose pustuleuse : aucune exploration | Aucune |
 | **Nappes ou tourbillons bruns en lignes** | Suit les lignes de Blaschko | Incontinentia pigmenti, mosaïcisme pigmentaire : examen neurologique et ophtalmologique | Incontinentia pigmenti |
@@ -415,7 +415,7 @@ La plupart des taches sont bénignes. Le nombre, la taille et la disposition rep
 
 ### Nævus congénital
 
-- **IRM unique du système nerveux central** chez l'enfant né avec au moins deux nævus, quels que soient leur taille et leur siège : anormale chez 21 % des enfants de la série de Londres. C'est le meilleur élément de pronostic neurologique [62].
+- **IRM unique du système nerveux central** : l'équipe de Londres la propose à tout enfant né avec au moins deux nævus, quels que soient leur taille et leur siège. Le PNDS français de 2021 décide au cas par cas, et les Pays-Bas (2026) au-delà de 20 cm ou dès trois nævus moyens : voir la fiche « Nævus congénital ». Elle était anormale chez 21 % des enfants de la série de Londres. C'est le meilleur élément de pronostic neurologique [62].
 - **Mélanome** : c'est pour ce risque que les grands nævus et les nævus multiples sont adressés au dermatologue ; un nævus unique de moins de 20 cm peut être suivi en ville [56].
 - **Érosions des premières semaines** : elles sont fréquentes sur les grands nævus ; un nodule qui grossit ou s'ulcère demande un avis rapide (proposition de la fiche).
 
