@@ -248,7 +248,7 @@ Fièvre, gros foie, grosse rate et pancytopénie s'accompagnent d'une éruption 
 
 Devant un Sweet ou un *pyoderma gangrenosum*, l'hémogramme passe avant le scanner. Les fiches Sweet (syndrome de), *Pyoderma gangrenosum* et VEXAS (syndrome) détaillent le diagnostic et le traitement.
 
-- **Sweet** : 27 des 52 malades d'une série coréenne avaient un cancer, myélodysplasie en tête. Leucopénie, anémie et thrombopénie étaient liées au cancer [3]. Un Sweet classique donne plutôt une hyperleucocytose : une numération basse est donc un signal.
+- **Sweet** : 27 des 52 malades d'une série coréenne avaient un cancer, myélodysplasie en tête. Leucopénie, anémie et thrombopénie étaient liées au cancer [3]. L'hyperleucocytose attendue dans un Sweet classique manque chez deux malades sur trois d'une cohorte espagnole, même sans cancer (voir « Sweet (syndrome de) ») : des neutrophiles normaux n'inquiètent pas, une numération basse est un signal.
 - **Forme histiocytoïde** : une myélodysplasie était présente chez 32 % des malades, contre 2,5 % dans la forme neutrophilique classique [49]. L'immunohistochimie comporte la myéloperoxydase. Dans le VEXAS, ce même infiltrat de cellules myéloïdes immatures est aussi appelé « SMD cutis » [4].
 - ***Pyoderma gangrenosum*** : la myélodysplasie est l'hémopathie la plus souvent rapportée [15]. Une gammapathie était présente chez 27 % de 106 malades dépistés, de type IgA dans 41 % des cas [16].
 - **Myélodysplasie** : dans une revue de 134 malades, les signes cutanés non spécifiques étaient surtout des dermatoses neutrophiliques (64 cas) et des vascularites (21 cas). Ils précédaient le diagnostic une fois sur trois [50].
