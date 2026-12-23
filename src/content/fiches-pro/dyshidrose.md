@@ -228,7 +228,7 @@ Le diagnostic est clinique [1]. Les examens cherchent une cause ou écartent un 
 | **Pustulose palmoplantaire** | Pustules stériles d'emblée, d'âges différents, puis macules brunes ; peu de prurit ; fumeurs | Biopsie [29] |
 | **Pemphigoïde dyshidrosiforme** | Âge médian 76 ans ; bulles hémorragiques dans 86 % des cas isolés, mais 5 % d'une série ; paumes et plantes seules atteintes dans 28 % des cas ; sinon, délai médian de 7 semaines avant les autres sites [9] | Immunofluorescence directe, anticorps anti-BP180 et anti-BP230 ; s'ils sont négatifs, immunofluorescence indirecte sur peau clivée (fiche « Pemphigoïde à anti-p200 ») |
 | **Gale** | Prurit nocturne, entourage atteint, sillons interdigitaux et des poignets ; vésicules et pustules palmoplantaires surtout chez le nourrisson [30] | Dermoscopie, examen parasitologique [30] |
-| **Syndrome mains-pieds-bouche** | Fièvre, énanthème, vésicules ovales grises, évolution unique ; formes atypiques de l'adulte à coxsackievirus A6, prises pour une dermatophytide ou un érythème polymorphe [31] | PCR entérovirus |
+| **Syndrome pieds-mains-bouche** | Fièvre, énanthème, vésicules ovales grises, évolution unique ; formes atypiques de l'adulte à coxsackievirus A6, prises pour une dermatophytide ou un érythème polymorphe [31] | PCR entérovirus |
 | **Érythème polymorphe** | Cocardes à trois zones des mains et des avant-bras, muqueuses parfois atteintes, contexte d'herpès | Clinique ; biopsie si doute |
 | **Kératolyse exfoliante** | Bulles **remplies d'air**, collerettes desquamatives, peu ou pas de prurit, pas de vésicule [1, 16] | Clinique ; mycologie négative. Les dermocorticoïdes sont sans effet [1] |
 | **Herpès digital** | Un seul doigt, douleur, vésicules groupées [2] | PCR |
