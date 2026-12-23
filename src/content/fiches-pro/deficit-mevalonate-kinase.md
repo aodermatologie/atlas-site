@@ -267,7 +267,7 @@ Tableau construit pour le dermatologue ; chaque maladie citée a ou aura sa prop
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | **Fièvre méditerranéenne familiale** | Accès de 1 à 3 jours, péritonite, douleur thoracique, arthrite ; origine méditerranéenne ; gène *MEFV* [21, 30]. Placard érysipéloïde des jambes évocateur (voir la fiche dédiée). La colchicine y est le traitement de référence, alors qu'elle agit peu dans le MKD [1, 21] |
-| **TRAPS** | Accès d'au moins 7 jours, éruption migratrice sur des myalgies, œdème périorbitaire ; transmission dominante ; gène *TNFRSF1A* [5, 21] |
+| **TRAPS** | Accès le plus souvent plus de 7 jours (un tiers sont plus courts), éruption migratrice sur des myalgies, œdème périorbitaire ; transmission dominante ; gène *TNFRSF1A* [5, 21] |
 | **PFAPA** | Accès à intervalles réguliers, angine, aphtes, adénopathies ; ni diarrhée ni éruption ; croissance normale et bien-être complet entre les accès [21]. Un début avant 1 an ou des signes digestifs doivent d'abord faire éliminer un MKD [30] |
 | **Cryopyrinopathies** | Éruption urticarienne, crises au froid, œil rouge, surdité ; transmission dominante ; gène *NLRP3* [5, 21] |
 | **Maladie de Kawasaki** | Fièvre continue en un seul épisode, chéilite, conjonctivite, atteinte des extrémités. Le MKD peut en prendre le masque : dilatation coronaire chez une nourrissonne de 8 semaines. Toute récidive doit faire revoir le diagnostic [21, 35] |
