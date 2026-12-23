@@ -369,7 +369,7 @@ Les éléments distinctifs sans appel de référence relèvent de la sémiologie
 
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
-| **Punaises de lit** | Lésions au réveil, sur la peau laissée découverte la nuit (visage, cou, bras) ; souvent trois piqûres en ligne ou en triangle ; taches noires sur le matelas [28]. Voir la fiche Punaises de lit |
+| **Punaises de lit** | Lésions au réveil, sur la peau laissée découverte la nuit (visage, cou, bras) ; parfois trois piqûres en ligne ou en triangle, signe absent plus d'une fois sur deux et non spécifique ; taches noires sur le matelas [28]. Voir la fiche Punaises de lit |
 | **Gale** | Prurit nocturne de plusieurs semaines, entourage atteint, espaces interdigitaux, poignets, organes génitaux, sillons [28]. Voir la fiche Gale |
 | **Furoncle, abcès** | Bourbillon, douleur pulsatile, amélioration après drainage ; pas de mouvement ni d'orifice suintant qui persiste. Une myiase peut se surinfecter |
 | **Varicelle** | Fièvre, vésicules d'âges différents, cuir chevelu et muqueuses atteints, contage ; pas de point central |
