@@ -177,7 +177,7 @@ Fièvre, amaigrissement, arthralgies ou arthrites, myalgies, douleurs abdominale
 - Vascularite systémique la plus fréquente de l'enfant [32] ; classement selon les critères EULAR/PRINTO/PReS (Ankara 2008) : purpura ou pétéchies à prédominance aux membres inférieurs (critère obligatoire) et au moins un critère parmi douleurs abdominales, histologie avec dépôts d'IgA, arthrite ou arthralgies, atteinte rénale [33].
 - Série italienne de 150 enfants (âge moyen 6,1 ans) : purpura 100 % (premier signe dans 74 %), arthrite ou arthralgies 74 %, atteinte digestive 51 %, œdème scrotal 13 %, atteinte rénale 54 % dont néphropathie sévère 7 %, invagination intestinale 0,6 % ; récidive 35 % ; guérison de tous les enfants en 2 mois [34].
 - Pronostic à court terme lié à l'atteinte digestive, à long terme à l'atteinte rénale [25]. Revue systématique (12 études, 1 133 enfants) : anomalies urinaires chez 34,2 %, apparues dans 85 % des cas avant 4 semaines, 91 % avant 6 semaines et 97 % avant 6 mois ; aucune insuffisance rénale séquellaire après une analyse d'urine restée normale, 1,6 % après anomalies urinaires isolées, 19,5 % après syndrome néphritique ou néphrotique [35].
-- **Œdème aigu hémorragique du nourrisson** : vascularite leucocytoclasique limitée à la peau, de 4 semaines à 2 ans, chez un enfant en bon état général ; placards annulaires (souvent en cocarde, 98 %) ou nummulaires (93 %), purpuriques, et œdème induré, douloureux, ne prenant pas le godet (100 %), des jambes, des pieds, du visage et des oreilles ; guérison en moins de 3 semaines [36].
+- **Œdème aigu hémorragique du nourrisson** : vascularite leucocytoclasique presque toujours limitée à la peau (atteinte articulaire, digestive ou rénale dans 14 % des cas publiés), surtout de 4 à 24 mois (voir la fiche dédiée), chez un enfant en bon état général ; placards annulaires (souvent en cocarde, 98 %) ou nummulaires (93 %), purpuriques, et œdème induré (100 %), douloureux, le plus souvent sans godet, des jambes, des pieds, du visage et des oreilles ; guérison en moins de 3 semaines [36].
 
 ### Vascularite à IgA de l'adulte
 
@@ -430,7 +430,7 @@ Le traitement dépend de deux éléments : la cause et l'extension de la maladie
 - Cause dominante : IgAV ; classer selon les critères d'Ankara 2008 [33].
 - Recommandations européennes SHARE (2019, 7 recommandations diagnostiques et 19 thérapeutiques) : place de la biopsie cutanée et rénale, du bilan rénal et de l'imagerie ; antalgie adaptée ; indications non rénales des corticoïdes ; prise en charge structurée de la néphropathie (corticoïdes, inhibiteurs de l'enzyme de conversion, immunosuppresseurs de deuxième ligne, traitement d'entretien) [32].
 - Les corticoïdes ne préviennent pas la néphropathie [64] et les récidives étaient plus fréquentes chez les enfants traités par corticoïdes dans une série italienne [34].
-- Avant 2 ans : penser à l'œdème aigu hémorragique, bénin et limité à la peau [36].
+- Avant 2 ans : penser à l'œdème aigu hémorragique, bénin et presque toujours limité à la peau [36].
 - PAN à début pédiatrique, surtout avec fièvre, livedo ou accident vasculaire cérébral : rechercher un DADA2 [27, 47].
 
 ### Grossesse et allaitement
