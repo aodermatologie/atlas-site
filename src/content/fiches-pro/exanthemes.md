@@ -154,6 +154,7 @@ L'interrogatoire écrit une frise avec trois dates : premier signe, premier jour
 | **Yeux** | Conjonctivite avec toux et rhinite | Rougeole |
 | | Conjonctivite bilatérale sans pus | Kawasaki, Zika, choc toxique |
 | | Œil douloureux, photophobie | Nécrolyse épidermique : avis ophtalmologique le jour même |
+| **Zones découvertes** | Papules rouges à halo pâle, effaçables à la pression ; enfant après un virus, adulte en été | Pseudoangiomatose éruptive |
 | **Paumes et plantes** | Macules ou papules cuivrées | Syphilis, primo-infection par le VIH, rickettsiose, maladie du greffon contre l'hôte |
 | | Purpura « en gants et chaussettes » | Parvovirus B19 [11] |
 | | Œdème, puis desquamation en doigt de gant | Kawasaki, scarlatine, choc toxique |
