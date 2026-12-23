@@ -153,7 +153,7 @@ Le diagnostic est clinique dans les formes A et B. Une image est utile sous l'on
 | Diagnostic | Ce qui le distingue | Examen |
 | --- | --- | --- |
 | **Nodule d'Heberden** | Dureté de l'os, des deux côtés de l'articulation, souvent sur plusieurs doigts [31]. Le kyste peut s'y ajouter | Transillumination, radiographie |
-| **Goutte** | Dépôt blanc crayeux, poussées rouges et brûlantes. Fréquente sur des doigts arthrosiques, surtout chez la femme âgée sous diurétique [32] | Ponction, cristaux ; uricémie |
+| **Goutte** | Dépôt blanc crayeux, poussées rouges et brûlantes. Se voit sur des doigts arthrosiques, surtout chez la femme âgée sous diurétique [32]. Voir **Goutte : manifestations cutanées (tophus)** | Ponction, cristaux ; uricémie |
 | **Nodule rhumatoïde** | Ferme, opaque, sur les zones d'appui ; jusqu'à 30 % des malades atteints de polyarthrite rhumatoïde en ont [33] | Contexte, biopsie |
 | **Panaris** | Douleur pulsatile de quelques jours, pus. Un kyste rompu peut s'infecter | Fiche **Panaris** |
 | **Tumeur glomique** | Accès douloureux au froid et à la pression d'un point précis. Vascularisée au Doppler et à l'IRM : 5 cas sur 5, contre aucun des kystes [7] | Échographie ou IRM ; fiche **Pathologie unguéale de l'adulte et de l'enfant** |
