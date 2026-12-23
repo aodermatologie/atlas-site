@@ -31,7 +31,7 @@ misAJour: 2026-12-22
 - **Deux jambes rouges, sans fièvre ni frissons** : chercher un autre diagnostic, d'abord une poussée inflammatoire d'insuffisance veineuse (dermite de stase) [1]. Environ 3 « érysipèles » hospitalisés sur 10 n'en sont pas [2].
 - **Signes de fasciite nécrosante** : douleur intense discordante, sepsis, taches cyaniques, hypoesthésie, crépitation, nécrose, induration dépassant l'érythème, extension en quelques heures. Appel du 15 [1]. Voir **Fasciite nécrosante**.
 - **Adulte, première intention** : amoxicilline orale 50 mg/kg/j en 3 prises, maximum 6 g/j, 7 jours [3].
-- **Adulte allergique à la pénicilline** : clindamycine 600 mg × 3/j (× 4/j si plus de 100 kg) ou pristinamycine 1 g × 3/j, 7 jours [3].
+- **Adulte allergique à la pénicilline** : clindamycine 600 mg × 3/j (× 4/j si plus de 100 kg) ou pristinamycine 1 g × 3/j, 7 jours [3]. **Pas de pristinamycine sous colchicine** : association contre-indiquée [31].
 - **Enfant** : amoxicilline-acide clavulanique 80 mg/kg/j en 3 prises, maximum 3 g/j, 7 jours [4].
 - **Ne pas prolonger** : la peau met 2 à 3 semaines à redevenir normale, alors que la fièvre cède en quelques jours [3, 5]. Réévaluer à 24-48 heures [1].
 - **Pas d'AINS ni de corticoïde** pour traiter l'épisode. Repos, jambe surélevée, puis compression au moins 3 semaines dès que la douleur le permet. Anticoagulation préventive au cas par cas [1].
@@ -276,7 +276,7 @@ Le premier diagnostic à discuter chez l'adulte est la poussée inflammatoire d'
 | **Eczéma de contact** | Prurit dominant, vésicules, suintement, limites calquées sur le contact, pas de fièvre |
 | **Érythème migrant** | Macule annulaire centrifuge, peu chaude, peu douloureuse, extension sur des jours ou des semaines après piqûre de tique |
 | **Piqûre d'insecte** | Réaction en quelques heures, prurit. L'infection apparaît plus tard, en 24 à 72 heures [9] |
-| **Goutte, arthrite septique, bursite** | Douleur centrée sur l'articulation ou la bourse, mobilisation douloureuse. Ponction si doute |
+| **Goutte, arthrite septique, bursite** | Douleur centrée sur l'articulation ou la bourse, mobilisation douloureuse. Ponction si doute, avec culture : des cristaux n'éliminent pas une infection. Demander si le malade prend de la colchicine. Voir **Goutte : manifestations cutanées (tophus)** |
 | **Zona** | Douleur radiculaire, vésicules en bouquets, un métamère. Au visage, principal piège avec le kyste épidermique surinfecté [1] |
 | **Érysipéloïde** (rouget du porc) | Placard rouge violacé de la main ou d'un doigt, bords nets, 12 à 48 heures après une blessure par viande ou poisson ; peu ou pas de signes généraux [9, 28] |
 | **Pasteurellose** | Douleur vive en quelques heures après morsure ou griffure [1] |
@@ -351,7 +351,7 @@ Ces schémas sont ceux de la HAS, de la SPILF et du GPIP [3].
 |---|---|---|
 | **Première intention** | **Amoxicilline** 50 mg/kg/j per os en 3 prises, sans dépasser 6 g/j | 7 jours |
 | **Allergie documentée à la pénicilline** | **Clindamycine** 600 mg × 3/j per os ; 600 mg × 4/j si poids > 100 kg | 7 jours |
-| | ou **pristinamycine** 1 g × 3/j per os, au moment des repas [31] | 7 jours |
+| | ou **pristinamycine** 1 g × 3/j per os, au moment des repas ; **jamais avec la colchicine** [31] | 7 jours |
 | **Morsure** (animale ; humaine aussi selon le texte de 2019 [1]) | **Amoxicilline-acide clavulanique** 50 mg/kg/j d'amoxicilline per os, sans dépasser 6 g/j d'amoxicilline **ni 375 mg/j d'acide clavulanique** | 7 jours |
 | **Morsure et allergie à la pénicilline** | Avis spécialisé | — |
 | **Érysipéloïde (rouget du porc)** | Amoxicilline 50 mg/kg/j [1] | 7 jours |
