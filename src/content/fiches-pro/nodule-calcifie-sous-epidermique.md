@@ -197,10 +197,10 @@ Les données viennent de cas isolés : elles orientent, elles ne prouvent pas.
 | **Verrue** | Rugueuse, chair ou grise ; points rouges ou noirs au dermoscope [12] | « Verrues » |
 | **Xanthogranulome juvénile** | Jaune orangé, ferme mais pas pierreux ; aspect de « soleil couchant » [7] | « Xanthogranulome juvénile » |
 | **Granulome pyogénique** | Rouge vif, friable, saigne au moindre contact, apparu en quelques semaines | « Botryomycome » |
-| **Pilomatricome** | Dur lui aussi, mais **plus profond**, bleuté, à facettes quand on tend la peau ; cellules fantômes | « Tumeurs annexielles » |
+| **Pilomatricome** | Dur lui aussi, mais **plus profond**, bleuté, à facettes quand on tend la peau ; cellules fantômes | « Pilomatricome » |
 | **Grain de milium** | 1 à 2 mm, contenu **corné**, sort facilement après une petite incision [19] | « Grains de milium » |
 | **Kyste épidermique** | Plus gros, sous la peau, orifice possible, contenu pâteux et odorant | — |
-| **Tophus goutteux** | Adulte, goutte ancienne ; matière blanche pâteuse. Prélever dans l'**alcool** : le formol dissout les cristaux [19] | — |
+| **Tophus goutteux** | Adulte, goutte ancienne ; matière blanche pâteuse. Prélever dans l'**alcool** : le formol dissout les cristaux [19] | « Goutte : manifestations cutanées (tophus) » |
 | **Corps étranger** | Plaie ou jeu avec du sable, du verre, du crayon ; échographie | — |
 | **Chondrodermatite de l'oreille** | Adulte, nodule croûteux **douloureux la nuit**. Exceptionnelle chez l'enfant : un des premiers cas avait une dermatomyosite [19, 49] | « Nodule douloureux de l'oreille » |
 | **Ostéome cutané** | Os dans la peau : plaque ou nodules pierreux ; nourrisson : *GNAS* [16]. Voir **Calcinoses cutanées** | — |
