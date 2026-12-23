@@ -372,7 +372,7 @@ Les effets cutanés de l'imatinib sont fréquents, le plus souvent bénins et d�
 | Hypopigmentation | 9,6 % [46] | Diffuse ou en plaques, réversible à l'arrêt, plus visible sur peau foncée ; photoprotection [9, 21] |
 | Hyperpigmentation du visage de type mélasma | 53,9 % dans la même série indienne [46] | Plus fréquente chez la femme ; photoprotection |
 | Réaction lichénoïde orale | 16 % [46] | Stries réticulées, érosions ; corticoïde local, surveillance ; atteinte cutanée ou unguéale possible [1] |
-| Pigmentation du palais | Rare | Tache bleu-gris du palais dur, asymptomatique ; pas de traitement [1] |
+| Pigmentation du palais | Dite rare, mais fréquente sous imatinib quand on la cherche (89 % de 74 malades ; fiche « Pigmentations de la muqueuse buccale ») | Tache bleu-gris du palais dur, asymptomatique ; pas de traitement [1] |
 | Éruption vésiculobulleuse | 2,7 % [46] | Biopsie et immunofluorescence directe ; écarter une toxidermie grave |
 
 - **Mécanisme de la dyschromie** : KIT règle la prolifération, la migration et la survie des mélanocytes ; son blocage diminue la pigmentation [9, 21].
