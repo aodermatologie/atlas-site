@@ -316,7 +316,7 @@ Un nodule ombilical ferme et non réductible se biopsie ou s'enlève, parce que 
 - **Signes** : douleur (83 %), symptômes rythmés par les règles (84 %), saignement (51 %) [11].
 - **Endométriose pelvienne associée** : 35 % des femmes explorées [11]. Demander une consultation de gynécologie et une imagerie du pelvis.
 - **Traitement** : exérèse large, avec réparation de l'ombilic si besoin (recommandation japonaise 2018, forte, preuve faible) ; le traitement hormonal est une option (faible, preuve très faible) [45]. Ne pas donner d'analogue de la GnRH avant l'opération : la lésion rétrécit et l'exérèse risque d'être incomplète [45].
-- **Pronostic** : 4,7 % de récidives après chirurgie, pour des suivis de 3 à 92 mois. Une transformation maligne est citée à environ 3 % [11].
+- **Pronostic** : 4,7 % de récidives après chirurgie, pour des suivis de 3 à 92 mois. Une transformation maligne est rare : 2 cancers pour 96 lésions bénignes dans l'enquête japonaise. Voir **Endométriose cutanée**.
 
 ### Mélanome et autres cancers primitifs
 
