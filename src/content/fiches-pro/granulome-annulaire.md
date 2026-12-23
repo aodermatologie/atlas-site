@@ -327,7 +327,7 @@ Un traitement général ne se discute que dans une forme étendue, gênante et r
 
 | Traitement | Dose publiée | Résultats | Niveau de preuve |
 | --- | --- | --- | --- |
-| **Hydroxychloroquine** | 200 mg 2 fois par jour, sans dépasser 6,5 mg/kg/j de poids idéal [10, 16] | 77 patients : 44 % de réponses complètes, 43 % d'échecs [11] ; 35 % d'améliorations dans une série de 26 patients traités 10 mois [16] | Séries rétrospectives |
+| **Hydroxychloroquine** | 200 mg 2 fois par jour dans les séries, sans dépasser 6,5 mg/kg/j de poids idéal (RCP) ; viser 5 mg/kg/j de poids réel et 400 mg/j au plus, comme dans la fiche « Lupus cutané » [10, 16] | 77 patients : 44 % de réponses complètes, 43 % d'échecs [11] ; 35 % d'améliorations dans une série de 26 patients traités 10 mois [16] | Séries rétrospectives |
 | **Dapsone** | 100 mg/j [1, 16] | 51 patients : 33 % de réponses complètes, 41 % d'échecs [11]. Dans une série de 26, rechute chez 57 % des répondeurs et myélosuppression infraclinique chez 31 % des patients [16] | Séries rétrospectives |
 | **Méthotrexate** | 10 mg **une fois par semaine** (dose médiane d'une série de 15 patients) [16] | 25 patients : 28 % de réponses complètes, 44 % d'échecs [11] ; amélioration chez 60 % et 64 % des patients de deux séries (15 et 11 patients) [16] | Séries rétrospectives |
 | **Isotrétinoïne** | 0,5 à 1 mg/kg/j [62] | Rétinoïdes oraux (16 cas, dont 11 sous isotrétinoïne) : 11 réponses complètes [11] ; mais 1 amélioration partielle sur 3 dans une série [16] | Cas |
