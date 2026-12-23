@@ -311,7 +311,7 @@ La démarche générale devant une escarre est décrite dans la fiche Lésions n
 | **Vascularite nécrosante** [37] | Purpura infiltré des jambes, évolution par poussées, atteinte rénale, neurologique ou articulaire | Biopsie avec immunofluorescence, après avoir écarté l'infection |
 | **Calciphylaxie** (voir la fiche) [37] | Insuffisance rénale terminale, plaques livédoïdes très douloureuses des cuisses et de l'abdomen | Diagnostic à documenter en écartant l'infection |
 | **Nécrose cutanée aux antivitamines K** [37] | Premiers jours du traitement, zones riches en graisse | Arrêt, bilan de la protéine C et de la protéine S |
-| **Charbon cutané** | Papule **prurigineuse**, couronne de vésicules, escarre **indolore**, œdème important ; contact avec du bétail ou des peaux | Prélever avant l'antibiotique ; déclaration obligatoire et signalement immédiat [39] |
+| **Charbon cutané** | Papule **prurigineuse**, couronne de vésicules, escarre **indolore**, œdème important ; contact avec du bétail ou des peaux | Prélever avant l'antibiotique, sans le retarder ; signalement immédiat à l'agence régionale de santé [39]. Voir **Charbon cutané** |
 | **Loxoscélisme** (morsure d'araignée) | Sud de la France, sujet sain ; centre hémorragique, couronne pâle, œdème étendu, exanthème scarlatiniforme possible, aggravation malgré les antibiotiques [40] | Traitement symptomatique, chirurgie retardée |
 | **Ecthyma streptococcique** | Croûte adhérente sur ulcère, évolution chronique [5, 6] | Antibiotique oral |
 | **Herpès, zona ou varicelle nécrotiques** | Vésicules groupées, papules à escarre centrale chez l'immunodéprimé [5] | PCR, aciclovir intraveineux |
