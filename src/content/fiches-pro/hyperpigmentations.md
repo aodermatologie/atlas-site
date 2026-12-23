@@ -402,7 +402,7 @@ Sources : [31, 50]. Un arbre de décision fondé sur l'âge et la topographie a 
 
 ### Taches café au lait et syndromes
 
-- **Seuil d'alerte** : six taches ou plus, de plus de 5 mm avant la puberté ou de plus de 15 mm après. C'est un critère de neurofibromatose de type 1, **non suffisant seul** : si les taches et les éphélides des plis sont isolées, un syndrome de Legius reste possible [12]. Voir les fiches « Taches café-au-lait » et « Neurofibromatose de type 1 ».
+- **Seuil d'alerte** : six taches ou plus, de plus de 5 mm avant la puberté ou de plus de 15 mm après. C'est un critère de neurofibromatose de type 1, **non suffisant seul** : si les taches et les lentigines des plis sont isolées, un syndrome de Legius reste possible [12]. Voir les fiches « Taches café-au-lait » et « Neurofibromatose de type 1 ».
 - **Grande tache segmentaire à bords dentelés** : syndrome de McCune-Albright [50]. Chercher une puberté précoce et une dysplasie fibreuse.
 - **Taches pâles et floues, claires et foncées mêlées** : maladie de Fanconi. Au moins une anomalie pigmentaire existait chez 96,8 % des malades examinés [56]. Hémogramme et petite taille orientent.
 - **Lentigos multiples** : syndrome de Noonan avec lentigines multiples (cœur, surdité) [50], Peutz-Jeghers, Carney. Voir la fiche « Lentigines et lentiginoses ».
