@@ -300,7 +300,7 @@ Ces signes n'ont pas d'histologie propre au lupus. Leur présence doit faire che
 | Groupe | Signes | Ce que cela change |
 |---|---|---|
 | **Vasculopathie thrombosante** | Livédo ramifié, hémorragies sous-unguéales en flammèches, ulcérations, anétodermie, purpura distal, nécrose [1] | Chercher des anticorps antiphospholipides et discuter un antiagrégant [44]. Voir « Syndrome des anticorps antiphospholipides (SAPL) » et « Thrombophilies : manifestations cutanées » |
-| **Lésions neutrophiliques** | Dermatose neutrophilique urticarienne, lupus bulleux, pustulose des plis [1] | Dapsone plutôt qu'immunosuppresseur [44]. Voir « Dermatose urticarienne neutrophilique » |
+| **Lésions neutrophiliques** | Dermatose neutrophilique urticarienne, lupus bulleux, pustulose des plis [1] | Dapsone plutôt qu'immunosuppresseur [44]. Voir « Dermatose urticarienne neutrophilique » et « Pustulose amicrobienne des plis » |
 | **Alopécie non cicatricielle** | Chute diffuse, plaques non cicatricielles, cheveux courts et cassants de la lisière frontale | Témoin d'une maladie générale active ; repousse sous traitement [45] |
 | **Autres** | Phénomène de Raynaud, vascularite urticarienne, purpura vasculaire, granulomes en palissade, calcinose [1] | Biopsie d'un purpura palpable, complément, protéinurie |
 
