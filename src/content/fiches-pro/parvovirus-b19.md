@@ -390,7 +390,7 @@ Un mégalérythème typique chez un enfant sain ne demande aucun examen [3]. La 
 | **Rougeole** | Enfant ou adulte abattu, toux, conjonctivite, signe de Koplik, éruption qui descend | PCR, isolement, signalement | « Rougeole et rubéole » |
 | **Scarlatine** | Angine, peau râpeuse sans intervalle sain, plis marqués, langue framboisée. Pâleur péribuccale commune aux deux | Test rapide du streptocoque A | « Scarlatine » |
 | **Exanthème subit** | 6 mois à 2 ans, tronc, éruption quand une forte fièvre tombe | Aucun | « Exanthème subit (infections à HHV-6 et HHV-7) » |
-| **Entérovirus** | Vésicules des mains, des pieds et de la bouche ; pas de purpura net | Aucun, ou PCR | « Pieds-mains-bouche (syndrome) » |
+| **Entérovirus** | Vésicules des mains, des pieds et de la bouche ; des formes purpuriques existent | Aucun, ou PCR | « Pieds-mains-bouche (syndrome) » |
 | **Mononucléose** | Angine, gros ganglions, fatigue, amoxicilline récente | Hémogramme, MNI-test | « Mononucléose infectieuse » |
 | **Maladie de Kawasaki** | Avant 5 ans, 5 jours de fièvre, lèvres fissurées, yeux rouges, extrémités gonflées. Le B19 peut l'imiter [77] | Adresser le jour même, échographie cardiaque. **Une PCR B19 positive n'écarte pas un Kawasaki** (avis de rédaction) | « Kawasaki (maladie de) » |
 | **Érysipèle du visage** | Placard douloureux, bien limité, à bourrelet, souvent d'un seul côté, fièvre et frissons | Antibiotique | « Érysipèle » |
