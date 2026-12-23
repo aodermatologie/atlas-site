@@ -38,7 +38,7 @@ misAJour: 2026-12-22
 - **« Mycose » qui récidive** : ce n'est souvent pas une mycose. Hors diabète, la candidose primitive du gland est rare [3, 4]. Pas de deuxième cure d'antifongique sans revoir le diagnostic.
 - **Lésion blanche avec prépuce qui se serre** : lichen scléreux. Dermocorticoïde très fort (classe IV) ; circoncision si échec ou dépendance au traitement [3].
 - **PeIN** : biopsie obligatoire avant tout traitement local [5]. Fluorouracile à 5 % : AMM dans l'érythroplasie de Queyrat si la chirurgie est impossible [6]. Imiquimod : hors AMM. Un traitement local qui échoue ne se répète pas [7].
-- **Cancer du pénis** : rare (0,59 pour 100 000 hommes par an en France), survie nette à 5 ans d'environ 65 % [8]. Biopsie sans délai, palpation des aines, avis d'un centre qui en a l'habitude.
+- **Cancer du pénis** : rare (449 nouveaux cas en France en 2018), survie nette à 5 ans de 68 % [96]. Biopsie sans délai, palpation des aines, avis d'un centre qui en a l'habitude.
 - **Biopsie de la verge** : lidocaïne **sans** adrénaline. Le RCP français contre-indique la forme adrénalinée à la verge [9].
 - **Trois urgences** : paraphimosis, gangrène de Fournier, priapisme de plus de 4 heures.
 - **Prévention** : vaccin HPV recommandé jusqu'à 26 ans révolus, pour tous [10].
@@ -348,7 +348,7 @@ Aucun essai randomisé ne compare ces options [7]. La décision se prend avec un
 - Biopsie avant tout traitement local [5, 7].
 - **Pas de traitement local** si le méat est atteint (jusqu'à 58 % de récidive) ni en cas de récidive après un premier traitement local [5].
 - Prévenir d'une réaction vive (rougeur, érosion, croûte), qui peut durer un mois ou plus avec le fluorouracile [7]. Arrêt pour effet indésirable : 12 % [67].
-- **Fluorouracile** : contre-indiqué en cas de déficit connu en dihydropyrimidine déshydrogénase (DPD), avec la brivudine et avec le vaccin contre la fièvre jaune. Contraception chez l'homme pendant le traitement et 3 mois après [6]. Pas de contact du produit avec une partenaire enceinte (avis d'expert).
+- **Fluorouracile** : contre-indiqué en cas de déficit connu en dihydropyrimidine déshydrogénase (DPD), avec la brivudine et avec le vaccin contre la fièvre jaune. Contraception chez l'homme pendant le traitement et 3 mois après [6]. Le RCP demande d'éviter les muqueuses, alors que l'indication « Queyrat » les concerne : appliquer en couche fine, sur la lésion seule (avis d'expert). Pas de contact du produit avec une partenaire enceinte (avis d'expert).
 - **Imiquimod sous le prépuce** : décalotter et laver chaque jour ; des phimosis et un resserrement du prépuce ont été décrits. Arrêter si le prépuce se resserre. Le produit fragilise le préservatif [68].
 - Arrêt du tabac ; vaccin HPV discuté (IUSTI, preuve très faible) [3].
 
@@ -364,7 +364,7 @@ Plus de 95 % des cancers du pénis sont des carcinomes épidermoïdes, presque t
 
 ### Fréquence et facteurs de risque
 
-- **France** : 0,59 cas pour 100 000 hommes par an (2009-2011), stable depuis 1989 ; survie nette à 5 ans d'environ 65 %, sans progrès [8].
+- **France** : 0,59 cas pour 100 000 hommes par an (2009-2011), stable depuis 1989 [8] ; 449 nouveaux cas en 2018 ; survie nette à 5 ans de 68 % pour les cancers de 2010 à 2015 [96].
 - **Facteurs** : phimosis, inflammation chronique, lichen scléreux, HPV, tabac, PUVAthérapie [5, 7].
 - **Circoncision** : pendant l'enfance ou l'adolescence, elle est associée à trois fois moins de cancers invasifs (odds ratio 0,33), en partie parce qu'elle évite le phimosis ; aucun effet net sur les PeIN [70]. À l'âge adulte, elle ne prévient pas le cancer [5].
 - **VIH** : les textes divergent. L'EAU ne retient pas de lien [7] ; une équipe allemande parle d'un risque modérément accru et trouve une PeIN chez 4,2 % de 263 hommes séropositifs ayant des rapports avec des hommes [71].
@@ -582,7 +582,7 @@ Une fois par mois, à la douche, prépuce rétracté. Consulter pour une plaie q
 - **Après un traitement du cancer** : la chirurgie qui garde l'organe conserve en général l'érection, mais la sensibilité du gland et l'orgasme peuvent changer ; les résultats sont moins bons après amputation partielle. Soutien psychologique et sexologique proposé à tous [7].
 - **Reprise des rapports** : après cicatrisation, avec un lubrifiant ; préservatif jusqu'à la guérison d'une IST.
 
-## Références | 95 références
+## Références | 96 références
 
 1. Section MST/SIDA de la Société française de dermatologie. Recommandations diagnostiques et thérapeutiques pour les maladies sexuellement transmissibles. Chapitres 9 (chancre mou), 10 (lymphogranulome vénérien), 11 (donovanose) et 18 (ulcération génitale). Paris : SFD ; 2016. [Lien](https://www.sfdermato.org/media/image/upload-editor/files/Guidelines%202016%282%29.pdf)
 2. Hope-Rapp E, Anyfantakis V, Fouéré S, Bonhomme P, Louison JB, de Marsac TT, et al. Etiology of genital ulcer disease. A prospective study of 278 cases seen in an STD clinic in Paris. Sex Transm Dis. 2010;37(3):153-8. doi:10.1097/OLQ.0b013e3181bf5a98. PMID: 19910862. [Lien](https://pubmed.ncbi.nlm.nih.gov/19910862/)
@@ -679,3 +679,4 @@ Une fois par mois, à la douche, prépuce rétracté. Consulter pour une plaie q
 93. Costa A, Romiti R. Psoriasis in skin of color: clinical presentation, diagnostic challenges, and therapeutic considerations. An Bras Dermatol. 2026;101(3):501365. doi:10.1016/j.abd.2026.501365. PMID: 42150334. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13202572/)
 94. Jin F, Vajdic CM, Poynten IM, McGee-Avila JK, Castle PE, Grulich AE. Cancer risk in people living with HIV and solid organ transplant recipients: a systematic review and meta-analysis. Lancet Oncol. 2024;25(7):933-944. doi:10.1016/S1470-2045(24)00189-X. PMID: 38936380. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11246791/)
 95. Giuliano AR, Palefsky JM, Goldstone S, Moreira ED Jr, Penny ME, Aranda C, et al. Efficacy of quadrivalent HPV vaccine against HPV Infection and disease in males. N Engl J Med. 2011;364(5):401-11. doi:10.1056/NEJMoa0909537. PMID: 21288094. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3495065/)
+96. Plouvier S, Daubisse-Marliac L, Coureau G, Bara S, Lecoffre C, Lafay L, et al. Survie des personnes atteintes de cancer en France métropolitaine 1989-2018 – Pénis. Boulogne-Billancourt : Institut national du cancer ; mars 2021. 8 p. [Santé publique France](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/399582_spf00002882.pdf)
