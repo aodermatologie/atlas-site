@@ -221,7 +221,7 @@ Elle oriente, elle ne remplace pas la biopsie.
 | Diagnostic | Ce qui le distingue |
 |---|---|
 | **Angiomatose bacillaire** | Même terrain (CD4 bas), nodules rouges en dôme, friables, parfois fièvre. Polynucléaires et amas de bactéries à la biopsie, LANA-1 négatif. Souvent prise pour un Kaposi, notamment en Afrique [20]. Voir **Angiomatose bacillaire** |
-| **Acroangiodermatite** (pseudo-Kaposi veineux) | Insuffisance veineuse, paralysie, moignon ou fistule artérioveineuse. Plaques violettes du dos des pieds, souvent des deux côtés. LANA-1 négatif ; pas de cellules CD34 autour des vaisseaux [7, 52]. Voir **Ulcères de jambe** |
+| **Acroangiodermatite** (pseudo-Kaposi veineux) | Insuffisance veineuse, paralysie, moignon ou fistule artérioveineuse. Plaques violettes du dos des pieds, souvent des deux côtés. LANA-1 négatif ; pas de cellules CD34 autour des vaisseaux [7, 52]. Voir **Insuffisance veineuse chronique et dermite de stase** |
 | **Angiosarcome** | Cuir chevelu du sujet âgé, peau irradiée, lymphœdème ancien. Ecchymose qui s'étend vite. Atypies nettes, LANA-1 négatif [7]. Voir **Angiosarcomes cutanés** |
 | **Botryomycome** | Lésion unique, rouge vif, à croissance rapide, qui saigne. LANA-1 négatif [7]. Voir **Botryomycome** |
 | **Hémangiome, angiome cerise, lac veineux** | Lagunes rouges ou bleues en dermoscopie ; le lac veineux s'efface à la pression [40] |
