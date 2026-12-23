@@ -383,7 +383,7 @@ Aucun traitement n'a fait la preuve de son efficacité [1].
 
 - Colchicine en cas de poussée inflammatoire, hors AMM [1].
 - Exérèse chirurgicale si ulcération, infection, compression ou douleur, après contrôle de la vascularisation [1, 8].
-- Warfarine à écarter (essai randomisé négatif) [40]. Une revue française juge possibles le diltiazem, les bisphosphonates et le thiosulfate intralésionnel (séries, niveau IV) [40] ; le PNDS exclut les bisphosphonates dans cette indication et considère le thiosulfate local comme en cours d'évaluation [1].
+- Warfarine à écarter (essai randomisé négatif) [40]. Une revue française juge possibles le diltiazem, les bisphosphonates et le thiosulfate intralésionnel (séries, niveau IV) [40] ; le PNDS exclut les bisphosphonates dans cette indication et distingue trois voies pour le thiosulfate : pas d'indication par voie veineuse, pommade proposée par certaines équipes, injection dans la lésion en cours d'évaluation [1]. Preuves et doses : voir **Calcinoses cutanées**.
 
 ### Visage
 
