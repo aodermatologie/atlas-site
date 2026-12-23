@@ -281,7 +281,7 @@ Dans une série espagnole de 106 cas prouvés, l'interrogatoire, la recherche d'
 | Diarrhée, douleurs abdominales, rectorragies, amaigrissement | Coproculture, sérologie *Yersinia*, calprotectine fécale, puis coloscopie avec avis gastro-entérologique |
 | Aphtes, uvéite, thrombose | Avis de médecine interne et d'ophtalmologie pour une maladie de Behçet |
 | Angine avec adénopathies, asthénie, cytolyse | Sérologies du virus d'Epstein-Barr, du cytomégalovirus, des hépatites B et C et du VIH |
-| Adénopathie et contact animal | Sérologies *Bartonella* et tularémie |
+| Adénopathie et contact animal | Sérologies *Bartonella* et tularémie, à refaire après 2 semaines si négatives. Voir **Tularémie** |
 | Pneumopathie, urétrite ou cervicite | Recherche de *Mycoplasma* ; PCR *Chlamydia* |
 | Sueurs, adénopathies, cytopénie, splénomégalie, forme prolongée | Frottis sanguin, LDH, scanner thoraco-abdomino-pelvien, biopsie ganglionnaire |
 | Plaque inflammatoire du cuir chevelu | Prélèvement mycologique |
