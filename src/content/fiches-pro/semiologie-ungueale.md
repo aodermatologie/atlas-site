@@ -370,7 +370,7 @@ La règle ABCDEF (âge, bande, changement, doigt, extension, antécédents famil
 | Siège | Un doigt [11] | Souvent plusieurs doigts [11] |
 | Mécanisme | Infection après effraction de la cuticule [10] | Irritation, humidité, allergie ; colonisation secondaire [10, 11] |
 | Examens | Aucun le plus souvent ; échographie si l'abcès est douteux, radiographie si ostéite ou corps étranger [10] | Prélèvement mycologique et bactériologique, glycémie si l'atteinte résiste ou est atypique ; tests épicutanés si un allergène est suspect [11, 13] |
-| Traitement initial | Bains antiseptiques tièdes ; drainage si collection. L'antibiotique oral est inutile après un drainage efficace, sauf cellulite, immunodépression ou forme sévère [11] | Éviction de l'eau et des irritants, gants, arrêt de la manucure ; dermocorticoïde d'activité modérée (classe II) pendant 2 à 4 semaines, supérieur aux antifongiques oraux [11] |
+| Traitement initial | Bains antiseptiques tièdes ; drainage si collection. L'antibiotique oral est inutile après un drainage efficace, sauf cellulite, immunodépression ou forme sévère [11] | Éviction de l'eau et des irritants, gants, arrêt de la manucure ; dermocorticoïde pendant 2 à 4 semaines, supérieur aux antifongiques oraux [11] ; les essais ont testé une activité forte (classe III), voir la fiche « Pathologie unguéale de l'adulte et de l'enfant » |
 | Pièges | Herpès : vésicules groupées, ne pas inciser [11] | Carcinome épidermoïde, mélanome, métastase, rétronychie, médicament, pemphigus [10, 11, 36] |
 
 Renvois : fiches Panaris, Ongle incarné et Candidoses.
@@ -478,7 +478,7 @@ La plupart des anomalies du nourrisson sont physiologiques et ne demandent que d
 
 | Âge | Aspects physiologiques ou bénins | À ne pas manquer |
 | --- | --- | --- |
-| Nouveau-né, nourrisson | Koïlonychie des gros orteils ; hypertrophie des bourrelets latéraux du gros orteil ; pigmentation brune transitoire du repli proximal sur peau foncée [22] | Absence d'ongle, lunules triangulaires, bulles : maladie héréditaire. Mauvais alignement congénital du gros orteil : régression spontanée dans la moitié des cas, avis avant 2 ans [22] |
+| Nouveau-né, nourrisson | Koïlonychie des gros orteils ; hypertrophie des bourrelets latéraux du gros orteil ; pigmentation brune transitoire du repli proximal sur peau foncée [22] | Absence d'ongle, lunules triangulaires, bulles : maladie héréditaire. Mauvais alignement congénital du gros orteil : régression spontanée dans la moitié des cas, avis avant 2 ans [22] ; une série belge de 2026 nuance ces deux points (fiche « Pathologie unguéale de l'adulte et de l'enfant ») |
 | 2 à 10 ans | Leuconychies ponctuées ; stries en chevron entre 5 et 7 ans ; onychomadèse après un syndrome pieds-mains-bouche [22] | Trachyonychie avec pelade ; lichen ; succion et onychophagie avec paronychie ou verrues [15, 22] |
 | Adolescent | Ongle incarné, onychophagie [2, 41] | Exostose sous-unguéale [18] ; allergie aux vernis semi-permanents |
 
