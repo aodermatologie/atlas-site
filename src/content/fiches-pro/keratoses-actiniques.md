@@ -471,6 +471,7 @@ Synthèse des recommandations européenne, françaises et britannique ; les choi
 ### Suivi
 
 - **Contrôle à 3 mois** après la fin du traitement, à l'œil et au dermoscope. Une lésion restante est retraitée ou biopsiée [2].
+- **Croûtes épaisses et pus sur un crâne chauve**, des semaines ou des mois après une cryothérapie, une crème ou une photothérapie dynamique : penser à une pustulose érosive, après biopsie pour écarter un carcinome. Voir « Pustulose érosive du scalp ».
 - **Rythme ensuite** : aucune étude ne le fixe. Il dépend du nombre de lésions, des carcinomes passés et de l'immunité [2].
 
 | Terrain | Rythme proposé | Source |
