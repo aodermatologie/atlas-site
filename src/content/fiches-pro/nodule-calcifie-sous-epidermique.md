@@ -198,7 +198,7 @@ Les données viennent de cas isolés : elles orientent, elles ne prouvent pas.
 | **Xanthogranulome juvénile** | Jaune orangé, ferme mais pas pierreux ; aspect de « soleil couchant » [7] | « Xanthogranulome juvénile » |
 | **Granulome pyogénique** | Rouge vif, friable, saigne au moindre contact, apparu en quelques semaines | « Botryomycome » |
 | **Pilomatricome** | Dur lui aussi, mais **plus profond**, bleuté, à facettes quand on tend la peau ; cellules fantômes | « Tumeurs annexielles » |
-| **Grain de milium** | 1 à 2 mm, contenu **corné**, sort facilement après une petite incision [19] | « Dermatoses du nouveau-né et du nourrisson » |
+| **Grain de milium** | 1 à 2 mm, contenu **corné**, sort facilement après une petite incision [19] | « Grains de milium » |
 | **Kyste épidermique** | Plus gros, sous la peau, orifice possible, contenu pâteux et odorant | — |
 | **Tophus goutteux** | Adulte, goutte ancienne ; matière blanche pâteuse. Prélever dans l'**alcool** : le formol dissout les cristaux [19] | — |
 | **Corps étranger** | Plaie ou jeu avec du sable, du verre, du crayon ; échographie | — |
