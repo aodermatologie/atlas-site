@@ -57,7 +57,7 @@ Un purpura récent est grave tant qu'on n'a pas répondu à trois questions : es
 | **Leucémie aiguë** | Pâleur, fièvre, douleurs osseuses, ganglions, grosse rate, gencives gonflées ; plusieurs lignées touchées | Hémogramme, frottis et hémostase le jour même ; hématologue de garde | « Hémopathies : manifestations cutanées » |
 | **Coagulation intravasculaire disséminée (CIVD)** | Ecchymoses en nappe, saignement aux points de ponction, nécroses des extrémités ; sepsis, cancer, accouchement | Réanimation, traitement de la cause | « Nécroses et ischémies digitales » |
 | **Endocardite infectieuse** | Fièvre, souffle, prothèse valvulaire, purpura des extrémités, flammèches | Trois paires d'hémocultures avant l'antibiotique, sauf choc ou critère de purpura fulminans | « Endocardite infectieuse : manifestations cutanées » |
-| **Syndrome catastrophique des antiphospholipides** | Au moins trois organes en moins de 7 jours ; livedo nouveau, nécroses, flammèches | Réanimation. Héparine à dose curative, corticoïde, échanges plasmatiques ou immunoglobulines [15] | « Thrombophilies : manifestations cutanées » |
+| **Syndrome catastrophique des antiphospholipides** | Au moins trois organes en moins de 7 jours ; livedo nouveau, nécroses, flammèches | Réanimation. Héparine à dose curative, corticoïde, échanges plasmatiques ou immunoglobulines [15] | « Syndrome des anticorps antiphospholipides (SAPL) » |
 | **Thrombopénie induite par l'héparine (TIH)** | Chute des plaquettes entre le 5e et le 10e jour, thrombose, nécrose au point d'injection | Arrêt de toute héparine, autre anticoagulant [16, 17] | « Thrombophilies : manifestations cutanées » |
 
 Les cases sans renvoi résument les fiches citées. « Toxidermies » traite des macules purpuriques douloureuses avec érosions muqueuses (nécrolyse épidermique), autre urgence du même jour.
@@ -432,7 +432,7 @@ Le purpura rétiforme signale une ischémie de la peau, par lésion de la paroi 
 | Cause | Indices | Premier geste | Fiche |
 |---|---|---|---|
 | **Sepsis, CIVD** | Fièvre, choc, extension en heures | Réanimation | « Purpura fulminans » |
-| **Syndrome des antiphospholipides** | Livedo racemosa, thromboses, pertes de grossesse, thrombopénie modérée | Antiphospholipides, avis | « Thrombophilies : manifestations cutanées » ; « Livédo » |
+| **Syndrome des antiphospholipides** | Livedo racemosa, thromboses, pertes de grossesse, thrombopénie modérée | Antiphospholipides, avis | « Syndrome des anticorps antiphospholipides (SAPL) » ; « Livédo » |
 | **Nécrose aux antivitamines K** | Premiers jours du traitement, douleur, zones grasses ; déficit en protéine C ou S, dose de charge [41] | Arrêt, hôpital | « Thrombophilies : manifestations cutanées » |
 | **Héparine** | Nécrose au point d'injection | Score 4T | « Thrombophilies : manifestations cutanées » |
 | **Calciphylaxie** | Dialyse, douleur majeure, plaques dures puis noires de l'abdomen et des cuisses [67] | Néphrologue, antalgie | « Calciphylaxie » |
@@ -654,7 +654,7 @@ Aucun traitement n'efface un purpura. Il disparaît quand la cause cède.
 | **CIVD** | Traiter la cause ; plaquettes et plasma si saignement | Réanimation |
 | **Vascularite à IgA** | Surveillance du rein ; antalgique ; corticoïde pour les formes digestives sévères | « Purpura rhumatoïde (vascularite à IgA) » |
 | **Autre vascularite cutanée** | Cause, repos, contention ; colchicine ou dapsone si rechutes | « Vascularites cutanées » |
-| **Antiphospholipides** | Antivitamine K au long cours | « Thrombophilies : manifestations cutanées » |
+| **Antiphospholipides** | Antivitamine K au long cours | « Syndrome des anticorps antiphospholipides (SAPL) » |
 | **Calciphylaxie** | Antalgie, néphrologue, plaies | « Calciphylaxie » |
 | **Embols de cholestérol** | Statine, pression artérielle, pas d'anticoagulant pour ce motif | « Embols de cristaux de cholestérol » |
 | **Scorbut** | Vitamine C, 1 g par jour chez l'adulte [82] | « Dermatoses carentielles » |
