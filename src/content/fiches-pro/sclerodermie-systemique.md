@@ -238,6 +238,7 @@ Le consensus européen de dermatologie de 2024 traite ces maladies sclérosantes
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | Morphées (en plaques, linéaire, généralisée) | Plaques asymétriques, bord lilas ; pas de Raynaud, doigts épargnés, capillaroscopie normale. Voir la fiche Morphées |
+| Syndrome H | Plaques indurées, brunes et velues des cuisses, doigts fléchis, surdité, diabète, petite taille ; pas de Raynaud. Voir « H (syndrome) » |
 | Fasciite à éosinophiles (maladie de Shulman) | Installation en quelques semaines à quelques mois, parfois après un effort ; induration symétrique des avant-bras et des jambes, signe du canyon (dépression le long des veines), mains et visage épargnés, pas de Raynaud ; éosinophilie inconstante ; épaississement du fascia à l'IRM ou à la biopsie profonde [22]. Hémopathie associée dans 10 à 15 % des cas [22] |
 | Scléromyxœdème | Papules cireuses alignées sur peau indurée, visage, oreilles, nuque et mains ; gammapathie monoclonale ; mucine et prolifération fibroblastique ; pas de télangiectasies ni d'anomalie capillaroscopique [22, 33] |
 | Sclérœdème de Buschke | Induration de la nuque, des épaules et du haut du dos ; mains et pieds épargnés ; après une infection, avec une gammapathie ou un diabète ; mucine dans le derme [22, 33] |
