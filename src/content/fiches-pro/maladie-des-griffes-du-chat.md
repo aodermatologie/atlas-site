@@ -223,7 +223,7 @@ Elles sont rares dans la population générale (1,5 % des cas américains assur�
 |---|---|
 | **Tuberculose** ganglionnaire | Froid, cervical, fistule ; origine, contage, sueurs. Culture et PCR ; test IGRA et radiographie [42]. Fiche **Tuberculoses cutanées** |
 | **Mycobactéries non tuberculeuses** | Enfant de moins de 5 ans, ganglion sous la mâchoire, indolore, peau violette [6, 25]. Fiche **Mycobactérioses non tuberculeuses** |
-| **Tularémie** | Lièvre, tique ; forme ganglionnaire ou ulcéro-ganglionnaire dans 57,5 % des cas français [53]. Sérologie, PCR ; à signaler |
+| **Tularémie** | Lièvre, tique ; forme ganglionnaire ou ulcéro-ganglionnaire dans 57,5 % des cas français de 2006 à 2010 [53], moins souvent depuis 2018. Sérologie, PCR ; à signaler. Voir **Tularémie** |
 | **Lymphome, métastase** | Dur, fixé, indolore, sueurs, amaigrissement. **Une PCR *Bartonella* positive ne l'exclut pas** [8] |
 | **Pyogènes** | Début brutal, fièvre, enfant de moins de 5 ans [25]. Fiche **Abcès cutanés** |
 | **EBV, CMV, VIH** | Ganglions des deux côtés du cou, angine, fatigue [25]. Fiche **Mononucléose infectieuse** |
