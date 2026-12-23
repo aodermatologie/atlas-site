@@ -404,7 +404,7 @@ En France, l'antiviral n'est pas indiqué dans la varicelle non compliquée de l
 
 ### Isolement et éviction
 
-- **Établissement de santé** : isolement avec précautions « air » et « contact » jusqu'à ce que toutes les lésions soient croûteuses [3, 12]. La femme enceinte hospitalisée pour varicelle est isolée des nouveau-nés, des femmes enceintes et des soignants non immuns [19].
+- **Établissement de santé** : isolement avec précautions respiratoires renforcées (anciennement « air ») et « contact » jusqu'à ce que toutes les lésions soient croûteuses [3, 12]. La femme enceinte hospitalisée pour varicelle est isolée des nouveau-nés, des femmes enceintes et des soignants non immuns [19].
 - **Collectivités d'enfants** (crèche, école) : pas d'éviction obligatoire, mais la fréquentation à la phase aiguë n'est pas souhaitable [4, 23]. La contagiosité étant maximale autour du début de l'éruption, le retour est possible dès qu'il n'y a plus de nouvelles vésicules et que les lésions sont croûteuses, avant la chute des croûtes [5, 12]. L'éviction a un effet limité sur une épidémie du fait de la contagiosité pré-éruptive [12].
 - **Collectivité fermée accueillant des personnes à risque** : isolement du cas [23].
 - **Soignant atteint** : éviction pendant la période de contagiosité [23].
