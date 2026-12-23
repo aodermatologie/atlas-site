@@ -231,7 +231,7 @@ La spécificité est proche de 100 %. La sensibilité va de 46 à 90 % selon l'o
 | **Eczéma de contact, dyshidrose** | Topographie de contact, vésicules sans sillon |
 | **Prurigo, prurit du sujet âgé, prurit métabolique ou lié à un lymphome** | Lésions de grattage seules, sans siège particulier [4]. Voir « Prurit chronique et prurigo nodulaire » |
 | **Pédiculose corporelle** | Précarité, lésions du dos, poux dans les coutures des vêtements [4]. Peut s'associer à une gale [1]. Voir « Pédiculoses » |
-| **Piqûres d'arthropodes** (punaises de lit, puces) | Papules groupées des zones découvertes, pas de sillon. Voir « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
+| **Piqûres d'arthropodes** (punaises de lit, puces) | Papules groupées des zones découvertes, pas de sillon. Voir « Punaises de lit » et « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
 | **Gale animale, autres acariens d'animaux ou d'oiseaux** | Exposition, absence de sillon, guérison hors contact [1] |
 | **Dermatite herpétiforme** | Vésicules groupées des coudes, des genoux et des fesses ; biopsie avec immunofluorescence |
 | **Pemphigoïde bulleuse** | Urticaire et bulles tendues du sujet âgé ; immunofluorescence. Peut succéder à une gale |
