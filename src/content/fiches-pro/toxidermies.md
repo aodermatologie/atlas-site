@@ -548,6 +548,13 @@ La plupart de ces formes débutent des semaines à des années après le début 
 - **Formes à ANCA** : propylthiouracile, hydralazine, cocaïne coupée au lévamisole. L'atteinte peut être rénale et pulmonaire ; un traitement immunosuppresseur est souvent nécessaire dans les formes sévères [51].
 - **Traitement** : arrêt du médicament, repos, contention. Voir les fiches « Vascularites cutanées » et « Vascularites à ANCA ».
 
+### Syndrome de Sweet médicamenteux
+
+- **Aspect** : plaques rouges, gonflées et douloureuses, avec fièvre.
+- **Médicaments** : facteurs de croissance des neutrophiles (G-CSF), azathioprine, bortézomib, azacitidine, inhibiteurs de FLT3 ou d'IDH, trétinoïne orale.
+- **Conduite** : biopsie et cultures avant tout corticoïde. L'azathioprine s'arrête définitivement ; un anticancéreux ne s'arrête jamais sans l'hématologue.
+- **Délais et détail** : voir « Sweet (syndrome de) ».
+
 ### Éruptions lichénoïdes
 
 Papules violacées symétriques du tronc et des membres, ou limitées aux zones exposées au soleil. Elles sont plus squameuses que celles du lichen plan, sans réseau de Wickham en règle générale, et touchent peu la bouche et les ongles. L'histologie seule ne tranche pas [53]. Sur 323 cas publiés entre 2000 et 2021, 42 % étaient dus à un inhibiteur de point de contrôle [52]. Le traitement est un dermocorticoïde, comme dans le lichen plan. Le médicament n'a été arrêté que dans 26 % des cas, car le risque d'évolution vers une nécrolyse est faible [52]. Sous anticancéreux, voir les fiches « Immunothérapies » et « Thérapies ciblées ».
