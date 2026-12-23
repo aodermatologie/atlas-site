@@ -184,7 +184,7 @@ Les lignes sans référence relèvent de la sémiologie usuelle et des fiches ci
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | **Xanthélasma** | Plaque jaune, plane et molle, angle interne de la paupière supérieure. Bilan lipidique. Voir « Xanthomes et xanthélasma » |
-| **Grains de milium** | Perles blanches et dures ; l'incision libère de la kératine |
+| **Grains de milium** | Perles blanches et dures ; l'incision libère de la kératine. Voir **Grains de milium** |
 | **Hidrocystomes** | Dôme translucide ou bleuté qui gonfle à la chaleur ; liquide clair à la piqûre. Voir « Hidrocystomes » |
 | **Trichoépithéliomes multiples** | Papules de 2 à 10 mm des sillons nasogéniens, cas familiaux. Voir « Brooke-Spiegler (syndrome de) » |
 | **Angiofibromes** | Papules rouges du nez et des joues, dès l'enfance. Voir « Sclérose tubéreuse de Bourneville » |
