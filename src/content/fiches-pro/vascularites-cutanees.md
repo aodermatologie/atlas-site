@@ -360,7 +360,7 @@ Aucun traitement n'a fait la preuve de son efficacité dans un essai randomisé 
 | Dapsone | 50 à 200 mg/j [3] ; IgAV : 1 à 2 mg/kg/j (50 à 150 mg/j) après dosage de la G6PD [7] | Petites séries ; avis d'experts [3, 7] | Vascularites non citées nommément ; AMM dans « certaines dermatoses à médiation neutrophilique » [61] |
 | Hydroxychloroquine | 200 à 400 mg/j [3] | Séries (vascularite urticarienne) [42, 62] | Non vérifié |
 | Prednisone | 0,5 mg/kg/j sur quelques jours (IgAV cutanée avec bulles hémorragiques) à 0,5-1 mg/kg/j (formes sévères) [3, 7] | Séries, avis d'experts | — |
-| Azathioprine | 1 à 2 mg/kg/j (activité TPMT normale) [3] | Série de 6 VLC cutanées chroniques (5 améliorées) [63] | Non vérifié |
+| Azathioprine | 1 à 2 mg/kg/j (activité TPMT normale) [3] | Série de 6 VLC cutanées chroniques (5 améliorées) [63] | AMM : vascularites systémiques sévères ; hors AMM si la peau est seule atteinte (fiche « Périartérite noueuse cutanée ») |
 | Méthotrexate | 0,2 à 0,3 mg/kg/semaine, avec acide folique [3] | Séries | Non vérifié |
 | Mycophénolate mofétil | 2 à 3 g/j [3] | Séries | Non vérifié |
 | Rituximab | 375 mg/m²/semaine pendant 4 semaines (cryoglobulinémie) [11] | Essais et séries dans la cryoglobulinémie ; séries dans l'IgAV réfractaire [7, 11, 41] | Non vérifié pour ces indications |
@@ -411,7 +411,7 @@ Le traitement dépend de deux éléments : la cause et l'extension de la maladie
 | IgAV avec atteinte digestive ou rénale | Hospitalisation et avis spécialisé ; corticoïdes ; néphroprotection [7, 18] | Immunosuppresseur ou rituximab si forme rénale sévère ou réfractaire (centre expert) [7] |
 | Vascularite urticarienne | Hydroxychloroquine ou colchicine (aussi efficaces que les corticoïdes en première ligne dans la forme hypocomplémentémique) [42] ; dapsone [62] | Azathioprine, mycophénolate, rituximab, omalizumab [42, 62] |
 | Vascularite cryoglobulinémique | Traitement de la cause (antiviraux du VHC, clone B, maladie auto-immune) [11] | Rituximab ± échanges plasmatiques dans les formes sévères [11] |
-| PAN cutanée | Corticothérapie générale dans les poussées aiguës [46] | Immunosuppresseurs ; anti-TNF pour les ulcères réfractaires (séries) [66] |
+| PAN cutanée | Nodules sans ulcère : AINS court, puis colchicine ou dapsone (fiche « Périartérite noueuse cutanée »). Ulcère, douleur intense ou neuropathie : corticothérapie générale [46] | Immunosuppresseurs ; anti-TNF pour les ulcères réfractaires (séries) [66] |
 | Vascularite systémique (atteinte rénale, digestive, neurologique, pulmonaire) | Prise en charge en centre de référence ou de compétence selon le PNDS de l'entité [11, 44, 47] | — |
 
 ### Suivi
