@@ -341,7 +341,7 @@ La pemphigoïde est rare, mais elle conduit à l'arrêt définitif de l'immunoth
 | 4 | Hospitalisation (réanimation ou centre de brûlés), méthylprednisolone intraveineuse 1 à 2 mg/kg/j | Arrêt |
 
 - **Traitements d'épargne cités par l'EADV** : tétracycline, nicotinamide, dapsone, méthotrexate, omalizumab, rituximab [1].
-- **Dupilumab** (hors AMM) : dans une série de 17 patients, 75 % de réponses complètes et 12 % de réponses partielles parmi les 16 traités pour une pemphigoïde active, première réponse en 19,5 jours en médiane, sans effet indésirable [40]. La page de l'EMA consacrée à Dupixent, consultée en décembre 2026, ne mentionne pas la pemphigoïde bulleuse parmi ses indications [41].
+- **Dupilumab** (hors AMM) : dans une série de 17 patients, 75 % de réponses complètes et 12 % de réponses partielles parmi les 16 traités pour une pemphigoïde active, première réponse en 19,5 jours en médiane, sans effet indésirable [40]. La page de l'EMA consacrée à Dupixent, consultée en décembre 2026, ne mentionne pas la pemphigoïde bulleuse parmi ses indications [41] ; le laboratoire a retiré sa demande européenne le 24 juin 2026 (fiche « Pemphigoïde bulleuse »).
 - **Reprise de l'immunothérapie** : dans une revue de cas, 18 patients l'ont reprise ; 22 % ont rechuté, surtout après une forme sévère, avec atteinte muqueuse, ou avec la même molécule [42].
 - **Autres dermatoses bulleuses** : sur 319 cas publiés, pemphigoïde bulleuse 80 %, lichen plan pemphigoïde 11 %, pemphigoïde des muqueuses 3 %, pemphigus 2 %, dermatose à IgA linéaire 2 % [43].
 - Critères, traitement et suivi détaillés : voir la fiche Pemphigoïde bulleuse.
