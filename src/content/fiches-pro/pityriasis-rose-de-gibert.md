@@ -474,7 +474,7 @@ La plupart des grossesses se déroulent normalement. Un surrisque de fausse couc
 ### Conduite proposée
 
 1. **Vérifier le diagnostic.** Chercher un médicament, dont l'ondansétron, prescrit contre les vomissements [2]. Penser à l'éruption polymorphe de la grossesse et à la pemphigoïde gravidique. Si fièvre ou contage : fiche **Exanthèmes et érythrodermies : démarche diagnostique**.
-2. **Sérologies de la syphilis et du VIH le jour même**, même si les premières étaient négatives. Une syphilis non traitée menace le fœtus ; elle se traite comme hors grossesse, avec une échographie si elle est découverte en seconde moitié de grossesse [59].
+2. **Sérologies de la syphilis et du VIH le jour même**, même si les premières étaient négatives. Une syphilis non traitée menace le fœtus ; elle se traite le jour même par benzathine benzylpénicilline : une dose pour une forme précoce selon la HAS [59], deux doses à une semaine selon les infectiologues et les obstétriciens (octobre 2025). Échographie et suivi : fiche **Syphilis**.
 3. **Informer sans alarmer.** Exemple : « Cette éruption guérit seule. Dans la plupart des cas, elle ne change rien à la grossesse. Des études ont inquiété pour le tout début de grossesse. Une étude plus récente, avec un groupe de comparaison, n'a pas retrouvé ce risque, mais elle portait sur peu de femmes. »
 4. **Prévenir l'obstétricien ou la sage-femme**, surtout avant 15 semaines. Des auteurs conseillent un suivi rapproché [13, 80] ; aucun examen supplémentaire n'a fait ses preuves. Saignement, douleur ou fièvre : consultation sans attendre.
 5. **Traiter le prurit** : émollient ; dermocorticoïde de classe II ; cétirizine, utilisable à tout terme selon le CRAT, qui se prononce pour l'allergie [81].
