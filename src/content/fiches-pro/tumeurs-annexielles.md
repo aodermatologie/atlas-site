@@ -260,7 +260,7 @@ L'analyse se fait par étapes : contexte clinique, architecture au faible grossi
 | β-caténine nucléaire (> 75 %), LEF1, CDX2 | Différenciation pilomatricielle |
 | BerEP4, PHLDA1, CK20, Bcl-2 | Trichoblastome (BerEP4+, PHLDA1+, cellules de Merkel CK20+, Bcl-2 limité à la périphérie) contre CBC (BerEP4+, PHLDA1−, Bcl-2 diffus) |
 | BerEP4, p63, Ki-67 | Carcinome annexiel microkystique (BerEP4 négatif, p63 limité à la partie superficielle, Ki-67 < 5 %) contre CBC ou CE |
-| p63, p40 (couche myoépithéliale), GATA3 + MYB | Origine cutanée primitive d'un carcinome mucineux ou apocrine plutôt que métastase |
+| p63, p40 (couche myoépithéliale), GATA3 + MYB | Origine cutanée primitive d'un carcinome mucineux ou apocrine plutôt que métastase. GATA3 seul ne tranche pas : il est aussi positif dans le cancer du sein. Voir **Métastases cutanées** |
 | YAP1 C-terminal, NUT ; RB | Tumeurs poroïdes ; perte de RB en faveur du porocarcinome |
 | SOX10, CD117 | Carcinome adénoïde kystique, cylindrome, spiradénome |
 | BRAF V600E (VE1) | Syringocystadénome papillifère, adénome tubuleux |
