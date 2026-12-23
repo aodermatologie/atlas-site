@@ -284,7 +284,7 @@ La NF1 est de loin la première cause de TCL multiples chez l'enfant. Les autres
 
 - Il est dû à des variants bialléliques d'un gène de réparation des mésappariements (*MLH1*, *MSH2*, *MSH6*, *PMS2*), alors qu'un seul variant hétérozygote donne un syndrome de Lynch. Les tumeurs surviennent dès l'enfance : hémopathies, tumeurs cérébrales, tumeurs digestives [12, 34].
 - Dans une revue de la littérature (127 articles), les TCL étaient présentes chez 71 % des patients *PMS2* (4,5 TCL en moyenne, diamètre moyen 89 mm) et 90 % des patients *MSH6* (5,4 TCL en moyenne, diamètre moyen 57 mm). Des macules hypopigmentées existaient chez 26 % et 17 % d'entre eux, des lentigines des plis chez 25 % et 20 % [12].
-- Le score européen C4CMMRD inclut, à côté des cancers, la présence de signes évocateurs de NF1, d'au moins deux macules hyper- ou hypopigmentées de plus de 1 cm, et de pilomatricomes [12, 34].
+- Le score européen C4CMMRD inclut, à côté des cancers, la présence de signes évocateurs de NF1, d'au moins deux macules hyper- ou hypopigmentées de plus de 1 cm, et de pilomatricomes [12, 34]. Version révisée en 2024 : 2 ou 3 taches, 1 point ; 4 ou plus, 2 points ; un pilomatricome, 1 point ; plusieurs, 2 points [50]. Voir **Pilomatricome**.
 - Un consensus européen (2019) a défini quand proposer un conseil et un test de CMMRD à un enfant **sans cancer** suspect de NF1 ou de syndrome de Legius mais sans variant *NF1* ni *SPRED1*, en adaptant ces critères et en limitant les effets délétères du test [11].
 - L'enjeu est la surveillance : dans le protocole de l'International Replication Repair Deficiency Consortium (IRM cérébrale et NFS tous les 6 mois, IRM corps entier, endoscopies et examen gynécologique annuels), la survie à 4 ans était de 79 %, contre 55 % avec une surveillance partielle et 15 % sans surveillance [12].
 
@@ -411,7 +411,7 @@ Les données reposent sur des séries de cas et des études non randomisées hé
 - Les familles peuvent être orientées vers le centre de référence des neurofibromatoses (coordonné par l'hôpital Henri-Mondor, Créteil, avec des centres de compétence régionaux) et vers l'Association Neurofibromatoses et Recklinghausen (ANR), conventionnée avec le centre de référence [4].
 - Les parents d'un enfant atteint sont examinés, et l'information est étendue aux apparentés [4].
 
-## Références | 49 références
+## Références | 50 références
 
 1. Tekin M, Bodurtha JN, Riccardi VM. Café au lait spots: the pediatrician's perspective. Pediatr Rev. 2001;22(3):82-90. doi:10.1542/pir.22-3-82. PMID: 11230626. https://pubmed.ncbi.nlm.nih.gov/11230626/
 2. Shah KN. The diagnostic and clinical significance of café-au-lait macules. Pediatr Clin North Am. 2010;57(5):1131-1153. doi:10.1016/j.pcl.2010.07.002. PMID: 20888463. https://pubmed.ncbi.nlm.nih.gov/20888463/
@@ -462,3 +462,4 @@ Les données reposent sur des séries de cas et des études non randomisées hé
 47. Plotkin SR, Messiaen L, Legius E, Pancza P, Avery RA, Blakeley JO, et al. Updated diagnostic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. Genet Med. 2022;24(9):1967-1977. doi:10.1016/j.gim.2022.05.007. PMID: 35674741. https://pubmed.ncbi.nlm.nih.gov/35674741/
 48. Northrup H, Aronow ME, Bebin EM, Bissler J, Darling TN, de Vries PJ, et al. Updated International Tuberous Sclerosis Complex diagnostic criteria and surveillance and management recommendations. Pediatr Neurol. 2021;123:50-66. doi:10.1016/j.pediatrneurol.2021.07.011. PMID: 34399110. https://pubmed.ncbi.nlm.nih.gov/34399110/
 49. Miller DT, Freedenberg D, Schorry E, Ullrich NJ, Viskochil D, Korf BR; Council on Genetics; American College of Medical Genetics and Genomics. Health supervision for children with neurofibromatosis type 1. Pediatrics. 2019;143(5):e20190660. doi:10.1542/peds.2019-0660. PMID: 31010905. https://pubmed.ncbi.nlm.nih.gov/31010905/
+50. Colas C, Guerrini-Rousseau L, Suerink M, Gallon R, Kratz CP, Ayuso É, et al. ERN GENTURIS guidelines on constitutional mismatch repair deficiency diagnosis, genetic counselling, surveillance, quality of life, and clinical management. Eur J Hum Genet. 2024;32(12):1526-1541. doi:10.1038/s41431-024-01708-6. PMID: 39420201. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11607302/)
