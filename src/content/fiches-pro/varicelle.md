@@ -238,7 +238,7 @@ Le diagnostic est clinique devant une éruption vésiculeuse prurigineuse, en po
 | Impétigo primitif | Confusion possible en cas d'impétiginisation de la varicelle : placards croûteux mélicériques superposés à l'éruption ; rechercher à distance les vésicules et les éléments d'âges différents [5] |
 | Zona généralisé (disséminé) | Éruption d'abord limitée à un dermatome puis vésicules varicelliformes disséminées, surtout chez l'immunodéprimé [5] |
 | Herpès disséminé, pustulose varioliforme de Kaposi-Juliusberg | Sur eczéma, surtout avant 3 ans ; vésicules et pustules ombiliquées d'abord groupées (tête, cou, haut du tronc), fièvre ; PCR HSV [4] |
-| Syndrome pieds-mains-bouche (entérovirus) | Vésicules ovalaires des mains et des pieds, énanthème vésiculeux du voile du palais [50] |
+| Syndrome pieds-mains-bouche (entérovirus) | Vésicules ovalaires des mains et des pieds, érosions de la bouche, surtout du voile du palais, de la langue et des joues [50] |
 | Mpox | Adénopathies et signes systémiques plus fréquents ; contexte d'exposition ; PCR orthopoxvirus. Dans une série marseillaise de 2022, la varicelle représentait 13,1 % des suspicions de mpox non confirmées [51] |
 | Éruption post-vaccinale par la souche vaccinale | Dans le mois suivant la vaccination, peu de lésions [11, 52] |
 
