@@ -92,7 +92,7 @@ Trois questions suffisent souvent : depuis quand, qu'est-ce qui a changé, qui �
 | **Soleil** | Coups de soleil avec cloques dans l'enfance ou l'adolescence | [13] |
 | **Ultraviolets artificiels** | Cabines de bronzage, surtout avant 35 ans | [6] |
 | **Immunodépression** | Greffe, traitement immunosuppresseur, VIH | [13] |
-| **Nævus congénital géant** | Diamètre de plus de 20 cm | [2] |
+| **Grand nævus congénital** | Diamètre de plus de 20 cm à l'âge adulte ; « géant » au-delà de 40 cm (fiche « Nævus congénital ») | [2] |
 | **Métier** | Travail en extérieur, arsenic, rayonnements ionisants, soudure | [13] |
 
 Une seule réponse positive suffit à parler de risque augmenté [13]. Chercher aussi les autres situations utiles : grossesse, traitement ciblé, tatouage, voyage tropical (tinea nigra).
