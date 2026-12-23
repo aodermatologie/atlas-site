@@ -330,7 +330,7 @@ Une autre infection sexuellement transmissible (IST) accompagnait le mpox chez 2
 | **Molluscum contagiosum** | Papules perlées, indolores, sans fièvre ni ganglion ; paumes et plantes en règle respectées [41]. Formes profuses si VIH avancé | Clinique, dermoscopie ; « Molluscum contagiosum » |
 | **Syndrome pieds-mains-bouche** | Enfant, contage scolaire, petites vésicules des doigts, des paumes, des plantes et de la bouche ; guérison en 10 jours [35] | PCR entérovirus ; « Pieds-mains-bouche (syndrome) » |
 | **Gale** | Prurit nocturne, sillons, nodules du sexe ; entourage qui se gratte | Dermoscopie ; « Gale ». Elle peut coexister |
-| **Orf** | Nodule des doigts ou des mains, sans fièvre ; contact avec un mouton ou une chèvre, guérison en 3 à 6 semaines [60] | PCR parapoxvirus ; « Orf (ecthyma contagieux) » |
+| **Orf** | Nodule des doigts ou des mains, sans fièvre ; contact avec un mouton ou une chèvre, guérison en 3 à 8 semaines [60] | PCR parapoxvirus ; « Orf (ecthyma contagieux) » |
 | **Rickettsiose** | Une ou plusieurs escarres noires après un séjour ; la fièvre à tiques africaine peut être vésiculeuse [61] | PCR sur l'escarre ; « Fièvre boutonneuse méditerranéenne » |
 | **Impétigo, folliculite, ecthyma, furoncle** | Croûtes jaunes ou vraies pustules qui se vident | Bactériologie ; « Impétigo », « Folliculites » |
 | **Érythème polymorphe, érythème pigmenté fixe, toxidermie bulleuse** | Cocardes, récidive au même endroit, médicament récent [35] | « Érythème polymorphe », « Toxidermies » |
