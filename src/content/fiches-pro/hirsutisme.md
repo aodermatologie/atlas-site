@@ -33,7 +33,7 @@ misAJour: 2026-12-22
 - L'hirsutisme est l'excès de **poils terminaux** dans des zones **androgénodépendantes** chez la femme. L'hypertrichose est une pilosité excessive diffuse, sans topographie masculine et sans lien avec les androgènes (voir la fiche Hypertrichose) [1, 2].
 - Il touche environ 10 % des femmes ; les Asiatiques de l'Est en ont moins souvent [3].
 - Le score de Ferriman-Gallwey modifié cote 9 zones de 0 à 4. Le seuil dépend de l'origine : 4 à 6 dans la recommandation internationale de 2023, 8 en France dans l'avis de la HAS de 2026 [1, 4]. Un score bas après épilation n'élimine rien.
-- Causes : syndrome des ovaires polykystiques (SOPK) dans 82 % des cas, hirsutisme idiopathique, bloc en 21-hydroxylase non classique (4,2 % des femmes hyperandrogéniques), tumeur sécrétante (0,2 %) [5, 6].
+- Causes : syndrome des ovaires polykystiques (SOPK, renommé en 2026 « syndrome ovarien métabolique polyendocrinien », sigle anglais PMOS [71]) dans 82 % des cas, hirsutisme idiopathique, bloc en 21-hydroxylase non classique (4,2 % des femmes hyperandrogéniques), tumeur sécrétante (0,2 %) [5, 6].
 - **Alerte** : début brutal ou loin de la puberté, aggravation rapide, virilisation, apparition après la ménopause. Une testostérone supérieure à 5 nmol/L (1,4 ng/mL) impose une imagerie sans délai [7, 8].
 - Bilan : testostérone totale et SHBG, 17-hydroxyprogestérone (17-OHP) le matin en début de cycle, sans contraception hormonale depuis au moins 3 mois [4, 9, 10].
 - Tout traitement hormonal est suspensif. Il se juge après 6 mois au moins [10, 11].
@@ -597,7 +597,7 @@ Un hirsutisme avec règles irrégulières sous valproate doit faire discuter le 
 - **Soutien** : proposer un suivi psychologique, et orienter vers une association de patientes si un SOPK est confirmé.
 - **Famille** : en cas de bloc en 21-hydroxylase, proposer un conseil génétique au couple et une information aux apparentés [6].
 
-## Références | 70 références
+## Références | 71 références
 
 1. Haute Autorité de santé, Commission de la transparence. ALDACTONE 25 mg, 50 mg et 75 mg, SPIRONOLACTONE PFIZER 25 mg, 50 mg et 75 mg : hirsutisme. Avis du 18 février 2026 (CT-21336). [HAS](https://www.has-sante.fr/upload/docs/evamed/CT-21336_ALDACTONE_SPIRONOLACTONE_PFIZER_PIC_INS_AvisDef_CT21336.pdf)
 2. Yesiladali M, Unluhizarci K, Attar E, Kelestimur F. Where are we in the diagnosis and treatment of hirsutism? A narrative review. Rev Endocr Metab Disord. 2026;27(5):1041-1057. doi:10.1007/s11154-026-10057-2. PMID: 42234070. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13615992/)
@@ -669,3 +669,4 @@ Un hirsutisme avec règles irrégulières sous valproate doit faire discuter le 
 68. Deknuydt M, Dumont A, Bruyneel A, Dewailly D, Catteau-Jonard S. Recurrent maternal virilization during pregnancy in patients with PCOS: two clinical cases. Reprod Biol Endocrinol. 2018;16(1):107. doi:10.1186/s12958-018-0428-9. PMID: 30376853. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6208071/)
 69. Ortiz-Flores AE, Luque-Ramírez M, Escobar-Morreale HF. Diagnosis and management of androgen excess presenting after menopause. Maturitas. 2026;211:109037. doi:10.1016/j.maturitas.2026.109037. PMID: 42391935. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42391935/)
 70. Boudaouara O, Sellami A, Roger P. Ovarian stromal hyperthecosis: An underestimated virilizing disorder in postmenopausal women. Ann Endocrinol (Paris). 2025;86(5):101800. doi:10.1016/j.ando.2025.101800. PMID: 40513985. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40513985/)
+71. Teede HJ, Khomami MB, Morman R, Laven JSE, Joham AE, Costello MF, et al. Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. Lancet. 2026;407(10545):2329-2339. doi:10.1016/S0140-6736(26)00717-8. PMID: 42119588. [Lien](https://pubmed.ncbi.nlm.nih.gov/42119588/)
