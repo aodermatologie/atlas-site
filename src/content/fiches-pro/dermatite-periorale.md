@@ -376,7 +376,7 @@ Le traitement « zéro » est la première option, et peut suffire jusqu'à l'ac
 | Acide azélaïque | Prudence, données insuffisantes [43] | Prudence ; pas de contact du nourrisson avec la zone traitée [43] |
 | Ivermectine topique | Non recommandée [43] | Choisir entre l'allaitement et le traitement [43] |
 | Tacrolimus topique | À éviter, sauf nécessité absolue [44] | Allaitement déconseillé [44] |
-| Cyclines | À éviter au 1er trimestre ; **contre-indiquées dès le 2e** [10] | Déconseillées [10] |
+| Cyclines | **Ne pas commencer pendant la grossesse** ; contre-indiquées dès le 2e trimestre [10]. Grossesse découverte sous cycline : arrêter et rassurer (voir **Acné**) | Déconseillées [10] |
 | Azithromycine | À éviter au 1er trimestre ; possible ensuite si besoin [10] | Décision au cas par cas [10] |
 | Érythromycine orale | Seulement en cas de réelle nécessité [10] | À éviter [10] |
 | Isotrétinoïne | **Contre-indiquée** (tératogène) [10] | **Contre-indiquée** [10] |
