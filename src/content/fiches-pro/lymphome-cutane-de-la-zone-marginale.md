@@ -63,7 +63,7 @@ Le LCZM représente 9 % des lymphomes cutanés primitifs dans les registres née
 
 ### Fréquence
 
-- **France** : environ 800 nouveaux lymphomes cutanés par an, tous types confondus (1,5 pour 100 000 habitants) [21], dont près d'un quart de lymphomes B [6]. Aucune incidence nationale propre au LCZM n'a été trouvée.
+- **France** : environ 800 nouveaux lymphomes cutanés par an, tous types confondus (1,5 pour 100 000 habitants) [21], dont près d'un quart de lymphomes B [6]. Le registre du GFELC (8 593 patients, 2005-2019) donne une estimation plus basse, 1,06 pour 100 000 personnes-années ([registre](https://pubmed.ncbi.nlm.nih.gov/33131055/)). Aucune incidence nationale propre au LCZM n'a été trouvée.
 - **États-Unis (SEER, 2001-2005)** : 3,1 lymphomes B cutanés par million de personnes-années. Pour la zone marginale, le taux était de 0,9 par million chez les Blancs non hispaniques et de 0,7 chez les Hispaniques [22].
 
 ### Âge et terrain

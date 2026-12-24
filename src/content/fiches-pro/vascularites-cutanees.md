@@ -177,7 +177,7 @@ Fièvre, amaigrissement, arthralgies ou arthrites, myalgies, douleurs abdominale
 - Vascularite systémique la plus fréquente de l'enfant [32] ; classement selon les critères EULAR/PRINTO/PReS (Ankara 2008) : purpura ou pétéchies à prédominance aux membres inférieurs (critère obligatoire) et au moins un critère parmi douleurs abdominales, histologie avec dépôts d'IgA, arthrite ou arthralgies, atteinte rénale [33].
 - Série italienne de 150 enfants (âge moyen 6,1 ans) : purpura 100 % (premier signe dans 74 %), arthrite ou arthralgies 74 %, atteinte digestive 51 %, œdème scrotal 13 %, atteinte rénale 54 % dont néphropathie sévère 7 %, invagination intestinale 0,6 % ; récidive 35 % ; guérison de tous les enfants en 2 mois [34].
 - Pronostic à court terme lié à l'atteinte digestive, à long terme à l'atteinte rénale [25]. Revue systématique (12 études, 1 133 enfants) : anomalies urinaires chez 34,2 %, apparues dans 85 % des cas avant 4 semaines, 91 % avant 6 semaines et 97 % avant 6 mois ; aucune insuffisance rénale séquellaire après une analyse d'urine restée normale, 1,6 % après anomalies urinaires isolées, 19,5 % après syndrome néphritique ou néphrotique [35].
-- **Œdème aigu hémorragique du nourrisson** : vascularite leucocytoclasique limitée à la peau, de 4 semaines à 2 ans, chez un enfant en bon état général ; placards annulaires (souvent en cocarde, 98 %) ou nummulaires (93 %), purpuriques, et œdème induré, douloureux, ne prenant pas le godet (100 %), des jambes, des pieds, du visage et des oreilles ; guérison en moins de 3 semaines [36].
+- **Œdème aigu hémorragique du nourrisson** : vascularite leucocytoclasique presque toujours limitée à la peau (atteinte articulaire, digestive ou rénale dans 14 % des cas publiés), surtout de 4 à 24 mois (voir la fiche dédiée), chez un enfant en bon état général ; placards annulaires (souvent en cocarde, 98 %) ou nummulaires (93 %), purpuriques, et œdème induré (100 %), douloureux, le plus souvent sans godet, des jambes, des pieds, du visage et des oreilles ; guérison en moins de 3 semaines [36].
 
 ### Vascularite à IgA de l'adulte
 
@@ -314,7 +314,7 @@ Le diagnostic repose sur la confrontation de la clinique, de la biologie et de l
 | Cryoglobulinémie de type I, cryofibrinogénémie | Purpura rétiforme nécrotique des zones exposées au froid, livedo, thromboses en histologie [11, 30] |
 | Vasculopathie livédoïde | Livedo racemosa, ulcères très douloureux péri-malléolaires, atrophie blanche ; thromboses capillaires sans vascularite [30] |
 | Nécrose aux anticoagulants (héparine, antivitamines K) | Ecchymoses et nécrose aux points d'injection (héparine) ou dans les zones adipeuses (antivitamines K) peu après l'introduction [30, 49] |
-| Emboles de cholestérol, calciphylaxie, syndrome des antiphospholipides, CIVD | Purpura rétiforme et nécrose par occlusion vasculaire, sans vascularite primitive en histologie [28, 30] (voir les fiches « Calciphylaxie » et « Thrombophilies : manifestations cutanées ») |
+| Emboles de cholestérol, calciphylaxie, syndrome des antiphospholipides, CIVD | Purpura rétiforme et nécrose par occlusion vasculaire, sans vascularite primitive en histologie [28, 30] (voir les fiches « Calciphylaxie », « Syndrome des anticorps antiphospholipides (SAPL) » et « Thrombophilies : manifestations cutanées ») |
 | Vasculopathie au lévamisole | Purpura et bulles des oreilles, leucopénie, ANCA à titre élevé chez un consommateur de cocaïne [29] |
 | Urticaire, dermatose urticarienne neutrophilique, syndrome de Wells, érythème polymorphe | Lésions de moins de 24 heures sans purpura résiduel (urticaire) ; pas de vascularite en histologie [3, 26] |
 
@@ -360,7 +360,7 @@ Aucun traitement n'a fait la preuve de son efficacité dans un essai randomisé 
 | Dapsone | 50 à 200 mg/j [3] ; IgAV : 1 à 2 mg/kg/j (50 à 150 mg/j) après dosage de la G6PD [7] | Petites séries ; avis d'experts [3, 7] | Vascularites non citées nommément ; AMM dans « certaines dermatoses à médiation neutrophilique » [61] |
 | Hydroxychloroquine | 200 à 400 mg/j [3] | Séries (vascularite urticarienne) [42, 62] | Non vérifié |
 | Prednisone | 0,5 mg/kg/j sur quelques jours (IgAV cutanée avec bulles hémorragiques) à 0,5-1 mg/kg/j (formes sévères) [3, 7] | Séries, avis d'experts | — |
-| Azathioprine | 1 à 2 mg/kg/j (activité TPMT normale) [3] | Série de 6 VLC cutanées chroniques (5 améliorées) [63] | Non vérifié |
+| Azathioprine | 1 à 2 mg/kg/j (activité TPMT normale) [3] | Série de 6 VLC cutanées chroniques (5 améliorées) [63] | AMM : vascularites systémiques sévères ; hors AMM si la peau est seule atteinte (fiche « Périartérite noueuse cutanée ») |
 | Méthotrexate | 0,2 à 0,3 mg/kg/semaine, avec acide folique [3] | Séries | Non vérifié |
 | Mycophénolate mofétil | 2 à 3 g/j [3] | Séries | Non vérifié |
 | Rituximab | 375 mg/m²/semaine pendant 4 semaines (cryoglobulinémie) [11] | Essais et séries dans la cryoglobulinémie ; séries dans l'IgAV réfractaire [7, 11, 41] | Non vérifié pour ces indications |
@@ -411,7 +411,7 @@ Le traitement dépend de deux éléments : la cause et l'extension de la maladie
 | IgAV avec atteinte digestive ou rénale | Hospitalisation et avis spécialisé ; corticoïdes ; néphroprotection [7, 18] | Immunosuppresseur ou rituximab si forme rénale sévère ou réfractaire (centre expert) [7] |
 | Vascularite urticarienne | Hydroxychloroquine ou colchicine (aussi efficaces que les corticoïdes en première ligne dans la forme hypocomplémentémique) [42] ; dapsone [62] | Azathioprine, mycophénolate, rituximab, omalizumab [42, 62] |
 | Vascularite cryoglobulinémique | Traitement de la cause (antiviraux du VHC, clone B, maladie auto-immune) [11] | Rituximab ± échanges plasmatiques dans les formes sévères [11] |
-| PAN cutanée | Corticothérapie générale dans les poussées aiguës [46] | Immunosuppresseurs ; anti-TNF pour les ulcères réfractaires (séries) [66] |
+| PAN cutanée | Nodules sans ulcère : AINS court, puis colchicine ou dapsone (fiche « Périartérite noueuse cutanée »). Ulcère, douleur intense ou neuropathie : corticothérapie générale [46] | Immunosuppresseurs ; anti-TNF pour les ulcères réfractaires (séries) [66] |
 | Vascularite systémique (atteinte rénale, digestive, neurologique, pulmonaire) | Prise en charge en centre de référence ou de compétence selon le PNDS de l'entité [11, 44, 47] | — |
 
 ### Suivi
@@ -430,7 +430,7 @@ Le traitement dépend de deux éléments : la cause et l'extension de la maladie
 - Cause dominante : IgAV ; classer selon les critères d'Ankara 2008 [33].
 - Recommandations européennes SHARE (2019, 7 recommandations diagnostiques et 19 thérapeutiques) : place de la biopsie cutanée et rénale, du bilan rénal et de l'imagerie ; antalgie adaptée ; indications non rénales des corticoïdes ; prise en charge structurée de la néphropathie (corticoïdes, inhibiteurs de l'enzyme de conversion, immunosuppresseurs de deuxième ligne, traitement d'entretien) [32].
 - Les corticoïdes ne préviennent pas la néphropathie [64] et les récidives étaient plus fréquentes chez les enfants traités par corticoïdes dans une série italienne [34].
-- Avant 2 ans : penser à l'œdème aigu hémorragique, bénin et limité à la peau [36].
+- Avant 2 ans : penser à l'œdème aigu hémorragique, bénin et presque toujours limité à la peau [36].
 - PAN à début pédiatrique, surtout avec fièvre, livedo ou accident vasculaire cérébral : rechercher un DADA2 [27, 47].
 
 ### Grossesse et allaitement
@@ -476,7 +476,7 @@ L'ALD 21 couvre les vascularites avec manifestations extracutanées et les vascu
 6. Herda L, Michl C, Sunderkötter C. High detection rate for perivascular deposits of immunoglobulins in immune complex vasculitis from biopsies of early macular lesions. J Dtsch Dermatol Ges. 2025;23(4):479-485. doi:10.1111/ddg.15636. PMID: 40026055. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979563/)
 7. Audemard-Verger A, Pillebout E, Baier E, Bajema IM, Barratt J, Bertsias G, et al. Evidence-based guidelines for the diagnosis and management of adult-onset IgA vasculitis. Nat Rev Rheumatol. 2026;22(10):643-662. doi:10.1038/s41584-026-01420-3. PMID: 42625065. [Lien](https://pubmed.ncbi.nlm.nih.gov/42625065/)
 8. Takatu CM, Heringer APR, Aoki V, Valente NYS, de Faria Sanchez PC, de Carvalho JF, et al. Clinicopathologic correlation of 282 leukocytoclastic vasculitis cases in a tertiary hospital: a focus on direct immunofluorescence findings at the blood vessel wall. Immunol Res. 2017;65(1):395-401. doi:10.1007/s12026-016-8850-6. PMID: 27530606. [Lien](https://pubmed.ncbi.nlm.nih.gov/27530606/)
-9. Direction générale de la santé. Instruction n° DGS/RI1/DUS/2014/301 du 24 octobre 2014 relative à la prophylaxie des infections invasives à méningocoque. Paris : ministère des Affaires sociales, de la Santé et des Droits des femmes ; 2014. [Lien](https://afpa.org/content/uploads/2017/07/DGS-M%C3%A9ningocoques-.pdf)
+9. Direction générale de la santé. Instruction n° DGS/SP/2018/163 du 27 juillet 2018 relative à la prophylaxie des infections invasives à méningocoque, et guide pratique annexé (fiche 6). Paris : ministère des Solidarités et de la Santé ; 2018. [Lien](https://www.infectiologie.com/UserFiles/File/spilf/recos/1-iim-instruction-dgs-07-2018.pdf)
 10. Audemard-Verger A, Terrier B, Dechartres A, Chanal J, Amoura Z, Le Gouellec N, et al. Characteristics and Management of IgA Vasculitis (Henoch-Schönlein) in Adults: Data From 260 Patients Included in a French Multicenter Retrospective Survey. Arthritis Rheumatol. 2017;69(9):1862-1870. doi:10.1002/art.40178. PMID: 28605168. [Lien](https://pubmed.ncbi.nlm.nih.gov/28605168/)
 11. Centre de référence des maladies auto-immunes systémiques rares d'Île-de-France, Filière des maladies auto-immunes et auto-inflammatoires rares (FAI²R). Protocole national de diagnostic et de soins (PNDS) : Cryoglobulinémies. Saint-Denis : Haute Autorité de santé ; juin 2021 (non validé par la HAS). [Lien](https://www.has-sante.fr/upload/docs/application/pdf/2021-07/pnds_cryoglobulinemies_1.pdf)
 12. Micheletti RG, Pagnoux C. Management of cutaneous vasculitis. Presse Med. 2020;49(3):104033. doi:10.1016/j.lpm.2020.104033. PMID: 32645416. [Lien](https://pubmed.ncbi.nlm.nih.gov/32645416/)

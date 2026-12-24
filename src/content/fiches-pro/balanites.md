@@ -1,5 +1,5 @@
 ---
-titre: Balanites et balanoposthites
+titre: "Balanites et balanoposthites"
 famille: infections
 statut: brouillon
 chapo: "La balanite est une inflammation du gland, la balanoposthite une inflammation du gland et du prépuce. Ce n'est qu'un terme descriptif : derrière lui se trouvent des infections (Candida, streptocoques, anaérobies, IST), des dermatoses (dermite d'irritation, psoriasis, lichen scléreux, lichen plan, balanite de Zoon, érythème pigmenté fixe) et des néoplasies intraépithéliales du pénis qu'il ne faut pas manquer. L'enjeu est de faire un diagnostic précis, de limiter les antifongiques et antibiotiques prescrits à l'aveugle et de biopsier toute lésion persistante."
@@ -36,9 +36,9 @@ misAJour: 2026-12-18
 - *Candida* est le premier agent infectieux (isolé chez 18 à 33 % des hommes consultant pour une balanite ; 30 à 50 % des balanites aiguës selon la SFD), mais sa présence ne prouve pas sa responsabilité : il colonise souvent une dermatose sous-jacente. Le diabète multiplie par 19 le risque de balanite candidosique, qui peut révéler un diabète [1, 2, 5, 7-9].
 - Les gliflozines (inhibiteurs de SGLT2) multiplient par 3,4 le risque d'infection génitale ; la gangrène de Fournier est une complication rare mais grave à reconnaître tôt [10, 11].
 - Une balanoposthite aiguë œdémateuse et purulente, d'incubation courte après une fellation, évoque le streptocoque du groupe A ; une odeur fétide avec écoulement sous-préputial et érosions évoque une infection à anaérobies [2, 12, 13].
-- Une balanite peut être la seule manifestation d'une IST : syphilis primaire (balanite de Follmann), herpès, trichomonose, *Mycoplasma genitalium*, balanite circinée d'une arthrite réactionnelle. L'interrogatoire sexuel et un dépistage ciblé des IST font partie du bilan [1, 2].
+- Une balanite peut être la seule manifestation d'une IST : syphilis primaire (balanite de Follmann), herpès, trichomonose, balanite circinée d'une arthrite réactionnelle. *Mycoplasma genitalium* y est surtout associé quand une urétrite existe. L'interrogatoire sexuel et un dépistage ciblé des IST font partie du bilan [1, 2].
 - Le lichen scléreux est la dermatose à ne pas manquer : pâleur du gland, effacement du sillon, phimosis, risque de carcinome épidermoïde. Le traitement de référence est un dermocorticoïde de très forte activité (clobétasol), puis la circoncision en cas d'échec [2, 14, 15].
-- Toute plaque rouge, bien limitée, fixe ou persistante du gland doit faire évoquer une néoplasie intraépithéliale du pénis (érythroplasie de Queyrat) et impose une biopsie. Le risque d'évolution vers un carcinome invasif est de 10 à 40 % pour l'érythroplasie de Queyrat non traitée [2, 5, 16].
+- Toute plaque rouge, bien limitée, fixe ou persistante du gland doit faire évoquer une néoplasie intraépithéliale du pénis (érythroplasie de Queyrat) et impose une biopsie. Le risque d'évolution vers un carcinome invasif est de 10 à 40 % pour l'érythroplasie de Queyrat [2, 5, 16].
 - La balanite de Zoon (plasmocytaire) est un diagnostic d'élimination, chez l'homme non circoncis de plus de 40 à 50 ans ; elle complique souvent un lichen scléreux ou une autre dermatose. La circoncision est le traitement le plus efficace [2, 17, 18].
 - Le socle commun du traitement est l'hygiène : toilette quotidienne à l'eau ou avec un émollient en substitut du savon, rinçage et séchage soigneux, arrêt des topiques irritants. Chez 90 % des patients atteints de dermite d'irritation, ces mesures suffisent [1, 6, 19].
 - Le niveau de preuve est faible : peu d'essais randomisés en dehors de la candidose (fluconazole contre clotrimazole) et du lichen scléreux de l'enfant ; la plupart des recommandations reposent sur des séries et des avis d'experts [2, 20, 21].
@@ -289,7 +289,7 @@ Les néoplasies intraépithéliales du pénis (PeIN) sont le diagnostic différe
 
 Depuis 2016, l'OMS classe les PeIN selon la voie de carcinogenèse et l'histologie, et non plus selon l'aspect clinique [2] :
 
-- **PeIN indifférenciée (liée aux HPV)**, la plus fréquente (84 % des 345 patients de Kravvas) ; elle siège plus souvent sur le gland et a un risque de transformation plus élevé [1, 58] ;
+- **PeIN indifférenciée (liée aux HPV)**, la plus fréquente (84 % des 345 patients de Kravvas) ; elle siège plus souvent sur le gland [58] ; la recommandation britannique lui attribue un risque de transformation plus élevé [1] ;
 - **PeIN différenciée (non liée aux HPV)**, associée au lichen scléreux (10,7 % des cas) [2, 58].
 
 Dans la série de Kravvas, des signes d'infection à HPV seuls étaient présents chez 58 % des patients, un lichen scléreux seul chez 12 % et les deux chez 29,4 % ; 8,7 % avaient déjà un carcinome invasif associé [58].
@@ -424,6 +424,7 @@ Dans les balanites très macérées, la SFD propose une solution de nitrate d'ar
 ### Antifongiques locaux (balanite candidosique)
 
 - Clotrimazole crème à 1 %, 2 fois par jour pendant 7 à 14 jours (1,C) ; dans l'essai randomisé de Stary (157 patients), 7 jours de clotrimazole ont la même efficacité qu'une dose unique de 150 mg de fluconazole (91 % contre 92 % de guérisons ou d'améliorations) [2, 20].
+- **Statut en France** : le clotrimazole est **hors AMM chez l'homme**, car son RCP limite l'indication génitale à la vulve ([Clotrimazole EG 1 %](https://base-donnees-publique.medicaments.gouv.fr/medicament/62633525/extrait)). Le sertaconazole crème à 2 % ([Monazol](https://base-donnees-publique.medicaments.gouv.fr/medicament/66910838/extrait)) a l'AMM « vulvite, balanite », 1 application par jour. Son RCP prévoit 21 jours pour les indications dermatologiques et 8 jours pour les indications gynécologiques, sans préciser la balanite.
 - Alternatives : miconazole crème à 2 % (2,B) ; nystatine crème à 100 000 UI/g en cas de résistance ou d'allergie aux imidazolés (2,B) ; imidazolé associé à l'hydrocortisone à 1 % si l'inflammation est marquée (2,D) [2].
 - La SFD souligne que les antifongiques locaux sont souvent plus irritants qu'efficaces sur une affection qui guérit spontanément ; elle conseille un imidazolé en lait ou en suspension plutôt qu'en crème, pour ne pas entretenir la macération [5].
 

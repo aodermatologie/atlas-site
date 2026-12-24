@@ -304,7 +304,7 @@ Un antihistaminique H1 de 2e génération est associé au traitement local quand
 | **Desloratadine** | 5 mg, 1 fois/jour | Tous les trimestres | À éviter par précaution | Utilisable |
 | **Lévocétirizine** | 5 mg, 1 fois/jour | Tous les trimestres | Peut être envisagée | Utilisable |
 | **Fexofénadine** | 120 mg, 1 fois/jour | Tous les trimestres | En cas d'absolue nécessité | Utilisable |
-| **Dexchlorphéniramine** (Polaramine), 1re génération | 2 mg, 3 à 4 fois/jour | Non précisé dans la synthèse consultée | 1er et 2e trimestres possibles ; **3e trimestre : usage ponctuel** | Déconseillée (RCP) |
+| **Dexchlorphéniramine** (Polaramine), 1re génération | 2 mg, 3 à 4 fois/jour | Usage ponctuel possible à tout terme (fiche « Pemphigoïde gravidique ») | 1er et 2e trimestres possibles ; **3e trimestre : usage ponctuel** | Déconseillée (RCP) |
 | **Hydroxyzine** (Atarax), 1re génération | À éviter | Non précisé dans la synthèse consultée | 1er trimestre si nécessaire ; en fin de grossesse, hypotonie, mouvements anormaux et rétention urinaire décrits chez le nouveau-né | Déconseillé (RCP) |
 
 - **CRAT ou RCP ?** Le CRAT s'appuie sur des données très nombreuses, sans effet malformatif, fœtal ni néonatal retenu [11]. Le Centre de preuves de la Société française de dermatologie suit cette position et privilégie la cétirizine, la lévocétirizine, la loratadine, la desloratadine et la fexofénadine [42]. Tracer l'information donnée à la patiente, dont la notice dit autre chose.

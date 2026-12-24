@@ -43,6 +43,14 @@ app.use((req, res, next) => {
   next();
 });
 
+// Page d'essai temporaire (public/essai-mistral.html), non listée : la seule à pouvoir joindre un modèle depuis le navigateur.
+// À retirer, avec ce bloc, une fois le test fait.
+app.use(['/essai-mistral', '/essai-mistral.html'], (req, res, next) => {
+  res.setHeader('Content-Security-Policy', "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.mistral.ai https://api.anthropic.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'");
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  next();
+});
+
 app.get('/api/sante', (req, res) => res.json({ ok: true }));
 
 // Fichiers générés avec une empreinte dans leur nom : cache long.

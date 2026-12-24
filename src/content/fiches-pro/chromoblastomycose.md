@@ -212,7 +212,7 @@ Le polymorphisme des lésions impose un large diagnostic différentiel, infectie
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | Phaeohyphomycose sous-cutanée | Même groupe de champignons noirs, mais filaments pigmentés sans cellules muriformes en histologie ; kystes ou nodules, fréquents chez le greffé [2, 43] |
-| Sporotrichose | Nodules plus ulcérés, en chaîne le long des lymphatiques ; culture rapide (7 à 8 jours) [5, 28] |
+| Sporotrichose | Nodules plus ulcérés, en chaîne le long des lymphatiques ; culture rapide (3 jours à 2 semaines) [5, 28] |
 | Eumycétome | Tuméfaction chronique avec atteinte osseuse dans les formes évoluées, grains à l'examen direct [5] ; association possible à la chromoblastomycose [2] |
 | Leishmaniose cutanée (formes verruqueuses) | Contexte d'exposition (Guyane) ; examen direct et histologie aident à l'exclure [1, 5] |
 | Lobomycose (lacaziose), paracoccidioïdomycose | En Guyane, surtout chez les orpailleurs de l'intérieur forestier, alors que la chromoblastomycose touche des agriculteurs du littoral [19] ; histologie |

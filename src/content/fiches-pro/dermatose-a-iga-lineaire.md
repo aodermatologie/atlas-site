@@ -97,7 +97,7 @@ La maladie est due à des IgA dirigées contre des protéines qui attachent l'é
 | BP180 entier ou domaine NC16A | Protéine des hémidesmosomes | 30 à 40 % des sérums [1] |
 | BP230 | Protéine intracellulaire des hémidesmosomes | 10 à 20 % [1] ; 26 % en Italie [18] |
 | Collagène VII | Fibrilles d'ancrage | Classé à part : épidermolyse bulleuse acquise à IgA [1] |
-| Laminine 332, antigène p200 | Lamina densa et sa partie supérieure | Cas isolés [1, 19] |
+| Laminine 332, antigène p200 | Partie basse de la lamina lucida, au contact de la lamina densa | Cas isolés [1, 19] |
 
 - La coupure de BP180 crée des épitopes nouveaux que les IgA reconnaissent. Dans la pemphigoïde bulleuse, les IgG visent surtout le domaine NC16A de la protéine entière [1].
 - Un même sérum peut reconnaître plusieurs antigènes, par extension de la réponse immunitaire [1].
@@ -142,7 +142,7 @@ La lésion typique est une vésicule ou une bulle tendue, sur peau saine ou éry
 | Visage | 53 % [21] | 22 % [21] |
 | Organes génitaux | 49 % [21] | 17 % [21] |
 | Autres sites | Périnée, fesses, cuisses, bas du ventre, oreilles [2, 11] | Tronc et membres, paumes et plantes [1] |
-| Confusion habituelle | Impétigo, varicelle, herpès, pied-main-bouche [2] | Pemphigoïde bulleuse [3] |
+| Confusion habituelle | Impétigo, varicelle, herpès, pieds-mains-bouche [2] | Pemphigoïde bulleuse [3] |
 
 Avant la biopsie, le bon diagnostic n'était évoqué que dans 18 % des cas d'une série italienne [3].
 
@@ -315,7 +315,7 @@ L'enjeu est thérapeutique : sur 4 épidermolyses bulleuses acquises à IgA déc
 | Érythème polymorphe | Cocardes à trois anneaux, en relief, des extrémités ; herpès ou *Mycoplasma pneumoniae* [34] | Dermatite d'interface ; IFD non spécifique, sans IgA linéaires [34] |
 | Pemphigoïde des muqueuses | Muqueuses au premier plan, évolution cicatricielle [1] | IFD linéaire ; le classement est clinique [1] |
 | Lupus bulleux | Lupus systémique connu ou révélé par l'éruption | Crénelures en « u » et anticorps anti-collagène VII, comme dans l'épidermolyse bulleuse acquise [31] ; anticorps antinucléaires |
-| Varicelle, zona, herpès, pied-main-bouche | Contage, fièvre, lésions d'âges différents | PCR virale [1] |
+| Varicelle, zona, herpès, pieds-mains-bouche | Contage, fièvre, lésions d'âges différents | PCR virale [1] |
 | Dermatophytie bulleuse | Plaque annulaire à bordure squameuse | Examen mycologique [1] |
 | Eczéma nummulaire, prurigo, lichen plan érosif | Peu ou pas de bulles | Histologie, IFD et sérologie négatives [1] |
 | Pemphigus, pemphigus à IgA | Bulles flasques ou pustules | Dépôts entre les kératinocytes (avis d'expert) |

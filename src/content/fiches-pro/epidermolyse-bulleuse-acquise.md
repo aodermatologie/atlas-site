@@ -159,7 +159,7 @@ Une pemphigoïde de la tête et du cou qui laisse des cicatrices vise le plus so
 - **Fréquence** : médiane de 7 ans, avec deux pics, la petite enfance et la préadolescence ou l'adolescence [2].
 - **Formes** : inflammatoires dans environ 70 % des cas, avec atteinte muqueuse dans 80 % [2].
 - **Sites** : visage, pourtour de la bouche, plis (aisselles, aines, cou, nombril) et faces d'extension des membres [23].
-- **Confusion** : impétigo, varicelle, herpès, pied-main-bouche, dermatose à IgA linéaire [2].
+- **Confusion** : impétigo, varicelle, herpès, pieds-mains-bouche, dermatose à IgA linéaire [2].
 
 ### Peaux foncées (phototypes V et VI)
 
@@ -260,7 +260,8 @@ Le critère 2 n'est pas obligatoire. Les critères ne traitent pas de la distinc
 ### Crénelures en « u »
 
 - **Principe** : les dépôts sur le collagène VII s'insinuent entre les pieds des kératinocytes et dessinent un « u », comme de l'herbe qui pousse. Dans les autres pemphigoïdes, ils dessinent un « n » [6, 8].
-- **Valeur** : l'aspect en « u » n'existe que dans l'épidermolyse bulleuse acquise et le lupus bulleux [6, 29].
+- **Valeur** : parmi les maladies bulleuses auto-immunes, l'aspect en « u » n'existe que dans l'épidermolyse bulleuse acquise et le lupus bulleux [6, 29].
+- **Piège des porphyries** : des dépôts proches ont été vus dans 7 porphyries cutanées tardives sur 10 et 4 pseudoporphyries sur 10 ([de Groot, 2019](https://pubmed.ncbi.nlm.nih.gov/30176039/)). Devant des bulles du dos des mains, doser les porphyrines avant de conclure. Voir « Porphyries » et « Pseudoporphyrie ».
 - **Apport** : cette lecture a corrigé des diagnostics erronés de pemphigoïde ou de dermatose à IgA linéaire [29].
 - **Limites** : coupes de très bonne qualité, plus fines que 4 micromètres pour le PNDS, 6 pour l'équipe de Lübeck ; grossissement d'au moins 400 ; lecteur entraîné ; impossible sur muqueuse [1, 6].
 

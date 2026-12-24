@@ -274,6 +274,7 @@ Aucune recommandation de société savante ne hiérarchise les traitements du bo
 
 ### Cautérisation chimique au nitrate d'argent
 
+- **Statut** : le bâton de nitrate d'argent Cooper à 63,3 % a une AMM pour les bourgeons charnus : contact d'une minute au plus, 1 à 3 applications espacées d'au moins 24 heures ([RCP](https://base-donnees-publique.medicaments.gouv.fr/medicament/69973167/extrait), 12 octobre 2026).
 - Une revue la propose en première intention lorsque l'on choisit un traitement non chirurgical ; la récidive ne différait pas significativement de celle de l'exérèse (p = 0,426) [21].
 - Dans un essai prospectif comparatif, le rasage suivi de nitrate d'argent a été plus rapide, moins coûteux et mieux toléré que l'exérèse avec suture, avec de meilleurs scores de cicatrice et aucune récidive dans les deux groupes [56]. Résolution d'environ 90 % ; coloration noire transitoire de la peau [20].
 - Pour les botryomycomes péri-unguéaux sous anti-EGFR, le MASCC propose une cautérisation hebdomadaire (niveau de preuve IV, grade D, consensus d'experts) [26].
@@ -306,6 +307,8 @@ Le laser à colorant pulsé seul ne fournit pas d'histologie ; il se discute pou
 ### Corticoïdes intralésionnels
 
 Dans les formes buccales multiples ou récidivantes, un protocole associe des injections de triamcinolone acétonide 10 mg/mL (0,1 mL en 5 points, sans dépasser 0,5 mL) et du propionate de clobétasol 0,05 % local pendant 2 semaines (cas isolés) [2].
+
+> [!PRECAUTION] Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle à la tête, après des cas de cécité. L'usage est ici hors AMM : le réserver à l'échec de l'exérèse et du laser, par un opérateur entraîné, après information du patient (avis de rédaction). Voir la fiche « Mucocèle ».
 
 ### Bêtabloquants topiques (timolol, propranolol)
 

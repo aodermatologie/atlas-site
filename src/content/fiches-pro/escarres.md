@@ -357,7 +357,7 @@ Sources du tableau : [6, 12, 19, 53, 54].
 | Détersion | Alginates, hydrogels | Hydrogel sur nécrose sèche, alginate sur plaie exsudative |
 | Bourgeonnement | Interfaces, hydrocellulaires, vaselinés | Bourgeon excessif : corticoïde local ou nitrate d'argent [6] |
 | Épidermisation | Interfaces, hydrocolloïdes | Espacer les changements |
-| Plaie hémorragique | Alginates | |
+| Plaie hémorragique | Alginates | Mouiller longtemps avant le retrait : il peut faire resaigner |
 | Plaie malodorante | Charbon activé | |
 | Prévention ou traitement de l'infection | Aucun pansement recommandé | L'actualisation française de 2012 admettait l'argent 2 à 4 semaines (faible niveau de preuve) [24] |
 

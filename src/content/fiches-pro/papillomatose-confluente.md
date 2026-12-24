@@ -173,7 +173,7 @@ Le diagnostic est clinique ; l'histologie sert surtout à écarter les autres de
 - **Limites.** Deux critères de Davis sur cinq dépendent d'une réponse à un traitement : ils confirment après coup plus qu'ils ne guident la première consultation. Les critères de Jo reposent sur une observation unique et une relecture de cas publiés, sans validation retrouvée.
 - **Position française.** L'équipe de Saint-Louis propose l'efficacité d'une cycline orale, doxycycline ou minocycline, comme critère diagnostique [14]. La réponse à la minocycline n'a donc pas à être testée en France.
 
-> [!PRECAUTION] La réponse à une cycline ne tranche pas entre PCR et prurigo pigmentosa : la minocycline est le traitement de première ligne des deux [19].
+> [!PRECAUTION] La réponse à une cycline ne tranche pas entre PCR et prurigo pigmentosa : les cyclines sont le traitement de première ligne des deux [19]. En France, c'est la doxycycline.
 
 ### Examens complémentaires
 
@@ -207,7 +207,7 @@ L'histologie est évocatrice, pas spécifique. L'image classique associe une hyp
 | Maladie de Darier | Papules kératosiques grasses des zones séborrhéiques et des plis ; ongles à stries rouges et blanches et encoche en V ; petites lésions des mains ; antécédents familiaux (autosomique dominante, *ATP2A2*). Histologie : fentes suprabasales, acantholyse, dyskératose [30] |
 | Amylose maculeuse | Pigmentation brune en vaguelettes. Dans une série d'amyloses cutanées localisées, toutes formes réunies, le haut du dos était le premier siège (48 %) et 55 % des patients se grattaient. Dépôts amyloïdes du derme papillaire, colorés par le rouge Congo [31]. Voir la fiche « Amyloses cutanées » |
 | *Erythema dyschromicum perstans* (dermatose cendrée) | Macules gris cendré à bleu-brun, symétriques, du tronc, des membres, du cou et du visage, parfois à bordure érythémateuse au début. Histologie : vacuolisation basale et mélanophages dermiques [32] |
-| Prurigo pigmentosa | Prurit intense ; papules érythémateuses ou vésicules en réseau, puis pigmentation réticulée durant des mois ou des années ; cou et aisselles habituellement épargnés. Histologie : spongiose, kératinocytes nécrotiques, parfois pustules épidermiques [19] |
+| Prurigo pigmentosa | Prurit intense ; papules érythémateuses ou vésicules en réseau, puis pigmentation réticulée durant des mois ou des années ; aisselles habituellement épargnées, cou atteint chez un tiers des malades (voir « Prurigos »). Histologie : spongiose, kératinocytes nécrotiques, parfois pustules épidermiques [19] |
 | Maladie de Dowling-Degos | Réseau pigmenté des plis et papules d'aspect comédonien ; crêtes épidermiques ramifiées « en bois de cerf » [28] |
 | Dyskératose congénitale | Pigmentation réticulée sans papules ni plaques [1] |
 

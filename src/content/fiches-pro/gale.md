@@ -231,7 +231,7 @@ La spécificité est proche de 100 %. La sensibilité va de 46 à 90 % selon l'o
 | **Eczéma de contact, dyshidrose** | Topographie de contact, vésicules sans sillon |
 | **Prurigo, prurit du sujet âgé, prurit métabolique ou lié à un lymphome** | Lésions de grattage seules, sans siège particulier [4]. Voir « Prurit chronique et prurigo nodulaire » |
 | **Pédiculose corporelle** | Précarité, lésions du dos, poux dans les coutures des vêtements [4]. Peut s'associer à une gale [1]. Voir « Pédiculoses » |
-| **Piqûres d'arthropodes** (punaises de lit, puces) | Papules groupées des zones découvertes, pas de sillon. Voir « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
+| **Piqûres d'arthropodes** (punaises de lit, puces) | Papules groupées des zones découvertes, pas de sillon. Voir « Punaises de lit » et « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
 | **Gale animale, autres acariens d'animaux ou d'oiseaux** | Exposition, absence de sillon, guérison hors contact [1] |
 | **Dermatite herpétiforme** | Vésicules groupées des coudes, des genoux et des fesses ; biopsie avec immunofluorescence |
 | **Pemphigoïde bulleuse** | Urticaire et bulles tendues du sujet âgé ; immunofluorescence. Peut succéder à une gale |
@@ -605,13 +605,13 @@ En milieu scolaire, la définition des contacts est plus étroite : il faut évi
 Recommandation de la SFD et de la Société française de dermatologie pédiatrique, janvier 2024, grades B à accord d'experts [10, 46].
 
 - **Application** : corps entier, avec le cuir chevelu, le visage, les paumes, les plantes et les ongles, en respectant le pourtour des yeux et de la bouche. Appliquer sur l'enfant endormi ; couvrir les mains [46].
-- **Ivermectine, 200 µg/kg par prise** : un demi-comprimé de 7,5 à 15 kg, un quart de 3,75 à 7,5 kg, écrasé dans l'eau, au cours d'un repas. Le comprimé n'est pas sécable : préférer des gélules préparées par le pharmacien [45, 46].
+- **Ivermectine, 200 µg/kg par prise** : un demi-comprimé de 7,5 à 15 kg, un quart de 3,75 à 7,5 kg, écrasé dans l'eau, au cours d'un repas. Le comprimé n'est pas sécable : préférer des gélules préparées par le pharmacien [45, 46]. Ces fractions sous-dosent les enfants les plus lourds de chaque tranche : un demi-comprimé (1,5 mg) donne 200 µg/kg à 7,5 kg, mais 100 µg/kg à 15 kg. La gélule permet la dose exacte.
 - **Tolérance** : chez 1 088 enfants de moins de 15 kg, 1,4 % ont eu un effet indésirable, toujours bénin [69]. Dans la série française de 170 enfants, 85 % ont guéri ; un délai de moins de 10 jours entre les prises et une dose supérieure à 200 µg/kg étaient associés à la guérison [70].
 
 ### Grossesse
 
 - **Première intention, à tout terme** : perméthrine, ou benzoate de benzyle en une seule couche pendant 24 heures [10].
-- **Ivermectine** : possible d'emblée aux 2e et 3e trimestres si l'état de la peau est mauvais ; en seconde intention seulement au 1er trimestre [10]. Les données sur 893 femmes exposées ne permettent de conclure ni à un risque ni à une innocuité (certitude très faible) [71]. L'IUSTI et le Royaume-Uni la déconseillent pendant la grossesse [3, 9].
+- **Ivermectine** : possible d'emblée aux 2e et 3e trimestres si l'état de la peau est mauvais ; en seconde intention seulement au 1er trimestre [10]. Les données sur 893 femmes exposées ne permettent de conclure ni à un risque ni à une innocuité (certitude très faible) [71]. L'IUSTI et le Royaume-Uni la déconseillent pendant la grossesse [3, 9]. **Le CRAT (25 mars 2026) est plus rassurant** : après échec ou impossibilité d'un traitement cutané, l'ivermectine peut être utilisée à tout terme, en prise unique renouvelable une semaine plus tard ; aucun effet malformatif ou néonatal n'est retenu à ce jour ([page du CRAT](https://www.lecrat.fr/7600/)).
 - **Femme enceinte contact** du premier cercle : traitement fortement recommandé, surtout au 3e trimestre, pour protéger le nouveau-né. Une surveillance rapprochée est une alternative aux deux premiers trimestres [10].
 
 ### Allaitement

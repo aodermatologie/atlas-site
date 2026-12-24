@@ -263,7 +263,7 @@ Le pseudo-érysipèle ne compte que dans les critères de Tel-Hashomer. Son abse
 | --- | --- |
 | **Érysipèle** (voir la fiche « Érysipèle ») | Porte d'entrée, signes locaux qui régressent en 2 à 3 semaines [37], pas d'accès abdominaux ou thoraciques. Pseudo-érysipèle : récidive au même endroit, guérison en 2 à 3 jours sans antibiotique [2] |
 | **Appendicite et autres urgences abdominales** | Premier épisode, douleur qui s'aggrave au-delà de 72 h, imagerie anormale. Un malade atteint de FMF peut aussi avoir une appendicite : avis chirurgical au moindre doute |
-| **TRAPS** (*TNFRSF1A*, dominant) | Accès de 7 jours ou plus, douleurs musculaires et érythème **qui migrent**, œdème autour des yeux, conjonctivite [27, 38]. Peut aussi donner un placard érysipéloïde [38] |
+| **TRAPS** (*TNFRSF1A*, dominant) | Accès le plus souvent plus de 7 jours (un tiers sont plus courts), douleurs musculaires et érythème **qui migrent**, œdème autour des yeux, conjonctivite [27, 38]. Peut aussi donner un placard érysipéloïde [38] |
 | **Déficit en mévalonate kinase** (*MVK*, récessif ; voir la fiche « Déficit en mévalonate kinase ») | Début précoce, diarrhée et vomissements, adénopathies cervicales douloureuses, aphtes, éruption variable [27] |
 | **Cryopyrinopathies** (*NLRP3*, dominant ; voir la fiche « Cryopyrinopathies (CAPS) ») | Éruption urticarienne, souvent déclenchée par le froid ; conjonctivite, surdité, méningite chronique dans les formes graves [27] |
 | **PFAPA** (voir la fiche « PFAPA (syndrome) ») | Début avant 5 ans ; accès de 3 à 6 jours, réguliers, toutes les 4 à 6 semaines, avec pharyngite, aphtes et adénopathies cervicales. Éruption, arthrite et douleur thoracique plaident contre [27] |

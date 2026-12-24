@@ -259,7 +259,7 @@ La qualité du geste compte : à Saint-Étienne, l'examen direct était positif 
 | Site | Diagnostics à écarter | Éléments distinctifs |
 | --- | --- | --- |
 | **Peau glabre, lésions annulaires** | Eczéma nummulaire | Placards ronds papulo-vésiculeux, en pièce de monnaie [49] |
-| | Pityriasis rosé de Gibert | Lésions multiples d'emblée, à bordure squameuse ; guérison spontanée [49] |
+| | Pityriasis rosé de Gibert | Médaillon parfois unique au début (piège), puis lésions multiples en 5 à 15 jours, à collerette ; guérison spontanée [49] |
 | | Psoriasis | Plaques très limitées, squames argentées [49] |
 | | Érythème migrant (Lyme) | Extension centrifuge ; à reconnaître vite pour l'antibiothérapie [49] |
 | | Granulome annulaire, lupus subaigu, sarcoïdose, syphilis secondaire, lèpre | Causes plus rares [49] ; sérologie syphilitique, biopsie |

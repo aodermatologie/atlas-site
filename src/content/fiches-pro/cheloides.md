@@ -185,6 +185,7 @@ D'après Limandjaja 2021, le consensus japonais 2018, Lawera 2024 et Walsh 2023 
 |---|---|
 | Dermatofibrosarcome protubérant | Plaque ou nodule ferme d'aspect chéloïdien ; croissance rapide ou absence de plaie cohérente : biopsie [2] |
 | Carcinome épidermoïde, mélanome achromique | Aspect parfois proche d'une chéloïde ou d'une cicatrice hypertrophique ; croissance rapide : biopsie [2] |
+| Endométriose de l'ombilic ou d'une cicatrice de césarienne | Nodule brun ou violet, douloureux, parfois rythmé par les règles ; une « chéloïde » de l'ombilic sans piercing ni cicatrice se biopsie avant toute injection de corticoïde. Voir **Endométriose cutanée** |
 | Pseudolymphome | Peut simuler une chéloïde, en particulier du lobule de l'oreille ; biopsie [2] |
 | Tumeur mixte de la peau, xanthogranulome, léiomyome, dermatofibrome | Nodule ferme sans contexte de plaie cohérent ; biopsie si doute [2] |
 | Sarcoïdose sur cicatrice | Infiltration papuleuse ou nodulaire de cicatrices anciennes, souvent au début d'une sarcoïdose systémique ; observée chez 5,8 % des patients atteints de sarcoïdose dans une série de 728 patients ; granulomes à la biopsie, corps étrangers dans 62 % des cas biopsiés [40] |
@@ -319,6 +320,13 @@ Le niveau de preuve est faible pour presque tous les traitements : essais petits
 - Au Japon, le consensus recommande des emplâtres ou rubans imprégnés de corticoïde (propionate de déprodone, classé « fort », 3e niveau sur 5 dans la classification japonaise ; fludroxycortide, classé « moyen », 4e niveau), portés en continu 3 mois et changés toutes les 24 à 48 heures. L'occlusion augmenterait leur activité d'un ou deux niveaux. Effets indésirables : dermite de contact irritative ou allergique, acné cortisonique, atrophie et télangiectasies ; éviter le pourtour des yeux (glaucome, cataracte) [2].
 
 ### Injections intralésionnelles de corticoïdes
+
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
 
 - **Place** : traitement de première ligne des chéloïdes, seul ou associé, en particulier des chéloïdes de moins de 10 cm² et de 0,3 à 1 cm d'épaisseur (consensus KECORT) [16, 60]. L'algorithme de la SFD en fait l'une des trois options de première ligne des chéloïdes « habituelles » [14].
 - **Molécule en France** : acétonide de triamcinolone (Kenacort retard 40 mg/1 mL), qui a l'AMM dans les « cicatrices chéloïdes » en injection intralésionnelle : 1 à 3 mL selon l'étendue, toutes les 3 ou 4 semaines. Remboursé à 65 % (prix 2,05 €, base de données publique des médicaments mise à jour le 30/11/2026). Éviter une injection trop superficielle ou sous-cutanée (atrophie) [15].

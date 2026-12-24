@@ -283,7 +283,7 @@ Le principal piège est de prendre un érythrasma pour une mycose et de le trait
 | Infections invasives à *C. minutissimum* | Exceptionnelles : 18 cas extracutanés recensés en 2008 (abcès, bactériémies sur cathéter, atteintes ophtalmologiques, endocardite, péritonite, granulomes cutanés, pyélonéphrite, bactériémie au cours d'une hémopathie), puis un cas de bactériémie avec méningite ; bactériémie avec cellulite chez un immunocompétent | [61, 62, 66] |
 | Infections sur matériel à *Corynebacterium* spp. | Revue de 281 cas (dialyse péritonéale, cathéters centraux, prothèses articulaires, dérivations neurochirurgicales) | [63] |
 
-Aucun dépistage systématique n'est recommandé par une société savante. En pratique : glycémie à jeun ou HbA1c devant un érythrasma étendu ou récidivant, examen des pieds, des plis et des aisselles devant l'une des trois infections [1, 15].
+Aucun dépistage systématique n'est recommandé par une société savante. En pratique : glycémie à jeun devant un érythrasma étendu ou récidivant, examen des pieds, des plis et des aisselles devant l'une des trois infections [1, 15].
 
 ## Traitements locaux | Non-antibiotiques d'abord, antibiotiques en cures courtes
 

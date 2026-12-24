@@ -226,7 +226,7 @@ La plupart des erreurs viennent d'un diagnostic posé à l'œil nu. Les cellules
 | **Lèpre, mycobactérioses, syphilis nodulaire** | Séjour en zone d'endémie, anesthésie, contage | Colorations spéciales, PCR, sérologie |
 | **Vascularite fibrosante localisée** | Plaque ou nodule isolé, sans atteinte symétrique | Même image que l'EED. Pas de maladie définie |
 
-Voir les fiches *Vascularites cutanées*, *Sweet (syndrome de)*, *Xanthomes et xanthélasma*, *Sarcoïdose*, *Chéloïdes et cicatrices hypertrophiques*, *Angiomatose bacillaire*, *Dermatite herpétiforme* et *Épidermolyse bulleuse acquise*.
+Voir les fiches *Granulome facial à éosinophiles (de Lever)*, *Vascularites cutanées*, *Sweet (syndrome de)*, *Xanthomes et xanthélasma*, *Sarcoïdose*, *Chéloïdes et cicatrices hypertrophiques*, *Angiomatose bacillaire*, *Dermatite herpétiforme* et *Épidermolyse bulleuse acquise*.
 
 > [!RETENIR] Un « dermatofibrome », un « xanthome » ou un « granulome annulaire » symétrique des mains, des genoux et des talons mérite une biopsie. Si le compte rendu décrit une fibrose storiforme, demander s'il existe des neutrophiles.
 

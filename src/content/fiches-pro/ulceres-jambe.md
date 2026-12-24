@@ -116,6 +116,7 @@ misAJour: 2026-12-19
 | Pression (escarre) | Patient alité, talon, malléoles | Siège sur appui, plaie nécrotique ou fibrineuse | Clinique, recherche d'appui |
 | Neuropathique (mal perforant) | Diabète, neuropathies, alcool | Plantaire, sur appui, indolore, hyperkératose périphérique | Monofilament, examen des chaussures |
 | Vascularites, vasculopathies | Polyarthrite rhumatoïde, lupus, vascularites systémiques, cryoglobulinémie, antiphospholipides, embolies de cholestérol | Purpura palpable, purpura rétiforme, livedo racemosa, nodules ulcérés | Biopsie avec immunofluorescence directe, bilan immunologique |
+| Nécrobiose lipoïdique ulcérée | Diabète, une fois sur deux environ selon les séries | Plaque jaune et atrophique du tibia, bord rouge-brun | Aspect clinique, biopsie du bord si doute ou bourgeon ; fiche « Nécrobiose lipoïdique » |
 | Pyoderma gangrenosum | Maladie inflammatoire chronique de l'intestin, rhumatisme inflammatoire, autre maladie systémique | Ulcère très douloureux, extension rapide, bordure violacée décollée, pathergie | Critères de Delphi, score PARACELSUS, biopsie de bordure |
 | Calciphylaxie | Dialysé, AVK, obésité | Douleur, purpura rétiforme, nécrose ; voir la fiche « Calciphylaxie » | Biopsie profonde |
 | Infections | Voyage, immunodépression | Nodule, plaque ou œdème qui s'ulcère | Biopsie pour histologie et cultures (mycobactéries, champignons), PCR |
@@ -155,7 +156,7 @@ Microangiopathie non inflammatoire avec infarcissement artériolaire, chez la fe
 ### Pyoderma gangrenosum
 
 - Le diagnostic repose sur un critère majeur (biopsie de bordure montrant un infiltrat neutrophilique) et 8 critères mineurs : exclusion d'une infection, pathergie, antécédent de maladie inflammatoire de l'intestin ou de rhumatisme inflammatoire, papule ou pustule qui s'ulcère en moins de 4 jours, érythème périphérique avec bordure décollée et douloureuse, ulcérations multiples dont au moins une sur la face antérieure de jambe, cicatrices cribriformes, diminution de taille dans le mois suivant un immunosuppresseur. Quatre critères mineurs sur 8 donnent une sensibilité de 86 % et une spécificité de 90 % [15].
-- Le score PARACELSUS (progression rapide, évaluation des diagnostics différentiels, bordure rouge violacé ; puis amélioration sous immunosuppresseurs, forme irrégulière, douleur > 4/10, siège sur un traumatisme ; puis suppuration histologique, bords décollés, maladie systémique associée) distingue le pyoderma gangrenosum de l'ulcère veineux quand il atteint 10 points [24].
+- Le score PARACELSUS (progression rapide, évaluation des diagnostics différentiels, bordure rouge violacé ; puis amélioration sous immunosuppresseurs, forme irrégulière, douleur > 4/10, siège sur un traumatisme ; puis suppuration histologique, bords décollés, maladie systémique associée) distingue le pyoderma gangrenosum de l'ulcère veineux quand il atteint 10 points [24]. Une étude de 2026 sur 1 403 plaies propose « plus de 10 », plus spécifique (voir « Pyoderma gangrenosum »).
 - Le pyoderma gangrenosum représentait 3 % des ulcères de jambe de la série allemande ; environ 70 % des pyoderma gangrenosum siègent aux jambes [5, 14].
 - Pièges : des pustules stériles périphériques prises pour une surinfection ; des prélèvements négatifs, l'absence de réponse aux antibiotiques et l'aggravation après détersion ou chirurgie doivent faire évoquer le diagnostic [14].
 - La détersion mécanique ou chirurgicale peut déclencher une pathergie ; elle n'est envisageable qu'une fois l'inflammation contrôlée par l'immunosuppression. Sinon, on préfère une détersion atraumatique (hydrogels, enzymes, larves). Les corticoïdes systémiques sont le traitement de première intention ; la ciclosporine a un bon niveau de preuve ; les anti-TNF sont une alternative en cas de maladie inflammatoire de l'intestin ou de rhumatisme associé [14].
@@ -215,7 +216,7 @@ Artériolosclérose calcifiante du patient en insuffisance rénale terminale sur
 
 ### Peau périulcéreuse
 
-- **Insuffisance veineuse** : eczéma variqueux (plaques érythémato-squameuses prurigineuses, malléolaires internes), dermite ocre (dépôts d'hémosidérine indélébiles), atrophie blanche (plaques ivoirines atrophiques, douloureuses, très exposées à l'ulcération), capillarites, hypodermite aiguë (grosse jambe rouge non fébrile) ou scléreuse (lipodermatosclérose : mollet dur, en « guêtre » rétractile) [21].
+- **Insuffisance veineuse** : eczéma variqueux (plaques érythémato-squameuses prurigineuses, malléolaires internes), dermite ocre (dépôts d'hémosidérine indélébiles), atrophie blanche (plaques ivoirines atrophiques, douloureuses, très exposées à l'ulcération), capillarites, hypodermite aiguë (grosse jambe rouge non fébrile) ou scléreuse (lipodermatosclérose : mollet dur, en « guêtre » rétractile) [21]. Voir **Insuffisance veineuse chronique et dermite de stase**.
 - **Artériopathie** : peau blanche ou cyanique, froide, luisante, dépilée [21].
 - Peau périlésionnelle à évaluer à chaque visite : macération, érosion, eczéma, érythème, œdème, bulles, hyperkératose [3].
 
@@ -430,7 +431,7 @@ Source du tableau : [2].
 - **Antiseptiques et antimicrobiens** (Cochrane 2014, 45 essais, 4 486 participants) : le cadexomère iodé augmente la proportion d'ulcères cicatrisés à 4 à 12 semaines par rapport aux soins usuels (risque relatif 2,17 ; 1,30-3,60 ; 4 essais) ; pas de différence démontrée pour la povidone iodée, le miel ou l'argent dans les comparaisons directes ; les antibiotiques systémiques n'ont pas amélioré la cicatrisation [44].
 - **Peau périulcéreuse** : protéger la peau (produits barrières), traiter l'eczéma par dermocorticoïdes, l'hyperkératose et la macération, en association avec la compression [3, 21].
 - **Rythme** : quotidien si la plaie est évolutive ou infectée, un jour sur deux en phase de détersion, deux à trois fois par semaine en phase de bourgeonnement et d'épidermisation (proposition du PNDS drépanocytose, transposable) ; éviter les changements trop fréquents et le nettoyage excessif, qui abîment la peau fragile [3, 25].
-- **Remboursement** : les pansements sont remboursés (LPPR) notamment dans les ulcères de jambe [2]. Les infirmiers peuvent prescrire, pendant la durée d'une prescription médicale de soins et sauf indication contraire du médecin, les pansements hydrocolloïdes, hydrocellulaires, alginates, hydrogels, fibres de CMC, au charbon, à l'acide hyaluronique seul, interfaces et vaselinés, ainsi que les bandes et, en renouvellement à l'identique, les bas de compression (arrêté du 20 mars 2012) [45].
+- **Remboursement** : les pansements sont remboursés (LPPR) notamment dans les ulcères de jambe [2]. Les infirmiers peuvent prescrire, pendant la durée d'une prescription médicale de soins et sauf indication contraire du médecin, les pansements hydrocolloïdes, hydrocellulaires, alginates, hydrogels, fibres de CMC, au charbon, à l'acide hyaluronique seul, interfaces et vaselinés, ainsi que les bandes et, en renouvellement à l'identique, les bas de compression (liste mise à jour par l'arrêté du 26 juin 2026) [45].
 
 ### Autres techniques locales
 
@@ -471,7 +472,7 @@ Source du tableau : [2].
 | Cause | Traitement de la cause | Source |
 | --- | --- | --- |
 | Angiodermite nécrotique | Contrôle de l'HTA et du diabète, arrêt des antivitamines K, nécrosectomie, pression négative, greffe précoce sous antibiotiques ; voir la fiche dédiée | [13] |
-| Pyoderma gangrenosum | Corticoïdes systémiques en première intention, ciclosporine ; anti-TNF si maladie inflammatoire de l'intestin ou rhumatisme associé ; détersion atraumatique | [14] |
+| Pyoderma gangrenosum | Corticoïde général ou ciclosporine, à égalité dans le seul grand essai (voir « Pyoderma gangrenosum ») ; anti-TNF si maladie inflammatoire de l'intestin ou rhumatisme associé ; détersion atraumatique | [14] |
 | Vasculopathie livédoïde | Anticoagulants le plus souvent (séries de cas) | [28] |
 | Ulcère sous hydroxyurée | Arrêt ou substitution, en concertation avec l'hématologue | [14, 22, 25] |
 | Drépanocytose | Soins locaux, contention, surélévation, repos ; discussion d'une baisse ou d'un arrêt provisoire de l'hydroxycarbamide, transfusion si anémie importante et retard de cicatrisation | [25] |
@@ -500,6 +501,7 @@ Source du tableau : [2].
 | Antibiotiques systémiques | Pas d'amélioration de la cicatrisation en l'absence d'infection [44] | Seulement en cas de signes cliniques d'infection [1] | Non recommandés sans infection (classe III, niveau B) [6] |
 
 - La HAS et l'ESVS divergent donc sur les veinotoniques : la HAS (2006) ne recommande pas la fraction flavonoïque, l'ESVS (2022) propose les quatre molécules en complément de la compression et des soins locaux (classe IIa, niveau A) [1, 6].
+- **En France (30/11/2026)** : la pentoxifylline n'est plus commercialisée, le sulodexide est absent de la base publique des médicaments et aucun veinotonique n'est remboursé [59].
 - Aucun traitement médicamenteux n'est recommandé pour prévenir les récidives [1].
 
 ## Douleur | La rechercher, la prévenir avant chaque soin
@@ -531,7 +533,7 @@ Source du tableau : [2].
 
 | Situation | Première intention | En cas d'échec ou alternatives |
 | --- | --- | --- |
-| Ulcère veineux, IPS 0,8 (ou 0,9) à 1,3 | Compression forte (30 à 40 mmHg selon la HAS, ≥ 40 mmHg selon l'ESVS) par bandage multitype ou inélastique, soins locaux simples, ablation endoveineuse précoce du reflux superficiel [1, 6] | Bas superposés si petit ulcère récent, dispositifs ajustables, compression pneumatique ; veinotoniques ou pentoxifylline en complément ; greffe si > 6 mois ou > 10 cm² ; biopsie si pas d'amélioration [1, 3, 6] |
+| Ulcère veineux, IPS 0,8 (ou 0,9) à 1,3 | Compression forte (30 à 40 mmHg selon la HAS, ≥ 40 mmHg selon l'ESVS) par bandage multitype ou inélastique, soins locaux simples, ablation endoveineuse précoce du reflux superficiel [1, 6] | Bas superposés si petit ulcère récent, dispositifs ajustables, compression pneumatique ; veinotonique en complément (non remboursé ; la pentoxifylline n'est plus commercialisée [59]) ; greffe si > 6 mois ou > 10 cm² ; biopsie si pas d'amélioration [1, 3, 6] |
 | Ulcère mixte, IPS 0,6 à 0,8, pression de cheville > 60 mmHg | Avis vasculaire ; compression réduite (< 30 mmHg selon la HAS, ≤ 40 mmHg selon l'ESVS) par bandes à allongement court sous surveillance ; prise en charge de l'AOMI [1, 6] | Revascularisation si la cicatrisation ne progresse pas ; traitement du reflux superficiel [6, 26] |
 | Ulcère artériel, IPS < 0,6 ou pression d'orteil < 30 mmHg | Pas de compression soutenue ; avis vasculaire en vue d'une revascularisation ; pas de débridement d'une zone ischémique [3, 6] | Après revascularisation, compression adaptée au nouvel IPS [3] |
 | IPS > 1,3 (médiacalcose) | Pression d'orteil, écho-Doppler artériel avant toute compression forte [1, 3] | Selon les résultats |
@@ -558,7 +560,7 @@ Source du tableau : [2].
 
 - En France, l'ulcère de jambe est surtout suivi en ville par le médecin généraliste et l'infirmier libéral, qui réalise les pansements et la pose des bandages ; l'ESVS et l'EWMA recommandent des soins délivrés par des soignants formés, au sein d'une équipe multidisciplinaire coordonnée entre soins primaires et spécialisés [3, 6].
 - La HAS relevait en 2006 que les organisations structurées étrangères (formation des soignants, accès facilité à l'avis d'expert, référentiels validés, éducation des patients) amélioraient les résultats cliniques et économiques, et regrettait le manque de données françaises [1].
-- **Prescription** : les infirmiers peuvent prescrire les pansements et, en renouvellement à l'identique, les bas de compression (arrêté du 20 mars 2012) [45]. La prescription de compression indique la pression en mmHg [7].
+- **Prescription** : les infirmiers peuvent prescrire les pansements et, en renouvellement à l'identique, les bas de compression (liste mise à jour par l'arrêté du 26 juin 2026) [45]. La prescription de compression indique la pression en mmHg [7].
 - **Sociétés savantes** : la Société française et francophone des plaies et cicatrisations (SFFPC, créée en 1993), le groupe d'angiodermatologie de la Société française de dermatologie (2012) et le groupe Plaies et cicatrisation de la Société française de médecine vasculaire (2014) structurent l'expertise française [16].
 - **Centres de cicatrisation** : la SFMV et la SFFPC recensent depuis 2020 les centres experts (annuaires sur sffpc.org et portailvasculaire.fr), dont la qualité reste hétérogène ; l'ARS Bretagne labellise des « centres experts plaies chroniques » depuis 2022 [16].
 - **Réseaux et télésoin** : le dispositif Domoplaies, porté par l'association Cicat-Occitanie et expérimenté dans le cadre de l'article 51 de la loi de financement de la sécurité sociale pour 2018, associe une plateforme d'appel, une évaluation initiale par téléconsultation assistée (le patient étant avec son infirmier ou son médecin), un plan de soins personnalisé et une coordination du parcours ; il est soutenu par l'ARS Nouvelle-Aquitaine depuis 2023 et en cours de généralisation ; la Bretagne a mis en place une organisation similaire [16].
@@ -587,7 +589,7 @@ Source du tableau : [2].
 - **Patient porteur d'un ulcère artériel ou mixte** : arrêt du tabac, contrôle des facteurs de risque cardiovasculaire, savoir retirer sa compression en cas de douleur [1, 21].
 - **Prévention primaire** : traitement correct des thromboses veineuses, repérage des sujets à risque et traitement des varices avant le stade de complication [21].
 
-## Références | 58 références
+## Références | 59 références
 
 1. Haute Autorité de santé. Prise en charge de l'ulcère de jambe à prédominance veineuse hors pansement. Recommandations pour la pratique clinique. Saint-Denis : HAS ; juin 2006. [Lien](https://www.has-sante.fr/jcms/c_459541/fr/prise-en-charge-de-l-ulcere-de-jambe-a-predominance-veineuse-hors-pansement)
 2. Haute Autorité de santé. Les pansements : indications et utilisations recommandées. Synthèse du rapport d'évaluation (mise à jour juin 2009) ; fiche Bon usage des technologies de santé validée en avril 2011. Saint-Denis : HAS. [Lien](https://www.has-sante.fr/jcms/r_1438004/fr/les-pansements-indications-et-utilisations-recommandees-fiche-buts)
@@ -633,7 +635,7 @@ Source du tableau : [2].
 42. Dumville JC, Worthy G, Bland JM, Cullum N, Dowson C, Iglesias C, et al. Larval therapy for leg ulcers (VenUS II): randomised controlled trial. BMJ. 2009;338:b773. doi:10.1136/bmj.b773. PMID: 19304577. [Lien](https://pubmed.ncbi.nlm.nih.gov/19304577/)
 43. Meaume S, Truchetet F, Cambazard F, Lok C, Debure C, Dalac S, et al. A randomized, controlled, double-blind prospective trial with a Lipido-Colloid Technology-Nano-OligoSaccharide Factor wound dressing in the local management of venous leg ulcers. Wound Repair Regen. 2012;20(4):500-11. doi:10.1111/j.1524-475X.2012.00797.x. PMID: 22681551. [Lien](https://pubmed.ncbi.nlm.nih.gov/22681551/)
 44. O'Meara S, Al-Kurdi D, Ologun Y, Ovington LG, Martyn-St James M, Richardson R. Antibiotics and antiseptics for venous leg ulcers. Cochrane Database Syst Rev. 2014;2014(1):CD003557. doi:10.1002/14651858.CD003557.pub5. PMID: 24408354. [Lien](https://pubmed.ncbi.nlm.nih.gov/24408354/)
-45. Arrêté du 20 mars 2012 fixant la liste des dispositifs médicaux que les infirmiers sont autorisés à prescrire. Liste reproduite dans : VIDAL. Infirmier(ière)s : prescription par les infirmier(ière)s [Internet] [consulté le 19 décembre 2026]. [Lien](https://www.vidal.fr/infos-pratiques/infirmiers-prescription-par-les-infirmiers-id11056.html)
+45. Arrêté du 26 juin 2026 fixant la liste des produits de santé et examens complémentaires que les infirmiers diplômés d'État sont autorisés à prescrire ou à renouveler. Journal officiel du 27 juin 2026, texte 24. Il remplace la liste fixée par l'arrêté du 20 mars 2012, reproduite dans : VIDAL. Infirmier(ière)s : prescription par les infirmier(ière)s [Internet] [consulté le 19 décembre 2026]. [Lien](https://www.vidal.fr/infos-pratiques/infirmiers-prescription-par-les-infirmiers-id11056.html)
 46. Jones JE, Nelson EA, Al-Hity A. Skin grafting for venous leg ulcers. Cochrane Database Syst Rev. 2013;2013(1):CD001737. doi:10.1002/14651858.CD001737.pub4. PMID: 23440784. [Lien](https://pubmed.ncbi.nlm.nih.gov/23440784/)
 47. Barwell JR, Davies CE, Deacon J, Harvey K, Minor J, Sassano A, et al. Comparison of surgery and compression with compression alone in chronic venous ulceration (ESCHAR study): randomised controlled trial. Lancet. 2004;363(9424):1854-9. doi:10.1016/S0140-6736(04)16353-8. PMID: 15183623. [Lien](https://pubmed.ncbi.nlm.nih.gov/15183623/)
 48. Gohel MS, Heatley F, Liu X, Bradbury A, Bulbulia R, Cullum N, et al. A randomized trial of early endovenous ablation in venous ulceration. N Engl J Med. 2018;378(22):2105-14. doi:10.1056/NEJMoa1801214. PMID: 29688123. [Lien](https://pubmed.ncbi.nlm.nih.gov/29688123/)
@@ -647,3 +649,4 @@ Source du tableau : [2].
 56. Briggs M, Nelson EA, Martyn-St James M. Topical agents or dressings for pain in venous leg ulcers. Cochrane Database Syst Rev. 2012;11(11):CD001177. doi:10.1002/14651858.CD001177.pub3. PMID: 23152206. [Lien](https://pubmed.ncbi.nlm.nih.gov/23152206/)
 57. Valois A, Waton J, Avenel-Audran M, Truchetet F, Collet E, Raison-Peyron N, et al. Contact sensitization to modern dressings: a multicentre study on 354 patients with chronic leg ulcers. Contact Dermatitis. 2015;72(2):90-6. doi:10.1111/cod.12307. PMID: 25291481. [Lien](https://pubmed.ncbi.nlm.nih.gov/25291481/)
 58. Jull A, Slark J, Parsons J. Prescribed exercise with compression vs compression alone in treating patients with venous leg ulcers: a systematic review and meta-analysis. JAMA Dermatol. 2018;154(11):1304-11. doi:10.1001/jamadermatol.2018.3281. PMID: 30285080. [Lien](https://pubmed.ncbi.nlm.nih.gov/30285080/)
+59. Base de données publique des médicaments. Fichiers téléchargeables (spécialités, présentations, compositions, avis de la HAS) et [fiche Protopic 0,1 %](https://base-donnees-publique.medicaments.gouv.fr/medicament/63213392/extrait). Mise à jour du 30 novembre 2026, consultée le 23 décembre 2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/telechargement)

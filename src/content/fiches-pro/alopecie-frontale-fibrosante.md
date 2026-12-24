@@ -1,5 +1,5 @@
 ---
-titre: Alopécie frontale fibrosante
+titre: "Alopécie frontale fibrosante"
 famille: autres
 statut: brouillon
 chapo: "Alopécie cicatricielle primitive lymphocytaire, variante du lichen plan pilaire, qui fait reculer en bande la lisière frontotemporale et efface les sourcils, surtout chez la femme ménopausée. Devenue la plus fréquente des alopécies cicatricielles en consultation spécialisée, elle détruit définitivement les follicules : l'enjeu est de la reconnaître tôt et de la stabiliser."
@@ -327,6 +327,13 @@ Trétinoïne topique, dithranol à 1 % et antihistaminiques topiques ne sont pas
 
 ### Injections intralésionnelles de corticoïdes
 
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
+
 - **Indication.** Formes actives (érythème, squames, test de traction positif) ou progression documentée même sans inflammation visible, au stade initial plutôt qu'au stade cicatriciel (consensus SOFFIA). Pour le consensus espagnol, en cas d'inflammation modérée ou sévère, en plus du traitement local [9, 10].
 - **Produit.** Acétonide de triamcinolone, préféré pour son efficacité [10].
 - **Concentrations : divergence entre consensus.**
@@ -497,7 +504,7 @@ Sources : [9-11, 42, 44, 46, 47].
 - Tenir compte du désir de grossesse dans le choix du traitement [10].
 - Inhibiteurs de la 5-alpha-réductase : contre-indiqués chez la femme dans les RCP français, tératogènes ; contraception efficace ; éviter une grossesse pendant le dutastéride et 6 mois après. Le finastéride est préféré si une grossesse est possible, du fait de sa demi-vie plus courte [10, 11, 42, 45].
 - Isotrétinoïne : éviter une grossesse pendant le traitement et 1 mois après [10].
-- Désir de grossesse : hydroxychloroquine en première ligne, avec clobétasol et inhibiteur de la calcineurine topiques [10].
+- Désir de grossesse : hydroxychloroquine en première ligne, avec clobétasol et inhibiteur de la calcineurine topiques [10]. Le RCP français ([Plaquenil](https://base-donnees-publique.medicaments.gouv.fr/medicament/67767535/extrait)) demande au contraire de l'éviter pendant la grossesse sauf si le bénéfice l'emporte : risque de malformation augmenté au premier trimestre à partir de 400 mg/j (risque relatif 1,33). En discuter avant la conception (avis de rédaction).
 - Pendant la grossesse, si nécessaire et après évaluation du rapport bénéfice-risque : clobétasol topique, triamcinolone intralésionnelle et PRP peuvent être poursuivis (consensus espagnol) [10].
 - Allaitement : le consensus espagnol juge compatibles les inhibiteurs de la calcineurine topiques et le minoxidil oral [10]. L'hydroxychloroquine est contre-indiquée pendant l'allaitement dans le RCP français [47].
 

@@ -346,7 +346,7 @@ misAJour: 2026-12-18
 ### Thiosulfate de sodium intralésionnel
 
 - Injection hebdomadaire de 1 à 3 mL d'une solution à 250 mg/mL dans les lésions actives, chez les patients qui ne tolèrent pas la voie intraveineuse [1, 7]. Quatre patients ainsi traités ont cicatrisé, avec une gêne transitoire à l'injection [59]. Les données d'efficacité restent limitées [1].
-- En France, l'accès compassionnel ne prévoit la voie intralésionnelle (solution à 10 %, au plus 10 g par administration) que pour les calcinoses sous-cutanées ; dans la calciphylaxie, elle sort de ce cadre [13].
+- En France, l'accès compassionnel ne prévoit la voie intralésionnelle (solution à 10 %, au plus 10 g par administration) que pour les calcinoses sous-cutanées de l'adulte et de l'adolescent de plus de 15 ans ; dans la calciphylaxie, elle sort de ce cadre [13].
 
 ### Prévention des traumatismes
 
@@ -359,7 +359,7 @@ misAJour: 2026-12-18
 ### Thiosulfate de sodium
 
 - Mécanisme mal établi : chélation du calcium en thiosulfate de calcium soluble, effet antioxydant, vasodilatation par production d'hydrogène sulfuré [1, 12].
-- Statut en France (décembre 2026) : Natriumthiosulfat 10 % et 25 %, solution pour perfusion (Inresa, AMM en Allemagne), disponible par autorisation d'accès compassionnel (AAC), réservée à l'usage hospitalier, demandée sur la plateforme e-Saturne avec un protocole d'utilisation thérapeutique ; l'indication est le traitement de la calciphylaxie de l'adulte. Le produit a été disponible en ATU de cohorte à partir du 28 avril 2017, puis en AAC depuis le 18 mai 2022 ; les documents ont été mis à jour le 30 septembre 2026 [12, 13, 60].
+- Statut en France (décembre 2026) : Natriumthiosulfat 10 % et 25 %, solution pour perfusion (Inresa, AMM en Allemagne), disponible par autorisation d'accès compassionnel (AAC), réservée à l'usage hospitalier, demandée sur la plateforme e-Saturne avec un protocole d'utilisation thérapeutique ; l'indication du RCP est le traitement de la calciphylaxie de l'adulte ; la page de l'ANSM accepte aussi la « calcinose sous cutanée » (voir **Calcinoses cutanées**). Le produit a été disponible en ATU de cohorte à partir du 28 avril 2017, puis en AAC depuis le 18 mai 2022 ; les documents ont été mis à jour le 30 septembre 2026 [12, 13, 60].
 - Posologie :
   - 25 g (100 mL de la solution à 25 %) trois fois par semaine jusqu'à cicatrisation ; perfusion IV lente de 60 minutes, sans dilution, débutée 30 minutes avant la fin de la dialyse ou à la fin de la séance ; dose augmentable si les séances sont plus fréquentes ou plus longues ; dose à réduire chez l'insuffisant rénal sévère non dialysé (risque d'acidose) [12] ;
   - la fourchette de l'accès compassionnel est de 10 à 25 g par administration, 3 à 5 fois par semaine [13] ;

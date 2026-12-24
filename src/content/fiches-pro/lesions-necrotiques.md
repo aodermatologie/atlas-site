@@ -4,7 +4,7 @@ famille: semiologie
 statut: brouillon
 chapo: "La nécrose cutanée est un stade terminal commun à des causes très différentes : ce sont la lésion qui l'entoure, la topographie, le terrain et le délai d'apparition qui orientent. La première étape est d'écarter une urgence."
 essentiel: []
-misAJour: 2026-12-01
+misAJour: 2026-12-24
 ---
 
 ## L'essentiel
@@ -93,6 +93,8 @@ Avant toute démarche étiologique, une question : **le pronostic vital ou celui
 | Ischémie aiguë de membre | Douleur brutale, pâleur, froideur, pouls absents, troubles sensitifs ou moteurs | Héparine et avis de chirurgie vasculaire en urgence \[22\] |
 
 *Sources : \[4, 5, 8–10, 16, 18–22\].*
+
+Deux infections se traitent aussi le jour même : une escarre noire **indolore** sur un œdème étendu (charbon cutané) et une tache noire avec fièvre et éruption (rickettsiose) \[33, 34\].
 
 D'autres situations relèvent d'une prise en charge en quelques jours : calciphylaxie, vascularite systémique avec atteinte rénale ou pulmonaire, cryoglobulinémie. Elles justifient une hospitalisation rapide mais pas une intervention dans l'heure \[7, 14\].
 
@@ -214,33 +216,36 @@ Le tableau regroupe les causes par mécanisme. Pour chacune : les indices qui la
 | Cause | Indices cliniques | Examen clé | Fiche |
 | --- | --- | --- | --- |
 | **Infections** |  |  |  |
-| DHBN, fasciite nécrosante, gangrène de Fournier | Douleur disproportionnée, sepsis, crépitation, hypoesthésie \[4, 18\] | Exploration chirurgicale, prélèvements per-opératoires \[19\] | Infections nécrosantes des tissus mous |
-| Purpura fulminans | Fièvre, purpura extensif avec élément nécrotique d'au moins 3 mm \[20\] | Hémocultures, PCR méningocoque (sang, biopsie cutanée) \[20\] | Purpura fulminans |
-| Ecthyma gangrenosum | Neutropénie ; macule puis bulle hémorragique puis nécrose noire cerclée d'érythème \[5\] | Hémocultures, biopsie avec cultures \[5\] | Infections angio-invasives |
-| Mucormycose, aspergillose, fusariose | Immunodépression, diabète décompensé ; nécrose noire extensive, face et sinus \[16\] | Biopsie : examen direct, histologie, culture \[16\] | Infections angio-invasives |
+| DHBN, fasciite nécrosante, gangrène de Fournier | Douleur disproportionnée, sepsis, crépitation, hypoesthésie \[4, 18\] | Exploration chirurgicale, prélèvements per-opératoires \[19\] | [Dermohypodermite bactérienne nécrosante et fasciite nécrosante](/pathologies/fasciite-necrosante) |
+| Purpura fulminans | Fièvre, purpura extensif avec élément nécrotique d'au moins 3 mm \[20\] | Hémocultures, PCR méningocoque (sang, biopsie cutanée) \[20\] | [Purpura fulminans](/pathologies/purpura-fulminans) |
+| Ecthyma gangrenosum | Neutropénie ; macule puis bulle hémorragique puis nécrose noire cerclée d'érythème \[5\] | Hémocultures, biopsie avec cultures \[5\] | [Ecthyma gangrenosum](/pathologies/ecthyma-gangrenosum) |
+| Mucormycose, aspergillose, fusariose | Immunodépression, diabète décompensé ; nécrose noire extensive, face et sinus \[16\] | Biopsie : examen direct, histologie, culture \[16\] | Pas encore de fiche ; voir [Ecthyma gangrenosum](/pathologies/ecthyma-gangrenosum) |
+| Charbon cutané | Escarre noire **indolore**, œdème étendu, couronne de vésicules, pas de pus ; animal, viande, peau ou laine \[33\] | Prélever avant l'antibiotique, sans le retarder ; laboratoire prévenu ; signalement à l'agence régionale de santé \[33\] | [Charbon cutané](/pathologies/charbon-cutane) |
+| Rickettsioses à tiques | Fièvre, tache noire peu douloureuse, éruption des paumes et des plantes ; été, Méditerranée ou voyage \[34\] | PCR sur la croûte ; doxycycline sans attendre \[34\] | [Fièvre boutonneuse méditerranéenne](/pathologies/fievre-boutonneuse-mediterraneenne) |
+| Tularémie | Ulcère ou croûte noire, gros ganglion, fièvre ; lièvre, tique \[35\] | Laboratoire prévenu, PCR et sérologie \[35\] | [Tularémie](/pathologies/tularemie) |
 | **Thromboses et occlusions** |  |  |  |
-| Nécrose aux AVK | 3e au 5e jour d'AVK, zones grasses \[8\] | Chronologie ; protéine C à distance \[8\] | Nécroses induites par les anticoagulants |
-| Thrombopénie induite par l'héparine | 5e au 10e jour d'héparine, plaquettes en baisse de plus de 50 % \[9\] | Score 4T, anticorps anti-PF4/héparine \[9\] | Nécroses induites par les anticoagulants |
-| Syndrome des antiphospholipides | Livedo racemosa, thromboses, fausses couches \[10\] | Anticoagulant lupique, anticardiolipine, anti-β2GP1, à contrôler à 12 semaines \[10, 26\] | SAPL : manifestations cutanées |
-| Vasculopathie livédoïde | Femme jeune, ulcères très douloureux des chevilles, atrophie blanche, poussées estivales \[11\] | Biopsie : thrombi des vaisseaux du derme sans vascularite ; bilan de thrombophilie \[11\] | Vasculopathie livédoïde |
-| Cryoglobulinémie de type I | Raynaud, nécroses des zones exposées au froid, gammapathie monoclonale \[12\] | Cryoglobuline prélevée à 37 °C, immunofixation \[12, 27\] | Cryoglobulinémies |
-| Embolies de cholestérol | Après cathétérisme ou chirurgie artérielle ; orteils bleus avec pouls présents, livedo, insuffisance rénale, éosinophilie \[13\] | Biopsie profonde (fentes de cholestérol), fond d'œil \[13\] | Embolies de cholestérol |
+| Nécrose aux AVK | 3e au 5e jour d'AVK, zones grasses \[8\] | Chronologie ; protéine C à distance \[8\] | [Thrombophilies](/pathologies/thrombophilies) |
+| Thrombopénie induite par l'héparine | 5e au 10e jour d'héparine, plaquettes en baisse de plus de 50 % \[9\] | Score 4T, anticorps anti-PF4/héparine \[9\] | [Thrombophilies](/pathologies/thrombophilies) |
+| Syndrome des antiphospholipides | Livedo racemosa, thromboses, fausses couches \[10\] | Anticoagulant lupique, anticardiolipine, anti-β2GP1, à contrôler à 12 semaines \[10, 26\] | [SAPL](/pathologies/sapl) |
+| Vasculopathie livédoïde | Femme jeune, ulcères très douloureux des chevilles, atrophie blanche, poussées estivales \[11\] | Biopsie : thrombi des vaisseaux du derme sans vascularite ; bilan de thrombophilie \[11\] | [Thrombophilies](/pathologies/thrombophilies), [Livédo](/pathologies/livedo) |
+| Cryoglobulinémie de type I | Raynaud, nécroses des zones exposées au froid, gammapathie monoclonale \[12\] | Cryoglobuline prélevée à 37 °C, immunofixation \[12, 27\] | [Vascularites cutanées](/pathologies/vascularites-cutanees), [Hémopathies](/pathologies/hemopathies-manifestations-cutanees) |
+| Embolies de cholestérol | Après cathétérisme ou chirurgie artérielle ; orteils bleus avec pouls présents, livedo, insuffisance rénale, éosinophilie \[13\] | Biopsie profonde (fentes de cholestérol), fond d'œil \[13\] | [Embols de cristaux de cholestérol](/pathologies/embols-de-cholesterol) |
 | **Calcification et artériolopathie** |  |  |  |
-| Calciphylaxie | Dialyse ou insuffisance rénale avancée ; plaques indurées violacées très douloureuses, livedo \[14\] | Diagnostic surtout clinique ; biopsie seulement si doute diagnostique ou présentation atypique (risque d'aggraver la plaie) \[28, 30, 32\] | Calciphylaxie |
-| Angiodermite nécrotique | Hypertension (tous les patients), diabète (58 %) ; ulcère très douloureux à bords nécrotiques, face postéro-latérale de jambe \[15\] | Biopsie profonde : artériolosclérose sténosante de l'hypoderme \[15\] | Angiodermite nécrotique |
+| Calciphylaxie | Dialyse ou insuffisance rénale avancée ; plaques indurées violacées très douloureuses, livedo \[14\] | Diagnostic surtout clinique ; biopsie seulement si doute diagnostique ou présentation atypique (risque d'aggraver la plaie) \[28, 30, 32\] | [Calciphylaxie](/pathologies/calciphylaxie) |
+| Angiodermite nécrotique | Hypertension (tous les patients), diabète (58 %) ; ulcère très douloureux à bords nécrotiques, face postéro-latérale de jambe \[15\] | Biopsie profonde : artériolosclérose sténosante de l'hypoderme \[15\] | [Angiodermite nécrotique](/pathologies/angiodermite-necrotique) |
 | **Vascularites** |  |  |  |
-| Vascularites à ANCA, cryoglobulinémique, périartérite noueuse, à IgA de l'adulte | Purpura palpable ou rétiforme, nodules, livedo ; atteinte rénale, pulmonaire, neurologique \[3\] | Biopsie et immunofluorescence ; ANCA, cryoglobuline, complément, sérologies VHB et VHC \[3, 7\] | Chapitre à venir (purpuras et vascularites) |
-| Vasculopathie au lévamisole | Cocaïne ; pavillons d'oreilles, joues, purpura rétiforme, neutropénie \[24\] | p-ANCA à titre élevé (anti-élastase), biopsie \[24\] | Chapitre à venir (purpuras et vascularites) |
+| Vascularites à ANCA, cryoglobulinémique, périartérite noueuse, à IgA de l'adulte | Purpura palpable ou rétiforme, nodules, livedo ; atteinte rénale, pulmonaire, neurologique \[3\] | Biopsie et immunofluorescence ; ANCA, cryoglobuline, complément, sérologies VHB et VHC \[3, 7\] | [Vascularites cutanées](/pathologies/vascularites-cutanees), [Vascularites à ANCA](/pathologies/vascularites-anca), [Périartérite noueuse cutanée](/pathologies/periarterite-noueuse-cutanee), [Purpura rhumatoïde](/pathologies/purpura-rhumatoide) |
+| Vasculopathie au lévamisole | Cocaïne ; pavillons d'oreilles, joues, purpura rétiforme, neutropénie \[24\] | p-ANCA à titre élevé (anti-élastase), biopsie \[24\] | [Vascularites à ANCA](/pathologies/vascularites-anca), [Purpuras](/pathologies/purpuras) |
 | **Grosses artères** |  |  |  |
-| Ischémie aiguë ou chronique de membre | Pouls absents, claudication, douleur de décubitus, gangrène d'orteil \[22\] | Doppler, index de pression systolique, imagerie artérielle \[22\] | Chapitre ulcères de jambe |
+| Ischémie aiguë ou chronique de membre | Pouls absents, claudication, douleur de décubitus, gangrène d'orteil \[22\] | Doppler, index de pression systolique, imagerie artérielle \[22\] | [Nécroses et ischémies digitales](/pathologies/necroses-digitales), [Ulcères de jambe](/pathologies/ulceres-jambe) |
 | **Dermatoses neutrophiles** |  |  |  |
-| Pyoderma gangrenosum | Ulcère à bord violacé décollé, pathergie, MICI ou polyarthrite, cicatrices cribriformes \[6\] | Biopsie du bord (infiltrat neutrophile) et cultures négatives ; critères Delphi \[6\] | Pyoderma gangrenosum |
-| Sweet nécrosant | Hémopathie, fièvre, aspect de fasciite qui s'aggrave après débridement \[17, 23\] | Biopsie (infiltrat neutrophile profond), cultures négatives \[17\] | Pyoderma gangrenosum |
+| Pyoderma gangrenosum | Ulcère à bord violacé décollé, pathergie, MICI ou polyarthrite, cicatrices cribriformes \[6\] | Biopsie du bord (infiltrat neutrophile) et cultures négatives ; critères Delphi \[6\] | [Pyoderma gangrenosum](/pathologies/pyoderma-gangrenosum) |
+| Sweet nécrosant | Hémopathie, fièvre, aspect de fasciite qui s'aggrave après débridement \[17, 23\] | Biopsie (infiltrat neutrophile profond), cultures négatives \[17\] | [Sweet (syndrome de)](/pathologies/syndrome-de-sweet) |
 | **Agressions directes** |  |  |  |
-| Lésion de pression | Point d'appui, immobilité, neuropathie | Clinique | Chapitre ulcères de jambe et plaies |
-| Syndrome de Nicolau, extravasation | Douleur immédiate au point d'injection, livedo puis nécrose | Clinique | Nécroses physiques, toxiques et iatrogènes |
-| Loxoscélisme | Sud de la France, piqûre nocturne inaperçue, plaque centrifuge \[25\] | Clinique, araignée rarement retrouvée \[25\] | Nécroses physiques, toxiques et iatrogènes |
-| Gelure | Exposition au froid, extrémités | Clinique | Nécroses physiques, toxiques et iatrogènes |
+| Lésion de pression | Point d'appui, immobilité, neuropathie | Clinique | [Escarres](/pathologies/escarres) |
+| Syndrome de Nicolau, extravasation | Douleur immédiate au point d'injection, livedo puis nécrose | Clinique | Extravasation : [Toxicités des chimiothérapies](/pathologies/chimiotherapies) |
+| Loxoscélisme | Sud de la France, piqûre nocturne inaperçue, plaque centrifuge \[25\] | Clinique, araignée rarement retrouvée \[25\] | Pas encore de fiche |
+| Gelure | Exposition au froid, extrémités | Clinique | [Acrosyndromes vasculaires](/pathologies/acrosyndromes-vasculaires) |
 
 *Sources : \[3–20, 22–28\].*
 
@@ -300,24 +305,17 @@ Plusieurs mécanismes s'additionnent souvent : CIVD, vasopresseurs (gangrène p�
 
 ## Fiches liées du chapitre
 
-Cette fiche est l'entrée du chapitre « Lésions nécrotiques ». Fiches maladie du chapitre, publiées ou à venir :
+Cette fiche est l'entrée du chapitre « Lésions nécrotiques ». Fiches maladie liées :
 
-1. Infections nécrosantes des tissus mous (DHBN, fasciite nécrosante, gangrène de Fournier)
-2. Purpura fulminans
-3. Infections angio-invasives de l'immunodéprimé (ecthyma gangrenosum, mucormycose, aspergillose, fusariose)
-4. Pyoderma gangrenosum (avec le Sweet nécrosant)
-5. [Calciphylaxie](/pathologies/calciphylaxie)
-6. [Angiodermite nécrotique](/pathologies/angiodermite-necrotique)
-7. Vasculopathie livédoïde
-8. Syndrome des antiphospholipides : manifestations cutanées
-9. Nécroses induites par les anticoagulants (AVK, TIH)
-10. Cryoglobulinémies et cryofibrinogénémie
-11. Embolies de cholestérol
-12. Nécroses physiques, toxiques et iatrogènes (pression, gelure, syndrome de Nicolau, extravasation, loxoscélisme)
+- **Infections** : [Dermohypodermite bactérienne nécrosante et fasciite nécrosante](/pathologies/fasciite-necrosante), [Purpura fulminans](/pathologies/purpura-fulminans), [Ecthyma gangrenosum](/pathologies/ecthyma-gangrenosum), [Charbon cutané](/pathologies/charbon-cutane), [Fièvre boutonneuse méditerranéenne](/pathologies/fievre-boutonneuse-mediterraneenne), [Tularémie](/pathologies/tularemie).
+- **Vaisseaux et coagulation** : [Thrombophilies](/pathologies/thrombophilies), [SAPL](/pathologies/sapl), [Livédo](/pathologies/livedo), [Embols de cristaux de cholestérol](/pathologies/embols-de-cholesterol), [Calciphylaxie](/pathologies/calciphylaxie), [Angiodermite nécrotique](/pathologies/angiodermite-necrotique), [Nécroses et ischémies digitales](/pathologies/necroses-digitales).
+- **Vascularites** : [Vascularites cutanées](/pathologies/vascularites-cutanees), [Vascularites à ANCA](/pathologies/vascularites-anca), [Périartérite noueuse cutanée](/pathologies/periarterite-noueuse-cutanee), [Purpuras : démarche diagnostique](/pathologies/purpuras).
+- **Neutrophiles** : [Pyoderma gangrenosum](/pathologies/pyoderma-gangrenosum), [Sweet (syndrome de)](/pathologies/syndrome-de-sweet).
+- **Pression et froid** : [Escarres](/pathologies/escarres), [Acrosyndromes vasculaires](/pathologies/acrosyndromes-vasculaires).
 
-Les vascularites nécrosantes et la vasculopathie au lévamisole relèveront plutôt d'un futur chapitre sur les purpuras et vascularites. L'ischémie artérielle et les lésions de pression relèveront d'un chapitre sur les ulcères et les plaies. Cette fiche y renverra sans les développer.
+Pas encore de fiche : mucormycose et autres champignons invasifs, syndrome de Nicolau, loxoscélisme, vasculopathie livédoïde (traitée dans Thrombophilies).
 
-## Références | 32 références
+## Références | 35 références
 
 1. Georgesen C, Fox LP, Harp J. Retiform purpura: a diagnostic approach. J Am Acad Dermatol. 2020;82(4):783-96. doi:10.1016/j.jaad.2019.07.112. [DOI](https://doi.org/10.1016/j.jaad.2019.07.112)
 2. DermNet. Retiform purpura. Page consultée le 1er décembre 2026. [Lien](https://pro.dermnetnz.org/topics/retiform-purpura)
@@ -352,3 +350,6 @@ Les vascularites nécrosantes et la vasculopathie au lévamisole relèveront plu
 30. Advanced-stage calciphylaxis: think before you punch. Cleve Clin J Med. 2016;83(8):562. [Lien](https://www.ccjm.org/content/83/8/562)
 31. Cutaneous calcification in patients with kidney disease is not always calciphylaxis. Kidney Int. 2018. [Lien](<https://www.kidney-international.org/article/S0085-2538(18)30330-2/fulltext>)
 32. Calciphylaxis: diagnosis, pathogenesis, and treatment. Adv Skin Wound Care. 2019;32(5). [Lien](https://journals.lww.com/aswcjournal/fulltext/2019/05000/calciphylaxis__diagnosis,_pathogenesis,_and.3.aspx)
+33. Collège des universitaires de maladies infectieuses et tropicales (CMIT). Charbon (p. 553-7), Ulcère de Buruli (p. 472-9) et Rickettsioses (p. 580 et suivantes). In : ePILLY trop 2022 – Maladies infectieuses tropicales. Édition web, juin 2022. Paris : Alinéa Plus ; 2022. [PDF](https://www.infectiologie.com/UserFiles/File/formation/epilly-trop/livre-epillytrop2022.pdf)
+34. Haute Autorité de santé. Autres maladies vectorielles à tiques. Fiche pratique. Saint-Denis La Plaine : HAS ; février 2025. [Lien](https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_autres_maladies_vectorielles_a_tiques.pdf)
+35. Direction générale de la santé, Coordination opérationnelle du risque épidémique et biologique (COREB). Fiche REB : tularémie. 18 juillet 2024. [PDF](https://coreb.infectiologie.com/UserFiles/File/procedures/fiche-reb-tularemie-18-07-24.pdf)

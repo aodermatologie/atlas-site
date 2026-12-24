@@ -40,15 +40,17 @@ const modeleFiche = z.object({
   misAJour: z.coerce.date().optional(),
 });
 
+// retainBody: false : le texte source des fiches n'est lu par aucune page. Le garder doublait la mémoire de la construction
+// (échecs chez Clever Cloud le 22/12/2026, au-delà de 106 fiches détaillées).
 const fiches = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches' }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/fiches', retainBody: false }),
   schema: modeleFiche,
 });
 
 // Version détaillée (« pro ») : même identifiant que la fiche courte, mêmes statuts
 // (« brouillon » est publiée avec le bandeau « En relecture »).
 const fichesPro = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro' }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro', retainBody: false }),
   schema: modeleFiche,
 });
 

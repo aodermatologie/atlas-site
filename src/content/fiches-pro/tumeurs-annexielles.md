@@ -126,7 +126,7 @@ Sources du tableau : [2, 3, 6, 7, 9, 22].
 | Porocarcinome (en plus) | *TP53*, *RB1*, *CDKN2A*, *HRAS*, *EGFR*, *PIK3CA* ; perte de RB | Non chiffrée | Perte de RB en IHC (orientant vers le porocarcinome) |
 | Hidradénome, hidradénocarcinome | *CRTC1::MAML2* (plus rarement *CRTC3::MAML2*) | 50 à 75 % des hidradénomes, moins dans les hidradénocarcinomes | FISH *MAML2* |
 | Cylindrome, spiradénome | Inactivation de *CYLD* (constitutionnelle ou somatique) ou mutation d'*ALPK1* (p.V1092A) | *ALPK1* : 43 % des spiradénomes, 28 % des spiradénocarcinomes ; *TP53* dans les spiradénocarcinomes | Séquençage |
-| Pilomatricome, carcinome pilomatriciel | Mutation activatrice de *CTNNB1* | Constante ou presque | β-caténine nucléaire (> 75 % des cellules), LEF1 |
+| Pilomatricome, carcinome pilomatriciel | Mutation activatrice de *CTNNB1* | Au moins trois cas sur quatre | β-caténine nucléaire (> 75 % des cellules), LEF1 |
 | Trichilemmome | *PTEN* (Cowden) ; *HRAS* (formes isolées) | Perte de PTEN rare dans les formes isolées | IHC PTEN |
 | Syringocystadénome papillifère, adénome tubuleux | *BRAF* V600E ; *HRAS*, *KRAS* sur hamartome sébacé | *BRAF* : 50-64 % des syringocystadénomes papillifères, 66 % des adénomes tubuleux | IHC VE1 |
 | Tumeur mixte cutanée | Réarrangements de *PLAG1* | IHC PLAG1 positive dans 87 à 100 % ; FISH 33 % | IHC PLAG1 |
@@ -169,7 +169,7 @@ Sources du tableau : [2, 22, 25].
 - **Trichoblastome et trichoépithéliome** : papule ou nodule lisse, symétrique, couleur peau, d'évolution lente, surtout au visage, chez des sujets en moyenne plus jeunes que ceux atteints de carcinome basocellulaire ; l'ulcération et le saignement sont rares. Des lésions faciales multiples font évoquer un syndrome lié à *CYLD* (voir la fiche Brooke-Spiegler) [2]. Le trichoblastome est souvent pigmenté (9 des 15 cas solitaires de la revue de Lai et al.) et naît fréquemment sur un hamartome sébacé [6, 22].
 - **Trichoépithéliome desmoplasique** : plaque blanc rosé, souvent ombiliquée au centre, qui simule un carcinome basocellulaire infiltrant [6].
 - **Pilomatricome** (épithélioma calcifié de Malherbe) : nodule dermo-hypodermique dur, parfois bleuté, dont les contours anguleux apparaissent quand on tend la peau (signe de la tente). Il siège à la tête, au cou et aux membres supérieurs de l'enfant et de l'adulte jeune [2]. Dans une série de 55 enfants (Bologne), l'âge moyen était de 7,2 ans, 60 % étaient des filles, et les lésions siégeaient au visage (60,3 %) et aux membres supérieurs (24 %) ; 21 % des 58 lésions avaient un aspect atypique [29]. Des pilomatricomes multiples font rechercher un syndrome (voir « Syndromes associés ») [30, 31].
-- **Carcinome pilomatriciel** : tumeur rare, née de novo ou sur un pilomatricome, à fort risque de récidive après exérèse simple [27].
+- **Carcinome pilomatriciel** : tumeur rare, née de novo ou sur un pilomatricome, à fort risque de récidive après exérèse simple dans les cas publiés (34,5 %) [27] ; 1,5 % à 3 ans pour l'ensemble du groupe à faible risque du réseau CARADERM. Les cas publiés sont sans doute les plus graves (avis de rédaction). Voir **Pilomatricome**.
 - **Trichilemmome** : petite papule verruqueuse couleur chair du visage ; des trichilemmomes multiples du visage font évoquer un syndrome de Cowden (voir la fiche) [2].
 - **Tumeur pilaire (trichilemmale) proliférante** : nodule kystique à solide, d'évolution lente, du cuir chevelu de la femme âgée [2]. Dans une revue de 65 formes malignes du cuir chevelu, 15,4 % des patients avaient une atteinte ganglionnaire et 9,2 % des métastases à distance au diagnostic [32].
 - **Trichofolliculome et acanthome de la gaine pilaire** : papule centrée par un pore dilaté, d'où sortent des poils duveteux blancs (trichofolliculome) ou rempli de kératine jaunâtre (acanthome de la gaine pilaire) [2].
@@ -260,7 +260,7 @@ L'analyse se fait par étapes : contexte clinique, architecture au faible grossi
 | β-caténine nucléaire (> 75 %), LEF1, CDX2 | Différenciation pilomatricielle |
 | BerEP4, PHLDA1, CK20, Bcl-2 | Trichoblastome (BerEP4+, PHLDA1+, cellules de Merkel CK20+, Bcl-2 limité à la périphérie) contre CBC (BerEP4+, PHLDA1−, Bcl-2 diffus) |
 | BerEP4, p63, Ki-67 | Carcinome annexiel microkystique (BerEP4 négatif, p63 limité à la partie superficielle, Ki-67 < 5 %) contre CBC ou CE |
-| p63, p40 (couche myoépithéliale), GATA3 + MYB | Origine cutanée primitive d'un carcinome mucineux ou apocrine plutôt que métastase |
+| p63, p40 (couche myoépithéliale), GATA3 + MYB | Origine cutanée primitive d'un carcinome mucineux ou apocrine plutôt que métastase. GATA3 seul ne tranche pas : il est aussi positif dans le cancer du sein. Voir **Métastases cutanées** |
 | YAP1 C-terminal, NUT ; RB | Tumeurs poroïdes ; perte de RB en faveur du porocarcinome |
 | SOX10, CD117 | Carcinome adénoïde kystique, cylindrome, spiradénome |
 | BRAF V600E (VE1) | Syringocystadénome papillifère, adénome tubuleux |
@@ -296,7 +296,7 @@ Sources du tableau : [2, 6, 42].
 
 ### Examens complémentaires
 
-- **Échographie cutanée** : examen de choix du pilomatricome (calcifications, profondeur, hétérogénéité) ; elle a confirmé le diagnostic chez 62 % des 24 enfants explorés dans la série de Bologne [2, 29]. Elle aide aussi au bilan préopératoire des tumeurs profondes [2].
+- **Échographie cutanée** : utile dans le pilomatricome (calcifications, profondeur, hétérogénéité), mais un examen non concluant n'élimine rien ; elle a confirmé le diagnostic chez 62 % des 24 enfants explorés dans la série de Bologne [2, 29]. Elle aide aussi au bilan préopératoire des tumeurs profondes [2].
 - **Recherche d'un cancer primitif** : devant un carcinome apocrine, mucineux, sécrétoire ou à cellules en bague à chaton, l'examen clinique et l'imagerie doivent éliminer une métastase d'un adénocarcinome, en particulier mammaire, avant de retenir l'origine cutanée [2, 40].
 - **Immunohistochimie MMR** : pour toute tumeur sébacée, selon la stratégie décrite ci-dessous [2, 14].
 
@@ -393,7 +393,7 @@ Des tumeurs annexielles multiples, précoces ou de siège inhabituel doivent fai
 | Birt-Hogg-Dubé | *FLCN*, autosomique dominant | Fibrofolliculomes, trichodiscomes | Atteintes pulmonaire et rénale ; voir la fiche Birt-Hogg-Dubé |
 | Rombo | Gène non identifié ; transmission autosomique dominante probable | Trichoépithéliomes, carcinomes basocellulaires | Atrophodermie vermiculée des joues, milium, hypotrichose, vasodilatation périphérique avec cyanose |
 | Bazex-Dupré-Christol | Lié à l'X dominant ; duplications en Xq26.1 (près d'*ARHGAP36*) ; le rôle d'*ACTRT1*, proposé auparavant, est contesté | Carcinomes basocellulaires (dès l'enfance, surtout à partir de la 2e décennie), trichoépithéliomes | Hypotrichose congénitale, atrophodermie folliculaire du dos des mains (aspect en peau d'orange), milium du visage, hypohidrose |
-| Pilomatricomes multiples | Dystrophie myotonique de Steinert, polypose adénomateuse familiale (syndrome de Gardner), syndrome de Turner, syndrome de Rubinstein-Taybi, déficit constitutionnel en MMR, syndrome de Kabuki ; formes familiales (*PLCD1*) | Pilomatricomes ; 6 lésions ou plus : syndrome sous-jacent très probable (spécificité > 95 %) | Interrogatoire et examen orientés ; examens complémentaires seulement si autre anomalie ou antécédent familial |
+| Pilomatricomes multiples | Dystrophie myotonique de Steinert, polypose adénomateuse familiale (syndrome de Gardner), syndrome de Turner, syndrome de Rubinstein-Taybi, déficit constitutionnel en MMR, syndrome de Kabuki ; formes familiales (*PLCD1*) | Pilomatricomes ; 6 lésions ou plus : syndrome sous-jacent très probable (spécificité > 95 %, mais sensibilité de 46 % seulement) | Interrogatoire et examen orientés ; examens complémentaires seulement si autre anomalie ou antécédent familial |
 | Schöpf-Schulz-Passarge | *WNT10A*, autosomique récessif | Syringofibroadénomes eccrines, hidrocystomes apocrines | Kératodermie palmoplantaire, hypodontie, hypotrichose, onychodystrophie |
 | Clouston (dysplasie ectodermique hidrotique) | *GJB6*, autosomique dominant | Syringofibroadénomes eccrines | Hypotrichose, dystrophie unguéale, hyperkératose palmoplantaire |
 | Hamartome sébacé (mosaïcisme *HRAS*, *KRAS*) | Non héréditaire (mosaïque post-zygotique) | Trichoblastome, syringocystadénome papillifère sur l'hamartome | Voir la fiche Hamartome sébacé |
@@ -409,7 +409,7 @@ Aucune recommandation ne porte sur la prise en charge des tumeurs annexielles b�
 
 - **Exérèse à visée diagnostique** : une tumeur basaloïde du visage ne peut pas être distinguée d'un carcinome basocellulaire en dermoscopie (trichoblastome notamment) ; l'histologie reste l'examen de référence [2, 6]. Une exérèse complète simple établit le diagnostic et traite la lésion.
 - **Lésion ancienne qui se modifie** (spiradénome, cylindrome, porome, hidradénome) : croissance rapide ou ulcération imposent une exérèse ou une biopsie à la recherche d'une transformation maligne [2].
-- **Pilomatricome** : une prise en charge est justifiée, car la lésion peut révéler une maladie associée, surtout si elle est multiple ; le carcinome pilomatriciel peut naître sur un pilomatricome [27, 31].
+- **Pilomatricome** : exérèse le plus souvent ; surveillance possible si le diagnostic est sûr et la lésion stable (voir **Pilomatricome**). La lésion peut révéler une maladie associée, surtout si elle est multiple ; le carcinome pilomatriciel peut naître sur un pilomatricome [27, 31].
 - **Tumeur sébacée bénigne** : exérèse et dépistage du syndrome de Muir-Torre (voir la section dédiée) [13, 14].
 - **Hamartome sébacé** : aucune tumeur maligne n'a été observée chez l'enfant dans une série de 707 cas ; l'exérèse peut être différée jusqu'à l'adolescence (voir la fiche) [22].
 - **Tumeurs multiples** (syringomes, syndromes CYLD, Cowden, Birt-Hogg-Dubé) : voir les fiches dédiées pour les traitements destructeurs et la stratégie chirurgicale.

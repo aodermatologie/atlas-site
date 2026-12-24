@@ -293,7 +293,7 @@ Un nodule ombilical ferme et non réductible se biopsie ou s'enlève, parce que 
 
 | Diagnostic | Arguments | Dermoscopie | Conduite |
 | --- | --- | --- | --- |
-| **Métastase** (nodule de Sœur Marie-Joseph) | Nodule rouge, ferme et fixé (93 %), suintant (50 %), ulcéré (37 %), satellites (27 %) [43] | Vaisseaux polymorphes, zones blanches ou rouge laiteux [18, 43] | Biopsie, puis scanner et avis d'oncologie |
+| **Métastase** (nodule de Sœur Marie-Joseph) | Nodule ferme et fixé (93 %), rouge (67 %), suintant (50 %), ulcéré (37 %), satellites (27 %) [43] | Vaisseaux polymorphes, zones blanches ou rouge laiteux [18, 43] | Biopsie, puis scanner et avis d'oncologie |
 | **Endométriose** (nodule de Villar) | Femme en âge de procréer ; nodule rouge, violet ou noir de 0,5 à 3 cm ; douleur, gonflement ou saignement avec les règles [11] | Globules rouges, aspect polypoïde, rouge homogène qui s'efface au bord [18] | Biopsie ou exérèse ; gynécologue |
 | **Mélanome** | Lésion pigmentée ou suintante, vue tard | Réseau atypique, fond bleu-gris ; un cas pris d'abord pour une omphalite [18] | Exérèse ; voir la fiche « Mélanome » |
 | **Carcinome basocellulaire** | Moins de 20 cas publiés [18] | Nids ovoïdes bleu-gris, vaisseaux arborescents [18] | Exérèse ; voir la fiche « Carcinome basocellulaire » |
@@ -316,7 +316,7 @@ Un nodule ombilical ferme et non réductible se biopsie ou s'enlève, parce que 
 - **Signes** : douleur (83 %), symptômes rythmés par les règles (84 %), saignement (51 %) [11].
 - **Endométriose pelvienne associée** : 35 % des femmes explorées [11]. Demander une consultation de gynécologie et une imagerie du pelvis.
 - **Traitement** : exérèse large, avec réparation de l'ombilic si besoin (recommandation japonaise 2018, forte, preuve faible) ; le traitement hormonal est une option (faible, preuve très faible) [45]. Ne pas donner d'analogue de la GnRH avant l'opération : la lésion rétrécit et l'exérèse risque d'être incomplète [45].
-- **Pronostic** : 4,7 % de récidives après chirurgie, pour des suivis de 3 à 92 mois. Une transformation maligne est citée à environ 3 % [11].
+- **Pronostic** : 4,7 % de récidives après chirurgie, pour des suivis de 3 à 92 mois. Une transformation maligne est rare : 2 cancers pour 96 lésions bénignes dans l'enquête japonaise. Voir **Endométriose cutanée**.
 
 ### Mélanome et autres cancers primitifs
 

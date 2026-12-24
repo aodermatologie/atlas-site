@@ -12,7 +12,7 @@ sources:
   - titre: "Histomycologie unguéale : apport dans le diagnostic de l'onychomycose"
     organisme: Groupe ongle de la SFD
     annee: 2021
-    url: "https://www.sfdermato.org/upload/groupe/bloc/file/histomyco-ungueale.pdf"
+    url: "https://doi.org/10.1016/j.fander.2020.07.005"
   - titre: "Evaluation and diagnosis of longitudinal melanonychia: a clinical review by a nail expert group"
     organisme: Groupe international d'experts de l'ongle, J Am Acad Dermatol
     annee: 2025
@@ -254,7 +254,7 @@ Une mélanonychie transversale est presque toujours médicamenteuse [10].
 
 ### Hémorragies
 
-- **Hématome sous-unguéal** : rouge, violet, puis noir. Il suit un choc, ou des microtraumatismes que le patient ne rapporte pas toujours. Il doit avancer vers le bord libre et laisser un ongle normal en proximal ; s'il ne bouge pas, éliminer un mélanome [10, 26]. Une évacuation soulage en phase aiguë quand il occupe plus de la moitié de l'ongle, ou plus du quart en cas de fracture [21].
+- **Hématome sous-unguéal** : rouge, violet, puis noir. Il suit un choc, ou des microtraumatismes que le patient ne rapporte pas toujours. Il doit avancer vers le bord libre et laisser un ongle normal en proximal ; s'il ne bouge pas, éliminer un mélanome [10, 26]. Percer l'ongle soulage un hématome aigu douloureux, quelle que soit sa taille, si l'ongle et les replis sont intacts (fiche « Onychopathies mécaniques et traumatiques »). L'ancien seuil était la moitié de l'ongle, ou le quart en cas de fracture [21].
 - **Hémorragies filiformes distales, noires, peu nombreuses**, aux premiers doigts de la main dominante : traumatisme [25]. Le psoriasis, le lichen et l'onychomatricome en donnent aussi [26, 52].
 - **Hémorragies filiformes récentes, nombreuses, pourpres, proximales, sur plusieurs doigts** : endocardite, vascularite, syndrome des antiphospholipides, hémopathie, emboles. Elles imposent un examen complet et un bilan [2, 25, 52].
 
@@ -370,7 +370,7 @@ La règle ABCDEF (âge, bande, changement, doigt, extension, antécédents famil
 | Siège | Un doigt [11] | Souvent plusieurs doigts [11] |
 | Mécanisme | Infection après effraction de la cuticule [10] | Irritation, humidité, allergie ; colonisation secondaire [10, 11] |
 | Examens | Aucun le plus souvent ; échographie si l'abcès est douteux, radiographie si ostéite ou corps étranger [10] | Prélèvement mycologique et bactériologique, glycémie si l'atteinte résiste ou est atypique ; tests épicutanés si un allergène est suspect [11, 13] |
-| Traitement initial | Bains antiseptiques tièdes ; drainage si collection. L'antibiotique oral est inutile après un drainage efficace, sauf cellulite, immunodépression ou forme sévère [11] | Éviction de l'eau et des irritants, gants, arrêt de la manucure ; dermocorticoïde d'activité modérée (classe II) pendant 2 à 4 semaines, supérieur aux antifongiques oraux [11] |
+| Traitement initial | Bains antiseptiques tièdes ; drainage si collection. L'antibiotique oral est inutile après un drainage efficace, sauf cellulite, immunodépression ou forme sévère [11] | Éviction de l'eau et des irritants, gants, arrêt de la manucure ; dermocorticoïde pendant 2 à 4 semaines, supérieur aux antifongiques oraux [11] ; les essais ont testé une activité forte (classe III), voir la fiche « Pathologie unguéale de l'adulte et de l'enfant » |
 | Pièges | Herpès : vésicules groupées, ne pas inciser [11] | Carcinome épidermoïde, mélanome, métastase, rétronychie, médicament, pemphigus [10, 11, 36] |
 
 Renvois : fiches Panaris, Ongle incarné et Candidoses.
@@ -478,7 +478,7 @@ La plupart des anomalies du nourrisson sont physiologiques et ne demandent que d
 
 | Âge | Aspects physiologiques ou bénins | À ne pas manquer |
 | --- | --- | --- |
-| Nouveau-né, nourrisson | Koïlonychie des gros orteils ; hypertrophie des bourrelets latéraux du gros orteil ; pigmentation brune transitoire du repli proximal sur peau foncée [22] | Absence d'ongle, lunules triangulaires, bulles : maladie héréditaire. Mauvais alignement congénital du gros orteil : régression spontanée dans la moitié des cas, avis avant 2 ans [22] |
+| Nouveau-né, nourrisson | Koïlonychie des gros orteils ; hypertrophie des bourrelets latéraux du gros orteil ; pigmentation brune transitoire du repli proximal sur peau foncée [22] | Absence d'ongle, lunules triangulaires, bulles : maladie héréditaire. Mauvais alignement congénital du gros orteil : régression spontanée dans la moitié des cas, avis avant 2 ans [22] ; une série belge de 2026 nuance ces deux points (fiche « Pathologie unguéale de l'adulte et de l'enfant ») |
 | 2 à 10 ans | Leuconychies ponctuées ; stries en chevron entre 5 et 7 ans ; onychomadèse après un syndrome pieds-mains-bouche [22] | Trachyonychie avec pelade ; lichen ; succion et onychophagie avec paronychie ou verrues [15, 22] |
 | Adolescent | Ongle incarné, onychophagie [2, 41] | Exostose sous-unguéale [18] ; allergie aux vernis semi-permanents |
 
@@ -540,7 +540,7 @@ Un ongle se juge sur sa repousse : prévoir la réévaluation à 3 ou 4 mois aux
 
 **Conseils au patient**
 
-- Couper les ongles court, droit aux orteils, sans décoller ni couper les cuticules [11, 21].
+- Couper les ongles court aux mains ; aux orteils, droit et pas trop court (fiche « Ongle incarné »), sans décoller ni couper les cuticules [11, 21].
 - Porter des gants doublés de coton pour les travaux humides ou avec des solvants, puis sécher et hydrater [10, 11].
 - Choisir des chaussures à bout large et corriger les frottements [4, 21].
 - Ne pas commencer un antifongique ou un vernis traitant avant le prélèvement : il rend l'examen ininterprétable pendant 3 mois [3].
@@ -580,7 +580,7 @@ Un ongle se juge sur sa repousse : prévoir la réévaluation à 3 ou 4 mois aux
 29. Benati E, Ribero S, Longo C, Piana S, Puig S, Carrera C, et al. Clinical and dermoscopic clues to differentiate pigmented nail bands: an International Dermoscopy Society study. J Eur Acad Dermatol Venereol. 2017;31(4):732-736. PMID [27696528](https://pubmed.ncbi.nlm.nih.gov/27696528/). DOI 10.1111/jdv.13991.
 30. Kim TR, Bae KN, Son JH, Shin K, Kim HS, Ko HC, et al. Onychopapilloma: its clinical, dermoscopic and pathologic features. J Eur Acad Dermatol Venereol. 2022;36(11):2235-2240. PMID [35869667](https://pubmed.ncbi.nlm.nih.gov/35869667/). DOI 10.1111/jdv.18461.
 31. Di Chiacchio N, Hirata SH, Enokihara MY, Michalany NS, Fabbrocini G, Tosti A. Dermatologists' accuracy in early diagnosis of melanoma of the nail matrix. Arch Dermatol. 2010;146(4):382-7. PMID [20404227](https://pubmed.ncbi.nlm.nih.gov/20404227/). DOI 10.1001/archdermatol.2010.27.
-32. Zaraa I, Moulonguet I, pour le Groupe ongle de la Société française de dermatologie. Histomycologie unguéale : apport dans le diagnostic de l'onychomycose. Ann Dermatol Venereol FMC. 2021;1:253-257. DOI [10.1016/j.fander.2020.07.005](https://doi.org/10.1016/j.fander.2020.07.005). [PDF](https://www.sfdermato.org/upload/groupe/bloc/file/histomyco-ungueale.pdf).
+32. Zaraa I, Moulonguet I, pour le Groupe ongle de la Société française de dermatologie. Histomycologie unguéale : apport dans le diagnostic de l'onychomycose. Ann Dermatol Venereol FMC. 2021;1:253-257. DOI [10.1016/j.fander.2020.07.005](https://doi.org/10.1016/j.fander.2020.07.005).
 33. Grover C, Bansal S. Nail Biopsy: A User's Manual. Indian Dermatol Online J. 2018;9(1):3-15. PMID [29441291](https://pubmed.ncbi.nlm.nih.gov/29441291/). DOI 10.4103/idoj.IDOJ_268_17.
 34. Ricardo JW, Bellet JS, Jellinek N, Lee D, Miller CJ, Piraccini BM, et al. Evaluation and diagnosis of longitudinal melanonychia: A clinical review by a nail expert group. J Am Acad Dermatol. 2025;93(1):176-187. PMID [40023404](https://pubmed.ncbi.nlm.nih.gov/40023404/). DOI 10.1016/j.jaad.2025.02.075.
 35. Goettmann S, Zaraa I, Moulonguet I. Nail lichen planus: epidemiological, clinical, pathological, therapeutic and prognosis study of 67 cases. J Eur Acad Dermatol Venereol. 2012;26(10):1304-9. PMID [22049906](https://pubmed.ncbi.nlm.nih.gov/22049906/). DOI 10.1111/j.1468-3083.2011.04288.x.

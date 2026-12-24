@@ -305,6 +305,13 @@ Aucun traitement n'a fait l'objet d'un essai randomisé dans l'AT ; les données
 
 ### Injections intralésionnelles de triamcinolone
 
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
+
 - Indication : AT précoce à intermédiaire avec inflammation, sur de petites surfaces [16, 18].
 - Protocole publié : triamcinolone acétonide 5 mg/mL dans les zones de faible densité de la lisière fronto-temporale, toutes les 6 à 8 semaines, 3 séances [18].
 - Résultat : augmentation visible de la densité chez les 6 patientes après la première ou la deuxième séance, sans effet indésirable grave (série rétrospective de 6 femmes afro-américaines) [18].

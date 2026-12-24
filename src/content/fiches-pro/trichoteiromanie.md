@@ -228,6 +228,13 @@ Le traitement repose sur l'arrêt du frottement et le traitement de sa cause. Au
 
 ### Triamcinolone intralésionnelle
 
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
+
 Pour une plaque de LSC épaisse ou résistante : acétonide de triamcinolone 2,5 mg/mL, une injection par mois [5]. Les dermocorticoïdes topiques puissants et la triamcinolone intralésionnelle sont le traitement de première intention du LSC et de la dysesthésie du cuir chevelu selon la revue de Starace (avis d'experts et séries) [5]. La série multicentrique de 129 cas concluait à la meilleure réponse sous corticoïdes intralésionnels ; Trüeb objecte que ce traitement est celui du LSC, pas du comportement de frottement [7, 16].
 
 > [!PRECAUTION] L'usage prolongé de dermocorticoïdes très forts ou d'injections répétées expose à l'atrophie [5, 18]. Réévaluer vers la 3e semaine [19] ; en cas d'échec, revoir le diagnostic et chercher une composante compulsive plutôt que de prolonger le dermocorticoïde (avis d'expert).

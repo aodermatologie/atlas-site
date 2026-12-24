@@ -157,6 +157,7 @@ Les fréquences issues de cas publiés (« publiés ») surestiment le lien. Cel
 | Érythème annulaire centrifuge | Anneaux à squame interne | Lymphomes, leucémies [41] | Cancer dans 13 % des 48 cas avec affection associée, sur une série de 66 ; lien non prouvé [42] | Examen, hémogramme |
 | Sclérodermie systémique | Sclérose des doigts | Poumon, hémopathies, col de l'utérus [43] | Risque × 1,66 (cohortes) [43] | Ciblé si anti-ARN polymérase III [44] |
 | Vitiligo | Macules achromiques | Aucun ; cas particulier du mélanome | Pas d'excès démontré [45] | Examen de la peau |
+| Ongles jaunes (syndrome des) | Ongles jaunes, épais, qui ne poussent plus ; lymphœdème, atteinte respiratoire | Variés, cas isolés | Lien non établi | Dépistage raisonné ; voir « Ongles jaunes (syndrome des) » |
 
 ## Entités à lien fort | Sept tableaux à explorer d'emblée, un signe contesté
 
@@ -346,7 +347,7 @@ Pour ces dermatoses, l'examen clinique et les dépistages recommandés pour l'â
 
 Ici la peau contient des cellules tumorales : une simple biopsie fait le diagnostic.
 
-- **Fréquence** : 5,3 % des patients atteints de cancer. Le sein est la première origine, le thorax le premier siège [61].
+- **Fréquence** : 0,3 à 1 % des malades suivis pour un cancer dans deux grandes séries hospitalières [69, 70] ; 5,3 % dans une méta-analyse ancienne. Le sein est la première origine, le thorax le premier siège [61]. Voir **Métastases cutanées**.
 - **Révélatrices** : 3,6 % des 112 cas d'une série coréenne ; 86 % survenaient après le diagnostic du cancer [62].
 - **Règle** : biopsier tout nodule ferme, récent et persistant, surtout sur le thorax, le cuir chevelu ou l'ombilic.
 - **Ombilic** : voir la fiche Nodule de Sœur Mary Joseph.
@@ -437,7 +438,7 @@ Le traitement est celui du cancer, décidé en réunion de concertation pluridis
 - **Immunothérapie** : un anti-PD-1 peut provoquer des lésions proches du syndrome de Bazex [3]. Voir la fiche Immunothérapie.
 - **Information du patient** : dire que la dermatose peut accompagner une autre maladie, que le bilan est souvent normal, et quels signes doivent faire consulter (amaigrissement, ganglion, saignement, difficulté à avaler, retour des lésions).
 
-## Références | 68 références
+## Références | 70 références
 
 1. Didona D, Rallo A, Carugno A, Paolino G. Paraneoplastic Dermatoses: A Clue for Underlying Malignancies. J Clin Med. 2025;14(3):1014. doi:10.3390/jcm14031014. PMID: 39941684. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11818922/)
 2. Silva JA, Mesquita Kde C, Igreja AC, Lucas IC, Freitas AF, Oliveira SM, et al. Paraneoplastic cutaneous manifestations: concepts and updates. An Bras Dermatol. 2013;88(1):9-22. doi:10.1590/s0365-05962013000100001. PMID: 23538999. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3699944/)
@@ -507,3 +508,5 @@ Le traitement est celui du cancer, décidé en réunion de concertation pluridis
 66. Selva-O'Callaghan A, Grau JM, Gámez-Cenzano C, Vidaller-Palacín A, Martínez-Gómez X, Trallero-Araguás E, et al. Conventional cancer screening versus PET/CT in dermatomyositis/polymyositis. Am J Med. 2010;123(6):558-62. doi:10.1016/j.amjmed.2009.11.012. PMID: 20569766. [Lien](https://pubmed.ncbi.nlm.nih.gov/20569766/)
 67. Carrier M, Lazo-Langner A, Shivakumar S, Tagalakis V, Zarychanski R, Solymoss S, et al. Screening for Occult Cancer in Unprovoked Venous Thromboembolism. N Engl J Med. 2015;373(8):697-704. doi:10.1056/NEJMoa1506623. PMID: 26095467. [Lien](https://pubmed.ncbi.nlm.nih.gov/26095467/)
 68. Robin P, Le Roux PY, Planquette B, Accassat S, Roy PM, Couturaud F, et al. Limited screening with versus without (18)F-fluorodeoxyglucose PET/CT for occult malignancy in unprovoked venous thromboembolism: an open-label randomised controlled trial. Lancet Oncol. 2016;17(2):193-199. doi:10.1016/S1470-2045(15)00480-5. PMID: 26672686. [Lien](https://pubmed.ncbi.nlm.nih.gov/26672686/)
+69. Teyateeti P, Ungtrakul T. Retrospective review of cutaneous metastasis among 11,418 patients with solid malignancy: A tertiary cancer center experience. Medicine (Baltimore). 2021;100(29):e26737. doi:10.1097/MD.0000000000026737. PMID: 34398051. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8294925/)
+70. Hu SC, Chen GS, Wu CS, Chai CY, Chen WT, Lan CC. Rates of cutaneous metastases from different internal malignancies: experience from a Taiwanese medical center. J Am Acad Dermatol. 2009;60(3):379-87. doi:10.1016/j.jaad.2008.10.007. PMID: 19056145. [Lien](https://pubmed.ncbi.nlm.nih.gov/19056145/)

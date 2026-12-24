@@ -13,7 +13,7 @@ sources:
     organisme: "EADO, EDF"
     annee: 2026
     url: "https://www.guidelines.edf.one/files/guideline-part-ii-treatment0.pdf"
-misAJour: 2026-12-14
+misAJour: 2026-12-23
 ---
 
 ## L'essentiel
@@ -27,6 +27,8 @@ misAJour: 2026-12-14
 - **Formes avancées** (inopérables ou métastatiques) : un anti-PD-1 en première ligne. Le cémiplimab, seul autorisé en Europe, donne près d'une réponse sur deux, souvent durable \[4, 6\]. En France, il est remboursé chez les patients non éligibles à une chimiothérapie \[7\].
 - **CEC à très haut risque de récidive**, après chirurgie et radiothérapie : cémiplimab adjuvant à discuter en RCP, autorisé en Europe depuis fin 2025 \[4, 8\].
 - **Prévention et suivi** : photoprotection, auto-examen, surveillance selon le risque ; nicotinamide en cas de CEC multiples ; chez le greffé, adaptation de l'immunosuppression \[1, 4\].
+- **Lésion du pénis ou de la vulve qui persiste, s'épaissit, s'ulcère ou saigne** : biopsie avant tout 5-fluorouracile, imiquimod ou laser \[31, 32, 33\]. Voir « Carcinomes épidermoïdes du pénis et de la vulve ».
+- **Deux voies au pénis et à la vulve** : HPV, ou lichen scléreux et lichen plan. La VIN différenciée, issue de la seconde, s'opère toujours \[33\] : elle évolue vers un cancer dans 33 à 86 % des cas selon les études \[34\], contre 9,7 % à 10 ans pour la HSIL vulvaire, liée aux HPV \[35\].
 
 ## Définition et épidémiologie
 
@@ -36,7 +38,7 @@ Le carcinome épidermoïde cutané (CEC), ou carcinome spinocellulaire, est une 
 
 - **CEC in situ** : la tumeur ne franchit pas la membrane basale. C'est la maladie de Bowen \[5\].
 - **CEC invasif** : la tumeur envahit le derme. C'est l'objet de cette fiche \[1\].
-- **Hors champ** : les CEC des muqueuses et des régions génitale et anale relèvent de prises en charge propres \[5\]. Le vermillon de la lèvre est en revanche inclus dans la classification UICC de 2026 \[1\].
+- **Formes muqueuses** : les CEC du pénis et de la vulve ont leur section dans cette fiche (« Carcinomes épidermoïdes du pénis et de la vulve »). Ceux de la bouche, du vagin et de l'anus restent hors champ \[5\]. Le vermillon de la lèvre est en revanche inclus dans la classification UICC de 2026 \[1\].
 
 ### Fréquence
 
@@ -120,7 +122,7 @@ Les kératoses actiniques et la maladie de Bowen précèdent une partie des CEC 
 - **Lésion petite** : exérèse avec examen histologique, ou cryothérapie appuyée. Pas de cryothérapie sur les jambes ni sur les zones de mauvaise cicatrisation \[5\].
 - **Lésions étendues ou multiples** : 5-fluorouracile, photothérapie dynamique ou imiquimod, avec un suivi \[5\]. La maladie de Bowen est la seule forme de CEC où la photothérapie dynamique est formellement autorisée \[4\].
 - **Abstention et surveillance** : option raisonnable dans certains cas \[14\].
-- **Formes génitales** (érythroplasie de Queyrat, maladie de Bowen vulvaire) : prise en charge spécifique, hors champ de cette fiche.
+- **Formes génitales** (érythroplasie de Queyrat, HSIL vulvaire, VIN et PeIN différenciées) : biopsie obligatoire avant tout traitement local et conduite propre à chacune. Voir « Carcinomes épidermoïdes du pénis et de la vulve ».
 
 ### Kératoacanthome
 
@@ -390,7 +392,7 @@ La radiothérapie est l'alternative à la chirurgie quand celle-ci est impossibl
 - **Indications** : patient non opérable, ou chirurgie impossible ou mutilante (visage, grande lésion de l'oreille, du front ou du cuir chevelu) \[4\].
 - **Doses** : 60 à 64 Gy en fractions de 2 Gy pour une tumeur de moins de 2 cm, 60 à 70 Gy au-delà. Un hypofractionnement est acceptable, et conseillé chez le patient fragile \[4\].
 - **Technique** : marge de 1 à 1,5 cm ; 10 à 30 séances sur 3 à 6 semaines. Curiethérapie à l'iridium 192 pour certains sites complexes \[5\].
-- **À éviter en première intention** quand une exérèse simple est possible, et sur les mains, les pieds, les jambes et les organes génitaux (sauf curiethérapie pénienne) \[5\].
+- **À éviter en première intention** quand une exérèse simple est possible, et sur les mains, les pieds, les jambes et les organes génitaux (sauf curiethérapie pénienne) \[5\]. Pour la vulve et le pénis, voir la section dédiée.
 - **Contre-indiquée** dans les génodermatoses qui prédisposent aux cancers, comme le xeroderma pigmentosum \[5\].
 
 ### Radiothérapie postopératoire
@@ -542,6 +544,184 @@ Chez le greffé et l'immunodéprimé, les CEC sont plus nombreux et plus agressi
 - **Xeroderma pigmentosum** : radiothérapie contre-indiquée \[5\].
 - **Épidermolyse bulleuse dystrophique récessive** : CEC agressifs, première cause de décès \[9\].
 
+## Carcinomes épidermoïdes du pénis et de la vulve
+
+Ces cancers rares se voient et se palpent, mais ils passent souvent pour une inflammation banale. Dans une étude allemande, le cancer de la vulve était reconnu avec 186 à 328 jours de retard en moyenne, surtout pour cette raison \[30\]. Toute lésion génitale qui persiste se biopsie \[30, 31\].
+
+*Section limitée à l'adulte. La chirurgie lourde et les protocoles de chimiothérapie ne sont pas détaillés. Les marges et le TNM donnés ailleurs dans cette fiche valent pour la peau, pas ici.*
+
+*Sigles. HSIL : lésion malpighienne intraépithéliale de haut grade. VIN, PeIN : néoplasie intraépithéliale de la vulve, du pénis. CCAFU : comité de cancérologie de l'Association française d'urologie. EAU-ASCO : urologues européens et oncologues américains. ESGO : oncologues gynécologues européens. IUSTI : union internationale contre les IST.*
+
+### L'essentiel de la section
+
+- **Biopsier avant de traiter** : une lésion du pénis ou de la vulve qui persiste, s'épaissit, s'ulcère ou saigne se biopsie avant tout 5-fluorouracile (5-FU), imiquimod ou laser \[31, 32, 33\].
+- **Deux voies** : l'une liée aux HPV, l'autre née sur un lichen scléreux ou un lichen plan. La VIN différenciée (dVIN), issue de la seconde, s'opère toujours \[33\] : elle évolue vers un cancer dans 33 à 86 % des cas selon les études \[34\], contre 9,7 % à 10 ans pour la HSIL vulvaire, liée aux HPV \[35\].
+- **Demander p16** au pathologiste ; y ajouter p53 à la vulve \[30, 32\].
+- **Palper les deux aines.** Les ganglions font le pronostic ; aucune imagerie n'exclut une petite métastase \[32\].
+- **Adresser tôt** à une équipe experte, avant toute exérèse large \[30\].
+- **Traiter le lichen scléreux au long cours** et suivre à vie \[33\].
+
+### Fréquence et deux voies
+
+| France métropolitaine | Pénis \[36\] | Vulve \[37\] |
+| --- | --- | --- |
+| Nouveaux cancers en 2018, toutes histologies | 449 | 838 |
+| Âge médian au diagnostic | 72 ans | 77 ans |
+| Survie nette standardisée à 5 ans (cas de 2010 à 2015) | 68 % | 62 % |
+
+Le carcinome épidermoïde représente plus de 95 % des cancers du pénis \[32\] et environ 90 % de ceux de la vulve \[37\].
+
+| | Voie liée aux HPV | Voie indépendante des HPV | Source |
+| --- | --- | --- | --- |
+| Cause | HPV16 surtout ; tabac, immunodépression | Lichen scléreux, lichen plan, inflammation chronique | \[32, 33\] |
+| Précurseur à la vulve | **HSIL** : souvent multiple, âge médian 47,8 ans | **dVIN** : souvent unique, âge médian 67 ans | \[33\] |
+| Précurseur au pénis | **PeIN associée aux HPV** (« indifférenciée ») | **PeIN différenciée** | \[32, 38\] |
+| p16 | Positif « en bloc » | Absent ou non « en bloc » | \[33, 38\] |
+| p53 (vulve) | Normal | Souvent anormal | \[30\] |
+
+- **Classification OMS en vigueur** (5e édition ; vulve 2020, pénis 2022) : elle sépare cancers et précurseurs selon leur lien avec les HPV \[33, 38\].
+- **Un troisième groupe à la vulve** : sans HPV et à p53 normal, 15 % d'une série de 413 cancers. Les tumeurs liées aux HPV ont le meilleur pronostic, celles à p53 muté le moins bon \[39\].
+- **Part des HPV à la vulve : les sources se contredisent.** 18 % dans cette même série \[39\], environ 20 % en Europe selon le consensus de 2022 \[33\], plus de 60 % selon les registres français \[37\].
+- **Part des HPV au pénis** : un tiers à la moitié des cancers, environ 80 % des précancers \[32\].
+- **Terrain au pénis** : phimosis, tabac, PUVAthérapie \[32\]. Dans les registres suédois, la PeIN est liée à la greffe d'organe (odds ratio 7), aux immunosuppresseurs (5) et au lichen plan (12) \[40\].
+
+### Lésions précancéreuses
+
+L'aspect donne le nom clinique ; l'histologie donne la voie, donc la conduite. L'OMS et l'EAU-ASCO déconseillent les trois noms anciens du pénis \[32\]. L'IUSTI les garde, car le risque diffère selon l'aspect \[41\]. Le consensus international de pathologie urologique demande de ne plus grader la PeIN \[42\].
+
+| Lésion | Aspect | Risque d'invasion | Conduite | Source |
+| --- | --- | --- | --- | --- |
+| **Érythroplasie de Queyrat** (gland, face interne du prépuce) | Plaque rouge, veloutée, nette | 10 à 40 % | Circoncision d'abord. Puis 5-FU ou imiquimod, ou resurfaçage du gland si la lésion est étendue ou récidive | \[32, 41\] |
+| **Maladie de Bowen** (fourreau) | Plaque rouge, squameuse, nette | Environ 5 % | Exérèse locale ; sinon traitement topique | \[41\] |
+| **Papulose bowénoïde** | Papules groupées, brunes ou rouges, sujet plus jeune | Environ 1 % | Biopsie indispensable, puis geste le moins mutilant (avis de rédaction). À la vulve, c'est une HSIL | \[41\] |
+| **PeIN différenciée** | Zone épaisse, érodée ou ulcérée sur un lichen scléreux | Non chiffré dans les textes lus | Exérèse plutôt que topique, par analogie avec la dVIN (avis de rédaction) | \[43\] |
+| **HSIL vulvaire** | Papules ou plaques nettes, rugueuses, blanches, rouges ou brunes | 9,7 % à 10 ans | Exérèse, laser CO2 ou imiquimod, après biopsies multiples | \[33, 35\] |
+| **dVIN** | Plaque rose ou blanc-gris, rugueuse, mal limitée, sur lichen scléreux | 33 à 86 % selon les études | **Exérèse complète, toujours.** Ni laser ni topique | \[33, 34\] |
+
+- **Des chiffres très variables au pénis** : 2 % d'invasion chez 1 122 hommes suivis en Suède \[44\], 2,6 à 13 % selon l'EAU-ASCO \[32\]. L'IUSTI donne des taux plus élevés par aspect, sans expliquer l'écart.
+- **dVIN, des chiffres fragiles** : sept petites études \[34\]. Les « 50 % à 10 ans » souvent cités viennent de 12 femmes \[35\]. La conduite n'en dépend pas.
+- **Un cancer peut déjà être là** : jusqu'à 20 % des PeIN opérées par resurfaçage et des HSIL vulvaires cachent une invasion \[32, 33\]. Dans le registre néerlandais, un cancer était diagnostiqué dans les 3 mois chez 62,5 % des femmes ayant une dVIN \[35\].
+- **HSIL sur lichen scléreux** : 38 % de cancers à 10 ans, contre 8 % sans lichen scléreux \[35\]. Surveiller de plus près (avis de rédaction).
+- **HSIL, marges atteintes sans lésion visible** : surveiller plutôt que réopérer \[33\].
+- **Après l'exérèse d'une dVIN** : dermocorticoïde sur le lichen scléreux ou le lichen plan associé \[33\].
+
+**Traitements : schémas publiés et statut en France (décembre 2026)**
+
+| Traitement | Schéma | Résultats | Statut |
+| --- | --- | --- | --- |
+| **5-FU à 5 %** (Efudix), pénis | RCP : 1 à 2 fois par jour, 3 à 4 semaines en moyenne \[45\]. CCAFU 2022 : 2 fois par jour, 2 à 6 semaines \[46\]. EAU-ASCO 2026 : 12 heures, un jour sur deux, 4 à 6 semaines \[32\] | Réponse 48 à 74 %, récidive 11 % \[32\] | **AMM** : maladie de Bowen et érythroplasie de Queyrat, si la chirurgie est impossible, avec contrôle de la guérison \[45\] |
+| **Imiquimod à 5 %** (Aldara), pénis | 3 fois par semaine, 12 semaines \[32\], ou 4 à 16 semaines \[46\] | Réponse 40 à 100 %, récidive 20 % \[32\] | **Hors AMM** \[47\] |
+| **Imiquimod à 5 %**, HSIL vulvaire | Montée lente jusqu'à 3 fois par semaine, 4 à 6 mois \[48\] | Réponse complète 80 %, contre 79 % après chirurgie \[48\]. Récidive à long terme 33 % contre 20 %, écart non significatif \[49\] | **Hors AMM** \[47\] |
+| **Laser CO2 ou Nd:YAG** | Après biopsies | Pénis : réponse 52 à 100 %, récidive 7 à 48 % \[32\]. Dans trois villes suédoises, 86 % d'hommes sans cancer à 2 ans, contre 98 % après chirurgie \[44\] | Acte |
+
+> [!PRECAUTION] **5-FU** : contre-indiqué pendant la grossesse et l'allaitement, en cas de déficit connu en DPD, avec la brivudine (4 semaines d'écart) et avec le vaccin contre la fièvre jaune. Contraception jusqu'à 6 mois après l'arrêt chez la femme, 3 mois chez l'homme. Le RCP demande aussi d'éviter les muqueuses, alors que l'indication « Queyrat » les concerne \[45\]. **Imiquimod** : prudence après une greffe d'organe ou en cas de maladie auto-immune. Sous un prépuce, décalotter et laver chaque jour ; arrêter si l'anneau se resserre \[47\]. **Pas de topique ni de laser au méat** : jusqu'à 58 % de récidive \[46\]. **Un topique qui échoue ne se répète pas** : une invasion est possible \[32\].
+
+### Quand et comment biopsier
+
+> [!ALERTE] **Biopsier sans attendre** : ulcère, nodule, zone indurée, saignement ; zone épaisse ou érosion nouvelle sur un lichen scléreux ; plaque rouge fixe ; lésion inchangée après 4 semaines de traitement bien conduit (délai : avis de rédaction). Un ganglion inguinal dur associé fait adresser sans délai (avis de rédaction).
+
+- **Ne pas enlever en entier une lésion suspecte de la vulve.** Le chirurgien doit pouvoir la situer pour le ganglion sentinelle \[30\].
+- **Où** : zone la plus épaisse ou indurée (avis de rédaction) ; pour un ulcère, le bord, là où l'épithélium est intact \[33\]. Un prélèvement par lésion, reporté sur un schéma ou une photo \[30\].
+- **Taille au pénis** : un punch de 2 à 3 mm affirme le diagnostic. Il juge mal la profondeur : préférer alors une incision profonde \[32\].
+- **Taille à la vulve** : au moins 4 mm de large ; 5 mm de profondeur en peau poilue, 3 mm ailleurs \[33\].
+- **Anesthésie** : lidocaïne **sans adrénaline** à la verge. Le RCP de la forme adrénalinée y contre-indique l'infiltration \[50\].
+- **Écrire au pathologiste** : siège exact, côté, distance à la ligne médiane pour la vulve ; taille, durée, circoncision ; traitements locaux et date du dernier ; lichen scléreux ou plan, immunodépression, antécédent lié aux HPV.
+- **Lui demander** : invasion et sa profondeur, type lié ou non aux HPV (p16, et p53 à la vulve), grade, emboles, engainement nerveux, lichen scléreux autour \[30, 32\].
+- **Une biopsie rassurante sur une lésion inquiétante se refait.** La dVIN est difficile à lire : chez des femmes qui ont ensuite eu un cancer, 42 % des biopsies rendues « lichen scléreux » étaient des dVIN à la relecture \[51\].
+
+| Diagnostic | En sa faveur | Piège | Source |
+| --- | --- | --- | --- |
+| Lichen scléreux | Plages blanches, fissures, phimosis ou relief effacé | Une biopsie positive n'exclut pas un cancer à côté | \[41\] |
+| Lichen plan érosif | Érosions nettes, bord strié ; vagin ou bouche atteints | La dVIN peut lui ressembler | \[52\] |
+| Balanite de Zoon | Plaques orangées, luisantes, symétriques, piquetées de rouge | Recouvre souvent un lichen scléreux, parfois un cancer | \[41\] |
+| Psoriasis | Plaques ailleurs ; aspect vernissé sous un prépuce | Même aspect qu'un Bowen ou un Paget | \[41\] |
+| Candidose | Prélèvement positif, diabète | Souvent surajoutée à une autre maladie | \[41\] |
+| Condylomes | Papules verruqueuses multiples | Très proches de la papulose bowénoïde | \[41\] |
+| Maladie de Paget | Plaque rouge et blanche, eczématiforme | Immunohistochimie nécessaire (CK7, GATA3) | \[33\] |
+| Mélanome | Lésion noire ou de plusieurs couleurs | La HSIL peut être brune | \[33\] |
+
+Ulcère aigu, syphilis, herpès : voir **Lésions génitales de l'homme** et **Lésions génitales de la femme**.
+
+### Bilan et orientation
+
+| Étendue | Pénis : TNM 9e édition (2025), identique à la 8e \[32\] | Vulve : FIGO 2021, reprise par le TNM 9e édition \[53, 54\] |
+| --- | --- | --- |
+| In situ | Tis : PeIN | Tis : HSIL, dVIN |
+| Limitée | T1a : tissu sous-épithélial. T1b : idem, avec embole, engainement nerveux ou tumeur peu différenciée | IA : ≤ 2 cm et invasion ≤ 1 mm. IB : plus de 2 cm ou plus de 1 mm |
+| Voisinage | T2 : corps spongieux. T3 : corps caverneux. T4 : autres structures | II : tiers inférieur de l'urètre, du vagin ou de l'anus. IIIA : au-delà, ou muqueuse de la vessie ou du rectum. IVA : fixée à l'os |
+| Ganglions inguinaux | N1 : 1 ou 2, d'un côté. N2 : 3 ou plus, ou bilatéraux. N3 : rupture capsulaire ou ganglion pelvien | IIIA : ≤ 5 mm. IIIB : > 5 mm. IIIC : rupture capsulaire. IVA : fixés ou ulcérés |
+| À distance | M1 | IVB, ganglions pelviens compris |
+
+*N du pénis : classification histologique. À la vulve, la FIGO 2021 mesure l'invasion autrement qu'avant ; l'ESGO fonde encore le traitement sur l'ancienne mesure et souhaite les deux dans le compte rendu \[30\].*
+
+| Étape | Pénis | Vulve |
+| --- | --- | --- |
+| Tumeur | Palper toute la verge. IRM si un envahissement des corps caverneux est possible ou si l'on veut conserver l'organe \[32\] | Noter la distance à la ligne médiane, à l'urètre, au vagin et à l'anus ; examiner col, vagin et anus. IRM dès le stade T2 ou en cas de doute \[30\] |
+| Aines normales | 20 à 25 % de métastases cachées \[32\]. Ganglion sentinelle bilatéral dès le risque intermédiaire (T1a de grade 2) selon le CCAFU \[31\], dès T1b selon l'EAU-ASCO, après échographie \[32\] | IA : rien. Tumeur unique de moins de 4 cm, invasion de plus de 1 mm, échographie normale : ganglion sentinelle. Au-delà ou si lésions multiples : curage \[30\] |
+| Ganglion suspect | Biopsie guidée, puis TEP-scanner ou scanner. **Pas d'antibiotique d'épreuve** \[32\] | Cytoponction ou biopsie guidée ; scanner ou TEP-scanner \[30\] |
+
+- **L'enjeu des aines au pénis** : survie spécifique à 5 ans d'environ 95 % sans ganglion atteint, 80 % en N1, 65 % en N2 et 35 % en N3 \[32\].
+- **Réunion de concertation pluridisciplinaire** pour tous, avec un urologue ou un gynécologue oncologue qui traite régulièrement ces cancers. Le CCAFU, l'EAU-ASCO et l'ESGO demandent de regrouper les soins \[30, 31, 32\].
+- **Réseaux français** : aucun des 18 réseaux nationaux labellisés en 2025 par l'Institut national du cancer n'est consacré au pénis. Le TMRG couvre les tumeurs gynécologiques rares, sans citer le carcinome épidermoïde de la vulve dans ses référentiels publics \[55, 56\]. Le réseau CANCERIMMUNE est dédié aux patients immunodéprimés \[55\].
+
+### Traitement dans les grandes lignes
+
+| Situation | Pénis \[32\] | Vulve \[30\] |
+| --- | --- | --- |
+| Tumeur localisée | Garder l'organe si possible : circoncision, exérèse, resurfaçage ou ablation du gland. **Curiethérapie** : option si T1 ou T2 de moins de 4 cm, après circoncision | Exérèse locale à marges saines, étendue en surface à la dVIN voisine. La **vulvectomie** se limite aux foyers multiples sur dermatose étendue |
+| Tumeur avancée | T3 : amputation partielle le plus souvent. Non résécable : chimiothérapie première ou radiochimiothérapie | **Radiochimiothérapie** si la tumeur est inopérable ou si la chirurgie imposait une stomie |
+| Ganglions atteints | Curage inguinal. Chimiothérapie avant chirurgie si masse fixée ou ganglion pelvien (cN3) | Sentinelle ≤ 2 mm : radiothérapie possible sans curage. Plus de 2 mm : curage. Radiothérapie si plus d'un ganglion ou rupture capsulaire |
+| Métastases | Chimiothérapie à base de platine | Platine, de préférence avec paclitaxel |
+
+- **Marges au pénis** : le CCAFU proposait en 2022 3, 5 ou 8 mm pour les grades 1, 2 ou 3 \[46\]. L'EAU-ASCO ne fixe pas de seuil unique \[32\].
+- **Curiethérapie du pénis** : contrôle local de 70 à 90 % ; organe conservé chez 87 % des hommes à 5 ans et 70 % à 10 ans \[32\].
+- **Radiothérapie** : la réserve énoncée plus haut pour les organes génitaux vient des recommandations de 2009 sur le CEC cutané \[5\]. Elle ne s'oppose pas aux indications ci-dessus.
+
+**Immunothérapie : aucune AMM pour le pénis ni la vulve**
+
+- **Statut** : les RCP européens du cémiplimab et du pembrolizumab, lus le 23 décembre 2026, ne nomment aucun de ces deux organes \[57, 58\]. L'indication « MSI-H ou dMMR » du pembrolizumab ne les couvre pas \[58\]. L'AMM du cémiplimab vise le CEC « cutané » ; l'étendre à une tumeur génitale est une décision de RCP (avis de rédaction).
+- **Pénis** : le CCAFU (2026) la réserve aux essais cliniques \[31\]. Réponse de 16,7 % seule, de 39,4 % avec une chimiothérapie \[32\].
+- **Vulve** : l'ESGO l'admet seule après échec du platine. Réponse de 10,9 % chez 101 femmes sous pembrolizumab, d'une durée médiane de 20,4 mois \[30\].
+
+### Suivi et prévention
+
+| Situation | Rythme de l'examen | Source |
+| --- | --- | --- |
+| Pénis : PeIN, ou cancer avec organe conservé | Tous les 3 mois pendant 2 ans, puis tous les 6 mois jusqu'à 5 ans. Après topique ou laser pour une PeIN, biopsie de contrôle : systématique dans les 2 ans (CCAFU 2022), facultative (EAU-ASCO 2026). Après amputation : une fois par an à partir de la 3e année | \[32, 46\] |
+| HSIL vulvaire | Tous les 6 à 12 mois, à vie | \[52\] |
+| dVIN | Tous les 6 mois au moins, à vie | \[52\] |
+| Cancer de la vulve | À 6 à 8 semaines, puis tous les 3 à 4 mois pendant 2 ans, puis 1 à 2 fois par an jusqu'à 5 ans ; plus longtemps si une dermatose persiste | \[30\] |
+| Lichen scléreux vulvaire | Tous les 6 à 12 mois au moins, à vie | \[33\] |
+
+- **À chaque visite** : toute la région génitale et anale, les deux aines, la recherche d'un lymphœdème.
+- **Récidive** : au pénis, surtout dans les 2 à 3 ans \[32\]. À la vulve, environ 4 % de récidives locales par an, sans plateau \[30\].
+
+**Traiter le lichen scléreux, c'est prévenir**
+
+- **Risque** : 2,8 % de cancers de la vulve à 10 ans sans VIN associée, 18,8 % avec \[59\]. Le risque existe aussi avec un lichen plan vulvaire, mais il est moins bien chiffré \[60\].
+- **Effet du traitement** : parmi 507 femmes suivies, aucun cancer ni VIN chez celles qui se traitaient bien, contre 4,7 % chez les autres \[61\]. Ce n'est pas un essai randomisé.
+- **En pratique** : dermocorticoïde d'activité forte ou très forte (classe III ou IV) \[62\], puis au moins une application par semaine à la vulve, même sans symptôme \[33\]. Chez l'homme, circoncision si le traitement échoue \[62\]. Doses : fiche **Lichen scléreux**.
+- **Après un cancer de la vulve**, reprendre le dermocorticoïde : 27 % de récidives, contre 44 à 47 % sans \[33\].
+
+**HPV, partenaire, terrain**
+
+- **Vaccin (calendrier 2026)** : Gardasil 9, 2 doses de 11 à 14 ans ; rattrapage par 3 doses de 15 à 26 ans révolus, filles et garçons \[63\]. Il ne protège pas de la voie liée au lichen scléreux, qui se passe des HPV.
+- **Vacciner après une HSIL traitée ne réduit pas les récidives** : essai VIVA, 185 adultes traités pour une HSIL anale ou vulvaire, arrêté pour futilité \[64\]. Le consensus de 2022 l'envisageait encore \[33\].
+- **Col et vagin** : colposcopie après une HSIL vulvaire \[33\].
+- **Anus** : après une HSIL ou un cancer vulvaire lié aux HPV, les femmes sont à très haut risque. En France : examen proctologique et test HPV16, puis cytologie s'il est positif \[65\]. Début dans l'année selon le consensus international \[66\].
+- **Partenaire** : pas d'excès de cancer du col chez les partenaires d'hommes atteints \[32\]. Vérifier que le dépistage du col est à jour.
+- **VIH, greffe** : examen anogénital complet dans le suivi. Après une VIN, l'invasion touche 15,2 % des femmes vivant avec le VIH, contre 1,6 % des autres, en 32 mois \[33\]. Proposer un test VIH devant un précancer lié aux HPV (avis de rédaction).
+- **Tabac** : arrêt conseillé \[41\]. Dans une étude cas-témoins, les fumeurs avaient 4,5 fois plus de cancers invasifs du pénis \[67\].
+- **Sexualité, image de soi** : en parler avant le traitement. Garder l'organe préserve en général l'érection ; la sensibilité du gland peut baisser \[32\]. Proposer à toutes et tous un soutien psychologique et sexologique \[30, 32\].
+
+### Messages au patient
+
+- **Montrez** toute plaie, boule ou plaque du sexe qui dure plus de 3 semaines (délai : avis de rédaction), même sans douleur.
+- **Ce n'est pas un manque d'hygiène**, et un papillomavirus peut dater de nombreuses années.
+- **Lichen scléreux** : continuez la crème même quand rien ne gêne. Elle protège sans doute du cancer.
+- **Regardez-vous une fois par mois** (avis de rédaction), avec un miroir si besoin ; touchez aussi vos aines.
+- **Ne retraitez pas seul** une lésion avec un reste de crème : elle peut cacher le diagnostic.
+
 ## Suivi et prévention
 
 Le suivi cherche les récidives, surtout dans les 2 premières années, et les nouveaux cancers cutanés, qui touchent un patient sur deux dans les 5 ans \[4, 5\].
@@ -603,7 +783,7 @@ Le patient doit savoir que la plupart des CEC guérissent par la chirurgie, mais
 
 - **Signaler sans délai** diarrhée, toux ou essoufflement, éruption, fatigue inhabituelle : ce peuvent être des effets immunologiques \[7\].
 
-## Références | 29 références
+## Références | 67 références
 
 1. Stratigos AJ, Dessinioti C, Garbe C, Lebbe C, et al. European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma. Part 1: Diagnostics and prevention – Update 2026. Eur J Cancer. 2026:116763. doi:10.1016/j.ejca.2026.116763. [PDF EDF](https://guidelines.edf.one//uploads/attachments/cmqj4slax3esoqtjrjdsl8de3-stratigos-dessinioti-ejc-cscc-2026-part1.pdf)
 2. Société française de dermatologie. Carcinome épidermoïde : l'immunothérapie révolutionne la prise en charge des formes avancées. Communiqué de presse, 27 janvier 2025. [SFD](https://www.sfdermato.org/upload/presse/250127124325_sfd-journee-mondiale-du-cancer-sfd-carcinome-epidermoide-vdef.pdf)
@@ -634,3 +814,41 @@ Le patient doit savoir que la plupart des CEC guérissent par la chirurgie, mais
 27. Saleem N, Wang J, Rejuso A, et al. Outcomes of solid organ transplant recipients with advanced cancers receiving immune checkpoint inhibitors: a systematic review and individual participant data meta-analysis. JAMA Oncol. 2025;11(10):1150-1159. doi:10.1001/jamaoncol.2025.2374.
 28. Chen AC, Martin AJ, Choy B, Fernández-Peñas P, Dalziell RA, McKenzie CA, et al. A phase 3 randomized trial of nicotinamide for skin-cancer chemoprevention. N Engl J Med. 2015;373(17):1618-1626. doi:10.1056/NEJMoa1506197.
 29. Breglio KF, Knox KM, Hwang J, Weiss R, Maas K, Zhang S, et al. Nicotinamide for skin cancer chemoprevention. JAMA Dermatol. 2025;161(11):1140-1147. doi:10.1001/jamadermatol.2025.3238.
+30. Oonk MHM, Planchamp F, Baldwin P, Mahner S, Mirza MR, Fischerová D, et al. European Society of Gynaecological Oncology guidelines for the management of patients with vulvar cancer – Update 2023. Int J Gynecol Cancer. 2023;33(7):1023-1043. doi:10.1136/ijgc-2023-004486. PMID: 37369376. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10359596/)
+31. Neuville P, Escoffier A, Goujon A, Rocher L, Fléchon A, Branger N, et al. French AFU Cancer Committee Guidelines – Update 2026-2028: penile cancer. Fr J Urol. 2026;36(11):103197. doi:10.1016/j.fjurol.2026.103197. PMID: 43051713. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43051713/)
+32. European Association of Urology, American Society of Clinical Oncology. EAU-ASCO Guidelines on Penile Cancer, édition 2026, chapitres 3 à 7. Consulté le 23 décembre 2026. [EAU](https://uroweb.org/guidelines/penile-cancer). Synthèse : Parnham A, Albersen M, Ayres B, Crook J, Johnstone PAS, Oliveira P, et al. Eur Urol. 2026;90(1):60-71. doi:10.1016/j.eururo.2026.03.022. PMID: 42049595.
+33. Preti M, Joura E, Vieira-Baptista P, Van Beurden M, Bevilacqua F, Bleeker MCG, et al. The European Society of Gynaecological Oncology (ESGO), the International Society for the Study of Vulvovaginal Disease (ISSVD), the European College for the Study of Vulval Disease (ECSVD) and the European Federation for Colposcopy (EFC) consensus statements on pre-invasive vulvar lesions. Int J Gynecol Cancer. 2022;32(7):830-845. doi:10.1136/ijgc-2021-003262. PMID: 35728950. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9279839/)
+34. Voss FO, Thuijs NB, Vermeulen RFM, Wilthagen EA, van Beurden M, Bleeker MCG. The vulvar cancer risk in differentiated vulvar intraepithelial neoplasia: a systematic review. Cancers (Basel). 2021;13(24):6170. doi:10.3390/cancers13246170. PMID: 34944788. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8699429/)
+35. Thuijs NB, van Beurden M, Bruggink AH, Steenbergen RDM, Berkhof J, Bleeker MCG. Vulvar intraepithelial neoplasia: incidence and long-term risk of vulvar squamous cell carcinoma. Int J Cancer. 2021;148(1):90-98. doi:10.1002/ijc.33198. PMID: 32638382. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7689827/)
+36. Plouvier S, Daubisse-Marliac L, Coureau G, Bara S, Lecoffre C, Lafay L, et al. Survie des personnes atteintes de cancer en France métropolitaine 1989-2018 – Pénis. Boulogne-Billancourt : Institut national du cancer ; mars 2021. 8 p. [Santé publique France](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/399582_spf00002882.pdf)
+37. Trétarre B, Woronoff AS, Lecoffre C, de Brauer C, Coureau G, Mounier M. Survie des personnes atteintes de cancer en France métropolitaine 1989-2018 – Vulve. Boulogne-Billancourt : Institut national du cancer ; décembre 2020. 8 p. [Santé publique France](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/373398_spf00002690.pdf)
+38. Menon S, Moch H, Berney DM, Cree IA, Srigley JR, Tsuzuki T, et al. WHO 2022 classification of penile and scrotal cancers: updates and evolution. Histopathology. 2023;82(4):508-520. doi:10.1111/his.14824. PMID: 36221864. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36221864/)
+39. Kortekaas KE, Bastiaannet E, van Doorn HC, de Vos van Steenwijk PJ, Ewing-Graham PC, Creutzberg CL, et al. Vulvar cancer subclassification by HPV and p53 status results in three clinically distinct subtypes. Gynecol Oncol. 2020;159(3):649-656. doi:10.1016/j.ygyno.2020.09.024. PMID: 32972785. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32972785/)
+40. Kristiansen S, Svensson Å, Drevin L, Forslund O, Torbrand C, Bjartling C. Risk factors for penile intraepithelial neoplasia: a population-based register study in Sweden, 2000-2012. Acta Derm Venereol. 2019;99(3):315-320. doi:10.2340/00015555-3083. PMID: 30426132. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30426132/)
+41. Edwards SK, Bunker CB, van der Snoek EM, van der Meijden WI. 2022 European guideline for the management of balanoposthitis. J Eur Acad Dermatol Venereol. 2023;37(6):1104-1117. doi:10.1111/jdv.18954. PMID: 36942977. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36942977/)
+42. Menon S, Sanchez DF, Chaux A, Giannico GA, Oliveira P, Necchi A, et al. International Society of Urological Pathology (ISUP) multidisciplinary consensus on premalignant and putative precursor lesions of penile cancer: Working Group 5 report on terminology, grading, and molecular testing practices. Am J Surg Pathol. 2026;50(6):e6-e20. doi:10.1097/PAS.0000000000002453. PMID: 40826809. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40826809/)
+43. Kirtschig G, Woelber L, Günthert A, Becker K, Ciresa-König A, Fischer B, et al. Evidence- and consensus-based guideline on lichen sclerosus. J Dtsch Dermatol Ges. 2026;24(4):566-584. doi:10.1111/ddg.70000. PMID: 41778748. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13059072/)
+44. Bjartmar I, Gerdtsson A, Torbrand C, Kristiansen S. Risk of invasive penile cancer after treatment of penile intraepithelial neoplasia. BJU Int. 2025;136(1):73-81. doi:10.1111/bju.16674. PMID: 39971595. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12134434/)
+45. Base de données publique des médicaments. Efudix 5 pour cent, crème : résumé des caractéristiques du produit. Texte du 21 août 2025, page mise à jour le 30 novembre 2026. [BDPM](https://base-donnees-publique.medicaments.gouv.fr/medicament/60627235/extrait)
+46. Savoie PH, Murez T, Neuville P, Ferretti L, Rocher L, Van Hove A, et al. French AFU Cancer Committee Guidelines – Update 2022-2024: penile cancer. Prog Urol. 2022;32(15):1010-1039. doi:10.1016/j.purol.2022.08.009. PMID: 36400476. Remplacé par l'édition 2026-2028. [Urofrance](https://www.urofrance.org/recommandation/french-afu-cancer-committee-guidelines-update-2022-2024-penile-cancer/)
+47. Agence européenne des médicaments. Aldara 5 % crème (imiquimod) : résumé des caractéristiques du produit. Consulté le 23 décembre 2026. [EMA](https://www.ema.europa.eu/fr/documents/product-information/aldara-epar-product-information_fr.pdf)
+48. Trutnovsky G, Reich O, Joura EA, Holter M, Ciresa-König A, Widschwendter A, et al. Topical imiquimod versus surgery for vulvar intraepithelial neoplasia: a multicentre, randomised, phase 3, non-inferiority trial. Lancet. 2022;399(10337):1790-1798. Erratum : Lancet. 2022;400(10359):1194. doi:10.1016/S0140-6736(22)00469-X. PMID: 35483400. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35483400/)
+49. Trutnovsky G, Muntinga C, Holter M, Pucher D, Bracic T, Huetter C, et al. Risk factors for recurrence of vulvar high-grade squamous intra-epithelial lesions: long-term follow-up of the PITVIN study (primary imiquimod vs surgery for vulvar intra-epithelial neoplasia). Int J Gynecol Cancer. 2026;36(4):104560. doi:10.1016/j.ijgc.2026.104560. PMID: 41791272. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41791272/)
+50. Base de données publique des médicaments. Xylocaïne adrénaline : résumé des caractéristiques du produit. Texte du 5 novembre 2026. [BDPM](https://base-donnees-publique.medicaments.gouv.fr/medicament/68649778/extrait)
+51. van de Nieuwenhof HP, Bulten J, Hollema H, Dommerholt RG, Massuger LF, van der Zee AG, et al. Differentiated vulvar intraepithelial neoplasia is often found in lesions, previously diagnosed as lichen sclerosus, which have progressed to vulvar squamous cell carcinoma. Mod Pathol. 2011;24(2):297-305. doi:10.1038/modpathol.2010.192. PMID: 21057461. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21057461/)
+52. van der Meijden WI, Boffa MJ, Ter Harmsel B, Kirtschig G, Lewis F, Moyal-Barracco M, et al. 2021 European guideline for the management of vulval conditions. J Eur Acad Dermatol Venereol. 2022;36(7):952-972. doi:10.1111/jdv.18102. PMID: 35411963. [IUSTI](https://iusti.org/wp-content/uploads/2026/11/epub-vulval-conditions.pdf)
+53. Olawaiye AB, Cotler J, Cuello MA, Bhatla N, Okamoto A, Wilailak S, et al. FIGO staging for carcinoma of the vulva: 2021 revision. Int J Gynaecol Obstet. 2021;155(1):43-47. doi:10.1002/ijgo.13880. PMID: 34520062. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9290586/)
+54. Royal College of Pathologists. FIGO 2021 and UICC TNM (9th edition) staging of vulval carcinoma. Annexe A ; 2025. [RCPath](https://www.rcpath.org/static/91cffcce-53da-4a0b-b4843ddf2591a2a0/VulvalTNM9.pdf)
+55. Institut national du cancer. Quels réseaux de référence pour les patients atteints de cancers rares en France ? Mis à jour le 30 novembre 2026. [INCa](https://www.cancer.fr/professionnels-de-sante/l-organisation-de-l-offre-de-soins/organisation-des-soins-pour-les-cancers-rares/quels-reseaux-de-reference-pour-les-patients-atteints-de-cancers-rares-en-france)
+56. Centres experts TMRG (Tumeurs malignes rares gynécologiques). Page d'accueil et liste des référentiels. Consulté le 23 décembre 2026. [TMRG](https://www.ovaire-rare.org/)
+57. Agence européenne des médicaments. Libtayo (cémiplimab) : résumé des caractéristiques du produit. Consulté le 23 décembre 2026. [EMA](https://www.ema.europa.eu/fr/documents/product-information/libtayo-epar-product-information_fr.pdf)
+58. Agence européenne des médicaments. Keytruda (pembrolizumab) : résumé des caractéristiques du produit. Consulté le 23 décembre 2026. [EMA](https://www.ema.europa.eu/fr/documents/product-information/keytruda-epar-product-information_fr.pdf)
+59. Bleeker MC, Visser PJ, Overbeek LI, van Beurden M, Berkhof J. Lichen sclerosus: incidence and risk of vulvar squamous cell carcinoma. Cancer Epidemiol Biomarkers Prev. 2016;25(8):1224-1230. doi:10.1158/1055-9965.EPI-16-0019. PMID: 27257093. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27257093/)
+60. Vieira-Baptista P, Pérez-López FR, López-Baena MT, Stockdale CK, Preti M, Bornstein J. Risk of development of vulvar cancer in women with lichen sclerosus or lichen planus: a systematic review. J Low Genit Tract Dis. 2022;26(3):250-257. doi:10.1097/LGT.0000000000000673. PMID: 35285455. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35285455/)
+61. Lee A, Bradford J, Fischer G. Long-term management of adult vulvar lichen sclerosus: a prospective cohort study of 507 women. JAMA Dermatol. 2015;151(10):1061-1067. doi:10.1001/jamadermatol.2015.0643. PMID: 26070005. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26070005/)
+62. Kirtschig G, Kinberger M, Kreuter A, Simpson R, Günthert A, van Hees C, et al. EuroGuiderm guideline on lichen sclerosus – Treatment of lichen sclerosus. J Eur Acad Dermatol Venereol. 2024;38(10):1874-1909. doi:10.1111/jdv.20083. PMID: 38822598. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38822598/)
+63. Ministère chargé de la santé. Calendrier des vaccinations et recommandations vaccinales 2026. Paris ; juillet 2026. Chapitre 2.12, Infections à papillomavirus humains (HPV). [Lien](https://res.cloudinary.com/dpkkwt8w0/raw/upload/v1786964353/2026-08/CALENDRIER%202026.pdf)
+64. Stankiewicz Karita HC, Magaret AS, Doody DR, Schouten JT, Mao C, Huh WK, et al. Nonavalent HPV vaccine to prevent recurrent anal or vulvar high-grade squamous intraepithelial lesions (VIVA trial): a randomized, double-blind, placebo-controlled trial. Int J Cancer. 2026;158(11):2983-2994. doi:10.1002/ijc.70366. PMID: 41685810. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13047244/)
+65. Spindler L, Etienney I, Abramowitz L, de Parades V, Pigot F, Siproudhis L, et al. Screening for precancerous anal lesions linked to human papillomaviruses: French recommendations for clinical practice. Tech Coloproctol. 2024;28(1):23. doi:10.1007/s10151-023-02899-8. PMID: 38198036. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10781838/)
+66. Stier EA, Clarke MA, Deshmukh AA, Wentzensen N, Liu Y, Poynten IM, et al. International Anal Neoplasia Society's consensus guidelines for anal cancer screening. Int J Cancer. 2024;154(10):1694-1702. doi:10.1002/ijc.34850. PMID: 38297406. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38297406/)
+67. Daling JR, Madeleine MM, Johnson LG, Schwartz SM, Shera KA, Wurscher MA, et al. Penile cancer: importance of circumcision, human papillomavirus and smoking in in situ and invasive disease. Int J Cancer. 2005;116(4):606-616. doi:10.1002/ijc.21009. PMID: 15825185. Lu sur résumé. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15825185/)

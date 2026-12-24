@@ -217,7 +217,7 @@ Toute tuméfaction d'une glande salivaire principale palpable depuis plus de 3 s
 | Métastase intraparotidienne d'un cancer cutané (carcinome épidermoïde, mélanome, carcinome de Merkel) | Antécédent de cancer cutané de la face, de l'oreille ou du cuir chevelu, souvent dans les 2 années précédentes ; voir la section suivante [10, 11] |
 | Ganglion intraparotidien réactionnel, sialadénite, lymphangiome | Aspect échographique de ganglion normal ; rythme prandial et contexte infectieux ou lithiasique [6, 9] |
 | Kyste épidermoïde (infundibulaire) | Kyste dermique ou sous-cutané de la région parotidienne ; la localisation intraparotidienne est rare et se distingue en IRM [30] |
-| Pilomatricome | Nodule dur et superficiel, chez l'enfant comme chez l'adulte ; peut simuler une métastase de carcinome épidermoïde, y compris en cytoponction (voir la fiche Tumeurs annexielles) [31] |
+| Pilomatricome | Nodule dur et superficiel, chez l'enfant comme chez l'adulte ; peut simuler une métastase de carcinome épidermoïde, y compris en cytoponction (voir la fiche Pilomatricome) [31] |
 | Lymphome | MALT le plus fréquent dans la parotide, puis folliculaire et diffus à grandes cellules B ; syndrome de Sjögren associé dans jusqu'à 70 % des lymphomes MALT parotidiens [32] |
 | Sarcoïdose | Atteinte parotidienne chez 6 % des patients, bilatérale dans 73 % des cas ; syndrome de Heerfordt (voir la fiche Sarcoïdose) [33] |
 | Maladie associée aux IgG4 | Atteinte salivaire et lacrymale (ancienne maladie de Mikulicz) ; IgG4 sériques > 135 mg/dL ; critères ACR/EULAR 2019 (seuil de 20 points : spécificité 99,2 %, sensibilité 85,5 %) [4, 34] |

@@ -1,5 +1,5 @@
 ---
-titre: Anguillulose (strongyloïdose)
+titre: "Anguillulose (strongyloïdose)"
 famille: infections
 statut: brouillon
 chapo: "Helminthose due à Strongyloides stercoralis, nématode du sol qui pénètre par la peau et peut persister des décennies grâce à un cycle d'auto-infestation. Souvent latente, elle se révèle au dermatologue par une larva currens ou une urticaire, mais son enjeu majeur est l'anguillulose maligne (hyperinfestation, dissémination), mortelle dans plus d'un cas sur deux, déclenchée surtout par les corticoïdes et l'infection par HTLV-1 : elle se prévient par un dépistage et un traitement par ivermectine avant toute immunosuppression."
@@ -264,6 +264,7 @@ Il n'y a pas de traitement local : la larva currens et l'urticaire disparaissent
 - **Efficacité.** Inférieure à celle de l'ivermectine (voir ci-dessus) [20, 53], probablement parce qu'il agit surtout sur les vers adultes [2]. Dans une série de six patients atteints de cancer ayant reçu une prophylaxie par albendazole avant une chimiothérapie avec corticoïdes à forte dose, tous ont développé une anguillulose disséminée mortelle [43]. Les campagnes de masse par albendazole ou mébendazole contre les autres géohelminthes ne traitent pas l'anguillulose [52].
 - **Place.** Alternative si l'ivermectine est impossible, notamment en cas de loase à forte microfilarémie, où il est souvent préféré [1] ; association à l'ivermectine dans les formes graves (avis d'experts, séries de cas) [2, 6].
 - **Contre-indications.** Grossesse, femme en âge de procréer sans contraception efficace (test de grossesse négatif avant traitement), allaitement ; surveillance des transaminases et de l'hémogramme [55].
+- **Approvisionnement (22 décembre 2026).** Zentel 400 mg comprimé est en rupture et la suspension en tension, sans date de retour. Des comprimés destinés au marché américain, dosés à **200 mg**, sont fournis à titre transitoire ([ANSM](https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zentel-400-mg-comprime-et-zentel-0-4-g-10-ml-suspension-buvable-albendazole)) : vérifier le dosage délivré.
 
 ### Autres molécules
 
@@ -350,7 +351,7 @@ L'anguillulose maligne est évitable : le dépistage, puis le traitement des por
 
 ### Grossesse et allaitement
 
-- **Ivermectine pendant la grossesse.** Données limitées : environ 300 femmes exposées au premier trimestre lors de traitements de masse sans effet délétère observé ; à n'utiliser que si nécessaire [18]. Une méta-analyse (893 femmes) ne permet pas de conclure, avec un niveau de certitude très faible (fausses couches et mortinaissances : OR 1,15 ; IC 95 % 0,75 à 1,78 ; malformations : OR 1,69 ; IC 95 % 0,83 à 3,41) [61]. Son emploi est présumé sans danger aux deuxième et troisième trimestres, sans pouvoir être recommandé en routine [6]. La SPILF exclut la femme enceinte du traitement présomptif [5].
+- **Ivermectine pendant la grossesse.** Données limitées : environ 300 femmes exposées au premier trimestre lors de traitements de masse sans effet délétère observé ; à n'utiliser que si nécessaire [18]. Une méta-analyse (893 femmes) ne permet pas de conclure, avec un niveau de certitude très faible (fausses couches et mortinaissances : OR 1,15 ; IC 95 % 0,75 à 1,78 ; malformations : OR 1,69 ; IC 95 % 0,83 à 3,41) [61]. Son emploi est présumé sans danger aux deuxième et troisième trimestres, sans pouvoir être recommandé en routine [6]. La SPILF exclut la femme enceinte du traitement présomptif [5]. Le CRAT (25 mars 2026) admet l'ivermectine dans les helminthiases **à tout terme** : aucun effet malformatif ou néonatal n'est retenu à ce jour ([page du CRAT](https://www.lecrat.fr/7600/)).
 - **Albendazole** : contre-indiqué pendant la grossesse et l'allaitement [55].
 - **Corticothérapie générale indispensable pendant la grossesse** (pemphigoïde de la grossesse, par exemple) : le PNDS prévoit le traitement de l'anguillulose si la patiente a voyagé en pays d'endémie [24]. Le moment et la molécule se discutent avec l'infectiologue en pesant le risque d'anguillulose maligne contre l'incertitude sur l'ivermectine au premier trimestre (avis d'auteur).
 - **Allaitement** : moins de 2 % de la dose passe dans le lait ; le RCP propose de ne traiter la mère qu'une semaine après la naissance [18], comme l'OMS [6] ; la SPILF retient une contre-indication pendant l'allaitement d'un enfant de moins d'un mois [5]. Une mère porteuse de HTLV-1 ne doit pas allaiter [5].

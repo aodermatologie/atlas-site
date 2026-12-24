@@ -186,7 +186,7 @@ Les mêmes erreurs de fermeture existent à l'autre bout du tube neural. Les zon
 
 | Zone | Signes cutanés | Lésions possibles | Conduite |
 | --- | --- | --- | --- |
-| **Cuir chevelu médian** | Nodule, tuméfaction, pertuis, collier ou touffe de cheveux [7] | Céphalocèle atrétique, hétérotopie méningée, sinus dermique, kyste dermoïde | IRM avant tout geste. Voir **Pathologies du cuir chevelu de l'enfant** |
+| **Cuir chevelu médian** | Nodule, tuméfaction, pertuis, collier ou touffe de cheveux [7] | Céphalocèle atrétique, hétérotopie méningée, sinus dermique, kyste dermoïde ; masse molle qui gonfle couché : voir « Sinus pericranii » | IRM avant tout geste. Voir **Pathologies du cuir chevelu de l'enfant** |
 | **Nez et glabelle** | Fossette ou pertuis de l'arête, poil qui en sort, nodule médian | Sinus dermique nasal, céphalocèle antérieure, gliome nasal [40] | IRM, puis ORL et neurochirurgien |
 | **Nuque et dos** | Mêmes marqueurs qu'en lombaire, sac cervical | LDM, sinus dermique, méningocèle | IRM de toute la moelle |
 

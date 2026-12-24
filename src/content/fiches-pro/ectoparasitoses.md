@@ -369,7 +369,7 @@ Les éléments distinctifs sans appel de référence relèvent de la sémiologie
 
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
-| **Punaises de lit** | Lésions au réveil, sur la peau laissée découverte la nuit (visage, cou, bras) ; souvent trois piqûres en ligne ou en triangle ; taches noires sur le matelas [28]. Voir la fiche Punaises de lit |
+| **Punaises de lit** | Lésions au réveil, sur la peau laissée découverte la nuit (visage, cou, bras) ; parfois trois piqûres en ligne ou en triangle, signe absent plus d'une fois sur deux et non spécifique ; taches noires sur le matelas [28]. Voir la fiche Punaises de lit |
 | **Gale** | Prurit nocturne de plusieurs semaines, entourage atteint, espaces interdigitaux, poignets, organes génitaux, sillons [28]. Voir la fiche Gale |
 | **Furoncle, abcès** | Bourbillon, douleur pulsatile, amélioration après drainage ; pas de mouvement ni d'orifice suintant qui persiste. Une myiase peut se surinfecter |
 | **Varicelle** | Fièvre, vésicules d'âges différents, cuir chevelu et muqueuses atteints, contage ; pas de point central |
@@ -391,7 +391,7 @@ Les éléments distinctifs sans appel de référence relèvent de la sémiologie
 Aucun traitement n'a été évalué par un essai de bonne qualité dans les piqûres de puces ou d'aoûtats, d'après les sources consultées. Le schéma ci-dessous est celui des revues [5, 6] et des AMM.
 
 - **Froid** : compresses froides sur les lésions [5].
-- **Dermocorticoïde fort (classe III)** : bétaméthasone à 0,05 %, 1 à 2 applications par jour sur les lésions. Les piqûres d'insectes et le prurigo parasitaire, une fois la cause traitée, figurent dans l'AMM ; remboursement à 65 % [58]. Quelques jours suffisent (avis). À éviter chez le nourrisson [58] : préférer une activité modérée (classe II).
+- **Dermocorticoïde fort (classe III)** : bétaméthasone à 0,05 %, 1 à 2 applications par jour sur les lésions. Les piqûres d'insectes et le prurigo parasitaire, une fois la cause traitée, figurent dans l'AMM ; remboursement à 65 % [58]. Quelques jours suffisent (avis). À éviter chez le nourrisson [58] : préférer une activité faible (classe I), comme l'hydrocortisone à 1 % ; le désonide (classe II) y est lui aussi déconseillé par sa notice. Voir « Prurigos ».
 - **Antihistaminique oral** : cétirizine 10 mg par jour à partir de 12 ans, 5 mg deux fois par jour de 6 à 12 ans [59]. L'AMM vise la rhinite allergique et l'urticaire chronique, non les piqûres. Bénéfice attendu modeste, surtout sur le sommeil.
 - **Corticoïde oral** : à réserver à une réaction bulleuse ou œdémateuse majeure, en cure courte (avis).
 - **Ongles courts**, vêtements couvrants, savon doux.
@@ -399,7 +399,7 @@ Aucun traitement n'a été évalué par un essai de bonne qualité dans les piq�
 ### Surinfection
 
 - Une lésion impétiginisée peu étendue (moins de 6 lésions, moins de 2 % de la surface corporelle) relève de la mupirocine, 2 à 3 applications par jour pendant 5 jours [60].
-- Forme étendue : 7 jours de pristinamycine ou de céfalexine chez l'adulte, d'amoxicilline-acide clavulanique ou de céfadroxil chez l'enfant [60].
+- Forme étendue : 7 jours de pristinamycine ou de céfalexine chez l'adulte, d'amoxicilline-acide clavulanique ou de céfalexine chez l'enfant (le céfadroxil, cité en 2019, n'existe plus qu'en gélule ; voir « Impétigo ») [60].
 - La HAS n'y associe pas d'antiseptique local : eau et savon suffisent [60].
 - Une traînée rouge partant d'une piqûre n'est pas toujours une lymphangite bactérienne : chercher la fièvre, la douleur et une adénopathie. Avec une escarre, penser à une rickettsiose.
 

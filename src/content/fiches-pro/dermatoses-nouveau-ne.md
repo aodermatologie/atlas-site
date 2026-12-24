@@ -112,7 +112,7 @@ Ces lésions se reconnaissent à l'œil chez un enfant qui tète bien, n'a pas d
 | État | Aspect | Fréquence et évolution |
 | --- | --- | --- |
 | **Grains de milium** | Papules blanches de 1 à 2 mm, nez, menton, front ; présentes dès la naissance, à la différence de l'acné [29] | 8 à 17 % [4, 32] ; disparaissent en quelques semaines |
-| **Perles d'Epstein** | Milium du palais, sur la ligne médiane, ou des gencives | 89 % dans une série indienne [33] |
+| **Perles d'Epstein** | Milium du palais, sur la ligne médiane ; aux gencives, on parle de nodules de Bohn ou de kystes de la lame dentaire | 89 % dans une série indienne [33] |
 | **Hyperplasie sébacée** | Points jaunes groupés du nez et de la lèvre supérieure | 35 à 43 % [4, 32] ; régresse en 2 à 3 mois [6] |
 
 ### Pustules et vésicules bénignes
@@ -360,7 +360,7 @@ Un purpura néonatal impose un hémogramme le jour même. Des papules et des nod
 | Étape | Examens |
 | --- | --- |
 | **Le jour même** | Hémogramme avec frottis et réticulocytes, groupe sanguin et test de Coombs direct, coagulation, bilan hépatique |
-| **Dans les 48 heures** | PCR du cytomégalovirus dans l'urine, avant 3 semaines de vie (voir la fiche « Infections à CMV : manifestations cutanéo-muqueuses ») ; sérologies de la mère et de l'enfant : syphilis, toxoplasmose, rubéole |
+| **Dans les 48 heures** | PCR du cytomégalovirus dans l'urine, avant 3 semaines de vie (voir la fiche « Infections à CMV : manifestations cutanéo-muqueuses ») ; sérologies de la mère et de l'enfant : syphilis (le jour même si elle est suspectée, fiche « Syphilis »), toxoplasmose, rubéole |
 | **Dans la semaine** | **Biopsie d'un nodule** avec immunohistochimie, échographie de l'abdomen, catécholamines urinaires |
 | **Selon le résultat** | Myélogramme, imagerie, oncologue pédiatre |
 
@@ -382,7 +382,7 @@ Une question trie presque tout : la lésion était-elle complète à la naissanc
 
 ### Trois pièges
 
-- **Angiome plan du front.** Le risque de syndrome de Sturge-Weber est plus élevé quand la tache couvre le front, la moitié du visage ou la ligne médiane. Adresser à l'ophtalmologiste et au neuropédiatre. Chez un nourrisson sans signe neurologique, l'IRM systématique n'est pas recommandée : normale, elle n'écarte pas l'atteinte cérébrale [58].
+- **Angiome plan du front.** Le risque de syndrome de Sturge-Weber est plus élevé quand la tache couvre le front, la moitié du visage ou la ligne médiane. Adresser à l'ophtalmologiste et au neuropédiatre. Chez un nourrisson sans signe neurologique, les textes s'opposent sur l'IRM. Le protocole national français la conseille dans le premier mois ; le consensus américain ne la fait pas de façon systématique, car normale, elle n'écarte pas l'atteinte cérébrale. Décision du centre expert : voir « Malformations capillaires (angiomes plans) » [58].
 - **« Hémangiome » avec chute des plaquettes.** Une masse violacée, dure et ecchymotique avec thrombopénie est un phénomène de Kasabach-Merritt. C'est une urgence. Dans une observation, les plaquettes se sont normalisées en une semaine après l'ajout du sirolimus au 8e jour ; propranolol, corticoïdes, vincristine et transfusions n'avaient pas suffi [59].
 - **« Hémangiome » dur, congénital, qui grossit vite ou s'ulcère.** Penser au fibrosarcome infantile : il imite une lésion vasculaire, y compris à l'échographie. La biopsie tranche [60].
 
@@ -397,7 +397,7 @@ La plupart des taches sont bénignes. Le nombre, la taille et la disposition rep
 | Tache | Aspect | Quand explorer | Fiche |
 | --- | --- | --- | --- |
 | **Tache mongolique** | Bleu-gris, plane, bas du dos et fesses | Taches **étendues, foncées ou hors du bas du dos** : maladie de surcharge, surtout gangliosidose à GM1 et maladie de Hurler [61] | Mélanocytoses dermiques |
-| **Nævus congénital** | Brun, bords nets, souvent pileux | **Deux nævus ou plus à la naissance**, ou taille adulte prévue de plus de 20 cm : avis dermatologique [56] ; IRM si deux ou plus [62] | Nævus congénital |
+| **Nævus congénital** | Brun, bords nets, souvent pileux | **Deux nævus ou plus à la naissance**, ou taille adulte prévue de plus de 20 cm : avis dermatologique [56] ; IRM à discuter à partir de deux [62] | Nævus congénital |
 | **Taches café-au-lait** | Brun clair, homogènes | 2 % des nouveau-nés en ont une [32]. Plusieurs taches : recompter à chaque visite | Taches café-au-lait |
 | **Taches brunes à collerette** | Petites, front, dos, fesses | Mélanose pustuleuse : aucune exploration | Aucune |
 | **Nappes ou tourbillons bruns en lignes** | Suit les lignes de Blaschko | Incontinentia pigmenti, mosaïcisme pigmentaire : examen neurologique et ophtalmologique | Incontinentia pigmenti |
@@ -415,7 +415,7 @@ La plupart des taches sont bénignes. Le nombre, la taille et la disposition rep
 
 ### Nævus congénital
 
-- **IRM unique du système nerveux central** chez l'enfant né avec au moins deux nævus, quels que soient leur taille et leur siège : anormale chez 21 % des enfants de la série de Londres. C'est le meilleur élément de pronostic neurologique [62].
+- **IRM unique du système nerveux central** : l'équipe de Londres la propose à tout enfant né avec au moins deux nævus, quels que soient leur taille et leur siège. Le PNDS français de 2021 décide au cas par cas, et les Pays-Bas (2026) au-delà de 20 cm ou dès trois nævus moyens : voir la fiche « Nævus congénital ». Elle était anormale chez 21 % des enfants de la série de Londres. C'est le meilleur élément de pronostic neurologique [62].
 - **Mélanome** : c'est pour ce risque que les grands nævus et les nævus multiples sont adressés au dermatologue ; un nævus unique de moins de 20 cm peut être suivi en ville [56].
 - **Érosions des premières semaines** : elles sont fréquentes sur les grands nævus ; un nodule qui grossit ou s'ulcère demande un avis rapide (proposition de la fiche).
 
@@ -468,7 +468,7 @@ Des anneaux rouges et squameux du visage chez un nourrisson de moins de 3 mois �
 - **À confondre** : dermatophytie, dermatite séborrhéique, érythème annulaire, syphilis, *cutis marmorata telangiectatica congenita*.
 - **Bilan de l'enfant** : **électrocardiogramme** chez tout nouveau-né de mère anti-SSA [16], hémogramme, transaminases. Le bloc auriculoventriculaire est définitif ; il touche 1 à 2 % des enfants de mère anti-SSA et impose un stimulateur deux fois sur trois [16].
 - **Traitement** : protection solaire stricte. Un dermocorticoïde est facultatif : dans 43 % des formes guéries sans séquelle, aucun traitement n'avait été donné. Un quart des enfants gardent des télangiectasies ou des troubles pigmentaires [15].
-- **Grossesses suivantes** : échographies du cœur fœtal au moins toutes les 2 semaines entre 16 et 24 semaines [16]. L'hydroxychloroquine prise pendant la grossesse est associée à moins de lupus néonatal cutané (rapport de cotes de 0,4) [69].
+- **Grossesses suivantes** : consultation spécialisée avant ou dès le début de la grossesse. La revue française de 2015 conseillait des échographies du cœur fœtal au moins toutes les 2 semaines entre 16 et 24 semaines [16]. L'hydroxychloroquine prise pendant la grossesse est associée à moins de lupus néonatal cutané (rapport de cotes de 0,4) [69]. L'intérêt de ces échographies en série est aujourd'hui très discuté, et l'hydroxychloroquine se propose surtout après un premier enfant avec bloc : voir la fiche « Lupus néonatal ».
 
 Voir la fiche « Lupus néonatal ».
 

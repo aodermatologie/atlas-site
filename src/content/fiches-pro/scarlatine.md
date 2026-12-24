@@ -229,7 +229,7 @@ Le diagnostic est clinique. La recherche du streptocoque dans la gorge confirme 
 | Rougeole | Toux, rhinite, conjonctivite ; signe de Köplik ; éruption maculopapuleuse avec intervalles de peau saine, débutant derrière les oreilles et descendante. Vérifier la vaccination. Signalement obligatoire [12, 19] |
 | Rubéole | Macules rosées débutant au visage, adénopathies douloureuses. Risque fœtal. Signalement obligatoire [12, 19] |
 | Mégalérythème épidémique (parvovirus B19) | Joues « souffletées », éruption en guirlandes du tronc et des membres, signes généraux discrets [12] |
-| Mononucléose infectieuse | Adolescent ou adulte jeune, asthénie, splénomégalie, syndrome mononucléosique. Éruption quasi constante si de l'amoxicilline est prise, à tort étiquetée allergie [12] |
+| Mononucléose infectieuse | Adolescent ou adulte jeune, asthénie, splénomégalie, syndrome mononucléosique. Éruption fréquente, mais non constante, si de l'amoxicilline est prise (fiche « Mononucléose infectieuse »), souvent étiquetée allergie trop vite [12] |
 | Exanthème maculopapuleux médicamenteux, DRESS | Prise d'un médicament dans les 21 jours, prurit, prédominance au tronc, hyperéosinophilie. Œdème du visage et atteinte viscérale : DRESS [12] |
 | Exanthème intertrigineux et flexural symétrique (SDRIFE, *baboon syndrome*) | Érythème fessier ou anogénital et des autres plis, symétrique, sans signe général, délai médian de 7 jours ; antibiotiques en cause dans plus de la moitié d'une série de 19 cas [33] |
 | Pharyngite à *Arcanobacterium haemolyticum* | Adolescent ou adulte jeune (médiane 16,5 ans) ; éruption dans plus de la moitié des cas publiés. Prévenir le laboratoire : ce germe n'est pas recherché en routine sur un prélèvement de gorge [34] |

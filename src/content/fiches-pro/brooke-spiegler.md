@@ -236,6 +236,7 @@ L'histologie confirme le type de tumeur et recherche une transformation maligne.
 | Cylindrome, spiradénome ou trichoépithéliome sporadique solitaire | Tumeur unique, pas d'antécédent familial ; 43 % des spiradénomes sporadiques ont une mutation somatique d'*ALPK1* [7, 37, 38] |
 | Syndrome de Birt-Hogg-Dubé | Fibrofolliculomes et trichodiscomes faciaux multiples ; gène *FLCN* (voir la fiche correspondante) [1] |
 | Sclérose tubéreuse de Bourneville | Angiofibromes faciaux, qui peuvent imiter des trichoépithéliomes ; gènes *TSC1* et *TSC2* [1] |
+| Syringomes | Petites papules des paupières inférieures, sans tumeur du cuir chevelu ; l'histologie tranche. Voir « Syringomes » |
 | Neurofibromatose de type 1 | Neurofibromes cutanés ; gène *NF1* ; confusion rapportée sur plusieurs générations d'une même famille [1, 29] |
 | Syndrome de Cowden | Trichilemmomes périauriculaires ; gène *PTEN* [1] |
 | Hypotrichose de Marie-Unna | Trichoépithéliomes faciaux multiples avec alopécie sévère ; gène *HR* [1] |

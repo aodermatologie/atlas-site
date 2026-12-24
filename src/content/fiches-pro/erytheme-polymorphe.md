@@ -123,7 +123,7 @@ Neuf cas publiés sur dix sont attribués à une infection [1]. La part de chaqu
 | **Herpès (HSV-1 plus que HSV-2)** | EP majeur, Europe : fraction attribuable de 29 % pour l'herpès récent, 17 % pour l'herpès récidivant [13]. EP récidivant de l'adulte : 71 % [27], 60 % [25], 23 % [22]. Enfant : 18 % [26] | Bouton de fièvre ou herpès génital, fessier ou autre dans les 3 à 14 jours ; cocardes petites, typiques, acrales ; bouche atteinte [7, 25] |
 | ***Mycoplasma pneumoniae*** | 33 des 133 EP hospitalisés à Créteil (25 %) [28]. EP majeur de l'enfant à Toronto : 61 % [29]. Rare dans les formes récidivantes [25] | Enfant et adulte jeune, hiver, toux, au moins deux muqueuses, lésions diffuses et atypiques [28] |
 | **Virus d'Epstein-Barr, cytomégalovirus, hépatite C, grippe** | Cas isolés, surtout dans la forme persistante [2, 24] | Fièvre, angine, adénopathies ; cytolyse. Voir « Mononucléose infectieuse » |
-| **Orf** | Cas isolés [30] | Nodule croûteux d'un doigt après contact avec un mouton ou une chèvre ; boucher, éleveur, fête religieuse. Voir « Orf » |
+| **Orf** | 7 à 18 % des orfs diagnostiqués, 2 à 4 semaines après la lésion, selon une revue de 2015 (fiche « Orf (ecthyma contagieux) ») [30] | Nodule croûteux d'un doigt après contact avec un mouton ou une chèvre ; boucher, éleveur, fête religieuse. Voir « Orf » |
 | **SARS-CoV-2** | Association probable, non quantifiée [1] | Lésions après les signes respiratoires, muqueuses peu touchées [1] |
 | **Vaccins** | Rare. Vaccins contre la Covid-19 : 90 cas publiés à la mi-2022 [31] | 1 à 30 jours après l'injection [31] ; première cause chez le nourrisson [26] |
 | **Médicaments** | 6 % des déclarations évaluables en France [5] ; fraction attribuable de 18 % dans l'EP majeur, contre 64 à 66 % dans le SJS et la NET [13] | Début 5 à 28 jours après l'introduction, aucune autre cause [5] |
@@ -320,7 +320,7 @@ L'IFD n'est pas spécifique : corps apoptotiques marqués, C3 granuleux à la jo
 | **Aphtose** | Ulcérations rondes à fond jaune et halo rouge, sans phase bulleuse ni atteinte du versant externe des lèvres ; peau normale. Voir « Aphtes » |
 | **Éruption polymorphe solaire** | Lésions prurigineuses, y compris en cocarde, quelques heures à 2 jours après une exposition, zones découvertes, muqueuses intactes [51]. Voir « Lucite estivale bénigne et lucite polymorphe » |
 | **Syphilis secondaire** | Lésions des paumes, des plantes et des organes génitaux, évolution de plusieurs semaines, plasmocytes à l'histologie [42]. Sérologie au moindre doute |
-| **Syndrome pied-main-bouche de l'adulte** | Vésicules ovales des paumes et des plantes, contage ; PCR entérovirus |
+| **Syndrome pieds-mains-bouche de l'adulte** | Vésicules ovales des paumes et des plantes, contage ; PCR entérovirus |
 
 ## Complications et séquelles | Rares dans l'EP herpétique, fréquentes après une forme à mycoplasme
 

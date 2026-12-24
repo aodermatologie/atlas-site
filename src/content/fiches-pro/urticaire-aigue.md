@@ -281,7 +281,7 @@ L'urticaire aiguë guérissant spontanément en quelques jours, le traitement vi
 | --- | --- | --- | --- |
 | Desloratadine (Aerius et génériques) | Solution buvable 0,5 mg/ml ; comprimé 5 mg | Plus de 1 an | 1-5 ans : 1,25 mg (2,5 ml) ; 6-11 ans : 2,5 mg (5 ml) ; 12 ans et plus : 5 mg, une prise par jour |
 | Cétirizine (Zyrtec, Virlix) | Gouttes 10 mg/ml ; comprimé 10 mg | 2 ans | 2-6 ans : 2,5 mg (5 gouttes) 2 fois par jour ; 6-12 ans : 5 mg 2 fois par jour ; plus de 12 ans : 10 mg 1 fois par jour. Indication libellée « urticaire chronique idiopathique » |
-| Bilastine (Bilaska, Inorial) | Solution buvable 2,5 mg/ml ; comprimés 10 et 20 mg | 2 ans et 15 kg | 2-11 ans et au moins 15 kg : 10 mg ; plus de 12 ans : 20 mg ; à jeun (1 heure avant ou 2 heures après un repas) |
+| Bilastine (Bilaska, Inorial) | Comprimés orodispersibles 10 mg, comprimés 20 mg (solution buvable : arrêt de commercialisation déclaré le 25/10/2026) | 2 ans et 15 kg | 2-11 ans et au moins 15 kg : 10 mg ; plus de 12 ans : 20 mg ; à jeun (1 heure avant ou 2 heures après un repas) |
 | Lévocétirizine (Xyzall) | Comprimé 5 mg | 6 ans | 5 mg 1 fois par jour |
 | Ébastine (Kestin) | Comprimé 10 mg, lyophilisat 10 mg | Plus de 12 ans | 10 mg 1 fois par jour |
 | Fexofénadine (Telfast) | Comprimé 180 mg | Plus de 12 ans | 180 mg 1 fois par jour ; indication libellée « prurit au cours de l'urticaire chronique » |
@@ -355,7 +355,7 @@ Sources : RCP de la base de données publique des médicaments consultés le 19 
 ### Enfant
 
 - Les antihistaminiques de 1re génération ne sont pas recommandés en première intention chez l'enfant, du fait de leur profil de sécurité et de leur effet délétère sur les performances scolaires ; la bilastine, la cétirizine, la desloratadine, la fexofénadine, la lévocétirizine, la loratadine et la rupatadine ont une efficacité et une sécurité démontrées chez l'enfant [1].
-- En France, les formes pédiatriques autorisées sont la desloratadine en solution buvable dès 1 an, la cétirizine en gouttes dès 2 ans, la bilastine en solution buvable dès 2 ans et 15 kg, la lévocétirizine en comprimé dès 6 ans [13]. Parmi les antihistaminiques de 2e génération dont les RCP ont été consultés, aucun n'est autorisé avant 1 an (sécurité et efficacité de la desloratadine non établies avant 1 an) [13] ; la sécurité de l'hydroxyzine n'est pas établie avant 12 mois [62].
+- En France, les formes pédiatriques autorisées sont la desloratadine en solution buvable dès 1 an, la cétirizine en gouttes dès 2 ans, la bilastine 10 mg orodispersible dès 2 ans et 15 kg, à dissoudre dans l'eau avant 6 ans (la solution buvable n'est plus commercialisée depuis octobre 2026), la lévocétirizine en comprimé dès 6 ans [13]. Parmi les antihistaminiques de 2e génération dont les RCP ont été consultés, aucun n'est autorisé avant 1 an (sécurité et efficacité de la desloratadine non établies avant 1 an) [13] ; la sécurité de l'hydroxyzine n'est pas établie avant 12 mois [62].
 - Les corticoïdes ne sont qu'une mesure très restreinte chez l'enfant [1].
 - Chez le nourrisson et le jeune enfant, une urticaire au cours d'une infection virale traitée par antibiotique est le plus souvent d'origine infectieuse ; l'étiquette d'allergie aux bêtalactamines doit être évitée sans test de provocation [5, 16, 17].
 - Le diagnostic différentiel comprend chez l'enfant l'urticaire multiforme, l'œdème aigu hémorragique du nourrisson, la réaction de type maladie sérique et l'érythème polymorphe (voir Diagnostic) [18, 21, 22].

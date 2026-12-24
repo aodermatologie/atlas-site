@@ -1,5 +1,5 @@
 ---
-titre: "Acrosyndromes vasculaires (Raynaud, érythermalgie, engelures)"
+titre: "Acrosyndromes vasculaires"
 famille: autres
 statut: brouillon
 chapo: "Un acrosyndrome vasculaire est un trouble circulatoire des extrémités (doigts, orteils, parfois nez, oreilles, mamelons), classé selon son caractère paroxystique ou permanent et selon l'existence de lésions trophiques."
@@ -19,7 +19,7 @@ misAJour: 2026-12-17
 - Le bosentan réduit le nombre de nouveaux ulcères digitaux de la sclérodermie (AMM européenne) mais n'accélère pas leur cicatrisation [12, 13].
 - Une ischémie digitale permanente est une urgence ; ses causes principales sont l'embolie d'origine cardiaque (18 %), la sclérodermie systémique (16 %), les formes idiopathiques (12 %), la maladie de Buerger (9 %), les causes iatrogènes (9 %) et les cancers (6 %) [7, 14].
 - L'érythermalgie associe des accès d'extrémités rouges, chaudes et douloureuses soulagés par le froid ; elle impose de rechercher un syndrome myéloprolifératif (sensible à l'aspirine) et, chez l'enfant ou en cas de forme familiale, une mutation de SCN9A [1, 15, 16].
-- Les engelures sont des lésions érythémato-violacées acrales persistant plus de 24 heures, survenant à la saison froide ; la persistance hors saison froide chez une femme doit faire rechercher un lupus engelure [17, 18]. Des engelures précoces, mutilantes ou familiales chez l'enfant font évoquer une interféronopathie (TREX1, STING1) [19, 20].
+- Les engelures sont des lésions érythémato-violacées acrales persistant plus de 24 heures, survenant à la saison froide ; la persistance hors saison froide chez une femme doit faire rechercher un lupus engelure [17, 18]. Des engelures précoces, mutilantes ou familiales chez l'enfant font évoquer une interféronopathie (TREX1, STING1, SAMHD1) [19, 20]. Voir « Aicardi-Goutières (syndrome d') ».
 - L'acrocyanose est permanente, symétrique, indolore et bénigne ; elle est fréquente dans l'anorexie mentale (21 à 40 % à l'examen) [21].
 
 ## Définition, classification, épidémiologie, histoire naturelle
@@ -258,7 +258,7 @@ Les critères plus anciens de LeRoy et Medsger (1992) exigent en outre des pouls
 | Ischémie digitale permanente | En urgence : écho-Doppler artériel si atteinte proximale suspectée ; recherche d'une cardiopathie emboligène ; NFS-plaquettes ; cryoglobulinémie, anticorps antiphospholipides ; recherche d'un cancer si âge supérieur à 50 ans ou thrombocytose | Causes curables : embolie, atteinte des gros troncs, cancer [3, 14, 45] |
 | Érythermalgie | NFS-plaquettes et recherche d'un syndrome myéloprolifératif ; glycémie ; exploration des petites fibres ; génotypage SCN9A si début précoce ou forme familiale | Formes secondaires et héréditaires [15, 22, 39] |
 | Engelures | Selon le contexte : anticorps antinucléaires, cryoglobulines, agglutinines froides, anticorps antiphospholipides, NFS ; biopsie avec immunofluorescence directe si forme atypique ou persistante | Lupus engelure, cryopathie, hémopathie ; 37 % des patients de la série Mayo avaient au moins une anomalie biologique, cryoglobulines toujours négatives (53 testés) [18, 28, 51] |
-| Engelures de l'enfant précoces, mutilantes ou familiales | Signature interféron, séquençage TREX1, STING1 | Interféronopathies [19, 20] |
+| Engelures de l'enfant précoces, mutilantes ou familiales | Signature interféron, séquençage TREX1, STING1, SAMHD1 ; examen neurologique et des yeux | Interféronopathies [19, 20]. Voir « Aicardi-Goutières (syndrome d') » |
 | Acrocyanose essentielle | Aucun | Affection bénigne [1] |
 
 ### Histologie
@@ -385,7 +385,7 @@ Les inhibiteurs calciques dihydropyridiniques restent le traitement de fond de p
 | --- | --- | --- | --- |
 | Nifédipine à libération prolongée | 30 mg/j dans la sclérodermie (−30 % de crises) [8] ; schéma britannique : 10 mg × 2/j, paliers de 10 mg jusqu'à 40 mg × 2/j [46] | Méta-analyse Cochrane (38 essais, 982 patients) : −6,13 crises par semaine (−2,93 en excluant un essai aberrant), preuve de qualité modérée [75] ; méta-analyse en réseau du Raynaud secondaire : efficace sur la fréquence et la sévérité, preuve faible, tolérance moindre (IRR 3,13) [76] ; 1re intention EULAR dans la sclérodermie [9, 77] | Hors AMM : Adalate 10 mg, seule nifédipine indiquée dans le Raynaud, n'est plus commercialisée depuis janvier 2020 [10] ; les formes LP 30 mg sont indiquées dans l'HTA et l'angor [11] |
 | Amlodipine | 5 mg/j, puis 10 mg/j après 7 à 14 jours si inefficace et bien toléré [46] | Classe des inhibiteurs calciques [75] | Hors AMM |
-| Diltiazem | Non précisée | Quelques données favorables ; le vérapamil n'est pas recommandé [46] | Hors AMM |
+| Diltiazem | Non précisée | Quelques données favorables ; le vérapamil n'est pas recommandé [46] | Hors AMM. **Contre-indiqué avec la nifédipine** [90] |
 | Sildénafil, tadalafil (inhibiteurs de la PDE5) | Sildénafil 20 mg/j pendant 1 à 2 semaines, puis jusqu'à 20 mg × 3/j [46] | Méta-analyse de 6 essais (Raynaud secondaire) : RCS −0,46, crises −0,49 par jour, durée −14,6 minutes [78] ; méta-analyse en réseau : efficaces sur fréquence, sévérité et durée, tolérance moindre (IRR 3,30) [76] ; à considérer selon EULAR [9] | Hors AMM ; alternative en cas d'échec ou d'intolérance des inhibiteurs calciques [8] |
 | Losartan | 50 mg/j, maximum 100 mg/j ; contrôler la fonction rénale [46] | Essai randomisé de 52 patients contre nifédipine 40 mg/j : réduction plus importante de la sévérité [79] | Hors AMM ; en cas d'intolérance aux inhibiteurs calciques [8] |
 | Fluoxétine | 10 mg/j pendant 1 semaine, puis 20 mg/j [46] | Essai croisé de 53 patients contre nifédipine 40 mg/j, bénéfice surtout chez la femme et dans le Raynaud primaire [80] ; méta-analyse en réseau : efficace sur la sévérité, preuve très faible [76] | Hors AMM ; alternative citée par le PNDS [8] |
@@ -500,7 +500,7 @@ Bléomycine, cisplatine, interféron, inhibiteurs de tyrosine kinase, amphétami
 - **Engelures.** Garder pieds et mains chauds et secs pendant la saison froide [28].
 - **Dépistage familial.** Proposer un conseil génétique en cas d'érythermalgie héréditaire (SCN9A) ou de lupus engelure familial (TREX1), de transmission autosomique dominante [16, 19].
 
-## Références | 89 références
+## Références | 90 références
 1. Collège des enseignants de médecine vasculaire et de chirurgie vasculaire. Item 327 : phénomène de Raynaud [support de cours, Internet]. Université médicale virtuelle francophone ; 2010-2011 [consulté le 16 décembre 2026]. [Lien](https://archives.uness.fr/sites/campus-unf3s-2014/medecine-vasculaire/enseignement/vasculaire_327/site/html/cours.pdf)
 2. Garner R, Kumari R, Lanyon P, Doherty M, Zhang W. Prevalence, risk factors and associations of primary Raynaud's phenomenon: systematic review and meta-analysis of observational studies. BMJ Open. 2015;5(3):e006389. doi:10.1136/bmjopen-2014-006389. PMID: 25776043. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25776043/)
 3. Haque A, Hughes M. Raynaud's phenomenon. Clin Med (Lond). 2020;20(6):580-587. doi:10.7861/clinmed.2020-0754. PMID: 33199324. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33199324/) ; [texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC7687329/)
@@ -590,3 +590,4 @@ Bléomycine, cisplatine, interféron, inhibiteurs de tyrosine kinase, amphétami
 87. Yang X, Perez OA, English JC. Successful treatment of perniosis with hydroxychloroquine. J Drugs Dermatol. 2010;9(10):1242-6. PMID: 20941949. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20941949/)
 88. Drugs and Lactation Database (LactMed) [Internet]. Nifedipine. Bethesda (MD) : National Institute of Child Health and Human Development ; 2006-. Révision du 15 novembre 2025 [consulté le 16 décembre 2026]. PMID: 30000106. [Lien](https://www.ncbi.nlm.nih.gov/books/NBK501047/)
 89. Institut national de recherche et de sécurité (INRS). Tableau n° 69 du régime général : affections provoquées par les vibrations et chocs transmis par certaines machines-outils, outils et objets et par les chocs itératifs du talon de la main sur des éléments fixes [Internet]. Création : décret du 15 juillet 1980 ; dernière mise à jour : décret du 24 septembre 2026 [consulté le 16 décembre 2026]. [Lien](https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG%2069)
+90. Base de données publique des médicaments. Résumé des caractéristiques du produit, consulté le 23 décembre 2026 : [diltiazem Viatris 60 mg](https://base-donnees-publique.medicaments.gouv.fr/medicament/64285537/extrait).

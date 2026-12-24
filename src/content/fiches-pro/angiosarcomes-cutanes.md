@@ -1,5 +1,5 @@
 ---
-titre: Angiosarcomes cutanés
+titre: "Angiosarcomes cutanés"
 famille: tumeurs
 statut: brouillon
 chapo: Sarcome vasculaire agressif, développé aux dépens de l'endothélium, qui touche surtout le cuir chevelu et le visage du sujet âgé, la peau irradiée après un cancer du sein et les membres lymphœdémateux (syndrome de Stewart-Treves). Souvent pris pour une ecchymose banale, il est diagnostiqué tard, récidive localement dans près d'un cas sur deux et relève toujours d'une RCP sarcomes du réseau NETSARC.
@@ -168,7 +168,7 @@ Le diagnostic est histologique ; il doit être posé avant tout traitement, puis
 | Marqueur | Résultat dans l'angiosarcome | Intérêt |
 | --- | --- | --- |
 | CD31 | Positif membranaire (80 %) | Sensible, pas totalement spécifique |
-| ERG | Positif nucléaire | Marqueur endothélial le plus sensible et le plus spécifique |
+| ERG | Positif nucléaire | Marqueur endothélial le plus sensible et le plus spécifique. Piège : positivité plus faible dans 90 % des histiocytofibromes [62] |
 | CD34 | Positif dans 63 % | Moins sensible |
 | FLI1 | Positif | Lignée endothéliale |
 | D2-40 (podoplanine) | Positif dans 43 % | Différenciation lymphatique |
@@ -380,7 +380,7 @@ L'angiosarcome est l'un des sarcomes les plus chimiosensibles [8]. Il n'existe p
 - **Dépistage familial** : sans objet en dehors des rares syndromes génétiques associés (neurofibromatose, syndrome de Maffucci, syndrome de Klippel-Trenaunay) [8].
 - **Accompagnement** : les soins de support et palliatifs font partie de l'équipe pluridisciplinaire qui prend en charge l'angiosarcome [8].
 
-## Références | 61 références
+## Références | 62 références
 
 1. Vogt T, Müller CSL, Melchior P, Rübe C, Ugurel S, Schimming TT, et al. S1-Guideline Cutaneous Angiosarcomas - Update 2021. J Dtsch Dermatol Ges. 2021;19(12):1801-1812. doi:10.1111/ddg.14524. PMID: 34821470. [Lien](https://pubmed.ncbi.nlm.nih.gov/34821470/)
 2. Albores-Saavedra J, Schwartz AM, Henson DE, Kostun L, Hart A, Angeles-Albores D, et al. Cutaneous angiosarcoma. Analysis of 434 cases from the Surveillance, Epidemiology, and End Results Program, 1973-2007. Ann Diagn Pathol. 2011;15(2):93-7. doi:10.1016/j.anndiagpath.2010.07.012. PMID: 21190880. [Lien](https://pubmed.ncbi.nlm.nih.gov/21190880/)
@@ -443,3 +443,4 @@ L'angiosarcome est l'un des sarcomes les plus chimiosensibles [8]. Il n'existe p
 59. Serani S. Immunotherapy for angiosarcoma: promising results for scalp and face tumors. AJMC (American Journal of Managed Care), 26 juillet 2024 (compte rendu de presse médicale des résultats de l'essai Alliance A091902, ASCO 2024). [AJMC](https://ajmc.com/view/immunotherapy-for-angiosarcoma-promising-results-for-scalp-and-face-tumors)
 60. Chow W, Amaya CN, Rains S, Chow M, Dickerson EB, Bryan BA. Growth Attenuation of Cutaneous Angiosarcoma With Propranolol-Mediated β-Blockade. JAMA Dermatol. 2015;151(11):1226-9. doi:10.1001/jamadermatol.2015.2554. PMID: 26375166. [Lien](https://pubmed.ncbi.nlm.nih.gov/26375166/)
 61. Embaby A, Heinhuis KM, IJzerman NS, Koenen AM, van der Kleij S, Hofland I, et al. Propranolol monotherapy in angiosarcoma - A window-of-opportunity study (PropAngio). Eur J Cancer. 2024;202:113974. doi:10.1016/j.ejca.2024.113974. PMID: 38452721. [Lien](https://pubmed.ncbi.nlm.nih.gov/38452721/)
+62. Yamada Y, Ichiki T, Susuki Y, Yamada-Nozaki Y, Tateishi Y, Furue M, et al. Diagnostic utility of ERG immunostaining in dermatofibroma. J Clin Pathol. 2023;76(8):536-540. doi:10.1136/jclinpath-2022-208158. PMID: 35318257. [Lien](https://pubmed.ncbi.nlm.nih.gov/35318257/)

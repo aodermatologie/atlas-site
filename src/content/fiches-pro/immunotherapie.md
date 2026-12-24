@@ -253,7 +253,7 @@ Le prurit est l'une des toxicités cutanées les plus fréquentes ; il est isol�
 | Grade (CTCAE v5.0) | Conduite de l'EADV [1] | Immunothérapie |
 | --- | --- | --- |
 | 1 | Émollient sans parfum ; dermocorticoïde très fort ou fort (classe IV ou III) sur les zones atteintes ; antihistaminique non sédatif (cétirizine 10 mg ou loratadine 10 mg/j) | Poursuivre |
-| 2 | Idem ; remplacer l'antihistaminique par la gabapentine (100 à 300 mg, 3 fois par jour) ou la prégabaline (50 à 100 mg, 3 fois par jour), à dose progressive | Poursuivre |
+| 2 | Idem ; remplacer l'antihistaminique par la gabapentine (100 à 300 mg, 3 fois par jour) ou la prégabaline (50 à 100 mg, 3 fois par jour), à dose progressive, en commençant bas : 100 à 300 mg le soir pour la première, 25 à 75 mg le soir pour la seconde (voir « Prurit chronique et prurigo nodulaire ») | Poursuivre |
 | 2 persistant | Aprépitant (125 mg à J1, 80 mg à J3 et J5 ; niveau V, grade C) ou omalizumab 300 mg toutes les 4 semaines (niveau IV, grade B) | Poursuivre |
 | 3 | Prednisone 0,5 à 1 mg/kg/j sur 14 jours dégressifs, gabapentinoïde ; omalizumab en cas d'échec | Suspendre jusqu'au grade ≤ 1 |
 
@@ -341,7 +341,7 @@ La pemphigoïde est rare, mais elle conduit à l'arrêt définitif de l'immunoth
 | 4 | Hospitalisation (réanimation ou centre de brûlés), méthylprednisolone intraveineuse 1 à 2 mg/kg/j | Arrêt |
 
 - **Traitements d'épargne cités par l'EADV** : tétracycline, nicotinamide, dapsone, méthotrexate, omalizumab, rituximab [1].
-- **Dupilumab** (hors AMM) : dans une série de 17 patients, 75 % de réponses complètes et 12 % de réponses partielles parmi les 16 traités pour une pemphigoïde active, première réponse en 19,5 jours en médiane, sans effet indésirable [40]. La page de l'EMA consacrée à Dupixent, consultée en décembre 2026, ne mentionne pas la pemphigoïde bulleuse parmi ses indications [41].
+- **Dupilumab** (hors AMM) : dans une série de 17 patients, 75 % de réponses complètes et 12 % de réponses partielles parmi les 16 traités pour une pemphigoïde active, première réponse en 19,5 jours en médiane, sans effet indésirable [40]. La page de l'EMA consacrée à Dupixent, consultée en décembre 2026, ne mentionne pas la pemphigoïde bulleuse parmi ses indications [41] ; le laboratoire a retiré sa demande européenne le 24 juin 2026 (fiche « Pemphigoïde bulleuse »).
 - **Reprise de l'immunothérapie** : dans une revue de cas, 18 patients l'ont reprise ; 22 % ont rechuté, surtout après une forme sévère, avec atteinte muqueuse, ou avec la même molécule [42].
 - **Autres dermatoses bulleuses** : sur 319 cas publiés, pemphigoïde bulleuse 80 %, lichen plan pemphigoïde 11 %, pemphigoïde des muqueuses 3 %, pemphigus 2 %, dermatose à IgA linéaire 2 % [43].
 - Critères, traitement et suivi détaillés : voir la fiche Pemphigoïde bulleuse.

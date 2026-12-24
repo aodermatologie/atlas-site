@@ -73,7 +73,7 @@ Série prospective de 300 patients d'un hôpital universitaire thaïlandais, d'�
 | Hémangiome | 4 % |
 | Psoriasis | 3,3 % |
 | Impétigo | 3 % |
-| Syndrome pied-main-bouche | 2,3 % |
+| Syndrome pieds-mains-bouche | 2,3 % |
 | Acrodermatite entéropathique ; épidermolyse staphylococcique | 2 % chacune |
 | Histiocytose langerhansienne ; gale | 1,7 % chacune |
 | Purpura rhumatoïde | 1,3 % |
@@ -239,7 +239,7 @@ Une bulle ou une ulcération n'est jamais une irritation banale. L'état génér
 | **Impétigo bulleux** | Bulles flasques, érosions en collerette, croûtes jaunes ; enfant en bon état | Prélever, lavage à l'eau et au savon, antibiotique local ou oral | Impétigo |
 | **Épidermolyse staphylococcique (SSSS)** | Rougeur douloureuse des plis et du visage, décollement superficiel au frottement, fièvre possible | Hospitalisation, sauf décollement limité chez un enfant en bon état ; antibiotique, voir « Antibiotiques » | Épidermolyse staphylococcique aiguë |
 | **Herpès** | Vésicules groupées, érosions à bord en arcs, douleur | PCR sur le fond d'une vésicule. **Avant 1 mois : urgence**, hospitalisation et aciclovir sans attendre | Herpès néonatal ; Herpès cutanéo-muqueux |
-| **Syndrome pied-main-bouche** | Vésicules et érosions des fesses, des mains, des pieds et de la bouche ; forme étendue chez 41,5 % de 89 enfants français [29] | Soins locaux, surveillance de l'hydratation | Aucune |
+| **Syndrome pieds-mains-bouche** | Vésicules et érosions des fesses, des mains, des pieds et de la bouche ; forme étendue chez 41,5 % de 89 enfants français [29] | Soins locaux, surveillance de l'hydratation | Aucune |
 | **Ecthyma gangrenosum** | Tache purpurique, bulle hémorragique, puis ulcération noire à halo rouge | **Urgence** : hémocultures, numération, antibiotique contre *Pseudomonas aeruginosa* | Ecthyma gangrenosum |
 | **Laxatif au séné** | Rougeur puis bulles des fesses, une quinzaine d'heures après l'ingestion [30] | Arrêt, change répété, pâte protectrice | Aucune |
 | **Hémangiome ulcéré** | Plaque rouge, parfois discrète, ulcération très douloureuse | Voir « Hémangiome ulcéré » | Hémangiomes infantiles |
@@ -444,13 +444,13 @@ Les antiseptiques et les antibiotiques ne font pas partie du traitement d'une ir
 | Situation | Traitement | Alternative |
 | --- | --- | --- |
 | **Anite streptococcique**, test rapide positif | **Amoxicilline-acide clavulanique 80 mg/kg/j** en 2 ou 3 prises, maximum 3 g/j, **10 jours** | Cefpodoxime 8 mg/kg/j en 2 prises, maximum 400 mg/j, 10 jours |
-| **Impétigo localisé** : moins de 2 % de la surface corporelle et moins de 5 lésions | Mupirocine, 3 fois par jour, 7 jours | Acide fusidique, 3 fois par jour, 7 jours |
+| **Impétigo localisé** : moins de 2 % de la surface corporelle et moins de 6 lésions, sans extension rapide | Eau et savon, puis mupirocine 2 à 3 fois par jour, **5 jours** ([HAS, juillet 2024](https://www.has-sante.fr/jcms/p_3282449/fr/choix-et-durees-d-antibiotherapies-prise-en-charge-de-l-impetigo-de-l-adulte-et-de-l-enfant)) ; la mise au point de 2024 indique 3 fois par jour, 7 jours | Acide fusidique, 3 fois par jour, 7 jours |
 | **Impétigo étendu** : plus de 5 sites, extension rapide ou immunodépression | Amoxicilline-acide clavulanique 80 mg/kg/j, 7 jours | Céfalexine 50 mg/kg/j en 2 prises, 7 jours |
 | **Épidermolyse staphylococcique**, décollement de moins de 20 %, signes généraux modérés ou absents | Amoxicilline-acide clavulanique 80 mg/kg/j, 10 jours | Céfalexine 50 mg/kg/j, 7 à 10 jours |
 
 - **Pourquoi pas l'amoxicilline seule dans l'anite.** Les récidives atteignent 37,4 % après pénicilline ou amoxicilline. Le rapport de cotes est de 2,4 face à un antibiotique résistant aux bêtalactamases (intervalle de confiance à 95 % : 1,2 à 4,8) [12]. Ce sont surtout des études rétrospectives.
 - **Allergie grave aux bêtalactamines** : la mise au point ne donne pas d'alternative propre à l'anite. Demander un avis.
-- **Autorisation** : certaines molécules proposées n'ont pas d'AMM dans les infections cutanées de l'enfant [11].
+- **Autorisation** : l'amoxicilline-acide clavulanique a l'AMM dans les infections de la peau et des tissus mous de l'enfant, à 40 à 80 mg/kg/j en 3 prises ([RCP d'Augmentin enfants](https://base-donnees-publique.medicaments.gouv.fr/medicament/66853013/extrait)). Le cefpodoxime n'est pas autorisé pour la peau chez l'enfant : hors AMM. D'autres molécules proposées sont aussi hors AMM [11].
 - **Récidive** : refaire le test, examiner la gorge de l'enfant et de la famille, rappeler le lavage des mains avant et après le change.
 
 ### Stratégie par paliers

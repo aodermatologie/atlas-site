@@ -61,8 +61,8 @@ La fréquence réelle est inconnue ; les chiffres dépendent du recrutement et d
 | Teigne, toutes formes | 0,2 % ; 4,2 % des enfants | Séries anciennes, citées par une revue de 2024 [14] |
 | Kérion | 13/19 (68 %) | Série prospective turque, 2012-2013, un seul centre [7] |
 | Tinea pedis | 37/212 (17 %) : 35 % pour *T. mentagrophytes*, 7 % pour *T. rubrum* ; 4,6 % des adultes dans une série ancienne | Consultation danoise, sur 2 ans, ide des mains seulement [20] ; série ancienne citée par une revue [14] |
-| Dermite de stase | Environ 37 % | Chiffre répété par les revues ; étude d'origine non retrouvée [4, 5, 16] |
-| Eczéma de contact surajouté à une dermite de stase | Environ deux tiers | Estimation non référencée [5] |
+| Dermite de stase | Environ 37 % | Chiffre répété par les revues ; étude d'origine non retrouvée [4, 5, 16]. Deux revues donnent 37 à 44 % pour autre chose : la part des porteurs d'ulcère de jambe qui ont une dermite de stase [46, 47]. Une confusion est possible |
+| Eczéma de contact surajouté à une dermite de stase | 46,7 % | Malades adressés pour des tests, réseau nord-américain, 2001-2016 [48]. Une revue écrit « environ deux tiers », sans source [5] |
 | Allergie de contact au nickel, enfant | 15/30 (50 %) | Enfants sélectionnés sur une dermatite ombilicale ou du poignet, ou des antécédents familiaux [21] |
 | Molluscum contagiosum | 34/696 (4,9 %) pour la réaction de type Gianotti-Crosti | Série rétrospective de dermatologie pédiatrique [12] |
 
@@ -353,7 +353,7 @@ Traiter la cause est la mesure principale. Ce principe est commun à toutes les 
 
 > [!PRECAUTION] Les infections fongiques, bactériennes, virales et parasitaires primitives et les lésions ulcérées contre-indiquent le dermocorticoïde [43]. L'appliquer sur l'éruption à distance, pas seul sur le foyer. Exception encadrée : l'association locale antifongique et corticoïde pendant environ 7 jours dans les teignes très inflammatoires, proposée par la recommandation allemande [3].
 
-**Molluscum et corticoïde.** Les auteurs divergent. Pour les uns, le corticoïde peut freiner la réponse antivirale : le limiter aux enfants gênés, en cure courte [19]. Dans la série la plus large, le nombre de molluscums augmentait à 3 mois chez 23,4 % des enfants dont la dermatite était traitée par corticoïde, contre 33,3 % des enfants non traités, ce qui plaide pour traiter l'eczéma prurigineux [12]. Cette comparaison est rétrospective et non randomisée.
+**Molluscum et corticoïde.** Les auteurs divergent. Pour les uns, le corticoïde peut freiner la réponse antivirale : le limiter aux enfants gênés, en cure courte [19]. Dans la série la plus large, le nombre de molluscums augmentait à 3 mois chez 23,4 % des enfants dont la dermatite était traitée par corticoïde, contre 33,3 % des enfants non traités, ce qui plaide pour traiter l'eczéma prurigineux [12]. Cette comparaison est rétrospective et non randomisée. En juillet 2026, la [Société française de dermatologie](https://www.sfdermato.org/upload/presse/260721014940_sfd-cp-molluscum-contagiosum-enfant-vdef.pdf) a pris position : traiter l'eczéma, dermocorticoïde compris, qui ne favorise pas la dissémination (fiche « Molluscum contagiosum »).
 
 ## Traitements systémiques | Corticothérapie courte dans les formes étendues
 
@@ -418,7 +418,7 @@ Le traitement du foyer et celui de l'inflammation commencent en même temps ; au
 - **Nickel** : éviter les bijoux fantaisie et les boucles de ceinture nickelées en cas d'allergie prouvée [21].
 - **Allergène identifié** : remettre au patient la liste des produits à éviter [25, 33].
 
-## Références | 45 références
+## Références | 48 références
 
 1. Ilkit M, Durdu M, Karakaş M. Cutaneous id reactions: a comprehensive review of clinical manifestations, epidemiology, etiology, and management. Crit Rev Microbiol. 2012;38(3):191-202. doi:10.3109/1040841X.2011.645520. PMID: 22300403. [Lien](https://pubmed.ncbi.nlm.nih.gov/22300403/)
 2. Kaaman T, Torssander J. Dermatophytid: a misdiagnosed entity? Acta Derm Venereol. 1983;63(5):404-8. PMID: 6197839. [Lien](https://medicaljournalssweden.se/actadv/article/view/8131)
@@ -465,3 +465,6 @@ Le traitement du foyer et celui de l'inflammation commencent en même temps ; au
 43. Diprosone 0,05 %, crème : résumé des caractéristiques du produit [Internet]. Base de données publique des médicaments ; page mise à jour le 30 novembre 2026 [consulté le 22 décembre 2026]. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/61938997/extrait)
 44. Hussain I, Muzaffar F, Rashid T, Ahmad TJ, Jahangir M, Haroon TS. A randomized, comparative trial of treatment of kerion celsi with griseofulvin plus oral prednisolone vs. griseofulvin alone. Med Mycol. 1999;37(2):97-9. PMID: 10361264. [Lien](https://pubmed.ncbi.nlm.nih.gov/10361264/)
 45. Cortancyl 20 mg, comprimé sécable : résumé des caractéristiques du produit [Internet]. Base de données publique des médicaments ; page mise à jour le 30 novembre 2026 [consulté le 22 décembre 2026]. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/62390849/extrait)
+46. Yosipovitch G, Nedorost ST, Silverberg JI, Friedman AJ, Canosa JM, Cha A. Stasis Dermatitis: An Overview of Its Clinical Presentation, Pathogenesis, and Management. Am J Clin Dermatol. 2023;24(2):275-286. doi:10.1007/s40257-022-00753-5. PMID: 36800152. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9968263/)
+47. Silverberg J, Jackson JM, Kirsner RS, Adiri R, Friedman G, Gao XH, et al. Narrative Review of the Pathogenesis of Stasis Dermatitis: An Inflammatory Skin Manifestation of Venous Hypertension. Dermatol Ther (Heidelb). 2023;13(4):935-950. doi:10.1007/s13555-023-00908-0. PMID: 36949275. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10060486/)
+48. Silverberg JI, Hou A, Warshaw EM, Maibach HI, Belsito DV, DeKoven JG, et al. Prevalence and trend of allergen sensitization in patients with a diagnosis of stasis dermatitis referred for patch testing, North American contact dermatitis group data, 2001-2016. Arch Dermatol Res. 2022;314(9):857-867. doi:10.1007/s00403-021-02295-y. PMID: 34748058. [Lien](https://pubmed.ncbi.nlm.nih.gov/34748058/)

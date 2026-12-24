@@ -246,6 +246,7 @@ Ces deux signes proviennent d'une comparaison de 51 morphées et 35 lichens scl�
 | --- | --- |
 | Sclérodermie systémique (voir la fiche dédiée) | Syndrome de Raynaud, doigts boudinés, sclérodactylie, télangiectasies, ulcères digitaux, capillaroscopie anormale, anticentromères ou anti-Scl-70, atteinte viscérale [2, 4] |
 | Fasciite à éosinophiles (maladie de Shulman) | Début aigu, œdème puis peau d'orange symétrique des membres, signe du sillon (veines déprimées), doigts épargnés, éosinophilie, fasciite sur biopsie profonde ou IRM. Une morphée est associée dans 29 à 41 % des cas [4, 40] |
+| Syndrome H | « Morphée » étendue, bilatérale, brune et velue des cuisses, qui épargne les genoux, chez un enfant ou un adulte jeune sourd, diabétique ou petit ; CRP élevée. Audiogramme, glycémie, gène *SLC29A3*. Voir « H (syndrome) » |
 | Lichen scléreux extragénital | Surface blanche, plissée, bouchons folliculaires, purpura ; coexistence possible [29, 38] |
 | Lipodystrophies et lipoatrophies localisées, dont post-injection de corticoïde | Dépression sans sclérose ni anneau lilas ; peau souple ; antécédent d'injection. Évoquées surtout devant une forme linéaire ou profonde [2, 7] |
 | Panniculite lupique | Nodules douloureux puis atrophie, visage, épaules et bras ; histologie et immunofluorescence [7] |

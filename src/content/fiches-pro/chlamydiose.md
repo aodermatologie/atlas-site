@@ -54,7 +54,7 @@ Les infections à *C. trachomatis* regroupent les infections muqueuses à génot
 - La prévalence en population générale de 18 à 59 ans était de 0,93 % chez les femmes et de 0,58 % chez les hommes en 2023 (enquête PrévIST), avec un maximum entre 25 et 29 ans (3,9 % chez les femmes, 6,7 % chez les hommes) [3].
 - Les départements et régions d'outre-mer ont les incidences les plus élevées : 226 pour 100 000 en Guyane en 2024 [3].
 - Le dépistage a beaucoup augmenté : 3,4 millions de personnes testées en 2024 (50 pour 1 000 habitants, contre 19 pour 1 000 en 2014). Depuis septembre 2024, le dispositif « Mon test IST » permet aux moins de 26 ans un dépistage gratuit en laboratoire sans ordonnance [3].
-- LGV : l'enquête Anachla du Centre national de référence (CNR) des IST bactériennes génotype les prélèvements ano-rectaux positifs. La LGV représentait 11,2 % des infections ano-rectales génotypées en 2024 (187 sur 1 665), entre 7,8 % et 16,9 % selon les années depuis 2020 [3]. Le nombre de LGV rapportées était passé de 184 en 2010 à 481 en 2015 [5].
+- LGV : l'enquête Anachla du Centre national de référence (CNR) des IST bactériennes génotype les prélèvements ano-rectaux positifs. La LGV représentait 11,2 % des infections ano-rectales génotypées en 2024 (187 sur 1 665), entre 7,8 % et 16,9 % selon les années depuis 2020 [3]. Le nombre de LGV rapportées était passé de 184 en 2010 à 481 en 2015 [5]. En 2025, la LGV représentait 8,0 % des infections ano-rectales génotypées (116 sur 1 459) ([rapport 2026 du CNR](https://www.cnr-ist.fr/ressources/editeur/Rapport_CNR_IST_2025_final.pdf)).
 
 ### Âge et terrain
 
@@ -229,7 +229,7 @@ Le diagnostic de toute infection à *C. trachomatis* repose sur un test d'amplif
 | Diagnostic | Éléments distinctifs |
 |---|---|
 | Gonococcie | Urétrite en général plus intense que l'urétrite à *C. trachomatis* ; diplocoques à Gram négatif intracellulaires à l'examen direct ; co-infection *C. trachomatis* dans 10 à 20 % des urétrites gonococciques [2, 19, 25] |
-| *Mycoplasma genitalium* | Urétrite non gonococcique persistante ; TAAN spécifique ; résistance croissante aux macrolides ; co-infection avec *C. trachomatis* dans 3 à 15 % des cas [4, 30] |
+| *Mycoplasma genitalium* | Urétrite non gonococcique, aiguë ou persistante ; TAAN spécifique ; résistance croissante aux macrolides ; co-infection avec *C. trachomatis* dans 3 à 15 % des cas [4, 30] |
 | *Trichomonas vaginalis* | Urétrite persistante ; TAAN si la prévalence locale chez les femmes symptomatiques dépasse 2 % [30] |
 
 **Ulcération génitale et adénopathie inguinale**
@@ -240,7 +240,7 @@ Le diagnostic de toute infection à *C. trachomatis* repose sur un test d'amplif
 | Syphilis primaire | Chancre classiquement unique, induré, indolore, superficiel et propre ; adénopathie satellite qui ne fistulise pas ; sérologie indispensable pour la distinguer d'une LGV [23, 31] |
 | Herpès génital | Bouquet de vésiculo-pustules évoluant vers des érosions confluentes à contours polycycliques, douloureuses ; adénopathie sensible dans la moitié des cas [32] |
 | Chancre mou (*Haemophilus ducreyi*) | Incubation de 3 à 7 jours ; ulcération de plus de 1 cm, non indurée, profonde, sale, douloureuse ; bubon dans la moitié des cas, fistulisant classiquement par un seul orifice ; signe de la poulie possible [9, 33] |
-| Donovanose | Ulcération granulomateuse indolore, chronique, à bords en relief, sans adénopathie satellite ; voyage en zone d'endémie [34] |
+| Donovanose | Ulcération granulomateuse indolore, chronique, à bords en relief, sans adénopathie satellite ; voyage en zone d'endémie [34]. Voir **Chancre mou et donovanose** |
 
 **Ano-rectite**
 
@@ -354,7 +354,7 @@ Grades de la recommandation française : A (preuve établie), B (présomption sc
 | TAAN rectal positif, homme ou femme | Doxycycline 7 jours ; génotypage si symptômes (HAS) ou chez tout HSH (IUSTI) | Azithromycine 1 g, avec contrôle de guérison | Contrôle de guérison si azithromycine [2, 4] |
 | Ano-rectite symptomatique d'un HSH, génotype en attente | Doxycycline, à poursuivre 21 jours si LGV | Avis spécialisé | Contrôle de guérison si schéma alternatif ou génotypage impossible [2, 25] |
 | LGV confirmée ou suspectée (bubon) | Doxycycline 21 jours ; ponction des bubons fluctuants | Azithromycine 1 g par semaine pendant 3 semaines | Contrôle de guérison au moins 4 semaines après un schéma alternatif ; sérologies IST à 3 mois [2, 8] |
-| Urétrite, cervicite ou ano-rectite purulente, tests indisponibles | Confirmer l'urétrite et prélever ; traitement présomptif de *C. trachomatis*, associé à celui du gonocoque selon l'épidémiologie locale | Adapter aux résultats (gonocoque, *M. genitalium*) | Recherche de *M. genitalium* si symptômes persistants [4, 30] |
+| Urétrite, cervicite ou ano-rectite purulente, tests indisponibles | Confirmer l'urétrite et prélever ; traitement présomptif de *C. trachomatis*, associé à celui du gonocoque selon l'épidémiologie locale | Adapter aux résultats (gonocoque, *M. genitalium*) | Recherche de *M. genitalium* devant une urétrite ou une cervicite (HAS 2025 ; fiche « Mycoplasmose génitale »), et si une ano-rectite persiste [4, 30] |
 | Grossesse | Doxycycline au 1er trimestre, azithromycine ensuite | Érythromycine | Contrôle de guérison 4 semaines après la fin du traitement, puis nouveau dépistage à 3 mois [2, 21] |
 | Infection génitale haute | Association antibiotique incluant la doxycycline 10 à 14 jours | Selon CNGOF-SPILF | Prélèvement vaginal de contrôle 3 à 6 mois après [2, 20] |
 

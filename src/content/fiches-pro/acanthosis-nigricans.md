@@ -248,7 +248,7 @@ Rechercher une insulinorésistance sévère d'origine rare devant une AN sévèr
 
 **AN commune, enfant ou adulte en surpoids**
 
-- Glycémie à jeun, HbA1c ou HGPO à 75 g (les trois tests sont jugés appropriés par l'ADA) [12].
+- Glycémie à jeun, HbA1c ou HGPO à 75 g (les trois tests sont jugés appropriés par l'ADA) [12]. En France, la HAS (2025) dépiste par la glycémie à jeun : l'HbA1c n'y est ni recommandée ni remboursée (fiche « Nécrobiose lipoïdique »).
 - Bilan lipidique et ALAT [1]. Chez l'enfant obèse, la HAS recommande ASAT et ALAT, et un bilan lipidique en cas d'antécédent familial [11].
 - **Enfant (HAS 2022)** : à partir de 10 ans ou du début de la puberté, chez le jeune en surpoids ou obèse, explorer un diabète de type 2 dès qu'un facteur de risque est présent, dont l'AN. Répéter au moins tous les 3 ans si le bilan est normal ; en cas de diabète, rechercher des auto-anticorps pancréatiques pour exclure un diabète de type 1 [11].
 - **Adulte (ADA 2026)** : l'AN figure parmi les situations associées à l'insulinorésistance qui justifient un dépistage chez l'adulte en surpoids (IMC ≥ 25 kg/m², ≥ 23 kg/m² chez les sujets d'origine asiatique) ; contrôle au moins tous les 3 ans si normal [12].

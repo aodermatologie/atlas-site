@@ -180,11 +180,11 @@ Aucun signe clinique ou dermoscopique ne suffit : la recommandation européenne 
 
 | Marqueur | DFSP | Histiocytofibrome | Commentaire |
 | --- | --- | --- | --- |
-| CD34 | Positif diffus (92 %) | Positif focal ou périphérique (40 %) | Perte partielle dans les zones fibrosarcomateuses [6, 28] |
+| CD34 | Positif diffus (92 %) | Positif focal ou périphérique : 6 à 40 % selon les séries [28, 56] | Perte partielle dans les zones fibrosarcomateuses [6, 28] |
 | Facteur XIIIa | Cellules positives dans 75 % des cas, mais peu nombreuses (score moyen 1,3 sur 5) : surtout des dendrocytes dermiques piégés | Positif (97 %, score moyen 4,1) | Interpréter la densité et la nature des cellules marquées [28] |
 | Stromélysine 3 | Négative | Positive | Utile dans les cas difficiles [6] |
 | PS100, SOX10 | Négatifs (sauf cellules pigmentées de la forme de Bednar) | Négatifs | PS100 positive dans le neurofibrome ; PS100 et SOX10 positifs dans le mélanome [6, 17] |
-| Actine, desmine | Négatives (positives dans les zones myoïdes) | Actine focale possible | Positives dans le léiomyosarcome [6, 17] |
+| Actine, desmine | Négatives (positives dans les zones myoïdes) | Forme cellulaire : actine positive dans 93 % et desmine dans 32 % des cas, piège du léiomyosarcome [56] | Positives dans le léiomyosarcome [6, 17] |
 | STAT6 | Négatif | Négatif | Positif dans la tumeur fibreuse solitaire [17] |
 
 Le CD34 est sensible, mais non spécifique. L'association CD34 et facteur XIIIa sépare DFSP et histiocytofibrome dans la grande majorité des cas [28].
@@ -214,7 +214,7 @@ Le CD34 est sensible, mais non spécifique. L'association CD34 et facteur XIIIa 
 
 | Diagnostic | Éléments cliniques distinctifs | Éléments histologiques et moléculaires |
 | --- | --- | --- |
-| Histiocytofibrome (dont forme cellulaire) | Petite papule ou petit nodule ferme et stable, fréquent aux membres inférieurs [23] ; cicatrice blanche centrale en dermoscopie [26] | Hyperplasie épidermique, cellules variées, hypoderme peu infiltré ; CD34 négatif ou périphérique, facteur XIIIa et stromélysine 3 positifs ; pas de fusion *PDGFB* [1, 6] |
+| Histiocytofibrome (dont forme cellulaire) | Petite papule ou petit nodule ferme et stable, fréquent aux membres inférieurs [23] ; cicatrice blanche centrale en dermoscopie [26] | Hyperplasie épidermique, cellules variées, hypoderme peu infiltré (sauf forme cellulaire, qui touche la graisse dans un tiers des cas [57]) ; CD34 négatif ou périphérique, facteur XIIIa et stromélysine 3 positifs ; pas de fusion *PDGFB* [1, 6]. Voir **Histiocytofibrome (dermatofibrome)** |
 | Chéloïde, cicatrice hypertrophique | Antécédent de traumatisme, d'acné ou de chirurgie, lésions souvent multiples [1] | Collagène cicatriciel, pas d'aspect storiforme. Voir la fiche Chéloïdes et cicatrices hypertrophiques |
 | Morphée | Plaque scléreuse, souvent multiple, avec évolution vers l'atrophie ; à opposer à la forme atrophique, unique et qui s'étend sur des années | Collagène dense, ni aspect storiforme, ni infiltration en rayons de miel [17]. Voir la fiche Morphées |
 | Neurofibrome | Nodule mou ou lésions multiples | Noyaux ondulés, PS100 positive (CD34 aussi positif) ; difficile sur biopsie superficielle ou forme myxoïde : recherche de fusion [6, 17] |
@@ -467,14 +467,14 @@ Le patient est le premier acteur du dépistage des récidives : il doit savoir p
 - **Sous imatinib** : photoprotection, contraception, pas de millepertuis, signaler tout nouveau médicament et toute prise de poids rapide [7].
 - **Prévention** : aucun facteur évitable n'est identifié ; la prévention utile est celle du retard, par la biopsie de toute plaque indurée persistante.
 
-## Références | 55 références
+## Références | 57 références
 
 1. Saiag P, Lebbe C, Brochez L, Emile JF, Forsea AM, Harwood C, et al. Diagnosis and treatment of dermatofibrosarcoma protuberans. European interdisciplinary guideline - update 2024. Eur J Cancer. 2025;218:115265. doi:10.1016/j.ejca.2025.115265. PMID: 39904126. [Lien](https://pubmed.ncbi.nlm.nih.gov/39904126/)
 2. Liang CA, Jambusaria-Pahlajani A, Karia PS, Elenitsas R, Zhang PD, Schmults CD. A systematic review of outcome data for dermatofibrosarcoma protuberans with and without fibrosarcomatous change. J Am Acad Dermatol. 2014;71(4):781-6. doi:10.1016/j.jaad.2014.03.018. PMID: 24755121. [Lien](https://pubmed.ncbi.nlm.nih.gov/24755121/)
 3. Maghfour J, Genelin X, Olson J, Wang A, Schultz L, Blalock TW. The epidemiology of dermatofibrosarcoma protuberans incidence, metastasis, and death among various population groups: A Surveillance, Epidemiology, and End Results database analysis. J Am Acad Dermatol. 2024;91(5):826-833. doi:10.1016/j.jaad.2024.05.088. PMID: 38908718. [Lien](https://pubmed.ncbi.nlm.nih.gov/38908718/)
 4. Martin L, Piette F, Blanc P, Mortier L, Avril MF, Delaunay MM, et al. Clinical variants of the preprotuberant stage of dermatofibrosarcoma protuberans. Br J Dermatol. 2005;153(5):932-6. doi:10.1111/j.1365-2133.2005.06823.x. PMID: 16225602. [Lien](https://pubmed.ncbi.nlm.nih.gov/16225602/)
 5. David MP, Funderburg A, Selig JP, Brown R, Caliskan PM, Cove L, et al. Perspectives of Patients With Dermatofibrosarcoma Protuberans on Diagnostic Delays, Surgical Outcomes, and Nonprotuberance. JAMA Netw Open. 2019;2(8):e1910413. doi:10.1001/jamanetworkopen.2019.10413. PMID: 31469398. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6724159/)
-6. Moulonguet I. Dermatofibrosarcome de Darier et Ferrand. Fiche thématique, histopathologie cutanée. Ann Dermatol Venereol. 2012;139(8-9):590-3. doi:10.1016/j.annder.2012.05.002. PMID: 22963973. [Lien](https://www.sfdermato.org/upload/groupe/bloc/file/darier-f.pdf)
+6. Moulonguet I. Dermatofibrosarcome de Darier et Ferrand. Fiche thématique, histopathologie cutanée. Ann Dermatol Venereol. 2012;139(8-9):590-3. doi:10.1016/j.annder.2012.05.002. PMID: 22963973. [Lien](https://doi.org/10.1016/j.annder.2012.05.002)
 7. Base de données publique des médicaments. Imatinib HCS 400 mg, comprimé pelliculé : résumé des caractéristiques du produit, conditions de prescription et de remboursement. Page mise à jour le 30/11/2026, consultée le 22/12/2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/68757280/extrait)
 8. Bota-Llorca A, Llombart-Cussac B, Serra-Guillén C, López-Guerrero JA, Traves V, Sanmartín-Martínez JJ, et al. Is Neoadjuvancy with Imatinib Useful Before Mohs Surgery in Locally Advanced Dermatofibrosarcoma Protuberans? Experience of a Dermato-Oncology Referral Center. Int J Mol Sci. 2026;27(7):3204. doi:10.3390/ijms27073204. PMID: 41977387. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13072892/)
 9. Blay JY, Honoré C, Stoeckle E, Meeus P, Jafari M, Gouin F, et al. Surgery in reference centers improves survival of sarcoma patients: a nationwide study. Ann Oncol. 2019;30(7):1143-1153. doi:10.1093/annonc/mdz124. PMID: 31081028. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6637376/)
@@ -524,3 +524,5 @@ Le patient est le premier acteur du dépistage des récidives : il doit savoir p
 53. Brennan B, Zanetti I, De Salvo GL, Orbach D, Gallego S, Francotte N, et al. Dermatofibrosarcoma protuberans in children and adolescents: The European Paediatric Soft Tissue Sarcoma Study Group prospective trial (EpSSG NRSTS 2005). Pediatr Blood Cancer. 2020;67(10):e28351. doi:10.1002/pbc.28351. PMID: 32558231. [Lien](https://pubmed.ncbi.nlm.nih.gov/32558231/)
 54. Varghese K, Nadir U, Tolkachjov SN. Surgical Management of Pediatric Dermatofibrosarcoma Protuberans: A Systematic Review of Mohs Micrographic Surgery and Wide Local Excision. Dermatol Surg. 2026. doi:10.1097/DSS.0000000000005513. PMID: 43210812. [Lien](https://pubmed.ncbi.nlm.nih.gov/43210812/)
 55. Kibbi N, Wang D, Wang WL, Galan A, Leffell DJ, Christensen SR, et al. Dermatofibrosarcoma protuberans in pregnancy: a case series and review of the literature. Int J Dermatol. 2021;60(9):1114-1119. doi:10.1111/ijd.15497. PMID: 33818755. [Lien](https://pubmed.ncbi.nlm.nih.gov/33818755/)
+56. Volpicelli ER, Fletcher CD. Desmin and CD34 positivity in cellular fibrous histiocytoma: an immunohistochemical analysis of 100 cases. J Cutan Pathol. 2012;39(8):747-52. doi:10.1111/j.1600-0560.2012.01944.x. PMID: 22775584. [Lien](https://pubmed.ncbi.nlm.nih.gov/22775584/)
+57. Calonje E, Mentzel T, Fletcher CD. Cellular benign fibrous histiocytoma. Clinicopathologic analysis of 74 cases of a distinctive variant of cutaneous fibrous histiocytoma with frequent recurrence. Am J Surg Pathol. 1994;18(7):668-76. PMID: 8017561. [Lien](https://pubmed.ncbi.nlm.nih.gov/8017561/)

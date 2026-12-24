@@ -213,7 +213,7 @@ Dans une série du Centre Sabouraud (26 malades), l'hyperplasie de l'épiderme i
 | Lupus érythémateux discoïde | Inflammation au **centre** de la plaque, bouchons cornés, atrophie, télangiectasies ; membrane basale épaissie, mucine, immunofluorescence directe [5]. Voir la fiche Lupus cutané |
 | Teigne inflammatoire | Cheveux cassés, en virgule en trichoscopie ; examen direct et culture positifs ; repousse complète sous antifongique dans un cas adulte à *Microsporum canis* pris pour une FD [41]. Voir la fiche Teignes |
 | Folliculite fibrosante de la nuque | Papules et pustules fibreuses de la nuque et de l'occiput bas, sans abcès profonds [25]. Voir la fiche |
-| Dermatose pustuleuse érosive | Sujet âgé ; érosions et croûtes sur peau atrophique ; pas de centrage folliculaire en histologie [5]. Voir la fiche Pustulose érosive du scalp |
+| Dermatose pustuleuse érosive | Sujet âgé ; érosions et croûtes sur peau atrophique ; pas de centrage folliculaire en histologie le plus souvent [5] ; deux séries italiennes décrivent pourtant une atteinte du follicule en zone chevelue. Voir la fiche Pustulose érosive du scalp |
 | Acné nécrotique | Papules ombiliquées qui se nécrosent et laissent des cicatrices varioliformes ; infiltrat lymphocytaire puis nécrose folliculaire [5] |
 | Pseudopelade de Brocq | Petites plaques non inflammatoires, « traces de pas dans la neige », sans pustules ni squames ; souvent stade final d'un lichen plan pilaire ou d'un lupus [5] |
 | Alopécie cicatricielle centrale centrifuge | Extension centrifuge du vertex, peu ou pas de pustules [25]. Voir la fiche |
@@ -296,6 +296,13 @@ Le traitement local accompagne presque toujours le traitement oral ; seul, il ne
 | Dapsone gel 5 % | Trois applications par semaine ; 14 malades suivis en moyenne 30 mois ; poussées de 0,13 à 0,03 par mois [33] | Rétrospectif, sans témoin ; aggravation pustuleuse rapportée chez un malade [33] | Deuxième ligne locale (EADV) [1] ; aucune spécialité topique trouvée dans la base française [21] |
 
 ### Corticoïde intralésionnel
+
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
 
 - **Place.** Recommandé par l'EADV en complément du traitement général [1]. Dans la série espagnole suivie au moins cinq ans, il fait partie des trois traitements les plus efficaces, avec les cyclines et la rifampicine-clindamycine [4].
 - **Produit et dose.** Acétonide de triamcinolone. Aucune concentration ni aucun rythme n'est standardisé dans les textes consultés ; la dose totale par séance n'est presque jamais précisée.

@@ -227,6 +227,7 @@ Proposés par consensus Delphi (2020), validés en 2024 [10, 36] :
 | Xanthélasma | Syringomes, hyperplasie sébacée | Papules fermes et multiples, non planes ; ombilication centrale de l'hyperplasie sébacée ; histologie en cas de doute |
 | Xanthélasma | Sarcoïdose palpébrale | Papules ou plaques brun rouge ; granulomes épithélioïdes à l'histologie |
 | Xanthélasma | Xanthogranulome nécrobiotique, xanthogranulome orbitaire de l'adulte avec asthme (AAPOX), maladie d'Erdheim-Chester | Lésions indurées, infiltrantes, débordant les paupières ; atteinte orbitaire ; gammapathie ou atteinte systémique |
+| Xanthomes tubéreux ou tendineux | Tophus goutteux | Dur, blanc-jaune, laisse sortir une craie ; cristaux d'urate à la ponction, biopsie dans l'alcool. Voir **Goutte : manifestations cutanées (tophus)** |
 | Xanthélasma | Lipoïdoprotéinose | Papules en chapelet sur le bord libre des paupières, atteinte muqueuse |
 | Xanthélasma | Pseudo-xanthélasma | Infiltration d'huile de silicone après chirurgie rétinienne |
 | Xanthomes éruptifs ou papuleux | Xanthome disséminé (histiocytose rare) | Papules et nodules orangés, rouge brun ou violacés du visage (périorbitaires, péribuccaux) et des plis, garçon ou adolescent ; atteinte possible du système nerveux central, de l'hypophyse ou des voies aériennes |

@@ -368,7 +368,7 @@ Sources : [19, 20].
 
 | Médicament | Posologie | Statut en France |
 | --- | --- | --- |
-| Amitriptyline (Laroxyl) | 12,5 à 75 mg/j | AMM : douleurs neuropathiques périphériques de l'adulte [24, 64] |
+| Amitriptyline (Laroxyl) | 10 à 25 mg le soir pour commencer, puis 25 à 75 mg/j par paliers | AMM : douleurs neuropathiques périphériques de l'adulte [24, 64] |
 | Gabapentine (Neurontin et génériques) | 900 à 3 600 mg/j en 3 prises ; paliers de 300 mg/j tous les 2 à 3 jours | AMM : douleurs neuropathiques périphériques [65] |
 | Prégabaline (Lyrica et génériques) | Titration selon le RCP | Ordonnance sécurisée, prescription limitée à 6 mois [66] |
 | Lidocaïne 700 mg, emplâtre (Versatis) | 1 application par jour, 12 heures au plus par 24 heures, 3 emplâtres au maximum, découpables ; évaluer l'efficacité après 2 à 4 semaines | AMM : traitement symptomatique des DPZ de l'adulte ; SMR important, ASMR IV ; remboursé à 65 % [67] |

@@ -254,7 +254,7 @@ Sites et images d'après le PNDS 2026 [1].
 | Gale | Sillons entre les doigts, papules des organes génitaux masculins, contact peau à peau avec un sujet atteint. La certitude vient de la vue du sarcopte, de ses œufs ou de ses déjections [36] |
 | Prurigo chronique | Papules et nodules excoriés sur les zones accessibles à la main, sans vésicule ; IFD négative (avis d'expert) |
 | Eczéma, dermatite atopique | Plis plutôt que faces d'extension, début plus précoce, bonne réponse aux dermocorticoïdes [30]. Les deux maladies peuvent coexister : 20 % des enfants d'une série finno-hongroise [2] |
-| Urticaire papuleuse (prurigo strophulus) | Enfant, réaction aux piqûres d'insectes ; lésions des zones découvertes, asymétriques ; IFD négative (avis d'expert). Diagnostic classiquement discuté [12] |
+| Urticaire papuleuse (prurigo strophulus) | Enfant, réaction aux piqûres d'insectes ; séro-papules groupées des zones découvertes, souvent des deux jambes, à point central ; IFD négative (avis d'expert). Diagnostic classiquement discuté [12] |
 | Maladie de Grover | Homme de 59 ans en moyenne, papules et papulo-vésicules du **tronc**. Histologie : acantholyse. Régression spontanée dans 42 % des cas [37] |
 | Lichen plan, urticaire | Topographie différente ; IFD et histologie [2] |
 | Pemphigus herpétiforme, pemphigus à IgA | Dépôts **entre les kératinocytes** et non à la jonction [28]. Voir ces fiches |

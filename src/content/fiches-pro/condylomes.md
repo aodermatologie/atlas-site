@@ -302,7 +302,7 @@ Les condylomes sont bénins par définition, mais des lésions précancéreuses 
 - Contre-indications : déficit en dihydropyrimidine déshydrogénase (DPD), association à la sorivudine ou au vaccin contre la fièvre jaune ; grossesse ; contraception efficace chez la femme en âge de procréer ; pas d'AMM chez l'enfant [1].
 - Position : deuxième ligne en cas de condylomes récurrents (grade A pour l'efficacité) [1] ; non recommandé en première ligne par l'IUSTI (2A) [2]. En France, la séquence podophyllotoxine puis 5-fluorouracile est la plus coût-efficace dans une analyse médico-économique (niveau de preuve des essais faible) [48].
 
-**Hydroxyde de potassium (KOH)** — solution caustique (Molusderm à 10 %, Molutrex), avec AMM dans le molluscum contagiosum mais pas dans les condylomes ; 1 application par jour jusqu'à apparition d'une irritation, au maximum 10 jours ; deuxième ligne (grade A pour l'efficacité) [1, 7].
+**Hydroxyde de potassium (KOH)** — solution caustique (Molusderm à 10 %, Molutrex à 5 %) : dispositifs médicaux sans AMM, destinés au molluscum contagiosum (fiche « Molluscum contagiosum ») et non aux condylomes ; 1 application par jour jusqu'à apparition d'une irritation, au maximum 10 jours ; deuxième ligne (grade A pour l'efficacité) [1, 7].
 
 ### Traitements réalisés par le praticien
 

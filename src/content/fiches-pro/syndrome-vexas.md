@@ -209,7 +209,7 @@ Le diagnostic est établi par l'association d'un phénotype évocateur et d'un v
 - En dermatologie : homme âgé avec vascularite cutanée, dermatose neutrophilique ou chondrite [4].
 - Sweet histiocytoïde : chez les patients VEXAS, élévation persistante de la CRP (86 % contre 36 %), macrocytose (86 % contre 40 %) et hémopathie (86 % contre 53 %) étaient plus fréquentes, parfois après les premières lésions cutanées [8].
 - Sweet associé à une hémopathie : sur 19 patients, 3 hommes portaient un variant UBA1 (3 des 4 hommes testés) [37].
-- Polychondrite : l'association sexe masculin, VGM > 100 fl et plaquettes < 200 G/l identifiait les patients VEXAS avec une sensibilité de 100 % et une spécificité de 96 % [30].
+- Polychondrite : l'association sexe masculin, VGM > 100 fl et plaquettes < 200 G/l identifiait les patients VEXAS avec une sensibilité de 100 % et une spécificité de 96 % [30]. Les auteurs conseillent le test chez tout homme atteint de polychondrite dès que **l'un des deux** critères sanguins est présent [30].
 - Infection sévère ou opportuniste inexpliquée (légionellose, pneumocystose, mycobactéries atypiques) [2].
 - La recherche systématique après une première thrombose veineuse non provoquée isolée n'est pas rentable : aucun variant chez 97 hommes de plus de 50 ans [2, 38].
 - Le test reste possible chez la femme et avant 50 ans si la présentation est compatible ; une perte du chromosome X au caryotype médullaire doit le faire évoquer chez la femme [9, 18].

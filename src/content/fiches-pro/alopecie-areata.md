@@ -201,7 +201,7 @@ La biopsie est utile dans trois cas : forme diffuse, doute avec une alopécie ci
 | Alopécies cicatricielles (lichen plan pilaire, alopécie frontale fibrosante, lupus discoïde, alopécie centrale centrifuge, folliculite décalvante) | Disparition des orifices folliculaires, érythème et squames périfolliculaires, atrophie, télangiectasies ou pustules selon la cause ; biopsie [1] |
 | Alopécie de traction | Lisière fronto-temporale, coiffures serrées, réversible au début [1] |
 | Alopécie triangulaire temporale | Congénitale ou de l'enfant ; zone temporale triangulaire ou lancéolée, fixe, couverte de duvets [1] |
-| Mucinose folliculaire, mycosis fongoïde pilotrope | Adulte ; plaques infiltrées, papules folliculaires, prurit ; biopsie [2] |
+| Mucinose folliculaire, mycosis fongoïde pilotrope | Mucinose bénigne : enfant ou adulte jeune ; mycosis fongoïde : surtout l'adulte, l'enfant aussi ; plaques infiltrées, papules folliculaires, prurit ; biopsie [2] |
 | Cheveux anagènes caducs ou courts | Jeune enfant ; cheveux fins, indisciplinés, qui ne poussent pas [1] |
 | Atrichie congénitale papuleuse, hypotrichoses | Alopécie universelle du nourrisson, sans repousse ; papules. Gènes *HR* ou *VDR*, transmission récessive [1] |
 | Alopécie médicamenteuse | Chronologie, traitement antiprolifératif [2] |
@@ -311,6 +311,15 @@ Elle est légitime dans une forme récente et limitée, si le patient l'accepte 
 - **Tolérance.** Folliculite, atrophie, télangiectasies [1, 42].
 
 ### Injections intralésionnelles de corticoïdes
+
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
+
+**Pourquoi le geste n'est pas abandonné dans la pelade.** Le RCP français écrit « non recommandée » dans les mises en garde : ce n'est pas une contre-indication. Les cas publiés sont peu nombreux, et la [recommandation britannique](https://cdn.bad.org.uk/uploads/2021/12/09094658/Alopecia-areata-living-guideline-Presentation.pdf) garde ces injections parmi les options de première intention de l'adulte atteint d'une forme limitée à modérée. La décision se prend donc au cas par cas, avec un patient informé et une trace dans le dossier. L'abstention surveillée et le dermocorticoïde de classe IV sont des choix légitimes, à préférer en région temporale, chez un patient qui n'a qu'un œil fonctionnel ou s'il refuse le risque (avis de rédaction).
 
 Elles sont le traitement de choix des plaques limitées de l'adulte pour les consensus espagnol et asiatique [8, 27] ; la recommandation allemande les propose dans les formes légères et modérées, avec une recommandation faible [11]. Elles ne préviennent pas l'apparition d'autres plaques et ne conviennent pas aux formes rapidement extensives, totales ou universelles [1].
 

@@ -164,7 +164,7 @@ Le diagnostic est biologique : il n'existe pas de critères cliniques validés. 
 | Situation | Position des recommandations et données |
 | --- | --- |
 | PAN systémique ou cutanée débutant dans l'enfance | Test à envisager selon le consensus [4] ; à éliminer dans tous les cas selon une revue française de dermatopathologie pédiatrique [9]. Dans une étude italienne de 48 patients (livedo précoce, AVC inflammatoire ou PAN), 15 avaient un DADA2 [25] |
-| PAN de l'adulte sans hépatite B | Test à envisager [4, 33]. Deux variants pathogènes chez 4 patients sur 118 (3,4 %), plus jeunes que les autres au diagnostic [33] |
+| PAN de l'adulte sans hépatite B | Test à envisager [4, 33]. Deux variants pathogènes chez 4 patients sur 118 (3,4 % ; série de 11 à 75 ans), plus jeunes que les autres au diagnostic [33] |
 | Livedo racemosa avec fièvre, CRP élevée ou autre signe inflammatoire | Test à envisager [4] |
 | Syndrome de Sneddon (livedo et AVC) | Test à envisager [4] |
 | AVC ischémique inexpliqué, hémorragie cérébrale ou infarctus médullaire de l'enfant ou de l'adulte jeune | Test à envisager [4] |

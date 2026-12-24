@@ -252,10 +252,11 @@ Ce n'est pas une maladie mais une réaction du cuir chevelu. Dans une série de 
 
 ### Pédiculose
 
-- **Diagnostic** : il faut voir un pou vivant, au peigne fin sur cheveux humides et démêlés [46]. Des lentes éloignées de la racine traduisent une infestation ancienne [47].
-- **Traitement** : seuls les enfants porteurs de poux vivants sont traités. Lotion de pyréthrinoïde ou diméticone, avec peigne, et nouvelle application à 7-10 jours. Le malathion n'est plus commercialisé depuis 2018 [46]. La Revue du praticien (2020) plaçait les pyréthrinoïdes en première intention ; la diméticone les remplace de plus en plus, sans essai décisif [46, 47].
-- **École** : pas d'éviction ; examiner la fratrie et les camarades [47].
+- **Diagnostic** : il faut voir un pou vivant, au peigne fin sur cheveux humides et démêlés [46]. Une lente à plus de 1 cm du cuir chevelu est presque toujours vide : seule, elle ne se traite pas (fiche « Pédiculoses »).
+- **Traitement** : seuls les enfants porteurs de poux vivants sont traités. Diméticone en lotion, avec peigne fin, et nouvelle application entre J7 et J10 [47]. Le malathion n'est plus commercialisé depuis 2018 [46] et aucune pyréthrine anti-poux ne figure dans la base publique des médicaments en décembre 2026. Échec prouvé, dose et statut de l'ivermectine : fiche « Pédiculoses ».
+- **École** : pas d'éviction ; examiner la fratrie et les camarades (fiche « Pédiculoses »).
 - Devant un impétigo de la nuque, chercher des poux.
+- **« Lentes » qui résistent à un traitement anti-poux bien fait** : penser à la piedra blanche, surtout chez la fille aux cheveux longs. Le nodule entoure la tige, et l'examen direct du cheveu fait le diagnostic (fiche « Piedra blanche »).
 
 ### Pustulose éosinophilique du nourrisson
 
@@ -464,7 +465,7 @@ Le conseil dépend de la cause : contagion, soin des cheveux, regard des autres.
 
 - **Dire si les cheveux repousseront.** Oui pour une teigne non cicatricielle, un effluvium ou une traction récente ; imprévisible pour une pelade ; non pour une cicatrice.
 - **Teigne** : cheveux courts, pas de tresses, linge en contact avec la tête lavé à 60 °C, peignes et brosses désinfectés, famille et animal examinés [60]. Contrôle clinique à la fin des 4 à 6 semaines de traitement [4].
-- **Poux** : contrôle à J2, puis à 7-10 jours [47]. Désinfecter les locaux est inutile [46].
+- **Poux** : peigne fin à J1 ou J2, seconde application entre J7 et J10, contrôle entre J12 et J14 (fiche « Pédiculoses »). Désinfecter les locaux est inutile [46].
 - **Dysplasie pilaire et traction** : coiffure lâche, démêlage doux, pas de fer ni de défrisage.
 - **École** : proposer un bonnet ou un foulard, prévenir l'enseignant si l'enfant le souhaite. Rechercher moqueries, tristesse et refus de l'école, surtout dans les alopécies cicatricielles et la pelade.
 - **Photographier** la plaque à chaque visite, avec un repère de taille.
@@ -525,7 +526,7 @@ Le conseil dépend de la cause : contagion, soin des cheveux, regard des autres.
 44. Mahé E, Maccari F, Ruer-Mulard M, Bodak N, Barthelemy H, Nicolas C, et al. [Children with psoriasis in secondary care: Clinical aspects and comorbidities diverge from the generally published data]. Ann Dermatol Venereol. 2019;146(5):354-362. doi:10.1016/j.annder.2019.01.024. PMID: 30954294. [Lien](https://pubmed.ncbi.nlm.nih.gov/30954294/)
 45. Abdel-Hamid IA, Agha SA, Moustafa YM, El-Labban AM. Pityriasis amiantacea: a clinical and etiopathologic study of 85 patients. Int J Dermatol. 2003;42(4):260-4. doi:10.1046/j.1365-4362.2003.01755.x. PMID: 12694489. [Lien](https://pubmed.ncbi.nlm.nih.gov/12694489/)
 46. INRS. Base EFICATT : pédiculose du cuir chevelu. Mise à jour de novembre 2024. [Lien](https://www.inrs.fr/dam/eficatt/FicheEficatt/EFICATT_P%C3%A9diculose-du-cuir-chevelu-1.pdf)
-47. Fiani C, Bernigaud C, Chosidow O. Poux : toujours pas de consensus. Rev Prat. 2020;34(1045):560-1. [Lien](https://www.larevuedupraticien.fr/article/poux-toujours-pas-de-consensus)
+47. Blanchard M, Laffitte E, Michaud M ; Service de dermatologie et vénéréologie, Hôpitaux universitaires de Genève. Prise en charge des pédiculoses. Juin 2024. [PDF](https://www.hug.ch/sites/interhug/files/structures/dermatologie_et_venereologie/poux.pdf)
 48. Hernández-Martín Á, Nuño-González A, Colmenero I, Torrelo A. Eosinophilic pustular folliculitis of infancy: a series of 15 cases and review of the literature. J Am Acad Dermatol. 2013;68(1):150-5. doi:10.1016/j.jaad.2012.05.025. PMID: 22819356. [Lien](https://pubmed.ncbi.nlm.nih.gov/22819356/)
 49. Pruszkowski A, Bodemer C, Fraitag S, Teillac-Hamel D, Amoric JC, de Prost Y. Neonatal and infantile erythrodermas: a retrospective study of 51 patients. Arch Dermatol. 2000;136(7):875-80. doi:10.1001/archderm.136.7.875. PMID: 10890989. [Lien](https://pubmed.ncbi.nlm.nih.gov/10890989/)
 50. Haute Autorité de santé, Commission de la transparence. LITFULO (ritlécitinib) - Pelade. Avis du 27 mars 2024. [Lien](https://www.has-sante.fr/jcms/p_3505844/fr/litfulo-ritlecitinib-pelade)

@@ -1,5 +1,5 @@
 ---
-titre: Angiomatose bacillaire
+titre: "Angiomatose bacillaire"
 famille: infections
 statut: brouillon
 chapo: "Infection opportuniste à Bartonella henselae ou Bartonella quintana qui fait proliférer les petits vaisseaux de la peau et des viscères chez l'immunodéprimé, surtout au stade sida. Elle mime la maladie de Kaposi et le botryomycome, peut atteindre le foie (péliose bacillaire), l'os ou le cœur, et guérit sous antibiothérapie prolongée si la biopsie la reconnaît."
@@ -212,6 +212,7 @@ En France, le centre de référence des *Bartonella* a publié les grandes séri
 
 | Diagnostic | Éléments distinctifs | Réf. |
 | --- | --- | --- |
+| Pseudoangiomatose éruptive | Papules rouges à halo pâle, brutales, qui s'effacent à la vitropression et guérissent seules ; ne saignent pas. Voir « Pseudoangiomatose éruptive » | |
 | Maladie de Kaposi | Même terrain, lésions rouge-violacé souvent indiscernables ; histologie : cellules fusiformes, fentes vasculaires, hématies extravasées, sidérophages, plasmocytes, globules hyalins, pas de bactéries ni de polynucléaires ; LANA-1 positif ; pas de régression sous antibiotiques ; les deux maladies peuvent coexister chez le même patient | [3, 6, 10, 11, 65] |
 | Botryomycome (granulome pyogénique) | Tumeur vasculaire bénigne fréquente, favorisée par les traumatismes et les thérapies ciblées ; même architecture lobulaire, mais pas d'amas bactériens à la coloration argentique ; LANA-1 négatif | [3, 11, 66] |
 | Hémangiome épithélioïde (hyperplasie angiolymphoïde avec éosinophilie) | Cellules endothéliales épithélioïdes avec agrégats de filaments intermédiaires en microscopie électronique, absents dans l'angiomatose bacillaire ; pas de bactéries | [3] |

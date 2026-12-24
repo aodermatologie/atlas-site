@@ -189,7 +189,7 @@ La calcinose est un dépôt de calcium dans la peau, l'hypoderme ou les tissus p
 | Mains de mécanicien | Hyperkératose fissuraire des bords des doigts [3] | Syndrome des antisynthétases ; aussi environ 40 % des formes anti-MDA5 [40] |
 | Œdème sous-cutané des membres | Œdème périphérique, parfois révélateur | Anti-NXP2 (35 % contre 11 %) [41] |
 | Érythrodermie | Érythème étendu | Cancer associé [2] |
-| Forme de Wong | Hyperkératose folliculaire des faces d'extension [2] | Aucune établie |
+| Forme de Wong | Hyperkératose folliculaire des faces d'extension [2], proche du pityriasis rubra pilaire | Aucune établie ; une revue de 2024 conseille la même recherche de cancer (fiche « Pityriasis rubra pilaire ») |
 | Phénomène de Raynaud | Voir la fiche Acrosyndromes vasculaires | Jusqu'à 40 % des patients, surtout syndrome des antisynthétases [2] |
 
 ### Peaux foncées (phototypes V et VI)
@@ -444,7 +444,7 @@ Aucun traitement n'est validé ; toutes les données sont de faible niveau [3, 5
 
 - **Prévenir** : traiter tôt et contrôler l'activité, surtout chez l'enfant [9, 37].
 - **Calcinose nouvelle ou évolutive** : renforcer le traitement immunosuppresseur (recommandation européenne pour l'enfant) [37].
-- **Essayés, niveau IV** : diltiazem, bisphosphonates, thiosulfate de sodium intralésionnel, rituximab [56]. Dans une cohorte de 627 adultes, les bisphosphonates n'ont pas fait mieux que l'absence de bisphosphonates chez les 35 patients atteints [35].
+- **Essayés, niveau IV** : diltiazem, bisphosphonates, thiosulfate de sodium intralésionnel, rituximab [56]. Dans une cohorte de 627 adultes, les bisphosphonates n'ont pas fait mieux que l'absence de bisphosphonates chez les 35 patients atteints [35]. Preuves détaillées de chaque option : voir **Calcinoses cutanées**.
 - **Tofacitinib** : dans une étude ouverte de 20 enfants, le score calcique médian est passé de 6 349 à 4 007 en 6 mois [36]. Sans groupe témoin, la part de la régression spontanée est inconnue.
 - **À éviter** : warfarine à faible dose (niveau IB) [56].
 - **Chirurgie** : pour une lésion invalidante [3]. Beaucoup de calcinoses de l'enfant régressent en quelques années [3].

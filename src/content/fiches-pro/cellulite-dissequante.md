@@ -199,7 +199,7 @@ La trichoscopie aide au diagnostic précoce, oriente la biopsie et précise le s
 |---|---|
 | Teigne inflammatoire (kérion) | Enfant, mais aussi adolescent et adulte jeune ; examen mycologique positif (*Trichophyton tonsurans*) ; guérison sans cicatrice sous antifongique [12, 44] |
 | Folliculite décalvante | Autre alopécie cicatricielle neutrophilique, souvent du vertex ; pustules folliculaires, croûtes et touffes de cheveux (signe trichoscopique le plus distinctif), rôle de *S. aureus* ; pas de nodules abcédés ni de fistules interconnectées [1] |
-| Nodule alopéciant et aseptique (pseudokyste) | Nodule unique ou peu nombreux de l'occiput, alopécie non cicatricielle, ponction aseptique, guérison sous doxycycline 100 mg/j en 3 mois [39] |
+| Nodule alopéciant et aseptique (pseudokyste) | Nodule unique ou peu nombreux de l'occiput, alopécie non cicatricielle, ponction aseptique, guérison sous doxycycline 100 mg/j pendant 3 mois chez 8 malades sur 15 [39] |
 | Acné chéloïdienne de la nuque | Papules et plaques fibreuses de la nuque et de la lisière occipitale ; pas d'abcès profond ni de fistule ; peut coexister avec la CD [1, 38] |
 | Kyste épidermoïde ou trichilemmal | Nodule isolé, non inflammatoire ; l'échographie distingue le kyste des collections reliées aux follicules [36, 42] |
 | Lichen plan pilaire, lupus discoïde, alopécie cicatricielle centrale centrifuge | Pas de pustule ni de suppuration ; infiltrat lymphocytaire en histologie [1] |
@@ -275,6 +275,13 @@ Les traitements locaux soulagent mais ne contrôlent pas seuls la maladie. Les p
 - **Dermocorticoïdes.** Ils sont utilisés en appoint, notamment en relais d'une corticothérapie générale, sans évaluation propre [3, 29]. Le propionate de clobétasol (activité très forte, classe IV) figure parmi les traitements antérieurs de cas publiés [5].
 
 ### Injections intralésionnelles de corticoïdes
+
+> [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
+>
+> - **Zones les plus exposées** : le nez (45 % des cas) et le pourtour de l'œil (10 %) dans une [revue de 49 patients](https://pubmed.ncbi.nlm.nih.gov/33481540/).
+> - **Le cuir chevelu n'est pas épargné** : des cas sont publiés chez des patients traités pour une pelade, en région temporale, pariétale et antérieure ([revue de 2026](https://doi.org/10.1016/j.jdrv.2026.01.002), [cas détaillé](https://pmc.ncbi.nlm.nih.gov/articles/PMC6407092/)).
+> - **Évolution** : vision finale de 1/10 ou moins chez 56 % des patients, de 5/10 ou plus chez 30 % (même revue de 49 patients).
+> - **En pratique** (avis d'expert) : informer le patient ; faible concentration, petites quantités, injection lente et sans pression ; repérer et éviter l'artère temporale superficielle ; aspirer avant d'injecter, sans se fier à une aspiration négative ; réserver le nez et les paupières à un opérateur entraîné. Toute baisse de vision est une urgence ophtalmologique.
 
 - **Usage.** Triamcinolone acétonide dans les nodules inflammatoires, pour une action rapide sur la douleur et la suppuration [3, 4]. Elles sont probablement plus utilisées que publiées : seuls 2 patients étaient rapportés dans la revue systématique de 2023 [4].
 - **Posologie.** Non standardisée ; 10 mg/ml toutes les 4 semaines dans une observation de jumeaux, associée à l'isotrétinoïne [28].

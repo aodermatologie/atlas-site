@@ -238,7 +238,7 @@ Le diagnostic est clinique devant une éruption vésiculeuse prurigineuse, en po
 | Impétigo primitif | Confusion possible en cas d'impétiginisation de la varicelle : placards croûteux mélicériques superposés à l'éruption ; rechercher à distance les vésicules et les éléments d'âges différents [5] |
 | Zona généralisé (disséminé) | Éruption d'abord limitée à un dermatome puis vésicules varicelliformes disséminées, surtout chez l'immunodéprimé [5] |
 | Herpès disséminé, pustulose varioliforme de Kaposi-Juliusberg | Sur eczéma, surtout avant 3 ans ; vésicules et pustules ombiliquées d'abord groupées (tête, cou, haut du tronc), fièvre ; PCR HSV [4] |
-| Syndrome pieds-mains-bouche (entérovirus) | Vésicules ovalaires des mains et des pieds, énanthème vésiculeux du voile du palais [50] |
+| Syndrome pieds-mains-bouche (entérovirus) | Vésicules ovalaires des mains et des pieds, érosions de la bouche, surtout du voile du palais, de la langue et des joues [50] |
 | Mpox | Adénopathies et signes systémiques plus fréquents ; contexte d'exposition ; PCR orthopoxvirus. Dans une série marseillaise de 2022, la varicelle représentait 13,1 % des suspicions de mpox non confirmées [51] |
 | Éruption post-vaccinale par la souche vaccinale | Dans le mois suivant la vaccination, peu de lésions [11, 52] |
 
@@ -404,7 +404,7 @@ En France, l'antiviral n'est pas indiqué dans la varicelle non compliquée de l
 
 ### Isolement et éviction
 
-- **Établissement de santé** : isolement avec précautions « air » et « contact » jusqu'à ce que toutes les lésions soient croûteuses [3, 12]. La femme enceinte hospitalisée pour varicelle est isolée des nouveau-nés, des femmes enceintes et des soignants non immuns [19].
+- **Établissement de santé** : isolement avec précautions respiratoires renforcées (anciennement « air ») et « contact » jusqu'à ce que toutes les lésions soient croûteuses [3, 12]. La femme enceinte hospitalisée pour varicelle est isolée des nouveau-nés, des femmes enceintes et des soignants non immuns [19].
 - **Collectivités d'enfants** (crèche, école) : pas d'éviction obligatoire, mais la fréquentation à la phase aiguë n'est pas souhaitable [4, 23]. La contagiosité étant maximale autour du début de l'éruption, le retour est possible dès qu'il n'y a plus de nouvelles vésicules et que les lésions sont croûteuses, avant la chute des croûtes [5, 12]. L'éviction a un effet limité sur une épidémie du fait de la contagiosité pré-éruptive [12].
 - **Collectivité fermée accueillant des personnes à risque** : isolement du cas [23].
 - **Soignant atteint** : éviction pendant la période de contagiosité [23].

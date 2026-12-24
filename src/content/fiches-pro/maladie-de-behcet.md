@@ -1,5 +1,5 @@
 ---
-titre: Maladie de Behçet
+titre: "Maladie de Behçet"
 famille: inflammatoires
 statut: brouillon
 chapo: "Vascularite systémique des vaisseaux de tout calibre, artériels et veineux, qui évolue par poussées chez l'adulte jeune. L'aphtose buccale récidivante en est le signe quasi constant et la peau porte trois des critères diagnostiques ; le dermatologue est souvent le premier à pouvoir poser le diagnostic, avant les atteintes oculaires, vasculaires et neurologiques qui font le pronostic."
@@ -430,9 +430,9 @@ Le choix dépend de l'organe atteint et de la sévérité ; le niveau de preuve 
 
 | Molécule | Posologie (PNDS) | Indications et preuves | Points de vigilance |
 | --- | --- | --- | --- |
-| Azathioprine | 2 mg/kg/j (jusqu'à 3 mg/kg/j), 200 mg/j au maximum | Essai randomisé de 2 ans (73 hommes, 2,5 mg/kg/j) : prévention des nouvelles atteintes oculaires (1 contre 8 patients), moins d'uvéites à hypopion (1 contre 15), moins d'aphtes, d'ulcères génitaux et d'arthrites [59]. Uvéite postérieure peu sévère, uvéite antérieure de l'homme jeune, atteinte vasculaire récidivante, digestive, entretien après cyclophosphamide [1] | Recherche d'un déficit en TPMT ; contre-indiquée avec l'allopurinol et le fébuxostat ; hémogramme et transaminases chaque semaine le 1er mois, chaque mois pendant 3 mois puis tous les 3 mois [1] |
+| Azathioprine | 2 mg/kg/j (jusqu'à 3 mg/kg/j), 200 mg/j au maximum selon le PNDS, 150 mg/j selon le RCP de novembre 2025 (fiche « Périartérite noueuse cutanée ») | Essai randomisé de 2 ans (73 hommes, 2,5 mg/kg/j) : prévention des nouvelles atteintes oculaires (1 contre 8 patients), moins d'uvéites à hypopion (1 contre 15), moins d'aphtes, d'ulcères génitaux et d'arthrites [59]. Uvéite postérieure peu sévère, uvéite antérieure de l'homme jeune, atteinte vasculaire récidivante, digestive, entretien après cyclophosphamide [1] | Recherche d'un déficit en TPMT ; contre-indiquée avec l'allopurinol et le fébuxostat ; hémogramme et transaminases chaque semaine le 1er mois, chaque mois pendant 3 mois puis tous les 3 mois [1] |
 | Ciclosporine | 3 mg/kg/j (essai historique : 10 mg/kg/j) | Uvéite postérieure peu sévère ; efficace aussi sur les aphtes, la peau et les ulcères génitaux (essai randomisé contre colchicine) [1, 60]. Moins efficace que l'adalimumab pour prévenir les rechutes d'uvéite (taux annualisé 1,84 contre 0,95) [61] | Contre-indiquée en cas de neuro-Behçet : symptômes neurologiques centraux chez 25,5 % des patients traités contre 3,3 % [1, 26, 62] |
-| Méthotrexate | 0,3 mg/kg/semaine, jusqu'à 20 à 25 mg/semaine, avec acide folique 10 mg/semaine | Arthrite réfractaire, neuro-Behçet peu sévère [1] | Déconseillé si le débit de filtration glomérulaire est inférieur à 30 ml/min, dose réduite entre 30 et 60 ml/min ; association au cotrimoxazole déconseillée [1] |
+| Méthotrexate | 0,3 mg/kg/semaine, jusqu'à 20 à 25 mg/semaine, avec acide folique 10 mg/semaine | Arthrite réfractaire, neuro-Behçet peu sévère [1] | Déconseillé si le débit de filtration glomérulaire est inférieur à 30 ml/min, dose réduite entre 30 et 60 ml/min ; association au cotrimoxazole **contre-indiquée** par le RCP de Bactrim (« déconseillée » dans le PNDS [1]) |
 | Mycophénolate mofétil | 2 g/j | Neuro-Behçet peu sévère (alternative) [1] | — |
 | Cyclophosphamide | 0,7 g/m² (1,2 g au maximum) toutes les 4 semaines, 6 perfusions, puis relais par azathioprine | Neuro-Behçet sévère, atteintes vasculaires graves [1] | Préservation de la fertilité, mesna, hydratation ; moins efficace et moins bien toléré que l'infliximab dans l'essai CYTINBEB [1, 63] |
 

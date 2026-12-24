@@ -260,7 +260,7 @@ Le traitement est symptomatique. Le niveau de preuve est faible : cas isolés et
 ### Dermocorticoïde
 
 - **Choix** : activité forte (classe III) sur le tronc et les membres, une à deux applications par jour [33], pendant quelques jours. Dans deux observations espagnoles, les lésions ont disparu en 72 heures sous crème de bétaméthasone, et après 14 jours d'acéponate de méthylprednisolone [22].
-- **Visage, plis, nourrisson** : activité modérée (classe II) ou faible (classe I) ; les corticoïdes d'activité forte sont à éviter chez le nourrisson [33].
+- **Visage, plis** : activité modérée (classe II) ou faible (classe I). **Nourrisson** : activité faible (classe I), comme l'hydrocortisone à 1 % ; les corticoïdes plus forts sont à éviter à cet âge [33]. Voir « Prurigos ».
 - **AMM** : la crème de dipropionate de bétaméthasone à 0,05 % a parmi ses indications « de circonstance pour une durée brève » les « piqûres d'insectes et prurigo parasitaire après traitement étiologique ». Le générique consulté est remboursé à 65 % (décembre 2026) [33].
 
 ### Antihistaminique oral

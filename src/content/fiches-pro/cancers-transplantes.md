@@ -306,7 +306,7 @@ Le traitement des kératoses chez le greffé vise autant à prévenir les CEC qu
 ### Autres tumeurs
 
 - **CBC, mélanome, carcinome de Merkel** : la chirurgie suit les règles exposées dans les fiches correspondantes ; chez le greffé, tout traitement adjuvant ou systémique se décide en RCP avec l'équipe de transplantation, en raison du risque de rejet sous immunothérapie [26, 27].
-- **Maladie de Kaposi localisée** : radiothérapie, chimiothérapie intralésionnelle et électrochimiothérapie (taux de réponse élevés), imiquimod ou alitrétinoïne topique ; aucun essai comparatif [51]. Ces traitements s'ajoutent à l'adaptation de l'immunosuppression [31, 51].
+- **Maladie de Kaposi localisée** : radiothérapie, chimiothérapie intralésionnelle et électrochimiothérapie (taux de réponse élevés), imiquimod ou alitrétinoïne topique (gel Panretin, dont l'AMM européenne a été retirée le 1er janvier 2021 ; voir **Kaposi (maladie ou sarcome de)**) ; aucun essai comparatif [51]. Ces traitements s'ajoutent à l'adaptation de l'immunosuppression [31, 51].
 
 ## Traitements systémiques | Immunosuppression, chimioprévention, immunothérapie
 

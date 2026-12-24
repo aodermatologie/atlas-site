@@ -442,6 +442,7 @@ Le traitement est celui de la cause : anticoagulation au long cours par AVK dans
 
 ### Thrombopénie induite par l'héparine et nécroses à l'héparine
 
+- Probabilité intermédiaire (score 4T de 4 ou 5) : l'algorithme du CHU de Montréal arrête aussi l'héparine et passe à un autre anticoagulant en attendant les anticorps anti-PF4 (voir « Purpuras : démarche diagnostique »). Avis d'hémostase le jour même.
 - Probabilité forte (score 4T de 6 ou plus) : arrêt immédiat de toute héparine et anticoagulant non héparinique à dose curative, sans attendre les résultats biologiques [3].
 - Choix de l'anticoagulant : argatroban, danaparoïde, fondaparinux, AOD (bivalirudine non commercialisée en France selon le GIHP et le GFHT) [3]. L'ASH (2018) laisse ce choix au clinicien selon le contexte (recommandation conditionnelle) [48].
 - AVK : jamais seuls à la phase aiguë (extension de la thrombose, gangrène, nécrose cutanée) ; introduction seulement quand les plaquettes dépassent 150 G/L, sous couvert d'un anticoagulant parentéral ; un patient déjà sous AVK au diagnostic reçoit de la vitamine K [3].
@@ -462,7 +463,7 @@ Le traitement est celui de la cause : anticoagulation au long cours par AVK dans
 
 ### Thrombose veineuse superficielle
 
-- Thrombose d'au moins 5 cm, ou symptômes persistants malgré un traitement symptomatique : fondaparinux 2,5 mg/j ; alternatives : rivaroxaban 10 mg/j ou HBPM préventive (énoxaparine 40 mg/j) ; à moins de 3 cm d'une jonction avec une veine profonde : anticoagulation curative [27].
+- Thrombose d'au moins 5 cm, ou symptômes persistants malgré un traitement symptomatique : fondaparinux 2,5 mg/j ; alternatives : rivaroxaban 10 mg/j (**jamais si un SAPL est connu ou suspecté**) ou HBPM préventive (énoxaparine 40 mg/j) ; à moins de 3 cm d'une jonction avec une veine profonde : anticoagulation curative [27].
 - Bas de compression et anti-inflammatoires non stéroïdiens pour les formes limitées [27].
 
 ### Autres thrombophilies acquises
