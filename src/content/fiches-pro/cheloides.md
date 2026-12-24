@@ -291,7 +291,7 @@ Le délai de cicatrisation est le principal facteur de risque : au-delà de 21 j
 - Éviter les gestes non indispensables : piercings, tatouages, chirurgie esthétique ; tout traumatisme du derme peut déclencher une chéloïde [6, 32].
 - Un patient ayant des antécédents familiaux de chéloïde devrait renoncer au piercing des oreilles. S'il le souhaite malgré tout, le risque semble moindre avant 11 ans : dans une série de 32 patients porteurs de chéloïdes de piercing, ceux qui avaient été percés à 11 ans ou plus avaient plus souvent développé une chéloïde (80 %) que ceux percés avant 11 ans (23,5 %) [58].
 - Traiter tôt l'acné et les folliculites, qui sont des causes de chéloïdes thoraciques [6, 32].
-- L'isotrétinoïne en cours ou récente ne justifie plus de reporter une chirurgie cutanée, une épilation laser ou un laser fractionné : la crainte de cicatrices anormales repose sur trois petites séries des années 1980. La dermabrasion mécanique et le laser ablatif non fractionné restent déconseillés sous isotrétinoïne [59].
+- L'isotrétinoïne en cours ou récente ne justifie plus de reporter une chirurgie cutanée, une épilation laser ou un laser fractionné : la crainte de cicatrices anormales repose sur trois petites séries des années 1980. La dermabrasion mécanique et le laser ablatif non fractionné restent déconseillés sous isotrétinoïne [59]. Le résumé des caractéristiques du produit reste plus strict : pas de laser ni de peeling agressif pendant la cure et 5 à 6 mois après. Voir **Acné**.
 
 ## Traitements locaux et procédures | Silicone, compression, injections, puis chirurgie combinée
 
