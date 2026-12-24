@@ -1,8 +1,9 @@
 // Modèle de contenu. Toute fiche ou photo qui ne respecte pas ce schéma fait échouer la construction du site :
 // impossible de publier une photo sans référence de consentement, ou une fiche sans famille.
 import { defineCollection, reference } from 'astro:content';
-import { file, glob } from 'astro/loaders';
+import { file } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { fichesSurDisque } from './lib/chargeur-fiches.mjs';
 
 export const FAMILLES = {
   inflammatoires: 'Dermatoses inflammatoires',
@@ -40,17 +41,16 @@ const modeleFiche = z.object({
   misAJour: z.coerce.date().optional(),
 });
 
-// retainBody: false : le texte source des fiches n'est lu par aucune page. Le garder doublait la mémoire de la construction
-// (échecs chez Clever Cloud le 22/12/2026, au-delà de 106 fiches détaillées).
+// Le texte des fiches reste sur le disque : la mémoire de la construction ne dépend presque plus de leur nombre.
 const fiches = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches', retainBody: false }),
+  loader: fichesSurDisque({ pattern: '**/*.md', base: './src/content/fiches' }),
   schema: modeleFiche,
 });
 
 // Version détaillée (« pro ») : même identifiant que la fiche courte, mêmes statuts
 // (« brouillon » est publiée avec le bandeau « En relecture »).
 const fichesPro = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/fiches-pro', retainBody: false }),
+  loader: fichesSurDisque({ pattern: '**/*.md', base: './src/content/fiches-pro' }),
   schema: modeleFiche,
 });
 
