@@ -7,8 +7,6 @@ essentiel: []
 misAJour: 2026-12-15
 ---
 
-2026-12-15
-
 ## L'essentiel
 
 - L'acné est une maladie inflammatoire chronique de l'unité pilosébacée. Elle touche environ 9,4 % de la population mondiale et se place au 8e rang des maladies les plus prévalentes [1, 2].
