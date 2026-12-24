@@ -9,3 +9,4 @@ stockage-local
 public/medias
 *.zip
 .git
+services

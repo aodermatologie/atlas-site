@@ -1,0 +1,374 @@
+// Lupus : l'accueil, puis une discussion dès la première question.
+// Le navigateur nettoie le message et cherche une urgence AVANT tout envoi ; le serveur refait les deux.
+// Rien n'est conservé : la discussion vit dans cette page et disparaît quand on la quitte.
+import * as React from 'react';
+import { Bouton, BoutonLien } from '../kit/Boutons';
+import { Chargement, Encadre } from '../kit/Contenus';
+import { BulleQuestion, CarteSource, ReponseLupus, ZoneDeSaisie, type Source } from '../kit/Conversation';
+import { Lupus3D } from '../kit/Lupus';
+import { composeContexte } from '../lib/lupus/cas.mjs';
+import { nettoie } from '../lib/lupus/nettoyage.mjs';
+import { lireUrgence } from '../lib/lupus/urgences.mjs';
+import { texteDeFiche } from './lupusFiche';
+
+type Passage = { fiche: string; nom: string; relue: boolean; h2: string; h3: string; ancre: string; extrait: string };
+type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; dose: string; note: string; rcp: string; decision: string };
+type Ecartee = { n: string; s: string[] };
+type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
+type Reponse = {
+  voie: 'detresse' | 'urgence' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
+  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
+  dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
+  passages?: Passage[];
+  incertain?: boolean;
+  situation?: { nom: string; passage: Passage | null };
+  contexte?: Contexte;
+  sansFiche?: string | null;
+  horsTableau?: { ecrit: string; molecule: string } | null;
+  sansLigne?: string[];
+  traces?: { recherche: 'sens' | 'mots'; choix: 'modele' | 'regles'; urgences: 'une' | 'deux' };
+};
+type Tour = { id: number; dit: string; envoi: { question: string; nouveau: boolean; ecartees: Ecartee[] }; r?: Reponse; erreur?: string };
+
+const EXEMPLES = ['mtx pso clairance 45', 'éviction scolaire teigne', 'homme, purpura des jambes et fièvre depuis ce matin', 'nodules du bras depuis 2 mois, il a un chien'];
+const VERS = [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']] as const;
+
+const minuscule = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const liste = (l: string[]) => (l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} et ${l.at(-1)}`);
+const section = (p: Passage) => (p.h3 ? `${p.h2}, ${minuscule(p.h3)}` : p.h2);
+const lien = (p: Passage) => `/pathologies/${p.fiche}#${encodeURIComponent(p.ancre)}`;
+const source = (p: Passage): Source => ({ titre: `${p.nom} : ${section(p)}`, organisme: p.relue ? 'Fiche Atlas' : 'Fiche Atlas, en cours de relecture', href: lien(p) });
+
+function Sources({ titre, sources }: { titre: string; sources: Source[] }) {
+  if (!sources.length) return null;
+  return (
+    <div className="aod-sources">
+      <span className="aod-etiquette">{titre}</span>
+      {sources.map((s, i) => <CarteSource key={s.href + i} numero={i + 1} source={s} />)}
+    </div>
+  );
+}
+
+/** La section de la fiche, telle qu'elle est publiée. Repli sur un extrait si la page ne se charge pas. */
+function TexteDeFiche({ p }: { p: Passage }) {
+  const [html, setHtml] = React.useState<string | null>(null);
+  const [tout, setTout] = React.useState(false);
+  const [long, setLong] = React.useState(false);
+  const boite = React.useRef<HTMLDivElement>(null);
+  React.useEffect(() => {
+    let vivant = true;
+    texteDeFiche(p.fiche, p.ancre).then((h) => { if (vivant) setHtml(h); }).catch(() => {});
+    return () => { vivant = false; };
+  }, [p.fiche, p.ancre]);
+  React.useLayoutEffect(() => { const b = boite.current; if (b) setLong(b.scrollHeight > b.clientHeight + 8); }, [html]);
+  if (!html) return <p>{p.extrait}</p>;
+  return (
+    <>
+      <div ref={boite} className={`aod-lupus-texte${tout ? '' : ' aod-lupus-texte--court'}${long && !tout ? ' aod-lupus-texte--coupe' : ''}`} dangerouslySetInnerHTML={{ __html: html }} />
+      {long && <Bouton variante="discret" compact aria-expanded={tout} onClick={() => setTout(!tout)}>{tout ? 'Réduire' : 'Lire tout le passage'}</Bouton>}
+    </>
+  );
+}
+
+function LigneDeDose({ l }: { l: Ligne }) {
+  const relue = l.decision === 'valide' || l.decision === 'corrige';
+  return (
+    <div className="aod-lupus-ligne">
+      <p><strong>{l.molecule}</strong>, {minuscule(l.maladie)}, {minuscule(l.qui)}</p>
+      <p className="aod-lupus-dose">{l.dose || l.note.replace(/^RCP : /, '') || 'Dose absente'}</p>
+      {(l.note || !relue) && (
+        <p className="aod-lupus-gris">
+          {!l.dose && 'Absente de la fiche, proposée d’après le RCP. '}{l.dose && l.note ? `${l.note} ` : ''}
+          {!relue && <span className="aod-lupus-a-relire">Pas encore relu.</span>}
+        </p>
+      )}
+    </div>
+  );
+}
+
+function sourcesDeDose(lignes: Ligne[]): Source[] {
+  const s = new Map<string, Source>();
+  for (const l of lignes) {
+    s.set(l.fiche, { titre: `Fiche ${l.maladie}`, organisme: 'Atlas', href: `/pathologies/${l.fiche}` });
+    if (l.rcp) s.set(l.rcp, { titre: `RCP, ${l.molecule}`, organisme: /ema\.europa/.test(l.rcp) ? 'Agence européenne des médicaments' : 'ANSM, base de données publique des médicaments', href: l.rcp });
+  }
+  return [...s.values()].slice(0, 4);
+}
+
+function Doses({ d, incertain }: { d: NonNullable<Reponse['dose']>; incertain?: boolean }) {
+  return (
+    <>
+      {d.aucune ? <p><strong>Aucune ligne ne correspond à ce patient</strong> (âge, rein ou grossesse). N’extrapole pas les autres : vérifie le RCP.</p>
+        : d.lignes.length > 1 ? <p>Plusieurs lignes peuvent correspondre :</p>
+          : incertain && <p className="aod-lupus-gris">Je ne suis pas sûr que ce soit la bonne ligne : vérifie la maladie et le patient.</p>}
+      {d.lignes.map((l) => <LigneDeDose key={l.molecule + l.maladie + l.qui} l={l} />)}
+      {d.autres.length > 0 && (
+        <details>
+          <summary>Autres lignes ({d.autres.length})</summary>
+          {d.autres.map((l) => <LigneDeDose key={l.molecule + l.maladie + l.qui} l={l} />)}
+        </details>
+      )}
+      <Sources titre="Sources" sources={sourcesDeDose(d.lignes.length ? d.lignes : d.autres.slice(0, 2))} />
+    </>
+  );
+}
+
+/** Prépare un texte à coller dans un grand modèle. Il ne part nulle part tout seul. */
+function PourUnGrandModele({ r, onRetirer }: { r: Reponse; onRetirer: (mot: string) => void }) {
+  const c = r.contexte ?? { cas: false, diag: false, manque: [], questions: [], extraits: [] };
+  const [reponses, setReponses] = React.useState<Record<string, string>>({});
+  const [info, setInfo] = React.useState('');
+  const [ouvert, setOuvert] = React.useState(false);
+  const texte = composeContexte({ texte: r.sujet, ...c, reponses });
+  const restantes = c.questions.filter((q) => !reponses[q]).slice(0, 3);
+  const copier = async () => {
+    try { await navigator.clipboard.writeText(texte); setInfo('Copié.'); }
+    catch { setOuvert(true); setInfo('Copie refusée par le navigateur : sélectionne le texte ci-dessus.'); }
+  };
+  return (
+    <>
+      <h3>{c.cas ? 'Je te prépare le cas pour un grand modèle' : 'Je te prépare la question pour un grand modèle'}</h3>
+      {c.manque.length > 0 && <p>Il me manque <strong>{c.manque.join(', ')}</strong>. Écris-les-moi si tu les as, je complète.</p>}
+      {restantes.map((q) => (
+        <div className="aod-lupus-question" key={q} role="group" aria-label={q}>
+          <span>{q}</span>
+          <span>
+            {([['oui', 'Oui'], ['non', 'Non'], ['passé', 'Passer']] as const).map(([v, l]) => (
+              <button key={v} type="button" className={v === 'passé' ? 'aod-lupus-passer' : undefined} onClick={() => { setReponses({ ...reponses, [q]: v }); setInfo(''); }}>{l}</button>
+            ))}
+          </span>
+        </div>
+      ))}
+      {r.doute.length > 0 && (
+        <p className="aod-lupus-gris">Utile au raisonnement ? Sinon, retire :{' '}
+          {r.doute.map(([mot]) => <Bouton key={mot} variante="discret" compact onClick={() => onRetirer(mot)}>{mot}</Bouton>)}
+        </p>
+      )}
+      <details open={ouvert} onToggle={(e) => setOuvert(e.currentTarget.open)}>
+        <summary>Voir le texte préparé</summary>
+        <div className="aod-lupus-prepare">{texte}</div>
+      </details>
+      <div className="aod-lupus-actions"><Bouton onClick={copier}>Copier le contexte</Bouton><span role="status">{info}</span></div>
+      <p className="aod-lupus-vers">À coller dans {VERS.map(([nom, href]) => <a key={nom} href={href} target="_blank" rel="noreferrer">{nom}</a>)}</p>
+      <p className="aod-lupus-gris">Relis le texte avant de l’envoyer : mon nettoyage ne repère pas tout.</p>
+    </>
+  );
+}
+
+function Corps({ t, r, onAutreSujet, onEcarter, onRetirer }: { t: Tour; r: Reponse; onAutreSujet: () => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
+  const [contexte, setContexte] = React.useState(false);
+  const entete = (
+    <>
+      {r.ote.length > 0 && !t.envoi.ecartees.length && <p className="aod-lupus-gris">J’ai retiré {liste(r.ote)} avant de chercher.</p>}
+      {r.suite && (
+        <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}
+          <button type="button" className="aod-lupus-lien" onClick={onAutreSujet}>C’est un autre sujet</button>
+        </p>
+      )}
+    </>
+  );
+
+  if (r.voie === 'detresse') {
+    return (
+      <>
+        <h3>Idées suicidaires</h3>
+        <p><strong>S’il s’agit d’un patient</strong> : demande-lui directement s’il pense au suicide, ne le laisse pas seul et appelle un avis psychiatrique en urgence.</p>
+        <p><strong>Si c’est toi</strong> : je suis désolé que tu traverses ça, et tu mérites de l’aide maintenant. Appelle le <a href="tel:3114">3114</a>, gratuit, jour et nuit, ou le <a href="tel:15">15</a> en cas de danger immédiat.</p>
+        <p className="aod-lupus-gris">Le 3114 répond aussi aux soignants qui s’inquiètent pour quelqu’un.</p>
+      </>
+    );
+  }
+
+  if (r.voie === 'urgence' && r.urgence) {
+    const u = r.urgence;
+    return (
+      <>
+        {entete}
+        <div role="alert">
+          <Encadre type="alerte" titre="Urgence possible">
+            <h3 style={{ margin: '0 0 6px' }}>{u.nom}</h3>
+            <p>Fais examiner ce patient maintenant : senior, dermatologue d’astreinte, réanimation ou SAMU (15) selon son état.</p>
+            {u.signes.length > 0 && <p className="aod-lupus-gris" style={{ marginTop: 8 }}>Signes repérés{u.source === 'modele' ? ' à la seconde lecture' : ''} : {u.signes.join(', ')}.</p>}
+          </Encadre>
+        </div>
+        {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
+        {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
+        <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
+      </>
+    );
+  }
+
+  const montreContexte = r.voie === 'contexte' || contexte;
+  const unPatient = r.contexte?.diag || r.voie === 'situation';
+  return (
+    <>
+      {entete}
+      {r.horsTableau && <p><strong>{majuscule(r.horsTableau.ecrit)}</strong>{r.horsTableau.molecule.toLowerCase() !== r.horsTableau.ecrit && ` (${r.horsTableau.molecule})`} n’est pas dans mon tableau de doses. Vérifie le <a href="https://base-donnees-publique.medicaments.gouv.fr/" target="_blank" rel="noreferrer">RCP</a>.</p>}
+      {r.sansLigne && r.sansLigne.length > 0 && <p className="aod-lupus-gris">Je n’ai pas de ligne de dose relue pour {liste(r.sansLigne.map(minuscule))} dans ce cas.</p>}
+      {r.sansFiche && r.voie !== 'fiche' && <p>Je n’ai pas encore de fiche sur <strong>{r.sansFiche}</strong>.</p>}
+
+      {r.voie === 'fiche' && r.passages?.[0] && (
+        <>
+          <h3>{r.passages[0].nom}</h3>
+          <p className="aod-lupus-gris">{section(r.passages[0])}{r.incertain && '. Je ne suis pas sûr que ce passage réponde à ta question.'}</p>
+          <TexteDeFiche p={r.passages[0]} />
+          <Sources titre="Source" sources={[source(r.passages[0])]} />
+          {r.passages.length > 1 && <details><summary>Autres passages</summary><Sources titre="À lire aussi" sources={r.passages.slice(1).map(source)} /></details>}
+        </>
+      )}
+      {r.voie === 'dose' && r.dose && <Doses d={r.dose} incertain={r.incertain} />}
+      {r.voie === 'situation' && r.situation && (
+        <>
+          <p>J’ai une fiche pour cette situation :</p>
+          <h3>{r.situation.nom}</h3>
+          {r.situation.passage && <><TexteDeFiche p={r.situation.passage} /><Sources titre="À ouvrir" sources={[source(r.situation.passage)]} /></>}
+        </>
+      )}
+      {r.voie === 'rien' && !r.horsTableau && <p>Je n’ai rien trouvé dans Atlas. Reformule, ou je prépare ta question pour un grand modèle.</p>}
+      {r.voie === 'contexte' && !r.sansFiche && <p>Je n’ai pas de fiche de situation clinique pour ce cas.</p>}
+
+      {r.voie !== 'fiche' && r.passages && r.passages.length > 0 && <Sources titre={r.sansFiche ? 'Dans une autre fiche' : 'À lire aussi'} sources={r.passages.slice(0, 2).map(source)} />}
+
+      {montreContexte ? <PourUnGrandModele r={r} onRetirer={onRetirer} /> : (
+        <div className="aod-lupus-actions">
+          <Bouton variante={r.voie === 'situation' || r.voie === 'rien' ? 'secondaire' : 'discret'} onClick={() => setContexte(true)}>
+            {r.voie === 'situation' || r.voie === 'rien' ? 'Préparer un contexte pour un grand modèle' : 'Ce n’est pas ça'}
+          </Bouton>
+        </div>
+      )}
+      {unPatient && <p className="aod-lupus-gris">Je n’ai reconnu aucun signe d’urgence. Cela n’en exclut pas une : fie-toi à ton examen.</p>}
+    </>
+  );
+}
+
+export default function Lupus() {
+  const [acces, setAcces] = React.useState<'attente' | 'ouvert' | 'code' | 'ferme'>('attente');
+  const [saisie, setSaisie] = React.useState('');
+  const [tours, setTours] = React.useState<Tour[]>([]);
+  const [occupe, setOccupe] = React.useState(false);
+  const suivant = React.useRef(0);
+  const refTours = React.useRef<Tour[]>([]);
+  refTours.current = tours;
+
+  React.useEffect(() => {
+    fetch('/api/lupus', { credentials: 'same-origin' }).then((r) => r.json()).then((d) => setAcces(d.acces ?? 'ferme')).catch(() => setAcces('ferme'));
+  }, []);
+  const enDiscussion = tours.length > 0;
+  React.useEffect(() => { document.body.classList.toggle('aod-lupus-discussion', enDiscussion); return () => document.body.classList.remove('aod-lupus-discussion'); }, [enDiscussion]);
+
+  const changer = (id: number, plus: Partial<Tour>) => setTours((l) => l.map((t) => (t.id === id ? { ...t, ...plus } : t)));
+
+  /** Envoie un message déjà nettoyé. `remplace` : le tour à recalculer (« c'est un autre sujet », mot retiré). */
+  const poser = async (dit: string, envoi: Tour['envoi'], remplace?: number) => {
+    const id = remplace ?? suivant.current++;
+    const avantTour = refTours.current.filter((t) => t.id < id && t.r).at(-1);
+    const avant = avantTour?.r && !envoi.nouveau ? { sujet: avantTour.r.sujet, voie: avantTour.r.voie } : undefined;
+    // Alerte immédiate, avant le réseau : elle s'affiche même si le serveur ne répond pas.
+    const net = nettoie(envoi.question);
+    const u = lireUrgence(net.t, envoi.ecartees);
+    const local: Reponse | undefined = u ? {
+      voie: u.type, suite: false, propre: net.t, sujet: net.t, ote: net.ote, doute: net.doute as [string, string][],
+      ...(u.type === 'urgence' ? { urgence: { nom: u.nom, signes: u.signes, source: 'regles', fiche: null, manquante: false } } : {}),
+    } : undefined;
+    if (remplace === undefined) setTours((l) => [...l, { id, dit, envoi, r: local }]);
+    else changer(id, { dit, envoi, r: local, erreur: undefined });
+    setOccupe(true);
+    try {
+      const r = await fetch('/api/lupus', {
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...envoi, question: net.t, avant }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok) changer(id, { r: { ...d, ote: [...new Set([...net.ote, ...d.ote])] } });
+      else if (!local) {
+        changer(id, { erreur: r.status === 429 ? 'Beaucoup de questions en peu de temps. Réessaie dans quelques minutes.' : r.status === 401 ? 'Ta session est fermée. Saisis à nouveau le code du coffre-fort.' : 'Je ne réponds pas pour le moment. Réessaie, ou cherche dans la bibliothèque.' });
+      }
+    } catch {
+      if (!local) changer(id, { erreur: 'Connexion impossible. Vérifie ton réseau et réessaie.' });
+    } finally { setOccupe(false); }
+  };
+
+  /** Les urgences déjà écartées suivent la discussion ; le serveur les oublie si le patient change. */
+  const ecarteesEnCours = () => tours.at(-1)?.envoi.ecartees ?? [];
+  const envoyer = (q: string) => {
+    const question = q.trim();
+    if (!question || occupe) return;
+    setSaisie('');
+    poser(nettoie(question).t, { question, nouveau: false, ecartees: ecarteesEnCours() });
+  };
+  const ecarter = (t: Tour) => {
+    if (!t.r?.urgence || occupe) return;
+    const e = [...t.envoi.ecartees, { n: t.r.urgence.nom, s: t.r.urgence.signes }];
+    poser('Urgence écartée, continue.', { question: t.r.sujet, nouveau: true, ecartees: e });
+  };
+
+  // À chaque nouveau message, on l'amène en haut de l'écran.
+  const dernier = tours.at(-1)?.id;
+  React.useEffect(() => {
+    if (dernier === undefined) return;
+    const e = document.getElementById(`lupus-${dernier}`);
+    const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    e?.scrollIntoView({ block: 'start', behavior: reduit || dernier === 0 ? 'auto' : 'smooth' });
+  }, [dernier]);
+
+  const zone = <ZoneDeSaisie valeur={saisie} onChange={setSaisie} onEnvoyer={() => envoyer(saisie)} occupe={occupe} />;
+
+  if (enDiscussion) {
+    return (
+      <div className="aod-lupus-fil">
+        <h1 className="aod-sr-only">Discussion avec Lupus</h1>
+        <div className="aod-lupus-tete">
+          <span>Rien n’est conservé.</span>
+          <Bouton variante="discret" compact onClick={() => { setTours([]); window.scrollTo(0, 0); }}>Nouvelle discussion</Bouton>
+        </div>
+        <div aria-live="polite" className="aod-fil">
+          {tours.map((t) => (
+            <div key={t.id} id={`lupus-${t.id}`} className="aod-fil aod-lupus-tour">
+              <BulleQuestion>{t.dit}</BulleQuestion>
+              {t.r ? (
+                <ReponseLupus>
+                  <Corps t={t} r={t.r}
+                    onAutreSujet={() => poser(t.dit, { ...t.envoi, nouveau: true, ecartees: [] }, t.id)}
+                    onEcarter={() => ecarter(t)}
+                    onRetirer={(mot) => { const q = t.r!.sujet.replace(new RegExp(`\\s*(?:(?:à|de|en|au|habite)\\s+)*${mot.replace(/[^\p{L}]/gu, '.')}(?!\\p{L})`, 'iu'), ''); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }} />
+                </ReponseLupus>
+              ) : t.erreur ? <ReponseLupus><p role="alert">{t.erreur}</p></ReponseLupus> : <Chargement avecAvatar texte="Je cherche dans les fiches" />}
+            </div>
+          ))}
+        </div>
+        <div className="aod-lupus-bas"><div>{zone}</div></div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="aod-lupus-attente">
+      <div className="aod-lupus-attente__loup"><Lupus3D largeur={230} /></div>
+      <h1 className="aod-lupus-attente__titre">
+        Bonjour, je suis Lupus,
+        <span>ton assistant médical affûté sur la dermatologie</span>
+      </h1>
+      {acces === 'attente' ? <div className="aod-lupus-place" /> : acces === 'ouvert' ? (
+        <>
+          <p className="aod-chapo">Pose-moi une question, demande une dose ou décris un patient : je t’ouvre la bonne fiche, avec mes sources.</p>
+          <div className="aod-lupus-saisie">{zone}</div>
+          <div className="aod-lupus-idees" role="group" aria-label="Exemples fictifs">
+            {EXEMPLES.map((e) => <button key={e} type="button" className="aod-pastille" onClick={() => envoyer(e)}>{e}</button>)}
+          </div>
+        </>
+      ) : acces === 'code' ? (
+        <>
+          <p className="aod-chapo">Je suis en essai avec l’équipe du site. Si tu as le code du coffre-fort, saisis-le puis reviens ici.</p>
+          <BoutonLien href="/coffre-fort">Saisir le code</BoutonLien>
+        </>
+      ) : (
+        <>
+          <p className="aod-chapo">Je suis encore en préparation. Bientôt, tu pourras me poser tes questions cliniques : je répondrai en citant mes sources.</p>
+          <BoutonLien href="/pathologies" variante="secondaire">En attendant, voir les pathologies</BoutonLien>
+        </>
+      )}
+    </div>
+  );
+}

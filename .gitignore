@@ -3,6 +3,9 @@ node_modules/
 dist/
 .astro/
 
+# Passages de fiches pour Lupus : refaits à chaque construction
+src/lib/lupus/donnees/passages.json
+
 # Secrets : jamais dans Git
 .env
 .env.*

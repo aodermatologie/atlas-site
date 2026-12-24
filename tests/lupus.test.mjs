@@ -1,0 +1,270 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { composeContexte } from '../src/lib/lupus/cas.mjs';
+import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
+import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
+import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
+import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
+import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
+import { candidats } from '../src/lib/lupus/recherche.mjs';
+import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
+import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
+import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
+import { lireCsv, reporter } from '../scripts/lupus-doses.mjs';
+
+let donnees;
+try { donnees = lireDonnees(); } catch { donnees = { ...lireFiches(), ...{ alias: {}, medicaments: { tableau: {}, autres: {} }, doses: [] } }; }
+
+/* ---------- nettoyage ---------- */
+
+test('nettoyage : les données identifiantes partent, le reste demeure', () => {
+  const n = nettoie('Mme Durand, 54 ans, née le 12/03/1972, IPP 123456, 06 12 34 56 78, vue au CHU de Rennes par le Dr Martin : nodules du bras');
+  for (const x of ['Durand', '1972', '123456', '06 12', 'Rennes', 'Martin']) assert.ok(!n.t.includes(x), x);
+  assert.match(n.t, /50-59 ans/);
+  assert.match(n.t, /nodules du bras/);
+});
+
+test('nettoyage : un âge d’enfant et une durée restent exacts', () => {
+  assert.match(nettoie('dupi à 8 ans').t, /8 ans/);
+  assert.match(nettoie('psoriasis depuis 30 ans').t, /depuis 30 ans/);
+});
+
+test('nettoyage : repasser ne change rien', () => {
+  for (const q of ['Mme Durand, 54 ans, nodules', 'homme de 19 ans, acné', 'femme de 93 ans, bulles', 'dupi 8 ans']) {
+    const un = nettoie(q).t;
+    assert.equal(nettoie(nettoie(un).t).t, un, q);
+  }
+});
+
+test('nettoyage : lieu et métier signalés à l’écran, masqués avant l’envoi au modèle', () => {
+  const n = nettoie('maçon, plaques des mains, habite à Rennes');
+  assert.equal(n.doute.length, 2);
+  assert.equal(sansDoute(n), '[métier], plaques des mains, habite à [lieu]'.replace(/^./, (c) => c.toUpperCase()));
+});
+
+test('EDS-Pseudo : les repérages sont retirés, un repérage hors du texte est ignoré', () => {
+  const t = 'Patiente Zoé Le Gall, nodules hier';
+  const r = appliquePseudo(t, [{ type: 'NOM', debut: 13, fin: 20 }, { type: 'PRENOM', debut: 9, fin: 12 }, { type: 'DATE', debut: 30, fin: 34 }, { type: 'NOM', debut: 90, fin: 99 }]);
+  assert.equal(r.t, 'Patiente, nodules hier');
+});
+
+/* ---------- urgences ---------- */
+
+const alerte = (q, e) => lireUrgence(nettoie(q).t, e);
+
+test('urgences : constantes chiffrées et signes en mots', () => {
+  for (const q of ['hypotension', 'TA 7/4', 'ta à 75/35', 'PAS 78', 'FC 135', 'sat 88', 'FR 32', 'T° 40,2', 'Glasgow 12', 'marbrures', 'il respire mal', 'purpura et fièvre', 'cheville sans pouls et marbrée']) {
+    assert.equal(alerte(q)?.type, 'urgence', q);
+  }
+});
+
+test('urgences : pas d’alerte sur une constante normale, une date, une dose ou un signe nié', () => {
+  for (const q of ['TA 13/8', 'FC 72', 'sat 98', 'consultation du 7/4', 'hypertension', "pas d'hypotension", 'mtx 15 mg/semaine', 'psoriasis depuis 40 ans', 'sans fièvre ni purpura']) {
+    assert.equal(alerte(q), null, q);
+  }
+});
+
+test('urgences : écartée, elle revient si un signe nouveau apparaît', () => {
+  const u = alerte('TA 7/4');
+  assert.equal(alerte('TA 7/4', [{ n: u.nom, s: u.signes }]), null);
+  assert.equal(alerte('TA 7/4, marbrures', [{ n: u.nom, s: u.signes }])?.type, 'urgence');
+});
+
+test('idées suicidaires : carte à part', () => assert.equal(alerte('ado sous isotrétinoïne, envie de mourir')?.type, 'detresse'));
+
+/* ---------- fiches et recherche ---------- */
+
+test('passages : un par titre, références exclues, ancres d’Astro', () => {
+  const { passages } = decoupeFiche('---\ntitre: Essai\n---\n\n## Traitement | sous-titre\n\nIntroduction assez longue pour être gardée comme passage [1, 2].\n\n### Dose de l\'adulte\n\n- **15 mg** par semaine, par voie sous-cutanée, puis adapter [3].\n\n## Références\n\nUn texte qui ne doit jamais sortir dans la recherche.\n');
+  assert.deepEqual(passages.map((p) => [p.h2, p.h3, p.ancre]), [['Traitement', '', 'traitement'], ['Traitement', "Dose de l'adulte", 'dose-de-ladulte']]);
+  assert.equal(passages[1].texte, '15 mg par semaine, par voie sous-cutanée, puis adapter.');
+});
+
+test('verrou : un médicament nommé fait entrer toutes ses lignes et aucune autre', () => {
+  const docs = [{ type: 'passage', fiche: 'a' }, { type: 'dose', fiche: 'a' }, { type: 'dose', fiche: 'a' }, { type: 'passage', fiche: 'b' }];
+  assert.deepEqual(candidats(docs, [0.1, 0.9, 0, 0.2], { verrou: [2] }), [2, 3, 0]);
+  assert.deepEqual(candidats(docs, [0.1, 0.9, 0, 0.2], { fiches: ['a'], verrou: null }), [1, 0, 2, 3]);
+});
+
+test('doses : âge, rein et grossesse choisissent la ligne', () => {
+  const D = [['Adulte', 1], ['Insuffisance rénale', 2], ['6 à 11 ans', 3]].map(([qui, i]) => ({ base: 'X', fiche: 'f', qui, i }));
+  const premiere = (t) => adaptees(lignesPour(D, ['X'], [], t))[0]?.ligne.qui;
+  assert.equal(premiere('x pso'), 'Adulte');
+  assert.equal(premiere('x clairance 45'), 'Insuffisance rénale');
+  assert.equal(premiere('x 8 ans'), '6 à 11 ans');
+  assert.equal(premiere('x femme enceinte'), undefined);
+});
+
+/* ---------- modèle ---------- */
+
+const CLAUDE = { ...configModele({ ANTHROPIC_API_KEY: 'cle-de-test' }) };
+const faux = (reponse, vus = []) => async (url, init) => {
+  const corps = JSON.parse(init.body);
+  vus.push({ url: String(url), init, corps });
+  const r = typeof reponse === 'function' ? reponse(corps) : reponse;
+  if (r instanceof Error) throw r;
+  return { ok: true, status: 200, json: async () => ({ stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: JSON.stringify(r) }] }) };
+};
+
+test('modèle : appel conforme à l’API, sans paramètre refusé', async () => {
+  const vus = [];
+  await choisit(CLAUDE, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: faux({ genre: 'question', choix: [1, 0, 0], sur: true }, vus) });
+  const { corps, init } = vus[0];
+  assert.equal(corps.model, 'claude-haiku-5-5');
+  assert.equal(corps.output_config.format.type, 'json_schema');
+  assert.equal(init.headers['anthropic-version'], '2026-10-21');
+  for (const p of ['temperature', 'top_p', 'top_k']) assert.ok(!(p in corps), p);
+});
+
+test('modèle : Mistral, avec ou sans réflexion', async () => {
+  const c = configModele({ LUPUS_FOURNISSEUR: 'mistral', MISTRAL_API_KEY: 'cle-de-test' });
+  assert.equal(c.effort, 'none');
+  assert.equal(configModele({ LUPUS_FOURNISSEUR: 'mistral', MISTRAL_API_KEY: 'x', LUPUS_MODELE: 'mistral-5-nano' }).effort, '');
+  const json = JSON.stringify({ genre: 'question', choix: [1], sur: true });
+  for (const content of [json, [{ type: 'thinking', thinking: [{ type: 'text', text: 'je lis' }] }, { type: 'text', text: json }]]) {
+    let corps;
+    const r = await choisit(c, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: async (u, i) => { corps = JSON.parse(i.body); return { ok: true, json: async () => ({ choices: [{ message: { content } }] }) }; } });
+    assert.deepEqual(r.choix, [0]);
+    assert.equal(corps.reasoning_effort, 'none');
+    assert.equal(corps.temperature, 0);
+  }
+  let nano;
+  await choisit({ ...c, modele: 'mistral-5-nano', effort: '' }, 'q', [{ etiquette: 'e', texte: 't' }], { fetch: async (u, i) => { nano = JSON.parse(i.body); return { ok: true, json: async () => ({ choices: [{ message: { content: json } }] }) }; } });
+  assert.ok(!('temperature' in nano) && !('reasoning_effort' in nano));
+});
+
+test('modèle : un numéro hors liste ou une réponse coupée est refusé', async () => {
+  const e = [{ etiquette: 'e', texte: 't' }];
+  await assert.rejects(choisit(CLAUDE, 'q', e, { fetch: faux({ genre: 'question', choix: [7], sur: true }) }));
+  await assert.rejects(choisit(CLAUDE, 'q', e, { fetch: async () => ({ ok: true, json: async () => ({ stop_reason: 'max_tokens', content: [] }) }) }));
+  assert.equal(await relitUrgence(CLAUDE, 'q', [], { fetch: faux({ urgence: false, signes: [], nom: '' }) }), null);
+});
+
+/* ---------- chaîne complète, avec les vraies fiches ---------- */
+
+const chaine = (reponses, o = {}) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? reponses.urgence ?? { urgence: false, signes: [], nom: '' } : reponses.choix(c))), ...o });
+const numero = (corps, regle) => Number(corps.messages[0].content.split('\n').find((l) => regle.test(l))?.split('.')[0] ?? 0);
+
+test('chaîne : le modèle choisit un passage, le site affiche celui de la fiche', async () => {
+  const l = chaine({ choix: (c) => ({ genre: 'question', choix: [numero(c, /Fiche Teignes.*viction scolaire/), 0, 0], sur: true }) });
+  const r = await l.repond({ question: 'éviction scolaire teigne' });
+  assert.equal(r.voie, 'fiche');
+  assert.equal(r.passages[0].fiche, 'teignes');
+  assert.match(r.passages[0].h3, /viction scolaire/);
+});
+
+test('chaîne : une dose choisie est vérifiée par les règles', async () => {
+  // Le modèle se trompe exprès de patient : la ligne de l'insuffisant rénal doit quand même être montrée.
+  const l = chaine({ choix: (c) => ({ genre: 'question', choix: [numero(c, /Tableau des doses : Méthotrexate ; Psoriasis ; Adulte\]/), 0, 0], sur: true }) });
+  const r = await l.repond({ question: 'mtx pso clairance 45' });
+  assert.equal(r.voie, 'dose');
+  assert.ok(r.dose.lignes.some((x) => /rénale/.test(x.qui)));
+  for (const x of [...r.dose.lignes, ...r.dose.autres]) assert.equal(x.base, 'Méthotrexate');
+});
+
+test('chaîne : une question de dose montre ses lignes même si le modèle préfère un passage', async () => {
+  const l = chaine({ choix: (c) => ({ genre: 'question', choix: [numero(c, /\[Fiche Acné/), 0, 0], sur: true }) });
+  const r = await l.repond({ question: 'tolexine acné' });
+  assert.equal(r.voie, 'dose');
+  assert.equal(r.dose.lignes[0].base, 'Doxycycline');
+  assert.ok(r.passages.length > 0);
+});
+
+test('chaîne : maladie connue mais sans fiche, une fiche voisine n’est jamais donnée comme réponse', async () => {
+  const l = new Lupus({ ...donnees, fiches: donnees.fiches, aVenir: { ...donnees.aVenir } }, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'question', choix: [1, 0, 0], sur: true })) });
+  const sansFiche = Object.values(donnees.aVenir).find((t) => /^Rosacée$/i.test(t));
+  if (!sansFiche) return; // la fiche a été écrite depuis
+  const r = await l.repond({ question: 'rosacée oculaire' });
+  assert.equal(r.voie, 'contexte');
+  assert.equal(r.sansFiche, 'rosacee');
+});
+
+test('chaîne : une éruption après un médicament n’est pas une question de dose', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  assert.notEqual((await l.repond({ question: 'éruption après amoxicilline à J8, pas de fièvre' })).voie, 'dose');
+});
+
+test('chaîne : la seconde lecture suffit pour alerter', async () => {
+  const l = chaine({ urgence: { urgence: true, signes: ['voix rauque'], nom: 'Anaphylaxie possible' }, choix: () => ({ genre: 'cas', choix: [0], sur: false }) });
+  const r = await l.repond({ question: 'voix rauque et langue épaisse après amoxicilline' });
+  assert.equal(r.voie, 'urgence');
+  assert.equal(r.urgence.source, 'modele');
+});
+
+test('chaîne : sans modèle ni service, elle répond quand même', async () => {
+  const l = new Lupus(donnees, { essai: true, fetch: async () => { throw new Error('réseau'); }, modele: CLAUDE, sens: { adresse: 'http://nulle-part', jeton: 'x' } });
+  assert.equal((await l.repond({ question: 'éviction scolaire teigne' })).passages[0].fiche, 'teignes');
+  assert.equal((await l.repond({ question: 'mtx pso' })).voie, 'dose');
+  assert.equal((await l.repond({ question: 'TA 7/4' })).voie, 'urgence');
+});
+
+test('chaîne : aucune dose non relue en accès public', async () => {
+  const l = new Lupus({ ...donnees, doses: donnees.doses.map((d) => ({ ...d, decision: 'a-relire' })) }, {});
+  assert.equal(l.doses.length, 0);
+  const r = await l.repond({ question: 'mtx pso combien' });
+  assert.equal(r.dose, undefined);
+  assert.deepEqual(r.sansLigne, ['Méthotrexate']);
+});
+
+test('chaîne : discussion, puis nouveau patient', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  const a = await l.repond({ question: 'dupi DA adulte' });
+  const b = await l.repond({ question: 'et à 8 ans ?', avant: { sujet: a.sujet, voie: a.voie } });
+  assert.equal(b.suite, true);
+  assert.match(b.dose.lignes[0].qui, /6 à 11 ans/);
+  const c = await l.repond({ question: 'homme, plaques du dos', avant: { sujet: b.sujet, voie: b.voie } });
+  assert.equal(c.suite, false);
+});
+
+test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
+  const vus = [];
+  const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
+  await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
+  assert.equal(vus.length, 2);
+  for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
+});
+
+/* ---------- serveur ---------- */
+
+test('accès : fermé par défaut, réservé avec « coffre », ouvert avec « oui »', () => {
+  const r = new Request('http://x/');
+  assert.equal(acces(r, {}), 'ferme');
+  assert.equal(acces(r, { LUPUS_ACTIF: 'coffre', SESSION_SECRET: 's'.repeat(32) }), 'code');
+  assert.equal(acces(r, { LUPUS_ACTIF: 'oui' }), 'ouvert');
+});
+
+test('plafond du jour : au-delà, plus d’appel ; il repart le lendemain', () => {
+  const p = new Plafond(2);
+  const j = new Date('2026-12-22T10:00:00Z');
+  assert.deepEqual([p.prendre(j), p.prendre(j), p.prendre(j)], [true, true, false]);
+  assert.equal(p.prendre(new Date('2026-12-23T10:00:00Z')), true);
+});
+
+test('message : borné et vérifié', () => {
+  assert.equal(lireMessage({}), null);
+  assert.equal(lireMessage({ question: 'a'.repeat(9000) }).question.length, 1500);
+  assert.deepEqual(lireMessage({ question: 'x', avant: { sujet: 's', voie: 'piège' }, ecartees: [{ n: 'N', s: ['a', 3] }, null] }), { question: 'x', avant: { sujet: 's', voie: 'rien' }, ecartees: [{ n: 'N', s: ['a'] }], nouveau: false });
+});
+
+test('décisions du tableau : seules « Valider » et « Corriger » remplies ouvrent une ligne', () => {
+  const D = ['A', 'B', 'C', 'D'].map((molecule) => ({ molecule, maladie: 'Acné', qui: 'Adulte', dose: 'ancienne', note: 'n', decision: 'a-relire' }));
+  const T = lireCsv('Maladie,Molécule,Pour qui,Posologie de la fiche,Décision,Correction\nAcné,A,Adulte,"1 mg, matin",Valider,\nAcné,B,Adulte,2 mg,Corriger,3 mg\nAcné,C,Adulte,2 mg,Corriger,\n');
+  const { lignes, alertes } = reporter(D, T);
+  assert.deepEqual(lignes.map((l) => [l.dose, l.decision]), [['1 mg, matin', 'valide'], ['3 mg', 'corrige'], ['ancienne', 'a-relire'], ['ancienne', 'a-relire']]);
+  assert.equal(alertes.length, 2);
+});
+
+test('contexte à copier : ce qui manque est dit, rien n’est inventé', () => {
+  const t = composeContexte({ texte: 'Nodules du bras', diag: true, manque: ['le terrain'], questions: ['Ulcération ou croûte ?'], extraits: [], reponses: { 'Ulcération ou croûte ?': 'oui' } });
+  assert.match(t, /Ulcération ou croûte \? oui/);
+  assert.match(t, /Non renseigné \(ne suppose rien\) :\n- Le terrain/);
+});
+
+test('repérage : une fiche est reconnue par son nom courant, pas seulement par son titre', () => {
+  assert.deepEqual(nomsCourants('Lyme (maladie de)').noms, ['lyme']);
+  assert.deepEqual(nomsCourants('Goutte : manifestations cutanées (tophus)').noms, ['goutte', 'tophus']);
+  assert.deepEqual(nomsCourants('Gougerot-Sjögren (maladie de)').parts, ['gougerot', 'sjogren']);
+  const r = new Reperage({ fiches: { k: { nom: 'Kaposi (maladie ou sarcome de)' }, kj: { nom: 'Kaposi-Juliusberg (syndrome de)' } }, aVenir: {}, alias: {}, medicaments: { tableau: {}, autres: {} } });
+  assert.deepEqual(r.maladiesDe('sarcome de kaposi').fiches, ['k']);
+  assert.deepEqual(r.maladiesDe('syndrome de kaposi-juliusberg').fiches, ['kj']);
+});

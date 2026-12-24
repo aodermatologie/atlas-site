@@ -8,11 +8,13 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "node --max-old-space-size=1024 node_modules/astro/bin/astro.mjs build",
+    "dev": "npm run lupus:passages && astro dev",
+    "build": "npm run lupus:passages && node --max-old-space-size=1024 node_modules/astro/bin/astro.mjs build",
     "start": "node server.mjs",
     "check": "astro check",
     "test": "node --test \"tests/*.test.mjs\"",
+    "lupus:passages": "node scripts/lupus-passages.mjs",
+    "lupus:doses": "node scripts/lupus-doses.mjs",
     "coffre:hacher": "node scripts/hacher-code.mjs",
     "photos:preparer": "node scripts/preparer-photos.mjs",
     "photos:envoyer": "node scripts/preparer-photos.mjs --envoyer"
@@ -26,6 +28,7 @@
     "@fontsource-variable/fraunces": "^5.3.0",
     "astro": "^7.4.7",
     "express": "^5.3.0",
+    "github-slugger": "^2.0.0",
     "helmet": "^8.3.0",
     "js-yaml": "^5.5.0",
     "react": "^19.3.1",
