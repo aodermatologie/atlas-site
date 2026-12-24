@@ -7,6 +7,7 @@ import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
 import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
 import { candidats } from '../src/lib/lupus/recherche.mjs';
+import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
 import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
 import { lireCsv, reporter } from '../scripts/lupus-doses.mjs';
@@ -257,4 +258,13 @@ test('contexte à copier : ce qui manque est dit, rien n’est inventé', () => 
   const t = composeContexte({ texte: 'Nodules du bras', diag: true, manque: ['le terrain'], questions: ['Ulcération ou croûte ?'], extraits: [], reponses: { 'Ulcération ou croûte ?': 'oui' } });
   assert.match(t, /Ulcération ou croûte \? oui/);
   assert.match(t, /Non renseigné \(ne suppose rien\) :\n- Le terrain/);
+});
+
+test('repérage : une fiche est reconnue par son nom courant, pas seulement par son titre', () => {
+  assert.deepEqual(nomsCourants('Lyme (maladie de)').noms, ['lyme']);
+  assert.deepEqual(nomsCourants('Goutte : manifestations cutanées (tophus)').noms, ['goutte', 'tophus']);
+  assert.deepEqual(nomsCourants('Gougerot-Sjögren (maladie de)').parts, ['gougerot', 'sjogren']);
+  const r = new Reperage({ fiches: { k: { nom: 'Kaposi (maladie ou sarcome de)' }, kj: { nom: 'Kaposi-Juliusberg (syndrome de)' } }, aVenir: {}, alias: {}, medicaments: { tableau: {}, autres: {} } });
+  assert.deepEqual(r.maladiesDe('sarcome de kaposi').fiches, ['k']);
+  assert.deepEqual(r.maladiesDe('syndrome de kaposi-juliusberg').fiches, ['kj']);
 });

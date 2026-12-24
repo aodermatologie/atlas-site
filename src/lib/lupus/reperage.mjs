@@ -44,6 +44,25 @@ class Lexique {
   }
 }
 
+const RENVOI = /(?:^|\s)(?:de|des|du|d')$/i; // « Lyme (maladie de) » : le nom propre vient d'abord dans nos titres
+
+/**
+ * Les façons courantes de nommer une fiche, tirées de son titre :
+ * « Lyme (maladie de) » → Lyme ; « Goutte : manifestations cutanées (tophus) » → Goutte, tophus ;
+ * « Gougerot-Sjögren (maladie de) » → aussi Gougerot, Sjögren (`parts`, moins précis).
+ */
+export function nomsCourants(titre) {
+  const parentheses = [...titre.matchAll(/\(([^)]*)\)/g)].map((m) => m[1].trim().replace(/’/g, "'"));
+  const [debut, ...suite] = titre.replace(/\s*\([^)]*\)/g, '').split(' : ');
+  const propre = parentheses.some((x) => RENVOI.test(x));
+  const noms = [debut.trim()];
+  if (propre && suite.length === 0) noms.push(debut.trim().split(/ (?:mammaire|et|avec) /)[0]);
+  for (const x of parentheses) if (!RENVOI.test(x) && !/^(?:dont|type|phénotype|de |infections?|ou )/i.test(x) && x.split(/\s+/).length <= 5) noms.push(...x.split(/, | ou /));
+  const parts = propre ? debut.trim().split('-').filter((x) => /^\p{Lu}/u.test(x) && x.length >= 5 && !x.includes(' ')) : [];
+  const garde = (l) => [...new Set(l.map(jetons))].filter((x) => x.length >= 3);
+  return { noms: garde(noms), parts: parts.length > 1 ? garde(parts) : [] };
+}
+
 export class Reperage {
   /** @param {{ fiches: Record<string, { nom: string }>, aVenir: Record<string, string>, alias: Record<string, string[]>, medicaments: { tableau: Record<string, string[]>, autres: Record<string, string> } }} d */
   constructor({ fiches, aVenir, alias, medicaments }) {
@@ -51,6 +70,12 @@ export class Reperage {
     this.maladies = new Map();
     for (const [id, titre] of Object.entries(aVenir)) this.maladies.set(jetons(titre), [id]);
     for (const [id, { nom }] of Object.entries(fiches)) this.maladies.set(jetons(nom), [id]);
+    // Noms courants : ils ne remplacent jamais un titre exact ; deux fiches peuvent partager un nom propre.
+    for (const genre of ['noms', 'parts']) {
+      const ajouts = new Map();
+      for (const [id, { nom }] of Object.entries(fiches)) for (const n of nomsCourants(nom)[genre]) if (!this.maladies.has(n)) ajouts.set(n, [...(ajouts.get(n) ?? []), id]);
+      for (const [n, ids] of ajouts) this.maladies.set(n, ids);
+    }
     for (const [a, ids] of Object.entries(alias)) this.maladies.set(a, ids);
     this.tableau = medicaments.tableau;
     this.autres = medicaments.autres;
