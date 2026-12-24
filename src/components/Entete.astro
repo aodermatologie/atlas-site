@@ -1,6 +1,6 @@
 ---
 // En-tête ordinateur : logo + « Atlas ouvert de dermatologie » à gauche, sections à droite, puis jour/nuit.
-// Sous 760 px : logo et « AOD » (noir le jour, néon la nuit), sections masquées (la barre du bas prend le relais). Sur l'accueil : sans logo.
+// Sous 760 px : logo seul, sections masquées (la barre du bas prend le relais). Sur l'accueil : sans logo.
 import { IconeAtlas, IconeCoffreFort, IconeDermoscopie, IconeLune, IconePathologies, IconeSoleil } from '../kit/icones';
 import { IconeLupus } from '../kit/Lupus';
 import { LivreCompact } from '../kit/Logo';
@@ -14,7 +14,6 @@ const { actif, avecLogo = true } = Astro.props;
     <a href="/" class="aod-entete__marque" aria-label="Atlas ouvert de dermatologie, retour à l'accueil">
       <LivreCompact largeur={42} />
       <span class="aod-entete__nom aod-entete__nom--long">Atlas <em>ouvert</em> de dermatologie</span>
-      <span class="aod-entete__nom aod-entete__nom--neon" aria-hidden="true">AOD</span>
     </a>
   )}
   <nav class="aod-entete__nav" aria-label="Modules">
