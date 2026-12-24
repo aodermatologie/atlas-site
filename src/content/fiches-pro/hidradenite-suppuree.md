@@ -17,7 +17,7 @@ sources:
     organisme: "AAD, HS Foundation"
     annee: 2026
     url: "https://doi.org/10.1016/j.jaad.2026.08.125"
-misAJour: 2026-12-14
+misAJour: 2026-12-25
 ---
 
 ## L'essentiel
@@ -394,7 +394,7 @@ Les antibiotiques sont la première ligne. Dans les formes modérées à sévèr
 
 | Traitement | Modalités | Données |
 | --- | --- | --- |
-| Tétracyclines (doxycycline 100 mg) | 12 semaines ; à éviter pendant la grossesse et avant 9 ans \[7\] | HiSCR de 23,5 à 64 % selon les études, 40,1 % dans une cohorte européenne \[7\] |
+| Tétracyclines (doxycycline 100 mg) | 12 semaines ; à éviter pendant la grossesse et avant 8 ans selon les notices françaises (9 ans dans la recommandation européenne \[7\]) | HiSCR de 23,5 à 64 % selon les études, 40,1 % dans une cohorte européenne \[7\] |
 | Clindamycine 300 mg 2 fois par jour + rifampicine 300 mg 2 fois par jour | 10 à 12 semaines \[7\] | HiSCR 48,2 % dans une cohorte de 180 patients \[7\] |
 | Ertapénem 1 g/j IV | 6 semaines, formes sévères ou avant chirurgie \[7\] | Rechute en moyenne 5,8 semaines après l'arrêt : c'est un pont vers un traitement de fond \[7, 18\] |
 | Rifampicine-moxifloxacine-métronidazole | Expérimental \[7\] | Réponse complète chez 16 patients sur 28 \[7\] |
@@ -617,7 +617,7 @@ Les recommandations françaises ne traitent ni la grossesse ni l'enfant \[1\] ; 
 ### Enfant et adolescent
 
 - **Adalimumab** : seul traitement avec une AMM dès 12 ans, à partir de 30 kg \[7, 90\]. En France, le laboratoire n'a pas demandé le remboursement chez l'adolescent \[93\].
-- **Tétracyclines** : à éviter avant 9 ans \[7\].
+- **Tétracyclines** : à éviter avant 8 ans selon les notices françaises (9 ans dans la recommandation européenne \[7\]).
 - **Adolescente** : spironolactone ou contraception orale à discuter \[90\].
 - **Radiothérapie** : à proscrire \[18\].
 - **Trisomie 21** : rechercher la maladie, plus fréquente et plus précoce sur ce terrain \[4, 8\].
