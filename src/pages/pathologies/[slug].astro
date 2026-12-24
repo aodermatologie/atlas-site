@@ -13,6 +13,7 @@ import ListePathologies from '../../islands/ListePathologies';
 import PhotosFiche from '../../islands/PhotosFiche';
 import { Essentiel } from '../../kit/Contenus';
 import { FilAriane } from '../../kit/Navigation';
+import { htmlFiche } from '../../lib/chargeur-fiches.mjs';
 import { estProPubliee, estPubliee, idsAvecPage, listePathologies, photosAffichees } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -33,7 +34,7 @@ const photos = await photosAffichees((p) => p.data.pathologie.id === fiche.id);
 const nbPhotos = photos.length === 1 ? '1 photo' : `${photos.length} photos`;
 type Version = { id: string; libelle: string; data: CollectionEntry<'fiches'>['data']; avant: string; apres: string; photosDansLeTexte: boolean };
 function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> | CollectionEntry<'fichesPro'>): Version {
-  const html = (entree.rendered?.html ?? '')
+  const html = htmlFiche(entree)
     .replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '')
     // Chaque tableau dans un cadre arrondi qui défile horizontalement (.aod-tableau) : la page garde sa largeur.
     .replace(/<table>/g, '<div class="aod-tableau" tabindex="0" role="region" aria-label="Tableau, défilable horizontalement"><table>')
@@ -44,7 +45,7 @@ function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> 
 // Version courte intégrée : quand la version détaillée contient des résumés (« > [!RESUME] », voir rehype-fiche.mjs),
 // une seule fiche est affichée et le sélecteur bascule entre ses résumés (« Concis ») et le texte complet (« Précis »).
 // Elle remplace alors la fiche courte séparée, s'il y en a une.
-const avecResumes = !!pro && (pro.rendered?.html ?? '').includes('class="aod-resume"');
+const avecResumes = !!pro && htmlFiche(pro).includes('class="aod-resume"');
 // Boutons en haut de la fiche : « Concis » (fiche courte, ou résumés) et « Précis » (version détaillée),
 // comme le sélecteur de chaque section. Les identifiants restent « courte » et « detaillee » (adresse « #detaillee »).
 const versions: Version[] = avecResumes
