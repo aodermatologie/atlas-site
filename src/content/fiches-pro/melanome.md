@@ -470,7 +470,7 @@ Au stade III non résécable ou IV, le choix tient compte du statut *BRAF*, de l
 | *NRAS* muté, après immunothérapie | Binimétinib seul (essai NEMO, pas de gain de survie globale) | ESMO [III, C], hors AMM [8] |
 | *KIT* muté (exons 11 ou 13) | Imatinib : réponses chez environ 22 % des mélanomes muqueux mutés ou amplifiés *KIT* [17] ; nilotinib | Pas d'AMM ; bénéfice limité [5] |
 | Fusion *NTRK* | Larotrectinib, entrectinib (indications tumeur-agnostiques de la FDA) [5] | Rare (< 1 %) |
-| Lignes ultérieures | Reprise d'une classe non utilisée à la ligne précédente (thérapie ciblée [IV, C] ou immunothérapie [IV, B]) ; chimiothérapie (dacarbazine, témozolomide, fotémustine, carboplatine-paclitaxel) : réponses faibles, pas de gain de survie [IV, C] | [8] |
+| Lignes ultérieures | Reprise d'une classe non utilisée à la ligne précédente (thérapie ciblée [IV, C] ou immunothérapie [IV, B]) ; chimiothérapie (dacarbazine ; témozolomide, hors AMM ; carboplatine-paclitaxel) : réponses faibles ; la fotémustine n'a plus d'AMM depuis le 30 septembre 2026, pas de gain de survie [IV, C] | [8] |
 
 L'EADO cite aussi les TIL parmi les options après échec d'un anti-PD-1 seul (grade B) et réserve la chimiothérapie aux patients en bon état général après échec de l'immunothérapie et des thérapies ciblées, les soins de support étant l'alternative [7]. L'association pembrolizumab-lenvatinib n'a pas d'AMM dans le mélanome (LEAP-003 négatif en première ligne) [8].
 

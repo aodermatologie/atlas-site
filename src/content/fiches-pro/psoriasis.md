@@ -601,7 +601,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 | Psoriasis unguéal | Biomédicament, de préférence anti-IL-17 ; méthotrexate possible | Aprémilast |
 | Rhumatisme psoriasique périphérique | Méthotrexate, adalimumab, ustékinumab | Méthotrexate associé de façon systématique à un biomédicament |
 | Atteinte axiale | Adalimumab ; après échec, anti-TNF ou anti-IL-17 | — |
-| MICI | Anti-TNF (sauf étanercept), ustékinumab, risankizumab, guselkumab | Anti-IL-17, étanercept |
+| MICI | Adalimumab ou infliximab, ustékinumab, risankizumab, guselkumab | Anti-IL-17, étanercept |
 | Risque cardiovasculaire élevé | Méthotrexate, anti-TNF ; anti-IL-17 en 2e ligne | Ciclosporine, acitrétine ; ustékinumab non préféré |
 | Insuffisance cardiaque NYHA III-IV | Méthotrexate, ustékinumab, anti-IL-17, anti-IL-23, aprémilast | Anti-TNF, ciclosporine |
 | Sclérose en plaques ou maladie démyélinisante | — | Anti-TNF |
@@ -626,7 +626,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 
 ### Prise en charge et prescription en France
 
-- **Place** : 2e ligne après échec, contre-indication ou intolérance d'un premier traitement systémique non biologique (méthotrexate, ciclosporine ou acitrétine), et éventuellement de la photothérapie (réévaluation HAS de 2022) \[19\]. Le bimékizumab a la même place \[67\].
+- **Place** : 2e ligne après échec, contre-indication ou intolérance d'un premier traitement systémique non biologique (méthotrexate, ciclosporine ou acitrétine), et éventuellement de la photothérapie (réévaluation HAS de 2022) \[19\]. Le bimékizumab a la même place \[67\]. Le libellé de remboursement repris dans certaines monographies fin 2026 exige encore deux échecs : voir [Biothérapies](/pathologies/biotherapies#detaillee).
 - **SMR** : important pour la plupart des molécules, modéré pour l'infliximab sous-cutané faute de données propres au psoriasis \[19\].
 - **Souhait du groupe français** : un accès remboursé dès la 1re ligne \[11\].
 - **Initiation en ville** : depuis le 17 avril 2024, les biomédicaments sous-cutanés du psoriasis peuvent être initiés en ville par les spécialistes concernés, après vérification du bilan, des vaccins et du RCP \[68\].
@@ -782,7 +782,7 @@ Les recommandations françaises 2025 couvrent le projet de grossesse, la grosses
 | Méthotrexate | Metoject : indication psoriasis chez l’adulte seulement \[50\] |
 | Infliximab, certolizumab, bimékizumab, brodalumab, tildrakizumab, deucravacitinib | Adulte seulement \[53\] |
 
-*AMM européennes vérifiées sur les EPAR de l’EMA en décembre 2026 \[53\]. Non vérifiés : la prise en charge en France des extensions pédiatriques du guselkumab et du risankizumab, et le libellé des autres spécialités de méthotrexate.*
+*AMM européennes vérifiées sur les EPAR de l’EMA en décembre 2026 \[53\]. Prise en charge des extensions pédiatriques du guselkumab et du risankizumab : voir [Biothérapies](/pathologies/biotherapies#detaillee). Non vérifié : le libellé des autres spécialités de méthotrexate.*
 
 ### Psoriasis paradoxal sous anti-TNF
 
