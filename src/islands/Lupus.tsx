@@ -8,6 +8,7 @@ import { BulleQuestion, CarteSource, ReponseLupus, ZoneDeSaisie, type Source } f
 import { Lupus3D } from '../kit/Lupus';
 import { composeContexte } from '../lib/lupus/cas.mjs';
 import { nettoie } from '../lib/lupus/nettoyage.mjs';
+import { remplace } from '../lib/lupus/ecriture.mjs';
 import { lireUrgence } from '../lib/lupus/urgences.mjs';
 import { texteDeFiche } from './lupusFiche';
 
@@ -16,7 +17,8 @@ type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; do
 type Ecartee = { n: string; s: string[] };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
 type Reponse = {
-  voie: 'detresse' | 'urgence' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  voie: 'detresse' | 'urgence' | 'precision' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  precision?: { ecrit: string; sens: string[]; urgence: string | null };
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
@@ -158,7 +160,7 @@ function PourUnGrandModele({ r, onRetirer }: { r: Reponse; onRetirer: (mot: stri
   );
 }
 
-function Corps({ t, r, onAutreSujet, onEcarter, onRetirer }: { t: Tour; r: Reponse; onAutreSujet: () => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
+function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: Tour; r: Reponse; onAutreSujet: () => void; onPreciser: (sens: string) => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
   const [contexte, setContexte] = React.useState(false);
   const entete = (
     <>
@@ -198,6 +200,19 @@ function Corps({ t, r, onAutreSujet, onEcarter, onRetirer }: { t: Tour; r: Repon
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
+      </>
+    );
+  }
+
+  if (r.voie === 'precision' && r.precision) {
+    const { ecrit, sens, urgence } = r.precision;
+    return (
+      <>
+        {entete}
+        <p>« {ecrit} » a plusieurs sens. De quoi parles-tu ?</p>
+        <div className="aod-lupus-actions">{sens.map((x) => <Bouton key={x} variante="secondaire" onClick={() => onPreciser(x)}>{majuscule(x)}</Bouton>)}</div>
+        {urgence && <p role="alert"><strong>{urgence} possible : c’est une urgence.</strong> Fais examiner ce patient sans attendre ma réponse.</p>}
+        <p className="aod-lupus-gris">Autre chose ? Écris le mot en entier.</p>
       </>
     );
   }
@@ -333,6 +348,7 @@ export default function Lupus() {
                 <ReponseLupus>
                   <Corps t={t} r={t.r}
                     onAutreSujet={() => poser(t.dit, { ...t.envoi, nouveau: true, ecartees: [] }, t.id)}
+                    onPreciser={(sens) => { const q = remplace(t.r!.sujet, t.r!.precision!.ecrit, sens); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }}
                     onEcarter={() => ecarter(t)}
                     onRetirer={(mot) => { const q = t.r!.sujet.replace(new RegExp(`\\s*(?:(?:à|de|en|au|habite)\\s+)*${mot.replace(/[^\p{L}]/gu, '.')}(?!\\p{L})`, 'iu'), ''); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }} />
                 </ReponseLupus>

@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
-import { Ecriture } from './ecriture.mjs';
+import { Ecriture, remplace } from './ecriture.mjs';
 import { choisit, configModele, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, MotsCles } from './recherche.mjs';
@@ -149,10 +149,13 @@ export class Lupus {
    */
   async repond({ question, avant, ecartees = [], nouveau = false }, { avecModele = true } = {}) {
     const propre = nettoie(question);
-    const suite = !nouveau && this.estSuite(propre.t, avant);
-    const sujetBrut = suite ? `${avant.sujet.replace(/[\s.?!]+$/, '')}, ${propre.t.replace(/^et\s+/i, '').replace(/^\p{Lu}(?=\p{Ll}|\s)/u, (c) => c.toLowerCase())}` : propre.t;
-    const base = { suite, propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: nettoie(sujetBrut).t };
-    if (avant?.sujet && !suite && !nouveau) ecartees = []; // un autre patient : ses signes n'ont pas été vérifiés
+    // « embolie pulmonaire », tapé en réponse à « EP, dans quel sens ? », complète la question d'avant.
+    const attendu = avant?.voie === 'precision' && !nouveau ? this.ecriture.aPreciser(avant.sujet) : null;
+    const sensDit = attendu?.sens.find((x) => nu(propre.t).includes(nu(x).split(' (')[0]));
+    const suite = !sensDit && !nouveau && this.estSuite(propre.t, avant);
+    const sujetBrut = sensDit ? remplace(avant.sujet, attendu.ecrit, sensDit) : suite ? `${avant.sujet.replace(/[\s.?!]+$/, '')}, ${propre.t.replace(/^et\s+/i, '').replace(/^\p{Lu}(?=\p{Ll}|\s)/u, (c) => c.toLowerCase())}` : propre.t;
+    const base = { suite: suite || Boolean(sensDit), propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: nettoie(sujetBrut).t };
+    if (avant?.sujet && !base.suite && !nouveau) ecartees = []; // un autre patient : ses signes n'ont pas été vérifiés
 
     // 1. Urgences, par règles : réponse immédiate, sans rien envoyer.
     const regle = lireUrgence(base.sujet, ecartees);
@@ -169,10 +172,19 @@ export class Lupus {
     // Une faute de frappe ne doit pas cacher un signe grave.
     const relue = a.lu === texte ? null : lireUrgence(a.lu, ecartees);
     if (relue?.type === 'urgence') return { ...base, voie: 'urgence', ...this.#urgence(relue, 'regles') };
+    const precision = this.ecriture.aPreciser(texte);
+    // Le sens le plus grave d'abord : chez un patient, « EP » peut être une embolie pulmonaire.
+    const grave = precision && precision.sens.map((x) => lireUrgence(remplace(texte, precision.ecrit, x), ecartees)).find((u) => u?.type === 'urgence');
     const dehors = sansDoute(nettoie(texte)); // ce qui part vers le modèle
     const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''}`.trim();
     const modele = avecModele && this.modele.pret;
     const relecture = modele ? relitUrgence(this.modele, dehors, ecartees, this.options).then((r) => ({ lue: true, r }), () => ({ lue: false, r: null })) : Promise.resolve({ lue: false, r: null });
+    if (precision) {
+      // On ne cherche pas avant de savoir de quoi on parle, mais la seconde lecture des urgences passe d'abord.
+      const lecture = await relecture;
+      if (lecture.r) return { ...base, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
+      return { ...base, corrections: [], voie: 'precision', precision: { ...precision, urgence: grave?.nom ?? null } };
+    }
     const sens = await this.#parSens(a.lu);
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))];

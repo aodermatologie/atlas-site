@@ -30,7 +30,7 @@ export function nomsCourants(titre) {
   const propre = parentheses.some((x) => RENVOI.test(x));
   const noms = [debut.trim()];
   if (propre && suite.length === 0) noms.push(debut.trim().split(/ (?:mammaire|et|avec) /)[0]);
-  for (const x of parentheses) if (!RENVOI.test(x) && !/^(?:dont|type|phénotype|de |infections?|ou )/i.test(x) && x.split(/\s+/).length <= 5) noms.push(...x.split(/, | ou /));
+  for (const x of parentheses) if (!RENVOI.test(x) && !/^(?:dont|type|phénotype|de |infections?|ou |(?:syndrome|maladie|lymphome|tumeur|naevus|enfant|adulte)s?$)/i.test(x) && x.split(/\s+/).length <= 5) noms.push(...x.split(/, | ou /));
   const parts = propre ? debut.trim().split('-').filter((x) => /^\p{Lu}/u.test(x) && x.length >= 5 && !x.includes(' ')) : [];
   const garde = (l) => [...new Set(l.map(jetons))].filter((x) => x.length >= 3);
   return { noms: garde(noms), parts: parts.length > 1 ? garde(parts) : [] };

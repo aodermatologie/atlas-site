@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { composeContexte } from '../src/lib/lupus/cas.mjs';
 import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
-import { cle, Ecriture } from '../src/lib/lupus/ecriture.mjs';
+import { cle, Ecriture, remplace } from '../src/lib/lupus/ecriture.mjs';
 import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
 import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
@@ -273,7 +273,7 @@ test('repérage : une fiche est reconnue par son nom courant, pas seulement par 
 const ecriture = () => new Ecriture({
   textes: ['prurit enfant enfant et traitement traitement'], maladies: ['psoriasis', 'syphilis', 'pemphigoide bulleuse', 'gale'],
   medicaments: new Map([['valaciclovir', 'Valaciclovir'], ['valganciclovir', 'valganciclovir'], ['ivermectine', 'Ivermectine'], ['prednisone', 'Prednisone'], ['prednisolone', 'prednisolone'], ['methotrexate', 'Méthotrexate']]),
-  abreviations: { maladies: { PB: ['pemphigoïde bulleuse', 'maj'], HS: ['hidradénite suppurée'], LP: ['lichen plan', 'maj', 'sans médicament'] }, courantes: { TTT: 'traitement' } },
+  abreviations: { plusieursSens: { EP: ['érythème polymorphe', 'embolie pulmonaire'] }, maladies: { PB: ['pemphigoïde bulleuse', 'maj'], HS: ['hidradénite suppurée'], LP: ['lichen plan', 'maj', 'sans médicament'] }, courantes: { TTT: 'traitement' } },
 });
 
 test('écriture : fautes de frappe et abréviations comprises, et montrées', () => {
@@ -296,4 +296,23 @@ test('écriture : un médicament n\'est jamais pris pour un autre', () => {
   const r = new Reperage({ fiches: {}, aVenir: {}, alias: {}, medicaments: { tableau: { valaciclovir: ['Valaciclovir'] }, autres: { valganciclovir: 'valganciclovir' } } });
   assert.deepEqual(r.moleculesDe('dose valganciclovir'), []);
   assert.equal(r.autreMedicament('dose valganciclovir').molecule, 'valganciclovir');
+});
+
+test('écriture : une abréviation à plusieurs sens se demande, elle ne se devine pas', () => {
+  const e = ecriture();
+  assert.deepEqual(e.aPreciser('nécrose, AVK arrêtés, EP'), { ecrit: 'EP', sens: ['érythème polymorphe', 'embolie pulmonaire'] });
+  assert.equal(e.lit('EP traitement').t, 'EP traitement');
+  assert.equal(e.aPreciser('érythème polymorphe, EP récidivant'), null); // déjà dit
+  assert.equal(e.aPreciser('ep traitement'), null);
+  assert.equal(remplace('EP chez un adulte', 'EP', 'embolie pulmonaire'), 'embolie pulmonaire chez un adulte');
+});
+
+test('urgences : embolie pulmonaire chez un patient, pas en antécédent ni en question de cours', () => {
+  assert.equal(lireUrgence('homme 70 ans, nécrose de jambe, AVK arrêtés il y a 5 jours, embolie pulmonaire')?.nom, 'Embolie pulmonaire');
+  assert.equal(lireUrgence('homme 70 ans, antécédent d\'embolie pulmonaire, prurit depuis 2 mois'), null);
+  assert.equal(lireUrgence('risque d\'embolie pulmonaire et pemphigoïde chez un homme'), null);
+});
+
+test('repérage : « syndrome » seul ne désigne aucune fiche', () => {
+  assert.deepEqual(nomsCourants('VEXAS (syndrome)').noms, ['vexas']);
 });

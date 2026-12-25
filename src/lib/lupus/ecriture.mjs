@@ -30,6 +30,9 @@ export function ecart(a, b, max) {
   return p[b.length];
 }
 
+/** Remplace une abréviation, écrite telle quelle, par son sens. */
+export const remplace = (texte, ecrit, sens) => texte.replace(new RegExp(`(?<![\\p{L}\\p{N}])${ecrit}(?![\\p{L}\\p{N}])`, 'gu'), sens.split(' (')[0]);
+
 const lettres = (t) => nu(t).match(/[a-z0-9]+/g) ?? [];
 
 export class Ecriture {
@@ -49,7 +52,9 @@ export class Ecriture {
     this.parCle = new Map();
     for (const m of this.cibles.keys()) { const c = cle(m); if (!this.parCle.has(c)) this.parCle.set(c, []); this.parCle.get(c).push(m); }
     this.abrege = new Map();
-    for (const [sorte, liste] of Object.entries(abreviations)) for (const [a, v] of Object.entries(liste)) this.abrege.set(a, Array.isArray(v) ? { lu: v[0], maj: v.includes('maj'), seul: v.includes('sans médicament'), sorte } : { lu: v, sorte });
+    const { plusieursSens = {}, ...uniques } = abreviations;
+    this.plusieurs = new Map(Object.entries(plusieursSens));
+    for (const [sorte, liste] of Object.entries(uniques)) for (const [a, v] of Object.entries(liste)) this.abrege.set(a, Array.isArray(v) ? { lu: v[0], maj: v.includes('maj'), seul: v.includes('sans médicament'), sorte } : { lu: v, sorte });
   }
 
   /** Le mot connu le plus proche, ou null s'il n'y en a pas ou si deux médicaments sont possibles. */
@@ -87,6 +92,22 @@ export class Ecriture {
     const p = this.produits.filter(([n]) => n.startsWith(mot));
     if (!p.length) return null;
     return new Set(p.map(([, m]) => m)).size === 1 ? { m: p[0][0], sorte: 'medicament' } : false;
+  }
+
+  /**
+   * Première abréviation à plusieurs sens (« EP »), en majuscules seulement, ou null. Lupus demande alors lequel.
+   * Un sens déjà écrit en toutes lettres, « LP » après un médicament et « DM2 » ne posent pas de question.
+   */
+  aPreciser(texte) {
+    const t = nu(texte);
+    let precedent = '';
+    for (const [mot] of String(texte).matchAll(/[\p{L}\p{N}]+/gu)) {
+      const sens = /^\p{Lu}+$/u.test(mot) ? this.plusieurs.get(mot) : null;
+      const medicament = this.cibles.get(precedent)?.sorte === 'medicament';
+      precedent = nu(mot);
+      if (sens && !(mot === 'LP' && medicament) && !sens.some((x) => t.includes(nu(x).split(' (')[0]))) return { ecrit: mot, sens };
+    }
+    return null;
   }
 
   /**
