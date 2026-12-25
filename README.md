@@ -186,11 +186,13 @@ message ─► nettoyage (navigateur, puis serveur)
         ─► urgences, première lecture : règles et constantes ──────────────► alerte
         ─► recherche : mots-clés + sens (VPS), verrou sur les médicaments ─► 15 candidats
         ─► petit modèle (Haiku) : choisit un numéro, et relit le message pour les urgences
+        ─► s'il hésite : il a réécrit la question en termes médicaux, une seconde recherche, un second choix
         ─► le site affiche le passage de la fiche ou la ligne de dose, tels quels
            sinon : fiche de situation clinique, ou texte à copier dans un grand modèle
 ```
 
-- Le modèle n'écrit jamais de texte affiché, sauf le nom d'une urgence repérée à la seconde lecture.
+- Le modèle n'écrit jamais de réponse. Deux textes viennent de lui : le nom d'une urgence repérée à la seconde lecture, et la question réécrite quand il a hésité (« J'ai cherché : … »).
+- Une question réécrite ne peut ni ouvrir une ligne de dose, ni faire d'un patient décrit un diagnostic.
 - Une dose choisie est vérifiée par les règles (âge, rein, grossesse). Une dose non relue n'est jamais montrée en accès public.
 - Sans clé de modèle, sans VPS ou au-delà du plafond du jour, Lupus continue par règles et mots-clés.
 - Rien n'est conservé. Le journal ne note que des noms de liste : « sans fiche : gale », « sans ligne de dose : bisoprolol ».

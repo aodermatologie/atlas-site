@@ -7,7 +7,7 @@ import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
-import { choisit, configModele, relitUrgence } from './modele.mjs';
+import { choisit, configModele, reecrit, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, MotsCles } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
@@ -183,6 +183,8 @@ export class Lupus {
     const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''}`.trim();
     const modele = avecModele && this.modele.pret;
     const relecture = modele ? relitUrgence(this.modele, dehors, ecartees, this.options).then((r) => ({ lue: true, r }), () => ({ lue: false, r: null })) : Promise.resolve({ lue: false, r: null });
+    // Demandée d'avance pour ne pas faire attendre, utilisée seulement si le premier choix hésite.
+    const reecriture = modele && !precision ? reecrit(this.modele, dehors, this.options).catch(() => null) : null;
     if (precision) {
       // On ne cherche pas avant de savoir de quoi on parle, mais la seconde lecture des urgences passe d'abord.
       const lecture = await relecture;
@@ -191,18 +193,47 @@ export class Lupus {
     }
     const sens = await this.#parSens(sansDoute(nettoie(a.lu))); // lieux et métiers masqués : le service peut être hors du site
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
-    const montres = [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))];
-    const choix = modele
-      ? choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: d.texte })), this.options).catch(() => null)
-      : null;
+    const montres = this.#montres(liste);
+    const choix = modele ? this.#choisit(dehors, montres) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     if (lecture.r) return { ...base, traces, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
 
     const r = this.voieParRegles(a, liste, score, a.lu);
-    const finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
+    let finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
+    // Haiku hésite : il a réécrit la question en termes médicaux, on repart du début une fois, pas plus.
+    if (choisi && r.voie !== 'dose' && (!choisi.sur || !choisi.choix.length || choisi.genre === 'cas') && !(choisi.genre === 'hors' && choisi.sur)) {
+      const seconde = await this.#secondTour(a, r, score, dehors, await reecriture);
+      // Un patient décrit le reste : le second tour ne compte que s'il ouvre une fiche, sans maladie apportée par la réécriture.
+      const cas = choisi.genre === 'cas';
+      const garde = seconde && (cas ? seconde.finale.voie === 'fiche' && !seconde.nommees : seconde.finale.voie === 'fiche' || !['fiche', 'situation'].includes(finale.voie));
+      if (garde) { finale = seconde.finale; traces.relance = true; if (finale.voie === 'fiche') base.reformule = seconde.recherche; }
+    }
     return { ...base, traces, ...finale, ...this.#contexte(a, finale) };
+  }
+
+  #montres(liste) { return [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))]; }
+
+  #choisit(dehors, montres) {
+    return choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: d.texte })), this.options).catch(() => null);
+  }
+
+  /**
+   * Seconde recherche, avec la question réécrite en plus de celle de départ. Les médicaments restent ceux du message :
+   * une réécriture ne peut ni ajouter une molécule, ni ouvrir une ligne de dose.
+   */
+  async #secondTour(a, r, score, dehors, ecrit) {
+    if (!ecrit) return null;
+    const t = nettoie(`${ecrit.recherche} ${ecrit.partie}`).t;
+    const b = this.analyse(t);
+    const autre = fusionne(this.motsCles.scores(b.lu), await this.#parSens(sansDoute(nettoie(b.lu))));
+    const fiches = [...new Set([...a.maladies.fiches, ...b.maladies.fiches])];
+    const verrou = a.molecules.length ? a.lignes.map((x) => this.nbPassages + x.ligne.i) : [];
+    const liste = candidats(this.documents, score.map((x, i) => x + autre[i]), { fiches, verrou });
+    const montres = this.#montres(liste);
+    const choisi = await this.#choisit(dehors, montres);
+    return choisi && { recherche: ecrit.recherche, nommees: b.maladies.fiches.some((f) => !a.maladies.fiches.includes(f)), finale: this.#fusionneChoix({ ...a, maladies: { ...a.maladies, fiches } }, r, choisi, montres, liste) };
   }
 
   /** Une urgence nommée par le modèle ouvre une fiche seulement si son nom y mène. */

@@ -21,6 +21,7 @@ type Reponse = {
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
+  reformule?: string;
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
@@ -172,6 +173,7 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
           {r.ote.some((x) => REMPLACES[x]) && <>J’ai remplacé {liste(r.ote.filter((x) => REMPLACES[x]).map((x) => REMPLACES[x]))}.</>}
         </p>
       )}
+      {r.reformule && <p className="aod-lupus-gris">J’ai cherché : {r.reformule}</p>}
       {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
       {r.suite && (
         <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}

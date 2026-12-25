@@ -225,7 +225,7 @@ test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
   const vus = [];
   const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
   await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
-  assert.equal(vus.length, 2);
+  assert.equal(vus.length, 3); // choix, urgences, réécriture
   for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
 });
 
@@ -381,4 +381,53 @@ test('aiguillage : « prise de sang avant de commencer » demande un bilan, pas 
   const l = new Lupus(donnees, { essai: true });
   assert.notEqual((await l.repond({ question: "prise de sang avant de commencer l'isotrétinoïne" })).voie, 'dose');
   assert.equal((await l.repond({ question: 'isotrétinoïne dose' })).voie, 'dose');
+});
+
+test('aller-retour : Haiku hésite, réécrit, et Lupus cherche une seconde fois', async () => {
+  const vus = [];
+  const repond = (premierSur) => {
+    let tour = 0;
+    return faux((c) => {
+      if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+      if (c.system.startsWith('Tu réécris')) return { recherche: 'pédiculose du cuir chevelu, poux, méthotrexate', partie: 'traitement' };
+      tour += 1;
+      const extraits = c.messages[0].content.split('\n').filter((x) => /^\d+\. \[/.test(x));
+      vus.push(extraits);
+      const poux = extraits.findIndex((x) => /pou|pédiculose/i.test(x)) + 1;
+      return tour === 1 ? { genre: 'question', choix: [premierSur ? 1 : 0, 0, 0], sur: premierSur } : { genre: 'question', choix: [poux, 0, 0], sur: true };
+    }, []);
+  };
+  const q = 'des bêtes dans la tête du petit, quel produit';
+  const hesite = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: repond(false) }).repond({ question: q });
+  assert.equal(hesite.traces.relance, true);
+  assert.equal(hesite.voie, 'fiche');
+  assert.match(hesite.reformule, /poux/);
+  assert.equal(vus.length, 2);
+  // La réécriture a glissé un médicament : aucune ligne de dose ne s'ouvre pour autant.
+  assert.ok(vus[1].every((x) => !/^\d+\. \[Dose/i.test(x) && !/Tableau/i.test(x.split(']')[0])));
+  vus.length = 0;
+  const sur = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: repond(true) }).repond({ question: q });
+  assert.equal(vus.length, 1); // sûr : pas de second tour
+  assert.equal(sur.reformule, undefined);
+});
+
+test('aller-retour : une réécriture qui nomme une maladie ne transforme pas un patient décrit en diagnostic', async () => {
+  const q = 'homme de 60 ans, des plaques qui grattent sur les coudes depuis trois mois';
+  let tour = 0;
+  const f = faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'plaques prurigineuses des coudes, psoriasis', partie: 'traitement' };
+    tour += 1;
+    return tour === 1 ? { genre: 'cas', choix: [0, 0, 0], sur: false } : { genre: 'question', choix: [1, 0, 0], sur: true };
+  });
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: q });
+  assert.notEqual(r.voie, 'fiche');
+  assert.equal(r.reformule, undefined);
+});
+
+test('aller-retour : une panne de la réécriture laisse le premier résultat', async () => {
+  const f = faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : c.system.startsWith('Tu réécris') ? new Error('panne') : { genre: 'question', choix: [1, 0, 0], sur: false }));
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.equal(r.voie, 'fiche');
+  assert.equal(r.traces.relance, undefined);
 });
