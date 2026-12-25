@@ -272,7 +272,7 @@ La dapsone a été donnée à 27 malades, avec des résultats inégaux [3]. Elle
 | --- | --- |
 | **Départ** | 25 à 50 mg/j, puis paliers (avis de rédaction, comme dans « Dermatose à IgA linéaire ») |
 | **Dose publiée** | 50 à 100 mg/j [5] ; 75 mg/j avec un dermocorticoïde, nette amélioration en 12 semaines [5] ; 100 mg/j, plus de pustule à 4 semaines [24] |
-| **Lupus neutrophilique** | 100 à 150 mg/j, avec 5 mg/j d'acide folique [8] |
+| **Lupus neutrophilique** | 100 à 150 mg/j, avec de l'acide folique (5 mg deux fois par semaine, voir [Dapsone](/pathologies/dapsone#detaillee)) [8] |
 | **RCP** | 100 mg/j en moyenne ; plus petite dose active [44] |
 | **Enfant** | Ne pas dépasser 2 mg/kg/j [44] |
 

@@ -758,7 +758,7 @@ Environ quatre malades sur dix ne répondent pas à la première ligne [67]. Ava
 
 ### Dapsone
 
-- **Dose** : commencer à 50 mg/j [9], puis 100 mg/j, dose moyenne du RCP [84]. Le PNDS va jusqu'à 150 mg/j [1] ; ne pas dépasser 1,5 mg/kg/j [9].
+- **Dose** : commencer à 50 mg/j [9] (25 mg/j si âge, anémie, cœur ou poumon malade), puis 100 mg/j, dose moyenne du RCP [84]. Le PNDS va jusqu'à 150 mg/j [1] ; ne pas dépasser 1,5 mg/kg/j [9].
 - **Avant** : G6PD, hémogramme, transaminases, créatinine. Contre-indiquée en cas d'anémie inférieure à 9 g/dL, de méthémoglobinémie ou de déficit sévère en G6PD [84].
 - **Surveillance** : hémogramme avec réticulocytes chaque semaine le premier mois, chaque mois pendant 5 mois, puis tous les 3 mois ; méthémoglobine chaque semaine le premier mois [84].
 - **Disulone** contient du fer. En cas de surcharge en fer, l'ANSM accorde un accès à la dapsone seule, y compris pour le lupus bulleux [75].

@@ -380,7 +380,7 @@ Leur place est plus faible que dans la maladie de Darier : succès et échecs se
 | --- | --- | --- | --- |
 | **Ciclosporine** | 2,5 mg/kg par jour jusqu'à guérison, puis baisse de 0,5 mg/kg par mois | un malade guéri en 3 semaines, deux ans de recul ; rebond à l'arrêt chez d'autres [64] | hors AMM (AMM : psoriasis et dermatite atopique sévères) [66]. Tension et créatinine ; exclure l'herpès |
 | **Méthotrexate** | **7,5 à 15 mg une seule fois par semaine** [1] | cas de rémission en trois mois, mais **plus d'échecs que de succès** [1] | hors AMM [66]. Contre-indiqué pendant la grossesse. Jour de prise écrit sur l'ordonnance |
-| **Dapsone** | 100 à 200 mg par jour, puis 50 mg | trois malades [1] | hors AMM (AMM : dermatoses bulleuses auto-immunes, entre autres). **Doser la G6PD avant** ; hémogramme chaque semaine le premier mois [66] |
+| **Dapsone** | 100 à 200 mg par jour, puis 50 mg dans ces cas ; ne pas dépasser 150 mg (avis de rédaction, voir [Dapsone](/pathologies/dapsone#detaillee)) | trois malades [1] | hors AMM (AMM : dermatoses bulleuses auto-immunes, entre autres). **Doser la G6PD avant** ; hémogramme chaque semaine le premier mois [66] |
 | **Corticoïde oral** | cure brève | efficace, mais **rebond à l'arrêt** [1] | à éviter ; jamais avant d'avoir exclu un herpès |
 | **Azathioprine, thalidomide** | cas isolés [1] | très faibles | non recommandés hors avis d'un centre de référence |
 

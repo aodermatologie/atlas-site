@@ -368,7 +368,6 @@ Le seul essai randomisé retrouvé, chez 19 malades atteints de pemphigus vulgai
 | Méthémoglobine | Chaque semaine le 1er mois ; baisser la dose au-dessus de **7 %** ou en cas de cyanose [55]. À défaut de dosage, baisser si la saturation passe sous 92 % [54] |
 | Foie, rein, examen neurologique | À 1 mois, puis tous les 3 mois [55] |
 
-- **Seuil à ne pas suivre** : le PNDS du pemphigus baisse la dose au-dessus de 10 % de méthémoglobine et arrête au-dessus de 20 % [15]. Le RCP de 2026 est plus prudent.
 - **Statut** : l'AMM vise les « dermatoses bulleuses auto-immunes, telles que » trois maladies citées [55]. Le pemphigus herpétiforme n'est pas nommé ; le libellé reste ouvert. Remboursement à 65 % [55].
 - **Détails** : effets indésirables et interactions figurent dans les fiches Dermatite herpétiforme et Dermatose à IgA linéaire.
 

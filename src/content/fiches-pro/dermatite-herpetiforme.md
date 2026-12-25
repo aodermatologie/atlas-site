@@ -398,7 +398,7 @@ La dapsone est le traitement d'attaque de la peau. Elle n'agit ni sur l'intestin
 | Déficit sévère ou complet en G6PD | Contre-indication [1, 10] |
 | Déficit partiel (léger à modéré) en G6PD | Peser bénéfice et risque [10], avec un spécialiste du globule rouge [1] |
 | Résultat de G6PD en attente et urgence | 25 mg/jour possible [1] |
-| Allergie aux sulfamides antibactériens | Éviter la dapsone (contre-indication pour le PNDS) [1] |
+| Allergie aux sulfamides antibactériens | Éviter la dapsone (contre-indication pour le PNDS) [1] ; selon la gravité de la première réaction, voir [Dapsone](/pathologies/dapsone#detaillee) |
 | Allergie au blé, distincte de la maladie cœliaque | Contre-indication [1, 10] |
 | Cardiopathie ischémique récente, hypoxémie chronique, insuffisance hépatique ou rénale, trouble psychiatrique grave | Contre-indication relative [1] |
 | Personne d'origine asiatique | Rechercher HLA-B*13:01 avant de prescrire [1] |

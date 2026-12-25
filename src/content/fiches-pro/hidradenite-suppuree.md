@@ -454,7 +454,7 @@ Les antibiotiques sont la première ligne. Dans les formes modérées à sévèr
 | Gluconate de zinc 90 mg/j | Entretien des formes légères à modérées \[7\] | Non recommandé en France \[1\] ; conditionnel aux États-Unis \[18\] |
 | Corticoïdes généraux | Cure courte en poussée (0,5 à 0,7 mg/kg/j, décroissance rapide) ; risque de rebond \[7\]. Aussi en pont vers un autre traitement \[37\] | Conditionnels aux États-Unis (prednisone 40 à 60 mg) \[18\] ; preuves insuffisantes en France \[1\] |
 | Rétinoïdes (acitrétine, isotrétinoïne) | Données faibles \[1\]. Isotrétinoïne à réserver surtout à une acné sévère associée \[37\], avec prudence au phénotype « conglobata » (voir *Comorbidités*) \[39\] | Recommandation contre aux États-Unis \[18\] ; à discuter dans la forme folliculaire en France \[1\] |
-| Dapsone 200 mg/j | Séries de cas, au moins 3 mois \[7\] | Preuves insuffisantes en France \[1\] |
+| Dapsone 200 mg/j dans les séries ; 100 mg/j en moyenne en pratique (voir [Dapsone](/pathologies/dapsone#detaillee)) | Séries de cas, au moins 3 mois \[7\] | Preuves insuffisantes en France \[1\] |
 | Metformine, finastéride, agonistes du GLP-1 | — | Preuves insuffisantes \[1, 18\] |
 | Ciclosporine, colchicine | Petites séries \[7\] | Preuves insuffisantes en France \[1\] |
 

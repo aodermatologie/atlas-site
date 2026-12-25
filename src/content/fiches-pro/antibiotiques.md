@@ -217,7 +217,7 @@ Dose de l'adulte, hors formes graves. Clairance de la créatinine en mL/min.
 - **Clindamycine-rifampicine : deux lectures.** L'Europe l'admet au cas par cas dans les formes modérées à sévères, avec une réponse proche de celle des cyclines [49]. Le groupe français ne l'a pas retenue : la rifampicine fait chuter la clindamycine de 82 % dans le sang, les doses sont basses et les interactions nombreuses [48]. **En pratique** : préférer une cycline ; si l'association est choisie, relire l'ordonnance et régler la contraception avant la première prise.
 - **Azithromycine dans l'acné** : l'Agence européenne a demandé en 2025 le retrait de cette indication, faute d'efficacité démontrée [51]. Ne plus la prescrire dans l'acné.
 - **Érythromycine orale** : 1 g/j dans l'acné quand une cycline est impossible, dans l'AMM [16].
-- **Dapsone** : antibactérien utilisé pour son effet sur les neutrophiles. Fiche à venir. Chercher un déficit en G6PD avant ; avec le triméthoprime ou la rifampicine, risque accru de méthémoglobinémie [46].
+- **Dapsone** : antibactérien utilisé pour son effet sur les neutrophiles : voir [Dapsone](/pathologies/dapsone#detaillee). Chercher un déficit en G6PD avant ; avec le triméthoprime ou la rifampicine, risque accru de méthémoglobinémie [46].
 - **Pourquoi le peroxyde de benzoyle ?** Dans un essai de 79 patients, les *Cutibacterium acnes* résistants à la clindamycine ont baissé sous gel clindamycine-peroxyde de benzoyle ; sous clindamycine seule, le nombre de bactéries a été multiplié par plus de 16 en 16 semaines [52].
 
 ## Antibiotiques locaux | Peu d'indications, cures courtes

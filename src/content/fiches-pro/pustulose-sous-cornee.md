@@ -436,7 +436,7 @@ La conduite dépend de l'étendue, de la G6PD, du sexe et de la gammapathie. Ce 
 
 - **Pustules pendant la grossesse** : écarter d'abord un psoriasis pustuleux, qui engage le pronostic de la mère et de l'enfant. Calcémie, biopsie et IFD en urgence.
 - **Dermocorticoïde** en premier : il a suffi dans un cas [44].
-- **Dapsone** : déconseillée en théorie par manque de données, admise si nécessaire [11]. Une malade traitée par 100 mg/j dès le 3e mois a accouché d'un enfant sain [4]. Risque d'ictère du nouveau-né : discuter l'arrêt 4 semaines avant le terme [4].
+- **Dapsone** : possible à tout terme selon le CRAT, à la plus petite dose efficace ; le RCP l'admet si nécessaire [11]. Voir [Dapsone](/pathologies/dapsone#detaillee). Une malade traitée par 100 mg/j dès le 3e mois a accouché d'un enfant sain [4]. Prévenir la maternité : anémie, méthémoglobinémie ou ictère passagers du nouveau-né.
 - **UVB à spectre étroit** : autre option, avec acide folique (voir « Psoriasis »).
 - **Contre-indiquée** : acitrétine. **Allaitement** : à éviter si possible sous dapsone [11].
 

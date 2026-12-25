@@ -328,7 +328,7 @@ Aucun essai contrôlé et aucune recommandation propre à l'EED n'ont été trou
 **Posologie**
 
 - **Dose moyenne du RCP** : 100 mg/jour, traitement prolongé [10]. Les doses citées pour l'EED vont de 50 à 200 mg/jour [29].
-- **En pratique** : débuter à 50 mg/jour, monter à 100 mg/jour après un hémogramme rassurant, puis chercher la dose minimale efficace (avis de rédaction). L'anémie hémolytique survient surtout à partir de 200 mg/jour [10].
+- **En pratique** : débuter à 50 mg/jour (25 mg si âge, anémie, cœur ou poumon malade), monter à 100 mg/jour après un hémogramme rassurant, puis chercher la dose minimale efficace (avis de rédaction). L'anémie hémolytique survient surtout à partir de 200 mg/jour [10].
 - **Enfant** : ne pas dépasser 2 mg/kg/jour [10].
 
 **Statut en France (RCP du 15 septembre 2026)**
