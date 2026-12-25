@@ -230,7 +230,7 @@ Autres usages décrits dans leurs fiches : [Porokératoses](/pathologies/poroker
 | **Tirbanibuline chez le greffé** | Un essai de 37 greffés, un mois après cryothérapie : 81,6 % de lésions en moins contre 53,4 % [41]. Rester à 25 cm² au plus [9] |
 | **Maladie auto-immune, psoriasis, lichen** | Éviter l'imiquimod si une autre option existe : poussées décrites [3]. 5-FU ou photothérapie dynamique |
 | **Sujet âgé** | Pas d'ajustement de dose [7, 9]. Limiter la surface, préférer une prise par jour, revoir à 2 semaines (avis de rédaction) |
-| **Peu autonome ou seul** | Geste au cabinet (cryothérapie, photothérapie dynamique), infirmier à domicile, ou tirbanibuline quand elle sera disponible |
+| **Peu autonome ou seul** | Geste au cabinet ([cryothérapie](/pathologies/cryotherapie#detaillee), photothérapie dynamique), infirmier à domicile, ou tirbanibuline quand elle sera disponible |
 | **Peau foncée** | Prévenir des taches claires ou foncées, parfois définitives sous imiquimod [3]. Tester une petite zone (avis de rédaction) |
 | **Anticoagulé** | Avec une antivitamine K : imiquimod ou photothérapie plutôt qu'Efudix |
 
@@ -382,7 +382,7 @@ Il est décrit avec le 5-FU et avec les excipients (parabènes, propylène glyco
 1. **La cure a-t-elle été faite ?** Compter les sachets ou le poids du tube, reprendre la photo de la zone.
 2. **La lésion était-elle trop épaisse ?** Décaper, puis retraiter.
 3. **Le diagnostic est-il bon ?** Biopsie de toute lésion qui a résisté à une cure bien faite.
-4. **Changer de mécanisme** : 5-FU, imiquimod, photothérapie dynamique, chirurgie. Le grade III retraité est le groupe le plus à risque : 33,5 % de carcinomes invasifs à 4 ans [33].
+4. **Changer de mécanisme** : 5-FU, imiquimod, [photothérapie dynamique](/pathologies/photodynamique#detaillee), chirurgie. Le grade III retraité est le groupe le plus à risque : 33,5 % de carcinomes invasifs à 4 ans [33].
 
 - **Récidive après guérison** : ce n'est pas un échec. Aldara et Zyclara peuvent être repris après 12 semaines de repos [3, 13]. Pour Tolak, le retraitement n'a pas été évalué formellement ; l'intervalle était de 7 à 13 mois dans les études [7]. Pour Klisyri, les données sur les cures répétées sont insuffisantes [9].
 - **La kératose est une maladie chronique** : dans la cohorte italienne, chaque patient a reçu en moyenne 16 cures en 12 ans [42].

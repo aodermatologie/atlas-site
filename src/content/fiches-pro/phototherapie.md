@@ -69,7 +69,7 @@ misAJour: 2026-12-25
 - **En Europe** (enquête auprès de 144 praticiens de 27 pays) : UVB à spectre étroit accessibles à 96 %, PUVA orale à 74 %, balnéo-PUVA à 42 %, UVA1 à 34 % [16]. Aucun recensement français des UVA1 n'a été trouvé.
 - **Doses d'UVA1** : faible, 10 à 20 J/cm² ; moyenne, plus de 20 à 70 ; forte, plus de 70 à 130 [7].
 - **Photophérèse extracorporelle** : les leucocytes sont irradiés hors du corps, à l'hôpital. Créée pour le lymphome T érythrodermique [7], elle sert aussi à la maladie du greffon. Voir [Mycosis fongoïde et syndrome de Sézary](/pathologies/mycosis-fongoide#detaillee).
-- **Photothérapie dynamique** : hors sujet. Elle détruit une lésion par un photosensibilisant et de la lumière visible. Fiche « Photothérapie dynamique » à venir ; en attendant, voir [Kératoses actiniques](/pathologies/keratoses-actiniques#detaillee).
+- **Photothérapie dynamique** : hors sujet. Elle détruit une lésion par un photosensibilisant et de la lumière visible. Voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee).
 
 ### Méladinine : spécialités et statut
 

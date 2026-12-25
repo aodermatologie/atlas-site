@@ -466,7 +466,7 @@ Ces taux ne se comparent pas directement : les critères de succès, les sièges
 
 ### Cryothérapie
 
-- **Technique** : azote liquide en spray pendant quelques secondes, sans anesthésie. La SFD ne chiffre pas la durée, qui varie selon la lésion [65]. Aucun temps de congélation validé pour le lentigo n'a été trouvé : cette fiche n'en donne pas.
+- **Technique** : azote liquide en spray pendant quelques secondes, sans anesthésie. La SFD ne chiffre pas la durée, qui varie selon la lésion [65]. Un seul essai a comparé deux durées, à la cryode : 5 et 10 secondes de contact ; le résultat est meilleur à 10 secondes. Voir [Cryothérapie](/pathologies/cryotherapie#detaillee).
 - **Suites** : rougeur, croûte ou bulle, cicatrisation en une quinzaine de jours, protection solaire pendant un an [65].
 - **Place** : lésion isolée, peau claire, quand aucun laser pigmentaire n'est accessible.
 - **À éviter** : peau foncée, visage, grandes surfaces (proposition de rédaction).

@@ -348,6 +348,8 @@ Bien toléré, mais le moins efficace des traitements du champ [2]. La HAS ne le
 
 ### Photothérapie dynamique
 
+Déroulé complet des séances : voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee).
+
 Une crème rend les cellules atypiques sensibles à la lumière. En France, une seule crème est disponible : Metvixia [6].
 
 | Étape | Lumière rouge | Lumière du jour naturelle | Lumière du jour artificielle |

@@ -658,7 +658,7 @@ Situation en décembre 2026, d'après la base publique des médicaments [50].
 | **Ciclosporine (Neoral)** | Hors AMM | Non pris en charge hors AMM (100 % dans l'AMM) |
 | **Dapsone (Disulone)** | Hors AMM | 65 % |
 | **Méthoxsalène (Meladinine)** | Hors AMM | 65 % |
-| **Aminolévulinate de méthyle (Metvixia)** | Hors AMM | 65 % |
+| **Aminolévulinate de méthyle (Metvixia)** | Hors AMM | Non remboursable dans cet usage |
 | **Anti-TNF, ustékinumab, sécukinumab, anti-JAK** | Hors AMM | Sans objet ici |
 | **Pentoxifylline, fumarate de diméthyle du psoriasis, tapinarof, bécaplermine** | Non commercialisés en France ; les gélules de fumarate de diméthyle de la sclérose en plaques sont réservées aux neurologues | — |
 

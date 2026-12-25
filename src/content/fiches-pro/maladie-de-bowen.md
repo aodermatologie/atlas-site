@@ -255,6 +255,8 @@ Une méta-analyse de 186 études, surtout observationnelles et regroupant carcin
 
 ### Photothérapie dynamique (PDT)
 
+Déroulé complet des séances : voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee).
+
 - **Produit et statut en France** : aminolévulinate de méthyle (MAL) 168 mg/g, Metvixia, AMM depuis le 19/09/2006, indiqué dans les carcinomes intraépidermiques non pigmentés (maladie de Bowen) de l'adulte immunocompétent quand la chirurgie est impossible, après confirmation histologique ; remboursé à 65 % (tube de 2 g à 180,67 € en décembre 2026), service médical rendu important et ASMR IV (mineure) dans cette indication (avis de la Commission de la transparence du 05/03/2014) [12]. Aucun acide 5-aminolévulinique (ALA) n'a d'AMM européenne dans la maladie de Bowen [35].
 - **Protocole conventionnel** : décaper squames et croûtes, appliquer une couche d'environ 1 mm de crème sur la lésion et 5 à 10 mm de peau saine, sous pansement occlusif pendant 3 heures ; rincer puis éclairer en lumière rouge (spectre étroit vers 630 nm, environ 37 J/cm², ou spectre continu de 570 à 670 nm, environ 75 J/cm²). Deux séances à une semaine d'intervalle ; évaluation à 3 mois et, si besoin, deux nouvelles séances [12, 35].
 - **Efficacité** : clairance de 88 à 100 % à 3 mois après un ou deux cycles ; dans l'essai européen de 225 patients (lésions de 6 à 40 mm), réponse à 3 mois de 93 % (PDT), 86 % (cryothérapie) et 83 % (5-FU), puis de 68 %, 60 % et 59 % à 2 ans [13, 35]. À 12 mois, la PDT faisait mieux que la cryothérapie (80 contre 67 %, OR 1,77) [13]. L'efficacité baisse avec la taille : 82 % des lésions de 14 mm ou moins restent guéries à 12 mois, contre 55 % de celles de 30 mm ou plus [35]. Une atypie sévère et un âge élevé sont associés à l'échec [35].
@@ -288,9 +290,9 @@ Aucune recommandation française récente ne hiérarchise les traitements ; le t
 | --- | --- | --- |
 | Suspicion d'invasion (nodule, induration, ulcération) | Exérèse chirurgicale [4] | Chirurgie de Mohs selon le site [4] |
 | Lésion unique de moins de 2 cm, site à bonne cicatrisation | Curetage-électrocoagulation (avec histologie) ou cryothérapie ou exérèse [1, 4] | 5-FU 5 %, PDT [4] |
-| Lésion de plus de 2 cm, site à bonne cicatrisation | PDT ou exérèse [4, 35] | 5-FU 5 % jusqu'à 4 semaines, curetage au cas par cas, imiquimod [4] |
+| Lésion de plus de 2 cm, site à bonne cicatrisation | Exérèse ; PDT si la chirurgie est impossible [4, 35, 53] | 5-FU 5 % jusqu'à 4 semaines, curetage au cas par cas, imiquimod [4] |
 | Jambe du sujet âgé, peau fragile ou mauvaise cicatrisation | PDT ou 5-FU 5 % [4] | Imiquimod, curetage-électrocoagulation ; abstention surveillée avec émollient à l'urée si état général altéré ou lésions multiples ; pas de radiothérapie externe ; cryothérapie déconseillée en France [1, 4, 30] |
-| Visage, zone esthétiquement sensible | PDT ou exérèse [4] | Chirurgie de Mohs en zone péri-oculaire [4] |
+| Visage, zone esthétiquement sensible | Exérèse ; PDT si la chirurgie est impossible [4, 53] | Chirurgie de Mohs en zone péri-oculaire [4] |
 | Lésions multiples | PDT, 5-FU 5 % [1, 4] | Imiquimod, abstention surveillée [1, 4] |
 | Immunodéprimé (greffe d'organe) | 5-FU 5 %, PDT, cryothérapie, curetage, exérèse [4] | Radiothérapie réservée aux formes invasives [4] |
 | Appareil unguéal, doigt | Chirurgie de Mohs [4, 44] | Exérèse ; radiothérapie ou curiethérapie si mauvais candidat chirurgical ; PDT au cas par cas [4, 35, 44] |
