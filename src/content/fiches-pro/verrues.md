@@ -350,7 +350,7 @@ Aucun n'a montré de supériorité nette ; presque tous sont hors AMM et reposen
 
 | Traitement | Protocole | Résultats | Effets et limites |
 | --- | --- | --- | --- |
-| 5-fluoro-uracile crème 5 % | 1 fois par jour sous occlusion, 4 à 12 semaines | 60 % contre 17 % sous placebo ; verrues plantaires de l'adulte 95 % contre 10 % | Hyperpigmentation si usage prolongé \[3\] ; pas supérieur à la cryothérapie \[9\] |
+| 5-fluoro-uracile crème 5 % | 1 fois par jour sous occlusion, 4 à 12 semaines | Résultats discordants. Anciens essais : 60 % contre 17 % sous placebo ; verrues plantaires de l'adulte, 95 % contre 10 %. Essai français VRAIE, verrues plantaires déjà traitées : **3,5 % de guérison à 90 jours**, contre 20 % sous acide salicylique, 11 % sous azote, 6,6 % sous imiquimod [43] | Hyperpigmentation si usage prolongé \[3\] ; pas supérieur à la cryothérapie \[9\] |
 | 5-fluoro-uracile intralésionnel | Dilué avec lidocaïne et adrénaline, chaque semaine, jusqu'à 4 séances | 65 % contre 35 % ; supérieur au sérum physiologique | Douleur à l'injection \[3, 14\] |
 | Bléomycine intralésionnelle | 0,1 à 1 UI/ml après anesthésie locale, 1 à 3 séances | Réponse supérieure à 80 % dans 4 essais sur 6 ; données Cochrane discordantes | Douleur jusqu'à 48 h, escarre noire, pigmentation \[3, 11, 14\] |
 | Acide trichloracétique 40 % | 1 fois par semaine, 4 séances | Verrues plantaires : bonne réponse 33 % contre 7 % sous cryothérapie (60 patients) | Petit essai, à confirmer \[9, 33\] |
@@ -531,3 +531,4 @@ Bien expliquée, l'évolution naturelle rend l'abstention acceptable et évite l
 40. Haute Autorité de Santé. Papillomavirus (HPV) : le rattrapage vaccinal recommandé chez les femmes et les hommes jusqu'à 26 ans révolus. Communiqué de presse, 13 mai 2025. [Lien](https://www.has-sante.fr/jcms/p_3605077)
 41. VIDAL. Le vaccin GARDASIL 9 est désormais remboursé jusqu'à l'âge de 26 ans. Actualité, décembre 2025. [Lien](https://www.vidal.fr/actualites/37280-le-vaccin-gardasil-9-est-desormais-rembourse-jusqu-a-l-age-de-26-ans.html)
 42. European Medicines Agency. Gardasil 9 : résumé des caractéristiques du produit. [PDF](https://www.ema.europa.eu/en/documents/product-information/gardasil-9-epar-product-information_en.pdf)
+43. Chanal J, Aubin F, Penso-Assathiany D, Buffière I, Makhlouf W, Perrière C, et al. A multicentre pragmatic randomized controlled trial comparing 50% salicylic acid, liquid nitrogen, 5% 5-fluorouracil cream, and 5% imiquimod cream in previously treated plantar warts. The VRAIE (VeRrues plAntaIres en villE) study. Ann Dermatol Venereol. 2025;152(3):103406. doi:10.1016/j.annder.2025.103406. PMID: 40743833. Lu sur résumé. [Lien](https://pubmed.ncbi.nlm.nih.gov/40743833/)
