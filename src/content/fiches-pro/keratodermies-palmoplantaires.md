@@ -430,6 +430,8 @@ Les soins mécaniques sont le premier traitement de toutes les formes. Dans une 
 | Légère à modérée | Urée 40 g, eau purifiée 10 g, cold cream 60 g, vaseline qsp 200 g | Urée 20 % |
 | Épaisse, adulte ou grand enfant | Urée 60 g, eau purifiée 10 g, acide salicylique 10 g, cold cream 60 g, vaseline qsp 200 g | Urée 30 %, acide salicylique 5 % |
 
+*Cold cream : demander au pharmacien une base sans borax chez l'enfant de moins de 30 mois et la femme enceinte (voir [Émollients et kératolytiques](/pathologies/emollients#detaillee)).*
+
 > [!ALERTE] **Intoxication par l'acide salicylique.** Le risque monte avec la surface, l'occlusion, les fissures et le jeune âge. Vomissements, bourdonnements d'oreille, respiration rapide, somnolence : laver la peau, arrêter le produit, appeler le 15 ou un centre antipoison. Aucune surface ni aucune dose ne rassure à elle seule. Détail dans « Ichtyoses héréditaires ».
 
 ### Dermocorticoïdes

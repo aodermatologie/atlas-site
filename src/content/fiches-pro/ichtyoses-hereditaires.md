@@ -544,6 +544,8 @@ Pourcentages calculés à partir des formules de l'annexe 4 [34].
 | Paumes et plantes, forme légère à modérée | Urée 40 g, eau purifiée 10 g, cold cream 60 g, vaseline qsp 200 g | Urée 20 % |
 | Paumes et plantes, forme épaisse, adulte ou grand enfant | Urée 60 g, eau purifiée 10 g, acide salicylique 10 g, cold cream 60 g, vaseline qsp 200 g | Urée 30 %, acide salicylique 5 % |
 
+*Cold cream : demander au pharmacien une base sans borax chez l'enfant de moins de 30 mois et la femme enceinte (voir [Émollients et kératolytiques](/pathologies/emollients#detaillee)).*
+
 Pour les paumes et les plantes : protéger les fissures par de la vaseline, puis occlusion limitée dans le temps [1]. Voir la fiche « Kératodermies palmoplantaires ».
 
 ### Rétinoïdes locaux

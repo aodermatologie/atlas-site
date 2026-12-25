@@ -247,7 +247,7 @@ Elle se définit par une alopécie non cicatricielle présente plus de 6 mois ap
 ## Érythrodysesthésie palmoplantaire | Syndrome mains-pieds : prévenir puis adapter la dose
 
 > [!RESUME]
-> Prévenir par l'urée à 10 % et, sous capécitabine, discuter le diclofénac en gel (hors AMM, étudié sur les mains) [18, 21]. Sous capécitabine, le RCP demande d'interrompre dès le grade 2 ; l'ESMO n'interrompt au grade 2 que s'il est mal toléré [5, 18].
+> Prévenir par l'urée à 10 % (preuve discutée sous capécitabine : deux essais sans effet) et, sous capécitabine, discuter le diclofénac en gel (hors AMM, étudié sur les mains) [18, 21]. Sous capécitabine, le RCP demande d'interrompre dès le grade 2 ; l'ESMO n'interrompt au grade 2 que s'il est mal toléré [5, 18].
 
 Le syndrome mains-pieds est la forme palmoplantaire de la toxicité directe des cytotoxiques. Il ne met pas la vie en jeu, mais limite souvent la dose de capécitabine et de doxorubicine liposomale [18, 22].
 
@@ -279,7 +279,7 @@ Les grades 3-4 représentent 5 à 10 % des cas [18]. Sous capécitabine, le risq
 | Mesure | Preuve | Position |
 | --- | --- | --- |
 | Soins de pédicurie avant le traitement, chaussures souples, éviter frottements, port de charges et solvants | Avis d'experts | ESMO (IV, B) ; l'AFSOS conseille un soin de pédicurie avant le début et un autre un mois après la fin [18, 65] |
-| Crème à l'urée 10 %, trois fois par jour | Essai randomisé | ESMO (II, B) [18] |
+| Crème à l'urée 10 %, trois fois par jour | Un essai favorable cité par l'ESMO ; deux essais sans effet sous capécitabine (voir [Émollients et kératolytiques](/pathologies/emollients#detaillee)) | ESMO (II, B) [18] |
 | Diclofénac gel à 1 %, 1 g sur chaque main matin et soir, 12 semaines | Essai randomisé en double aveugle, 264 patients : grade 2-3 chez 3,8 % contre 15,0 % ; méta-analyse en réseau de 17 essais (OR 0,23) | Postérieur à l'ESMO 2021 ; usage hors AMM en France. Seules les mains ont été traitées dans l'essai [21, 22, 66] |
 | Célécoxib 200 mg deux fois par jour | Essais randomisés ; OR 0,41 dans la méta-analyse | ESMO (II, C) : au cas par cas, du fait de sa toxicité propre [18, 22] |
 | Refroidissement des mains et des pieds pendant la perfusion | Essais | ESMO (II, B) pour les taxanes et la doxorubicine liposomale, sans objet pour la capécitabine orale [18] |

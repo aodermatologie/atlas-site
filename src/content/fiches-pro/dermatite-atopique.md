@@ -515,7 +515,7 @@ Recommandations françaises \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco
 
 ### Prévention primaire
 
-A priori, les soins cutanés dès la naissance (émollients) ne modifient probablement pas le risque de DA à 1–3 ans (RR 1,03) et augmentent probablement les infections cutanées (RR 1,34) \[[46](https://nottingham-repository.worktribe.com/output/5311218)\]. L'AAD (2026) émet pourtant une recommandation conditionnelle en faveur de l'hydratation cutanée préventive, et des recommandations conditionnelles contre l'introduction alimentaire précoce, les probiotiques et la vitamine D dans ce but \[[29](https://www.aad.org/practicecenter/quality/clinical-guidelines/atopic-dermatitis/diagnosis-and-assessment)\].
+A priori, les soins cutanés dès la naissance (émollients) ne modifient probablement pas le risque de DA à 1–3 ans (RR 1,03) et augmentent probablement les infections cutanées (RR 1,34 ; 1,33 dans la mise à jour de 2022). Deux essais plus récents, CASCADE et STOP-AD, sont favorables (tableau des quatre essais : [Émollients et kératolytiques](/pathologies/emollients#detaillee)) \[[46](https://nottingham-repository.worktribe.com/output/5311218)\]. L'AAD (2026) émet pourtant une recommandation conditionnelle en faveur de l'hydratation cutanée préventive, et des recommandations conditionnelles contre l'introduction alimentaire précoce, les probiotiques et la vitamine D dans ce but \[[29](https://www.aad.org/practicecenter/quality/clinical-guidelines/atopic-dermatitis/diagnosis-and-assessment)\].
 
 ## Références | 93 références
 

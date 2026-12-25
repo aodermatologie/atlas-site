@@ -78,6 +78,7 @@ La peau du nouveau-né laisse passer l'eau et les produits d'autant plus facilem
 | **Sulfadiazine argentique (Flammazine)** | Ictère nucléaire | Contre-indiquée avant 2 mois [18] |
 | **Acide salicylique** | Intoxication salicylée | Contre-indiqué avant 2 ans dans l'ichtyose, comme tout kératolytique à éviter à cet âge [25] |
 | **Urée à 10 % ou plus** | Passage systémique, irritation | Non recommandée avant 1 an, sauf paumes et plantes [25] |
+| **Borax** (certains cérats) | Toxicité générale | Contre-indiqué avant 30 mois (ANSM) : demander une base sans borax. Voir [Émollients et kératolytiques](/pathologies/emollients#detaillee) |
 | **Tacrolimus, acide lactique** | Taux sanguins toxiques, acidose, sur barrière altérée (syndrome de Netherton, ichtyoses) | À éviter sur peau étendue du nouveau-né [26] |
 | **Camphre, eucalyptol, menthol, huiles essentielles qui en contiennent** | Convulsions | L'agence française du médicament recommande de ne pas en incorporer aux cosmétiques avant 3 ans [27] |
 | **Lingettes** | Conservateurs laissés sur la peau | À proscrire selon le protocole de Genève [21] |
