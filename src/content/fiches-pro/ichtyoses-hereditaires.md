@@ -599,7 +599,7 @@ Prescription initiale annuelle réservée au dermatologue, renouvelable par tout
 | Examen | RCP [11] | PNDS [1] |
 | --- | --- | --- |
 | **Transaminases** | Avant, tous les 15 jours pendant 2 mois, puis tous les 3 mois. Si élevées : contrôle chaque semaine, arrêt si pas de retour à la normale | Toutes les 2 à 4 semaines pendant 2 mois, tous les 3 mois la première année, 2 fois la deuxième, puis 1 fois par an. Arrêt au-delà de 3 fois la normale |
-| **Cholestérol, triglycérides** | Avant, à 1 mois, puis tous les 3 mois. Arrêt si l'hypertriglycéridémie persiste | Arrêt au-delà de 10 mmol/L de triglycérides |
+| **Cholestérol, triglycérides** | Avant, à 1 mois, puis tous les 3 mois. Arrêt si l'hypertriglycéridémie persiste | Arrêt au-delà de 9 mmol/L (8 g/L) de triglycérides selon le RCP, 10 mmol/L selon le PNDS |
 | **Autres** | Glycémie chez le diabétique | Avant : hémogramme, créatinine, ionogramme, glycémie, CPK |
 
 - **Humeur** : dépression et anxiété sont rapportées sous rétinoïdes ; interroger à chaque visite [11].

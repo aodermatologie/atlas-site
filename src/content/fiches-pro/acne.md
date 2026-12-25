@@ -524,7 +524,7 @@ Prescrire plus tôt que l'AMM se défend quand des cicatrices apparaissent (avis
 
 ### Femme en âge de procréer
 
-Le risque de malformation atteint environ 30 % [58]. Il concerne le visage, les oreilles, le cœur, le cerveau et le thymus [2]. Des troubles du développement sont possibles même sans malformation visible [58]. **Une seule capsule peut suffire** [58].
+Le risque de malformation est d'environ 30 % selon l'ANSM [58], 20 % selon le CRAT (voir [Rétinoïdes](/pathologies/retinoides#detaillee)). Il concerne le visage, les oreilles, le cœur, le cerveau et le thymus [2]. Des troubles du développement sont possibles même sans malformation visible [58]. **Une seule capsule peut suffire** [58].
 
 « En âge de procréer » : toute femme pubère, sauf hystérectomie, ablation des deux ovaires, ou ménopause depuis 24 mois [58]. La règle vaut aussi sans vie sexuelle, sauf si le prescripteur a des raisons incontestables d'exclure le risque [2].
 

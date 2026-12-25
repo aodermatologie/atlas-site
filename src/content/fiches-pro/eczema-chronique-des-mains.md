@@ -351,7 +351,7 @@ Un traitement systémique se discute dans la forme sévère, après échec d'un 
 | Étape | Exigence |
 | --- | --- |
 | **Avant** | Information et accord de soins signé, carnet patient. Contraception depuis au moins 1 mois : une méthode très efficace indépendante de l'utilisatrice (dispositif intra-utérin, implant) ou deux méthodes complémentaires. Test de grossesse négatif dans les jours qui précèdent la prescription |
-| **Pendant** | Visite et test de grossesse, dans la mesure du possible chaque mois. Ordonnance de 4 semaines ; délivrance dans les 7 jours |
+| **Pendant** | Visite et test de grossesse, dans la mesure du possible chaque mois. Ordonnance de 30 jours au plus ; délivrance dans les 7 jours (détail : [Rétinoïdes](/pathologies/retinoides#detaillee)) |
 | **Après** | Contraception encore 1 mois ; test de grossesse 1 mois après l'arrêt |
 | **Hommes et femmes** | Pas de don de sang pendant le traitement ni le mois suivant. Ne pas donner les capsules, rapporter celles qui restent |
 
