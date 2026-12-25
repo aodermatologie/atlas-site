@@ -41,6 +41,9 @@ misAJour: 2026-12-18
 
 ## Définition, épidémiologie, histoire naturelle | Le plus fréquent des cancers, de malignité locale
 
+> [!RESUME]
+> Le cancer le plus fréquent de l'adulte à peau claire. Il reste limité à la peau, jamais aux muqueuses, et siège à la tête ou au cou dans 68,8 % des cas. Il grandit lentement pendant des années ; non traité, il envahit et détruit les tissus voisins. Les métastases sont exceptionnelles.
+
 Le carcinome basocellulaire est une tumeur épithéliale maligne développée aux dépens de l'épiderme, survenant le plus souvent de novo, localisée uniquement à la peau, jamais sur les muqueuses, et de malignité locale [5]. Son nom vient de la ressemblance des cellules périphériques des lobules tumoraux avec les cellules de la couche basale ; on pense aujourd'hui qu'il naît de cellules souches du follicule pileux [2].
 
 ### Fréquence
@@ -69,6 +72,9 @@ Le carcinome basocellulaire est une tumeur épithéliale maligne développée au
 - **CBC à haute fréquence** : quelques patients sans génodermatose développent au moins 9 CBC en 3 ans. Ce profil est associé au sexe masculin et aux antécédents de carcinome épidermoïde ou de mélanome ; le risque de lymphome, de leucémie et de cancers du sein et du côlon y serait aussi accru [2].
 
 ## Physiopathologie et facteurs de risque | Ultraviolets et voie Hedgehog
+
+> [!RESUME]
+> La voie Hedgehog est activée en permanence, le plus souvent par une mutation de *PTCH1* : c'est la cible du vismodégib et du sonidégib. Facteurs de risque : ultraviolets, cabines de bronzage, peau claire, âge, immunodépression, rayonnements ionisants, hydrochlorothiazide. Des tumeurs multiples font penser à une génodermatose, d'abord au syndrome de Gorlin.
 
 Le CBC résulte de l'activation constitutive de la voie Hedgehog dans des cellules souches épidermiques ou folliculaires, le plus souvent sous l'effet des ultraviolets [2].
 
@@ -115,6 +121,9 @@ Les syndromes de Rombo et d'Oley, le syndrome d'Hermansky-Pudlak, les syndromes 
 
 ## Clinique | Perle, plaque érythémateuse ou pseudo-cicatrice
 
+> [!RESUME]
+> La lésion élémentaire est la perle : papule lisse, translucide, parcourue de télangiectasies. Trois formes : nodulaire (tête et cou), superficielle (plaque rouge plane du tronc), sclérodermiforme (plaque dure, blanche, mal limitée, longtemps méconnue). Les formes évoluées s'ulcèrent et saignent. Sur peau foncée, la forme la plus rapportée est nodulaire et pigmentée.
+
 La lésion élémentaire du CBC nodulaire est la perle : papule ou nodule lisse, translucide, grisâtre, parcouru de télangiectasies. Les recommandations françaises distinguent trois formes cliniques, nodulaire, superficielle et sclérodermiforme, qui peuvent toutes se pigmenter ou s'ulcérer [5].
 
 [[photos]]
@@ -156,6 +165,9 @@ Les CBC localement avancés associent généralement une longue évolution sans 
 
 ## Dermoscopie et imagerie non invasive | Vaisseaux arborescents, nids bleu-gris, feuille d'érable
 
+> [!RESUME]
+> Sensibilité de 91,2 % et spécificité de 95 %. Signes clés : vaisseaux arborescents, nids ovoïdes et globules bleu-gris, zones en feuille d'érable ou en roue dentée, ulcération, sans réseau pigmentaire. La microscopie confocale et la tomographie par cohérence optique aident pour les lésions difficiles à reconnaître.
+
 La dermoscopie améliore nettement le diagnostic clinique du CBC (recommandation européenne de grade A) : sensibilité poolée de 91,2 % et spécificité de 95 % ; ajoutée à l'examen à l'œil nu, elle fait passer la sensibilité de 66,9 % à 85 % et la spécificité de 97,2 % à 98,2 % [2, 6]. Elle est plus performante pour les CBC pigmentés, chez les experts et en examen direct plutôt que sur photographies [6].
 
 ### Critères dermoscopiques
@@ -190,6 +202,9 @@ Tableau établi d'après la recommandation européenne 2023 et la revue systéma
 - La recommandation européenne préconise ces techniques, quand elles sont disponibles, pour les CBC difficiles à reconnaître (grade A) ; elles restent surtout accessibles dans les centres spécialisés [2].
 
 ## Diagnostic | Clinique et dermoscopie, histologie au moindre doute
+
+> [!RESUME]
+> Clinique et dermoscopique. Biopsie si le diagnostic est incertain, avant un traitement non chirurgical, dans les formes de mauvais pronostic et avant une reconstruction importante. Un CBC de bon pronostic très probable peut s'exciser d'emblée. Aucun bilan d'extension dans la forme courante ; imagerie si un envahissement profond est suspecté.
 
 Le diagnostic repose sur l'examen clinique et dermoscopique. Une confirmation histologique est obligatoire pour les lésions équivoques, ulcérées ou volumineuses et pour les CBC des zones à haut risque (recommandation européenne de grade B) [2].
 
@@ -249,6 +264,9 @@ Les recommandations françaises préconisent un compte rendu standardisé : site
 
 ## Classification pronostique | Bon, intermédiaire, mauvais pronostic ; CBC difficiles à traiter
 
+> [!RESUME]
+> À établir avant de traiter : bon, intermédiaire ou mauvais pronostic, selon la forme clinique, le sous-type histologique, la taille, le siège et la récidive. Risquent le plus : le nez et les zones péri-orificielles, les formes sclérodermiformes ou mal limitées, les sous-types infiltrant, micronodulaire et métatypique, les récidives.
+
 Le pronostic d'un CBC se juge sur son risque de récidive, complété par le risque d'envahissement local et la difficulté de traitement en cas de récidive [5]. Deux classifications coexistent : les groupes pronostiques français de 2004, qui guident le choix des marges et des techniques, et la classification européenne EADO, qui distingue les CBC faciles et difficiles à traiter [2, 5].
 
 ### Facteurs de récidive
@@ -305,6 +323,9 @@ D'après la classification EADO [2, 25].
 
 ## Complications et comorbidités | Récidive, destruction locale, autres cancers cutanés
 
+> [!RESUME]
+> La principale est la récidive locale, parfois tardive et de moins bon pronostic que la tumeur primaire. Viennent ensuite l'envahissement du cartilage, de l'os, de l'orbite ou des nerfs et, exceptionnellement, les métastases. Le patient risque aussi un nouveau CBC, un carcinome épidermoïde ou un mélanome.
+
 La principale complication du CBC est la récidive locale, dont le pronostic est moins bon que celui de la tumeur primaire ; viennent ensuite la destruction des tissus de voisinage et, exceptionnellement, les métastases [2, 5].
 
 | Complication | Données | Conduite |
@@ -319,6 +340,9 @@ La principale complication du CBC est la récidive locale, dont le pronostic est
 | Retentissement esthétique, fonctionnel et psychologique | Lié aux exérèses répétées, surtout au visage et dans le syndrome de Gorlin [28] | Choix de techniques d'épargne tissulaire ; soutien psychologique [2, 28] |
 
 ## Chirurgie | Exérèse à marges adaptées, chirurgie micrographique pour les formes à risque
+
+> [!RESUME]
+> Traitement de référence, avec examen des marges. Marges latérales de 3 à 4 mm (bon pronostic), d'au moins 4 mm (intermédiaire), de 5 à 10 mm ou plus (mauvais pronostic) ; en profondeur, jusque dans l'hypoderme. Chirurgie micrographique pour les formes récidivées, agressives, mal limitées ou des sites critiques. Exérèse incomplète : reprise recommandée en France.
 
 L'exérèse chirurgicale avec examen histologique des marges est le traitement de référence du CBC, auquel toutes les autres techniques doivent être comparées (grade A en Europe) [2, 5]. Elle doit être avant tout carcinologique ; l'âge seul ne dispense pas d'un traitement carcinologique [5].
 
@@ -363,6 +387,9 @@ D'après les recommandations française, européenne et britannique [2, 5, 26].
 
 ## Radiothérapie | Alternative à la chirurgie chez le patient non opérable, surtout âgé
 
+> [!RESUME]
+> Une alternative chez le patient non opérable, surtout âgé, après confirmation histologique ; pas en première intention si une exérèse est possible. À éviter chez le sujet jeune, et contre-indiquée dans le syndrome de Gorlin et le xeroderma pigmentosum. L'électrochimiothérapie est une option quand chirurgie et radiothérapie sont impossibles.
+
 La radiothérapie contrôle bien la plupart des formes cliniques et histologiques de CBC, mais elle n'est pas recommandée en première intention quand une exérèse est possible ; elle exige une confirmation histologique préalable [5]. En Europe, elle est recommandée (grade A) chez les patients non candidats à la chirurgie ou qui la refusent, surtout âgés [2].
 
 ### Efficacité
@@ -395,6 +422,9 @@ D'après les recommandations française, européenne et britannique [2, 5, 26].
 - **Place** : option quand la chirurgie et la radiothérapie sont impossibles ou contre-indiquées, notamment pour des CBC localement avancés ou récidivés, et en situation palliative (saignement, masse) [2].
 
 ## Traitements locaux et destructeurs | Pour les CBC à faible risque, surtout superficiels
+
+> [!RESUME]
+> Pour les CBC à faible risque, surtout superficiels : sans contrôle des marges, ils échouent plus souvent que la chirurgie. Imiquimod 5 % le soir, 5 jours par semaine pendant 6 semaines ; photothérapie dynamique ; cryochirurgie ou curetage-électrocoagulation dans des indications étroites. Confirmation histologique préalable.
 
 Les traitements topiques et destructeurs (« aveugles ») n'apportent pas de contrôle histologique des marges et échouent plus souvent que la chirurgie. Ils se discutent pour les CBC superficiels et nodulaires à faible risque, chez des patients qui refusent la chirurgie ou ne peuvent pas en bénéficier ; ils sont à éviter quand une invasion profonde ne peut être exclue ou que le risque d'extension infraclinique est élevé [2]. La recommandation britannique les déconseille formellement pour les CBC à haut risque [26].
 
@@ -460,6 +490,9 @@ D'après la méta-analyse en réseau de Drucker (données peu nombreuses, interv
 
 ## Traitements systémiques | Inhibiteurs de la voie Hedgehog, puis cémiplimab
 
+> [!RESUME]
+> Pour les CBC localement avancés ni opérables ni irradiables, et les formes métastatiques, sur décision de RCP. Vismodégib ou sonidégib d'abord : spasmes musculaires, alopécie et perte du goût sont fréquents, et ils sont tératogènes. Cémiplimab ensuite, en cas de progression ou d'intolérance.
+
 Les traitements systémiques s'adressent aux CBC localement avancés relevant ni de la chirurgie ni de la radiothérapie, et aux CBC métastatiques ; leur indication se pose en RCP [2, 47].
 
 ### Inhibiteurs de la voie Hedgehog (vismodégib, sonidégib)
@@ -509,6 +542,9 @@ D'après les avis de la HAS, la base de données publique des médicaments et le
 
 ## Stratégie thérapeutique et suivi | Le traitement découle du groupe pronostique
 
+> [!RESUME]
+> Le groupe pronostique décide : exérèse à 3 ou 4 mm, marge stricte d'au moins 4 mm, ou chirurgie micrographique. Seules les formes difficiles passent en RCP. Suivi au moins une fois par an pendant au moins 5 ans, au mieux à vie : les récidives et les nouveaux cancers cutanés sont fréquents.
+
 La décision repose sur le pronostic de la tumeur, modulé par le choix du patient, le pronostic esthétique et fonctionnel, l'état général et l'espérance de vie, les traitements et maladies associés, la disponibilité des techniques et la compétence du praticien [5]. Dans les recommandations françaises, la deuxième ou la troisième intention s'entend quand les traitements précédents ne peuvent être réalisés (contre-indication, difficulté, refus) [5].
 
 ### Stratégie par paliers
@@ -544,6 +580,9 @@ La grande majorité des CBC ne justifie pas de décision en RCP. Les formes les 
 - **Sous inhibiteur de Hedgehog ou cémiplimab** : rythme du suivi fixé au cas par cas par l'équipe pluridisciplinaire ; surveillance des effets indésirables (poids, crampes, CPK sous sonidégib) et test de grossesse mensuel sous vismodégib chez la femme en âge de procréer [2, 49, 52].
 
 ## Syndrome de Gorlin | Naevomatose basocellulaire : CBC multiples dès l'enfance, pas de radiothérapie
+
+> [!RESUME]
+> Maladie autosomique dominante, surtout par variant de *PTCH1*. Y penser devant un CBC avant 20 ans ou des CBC en nombre excessif, un kératokyste des maxillaires, des puits palmaires ou plantaires. **Pas de radiothérapie**, et le moins possible d'examens irradiants. Suivi annuel coordonné : peau, dents, cerveau, cœur, ovaires, yeux.
 
 > [!RETENIR] Le syndrome de Gorlin (naevomatose basocellulaire, *basal cell naevus syndrome*) est une maladie autosomique dominante due surtout à des variants pathogènes de *PTCH1* (plus rarement *SUFU*). Il associe des CBC multiples, parfois plus de 100, dès l'enfance ou l'adolescence, des kératokystes odontogènes, des puits palmo-plantaires, des anomalies squelettiques et un risque de médulloblastome. Y penser devant des CBC nombreux ou survenant avant 20 à 30 ans. La radiothérapie est contre-indiquée (elle induit de nouveaux CBC), la radiographie sans conséquence thérapeutique est à éviter, et la prise en charge est pluridisciplinaire, avec conseil génétique [2, 28, 61].
 
@@ -599,6 +638,9 @@ D'après les critères consensuels repris par la recommandation néerlandaise et
 
 ## Situations particulières | Sujet âgé, immunodéprimé, enfant, grossesse
 
+> [!RESUME]
+> Sujet âgé : l'âge seul ne dispense pas de traiter. Immunodéprimé : risque environ 10 fois plus élevé, et haut risque de récidive. Enfant ou adulte jeune : chercher un syndrome de Gorlin et éviter la radiothérapie. Grossesse : inhibiteurs de Hedgehog contre-indiqués, imiquimod avec prudence.
+
 ### Sujet âgé
 
 - L'âge seul ne doit pas dispenser d'un traitement carcinologique ; l'état général, l'espérance de vie et les comorbidités entrent dans la décision [5].
@@ -623,6 +665,9 @@ D'après les critères consensuels repris par la recommandation néerlandaise et
 - Aucune recommandation spécifique ne traite du CBC pendant la grossesse.
 
 ## Éducation thérapeutique et prévention | Photoprotection, auto-examen, suivi
+
+> [!RESUME]
+> À dire : c'est un cancer fréquent, d'évolution lente, qui se dissémine très rarement. Éviter le soleil aux heures les plus ensoleillées, porter des vêtements couvrants et un chapeau. Consulter devant toute modification autour d'une cicatrice et toute nouvelle lésion.
 
 - **Informer** : le CBC est un cancer fréquent, d'évolution lente, au risque de dissémination extrêmement faible ; une destruction ou une exérèse complète le guérit dans la très grande majorité des cas. Il n'est ni contagieux ni héréditaire, en dehors des génodermatoses [19].
 - **Photoprotection** : éviter le soleil aux heures les plus ensoleillées, porter des vêtements couvrants et un chapeau ou une casquette, appliquer un produit de protection solaire ; proscrire les cabines de bronzage. Ces mesures concernent surtout les enfants et adolescents, les phototypes clairs, les patients ayant un antécédent personnel ou familial de cancer cutané, les immunodéprimés et les personnes très exposées par leur travail ou leurs loisirs [2, 19].

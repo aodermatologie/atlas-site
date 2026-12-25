@@ -46,6 +46,9 @@ misAJour: 2026-12-22
 
 ## Virus, latence et transmission | Une infection à vie, contagieuse même sans lésion
 
+> [!RESUME]
+> HSV-1 et HSV-2 infectent la peau ou une muqueuse, gagnent les ganglions sensitifs et y restent toute la vie ; aucun antiviral n'atteint ce réservoir. La transmission se fait par contact direct, surtout pendant les lésions et les prodromes, mais aussi sans lésion visible. Fièvre, ultraviolets, règles, fatigue et stress déclenchent les poussées.
+
 Les HSV sont des virus à ADN enveloppés, strictement humains. Ils infectent la peau ou la muqueuse, gagnent les ganglions sensitifs et y restent toute la vie [3, 9].
 
 ### Du premier contact à la récurrence
@@ -90,6 +93,9 @@ Fièvre, ultraviolets, règles, fatigue, stress, traumatisme local (dermabrasion
 
 ## Épidémiologie et évolution | Fréquent, le plus souvent ignoré
 
+> [!RESUME]
+> En France, 61,1 % de la population a rencontré HSV-1 et 14,5 % HSV-2, le plus souvent sans le savoir. Un herpès génital à HSV-2 récidive la première année chez 89 % des malades, bien plus qu'un herpès à HSV-1. Les récurrences s'espacent avec le temps.
+
 La majorité des infections passent inaperçues, et les récurrences s'espacent avec le temps.
 
 ### Fréquence
@@ -111,6 +117,9 @@ La majorité des infections passent inaperçues, et les récurrences s'espacent 
 | **Traitement de l'épisode** | Il ne change pas la fréquence des récurrences futures [3, 19] |
 
 ## Clinique | Bouquet de vésicules, puis érosions polycycliques
+
+> [!RESUME]
+> Bouquet de petites vésicules sur fond rouge, vite rompues en érosions polycycliques puis en croûtes, souvent précédé de douleur ou de brûlure. La primo-infection est étendue et parfois fébrile : gingivostomatite de l'enfant, vulvovaginite érosive. La récurrence est limitée et revient au même endroit. Penser aussi au doigt, à la fesse et au rectum.
 
 La lésion clé est un bouquet de petites vésicules sur fond rouge, vite rompues en érosions à contour polycyclique, puis en croûtes. La douleur ou la brûlure précède souvent l'éruption.
 
@@ -161,6 +170,9 @@ La lésion clé est un bouquet de petites vésicules sur fond rouge, vite rompue
 
 ## Terrains particuliers | L'enfant, le sujet âgé, l'immunodéprimé
 
+> [!RESUME]
+> Enfant : surveiller l'hydratation ; une dermatite atopique expose à une extension brutale. Sujet âgé : calculer la clairance de la créatinine avant tout antiviral ; des lésions génitales unilatérales font penser au zona. Immunodéprimé : ulcération chronique ou forme végétante, à prélever au bord. Devant un herpès génital, proposer un test VIH.
+
 Le terrain change l'aspect, le risque et la dose.
 
 ### Enfant
@@ -193,6 +205,9 @@ Le terrain change l'aspect, le risque et la dose.
 
 ## Complications | Œil, vessie, foie, peau, système nerveux
 
+> [!RESUME]
+> **Œil rouge, photophobie ou larmoiement : ophtalmologiste le jour même.** Un herpès génital peut empêcher d'uriner ou toucher les racines sacrées. Penser aussi à la méningite, à l'encéphalite, à l'érythème polymorphe, au syndrome de Kaposi-Juliusberg et à l'hépatite herpétique.
+
 La plupart des herpès guérissent sans séquelle ; six complications changent la conduite.
 
 | Complication | Signes | Conduite |
@@ -210,6 +225,9 @@ La plupart des herpès guérissent sans séquelle ; six complications changent l
 - **Accolement des petites lèvres** : rare, après une forme sévère ; bains salés et application d'un gel anesthésique à la lidocaïne le préviennent [8].
 
 ## Encéphalite et méningite | Aciclovir IV dans les 6 heures
+
+> [!RESUME]
+> **Fièvre avec confusion, trouble du comportement ou du langage, ou convulsions : aciclovir intraveineux dans les 6 heures**, 10 mg/kg toutes les 8 heures chez l'adulte, 14 jours au moins. Ponction lombaire et imagerie ne le retardent pas. L'absence de lésion cutanée n'écarte rien. Un doute entre méningite et encéphalite se traite comme une encéphalite.
 
 L'encéphalite herpétique est la première cause infectieuse d'encéphalite en France, environ 300 cas par an, surtout due à HSV-1 [35]. L'absence de lésion cutanée n'écarte rien.
 
@@ -257,6 +275,9 @@ La durée après 3 mois se fixe avec l'infectiologue pédiatre. Une petite séri
 - **Un doute entre méningite et encéphalite se traite comme une encéphalite.**
 
 ## Diagnostic | Clinique si typique, PCR dans tous les autres cas
+
+> [!RESUME]
+> Clinique devant un bouquet de vésicules qui récidive au même endroit. Sinon, PCR avec typage sur le plancher d'une lésion récente : premier épisode génital, lésion atypique, grossesse, immunodépression, échec. La sérologie n'a aucune utilité devant une lésion, les IgM non plus. Pour un herpès génital, proposer le dépistage des autres IST.
 
 Un bouquet de vésicules récidivant au même endroit suffit au diagnostic. Tout autre tableau demande une PCR.
 
@@ -331,6 +352,9 @@ Les éléments sans appel de référence relèvent de la sémiologie courante ; 
 
 ## Traitements locaux et soins | La douleur d'abord, peu de place pour les crèmes
 
+> [!RESUME]
+> La douleur d'abord : paracétamol, lidocaïne locale au sexe, bains d'eau salée, urines dans l'eau tiède si la miction est douloureuse. Les antiviraux locaux n'ont pas d'intérêt démontré au sexe et un effet modeste à la lèvre. Pas de corticoïde local sur une poussée.
+
 Les antiviraux locaux n'ont pas d'intérêt démontré au sexe et un effet modeste à la lèvre.
 
 ### Soins utiles
@@ -350,6 +374,9 @@ Les antiviraux locaux n'ont pas d'intérêt démontré au sexe et un effet modes
 | **Imiquimod 5 %** | Hors AMM. Option de la HAS si les lésions persistent à 5 jours malgré l'antiviral oral, avec prudence : l'essai utilisait une crème à 1 % [9]. Pas chez la femme enceinte [9] |
 
 ## Antiviraux par voie générale | Molécules, AMM, précautions
+
+> [!RESUME]
+> Aciclovir, valaciclovir et famciclovir ont une efficacité équivalente ; le valaciclovir se prend en 2 fois par jour. Tous s'éliminent par le rein : hydrater, adapter la dose, éviter les néphrotoxiques. Confusion, hallucinations ou agitation sous traitement : penser à une neurotoxicité.
 
 Aciclovir, valaciclovir et famciclovir ont une efficacité équivalente ; le choix repose sur le nombre de prises, l'âge, la grossesse et le coût [8, 9].
 
@@ -391,6 +418,9 @@ Aciclovir, valaciclovir et famciclovir ont une efficacité équivalente ; le cho
 En hémodialyse, donner la dose après la séance. Jusqu'à 12 ans, le RCP de la forme IV a son propre tableau. Obésité : envisager une réduction de la dose IV calculée sur le poids réel [38].
 
 ## Stratégie thérapeutique | Selon le site, l'épisode et le terrain
+
+> [!RESUME]
+> Premier épisode génital : valaciclovir 500 mg 2 fois par jour, 5 jours, jusqu'à 10 si besoin. Récurrence : ordonnance d'avance, à prendre dès les prodromes. À partir de 4 récurrences par an, ou moins si la gêne est forte : valaciclovir 500 mg une fois par jour, réévalué chaque année. Gingivostomatite de l'enfant : aciclovir oral.
 
 Les schémas ci-dessous suivent la HAS (2024) pour l'herpès génital et les RCP français pour les autres sites. La conférence de 2001 reste le seul texte français consacré à l'herpès de la bouche et des lèvres.
 
@@ -478,6 +508,9 @@ Source : HAS [9].
 
 ## Herpès résistant | Foscarnet, puis cidofovir ou prételivir
 
+> [!RESUME]
+> Y penser chez l'immunodéprimé si une lésion persiste ou s'étend après 3 à 5 jours d'antiviral oral bien pris. Vérifier la prise et la dose, refaire une PCR au bord avec un génotype de résistance, réduire l'immunosuppression si possible. Hospitaliser pour changer de molécule : foscarnet d'abord, puis cidofovir.
+
 Une lésion qui persiste ou s'étend après 3 à 5 jours d'antiviral oral bien pris, à dose suffisante, chez un immunodéprimé, est suspecte de résistance [8, 9].
 
 - **Fréquence en France (2002-2011)** : 0,5 % au plus chez l'immunocompétent ; 15,7 % chez l'immunodéprimé entre 2007 et 2011, 46,5 % après allogreffe de cellules souches [53]. Une revue retient une médiane de 16,1 % après allogreffe [60].
@@ -511,6 +544,9 @@ Une lésion qui persiste ou s'étend après 3 à 5 jours d'antiviral oral bien p
 - La HAS ne le recommandait pas en 2024, avant ces résultats [9]. Une revue dermatologique de 2026 le range parmi les options émergentes [68].
 
 ## Grossesse et accouchement | Prophylaxie dès 36 SA, césarienne ciblée
+
+> [!RESUME]
+> Le danger est la contamination du nouveau-né à l'accouchement : 44 % de risque lors d'une primo-infection, 1 % lors d'une récurrence. Après tout épisode pendant la grossesse, prophylaxie de 36 SA à l'accouchement. Césarienne si un premier épisode survient au début du travail ou moins de 6 semaines avant. Aciclovir et valaciclovir s'utilisent à tout terme.
 
 Le danger est la contamination du nouveau-né à l'accouchement, surtout lors d'un premier épisode en fin de grossesse. La référence obstétricale reste la recommandation du Collège national des gynécologues et obstétriciens français (CNGOF) publiée en 2017-2018 ; aucune version plus récente n'a été trouvée.
 
@@ -562,6 +598,9 @@ Examiner la vulve et le périnée de toute femme à l'entrée en travail [8].
 
 ## Prévention, partenaires et vie sexuelle | Réduire le risque sans promettre le zéro
 
+> [!RESUME]
+> Trois mesures diminuent la transmission sans l'annuler : l'abstention pendant les poussées, le préservatif et le traitement suppressif. Éviter les rapports oro-génitaux en cas de bouton de fièvre. Dire que l'infection est très répandue et le plus souvent bénigne, et que la date et la source de la contamination sont rarement établies.
+
 Aucune mesure n'annule la transmission ; trois la diminuent : l'abstention pendant les poussées, le préservatif et le traitement suppressif.
 
 | Mesure | Effet mesuré | Limite |
@@ -592,6 +631,9 @@ Aucune mesure n'annule la transmission ; trois la diminuent : l'abstention penda
 
 ## Vaccins et traitements à l'étude | Aucun vaccin disponible fin 2026
 
+> [!RESUME]
+> Aucun vaccin n'est disponible fin 2026 : deux vaccins thérapeutiques contre HSV-2 viennent d'échouer. Des inhibiteurs de l'hélicase-primase à longue durée d'action sont à l'essai dans l'herpès génital récidivant.
+
 - **Vaccins thérapeutiques contre HSV-2** : deux échecs récents. GSK a arrêté le sien en 2024 faute d'efficacité, Moderna le sien (mRNA-1608) en 2025 après un essai de phase 1/2 dont les résultats n'ont pas été détaillés [76]. Celui de BioNTech est en phase 1 [77].
 - **Pourquoi c'est difficile** : les anticorps neutralisants ne suffisent pas ; une réponse cellulaire et des anticorps cytolytiques semblent nécessaires [78].
 - **Inhibiteurs de l'hélicase-primase à longue durée d'action** : le GS-1179 (ABI-1179) est comparé au valaciclovir dans l'herpès génital récidivant en phase 2 [77].
@@ -599,6 +641,9 @@ Aucune mesure n'annule la transmission ; trois la diminuent : l'abstention penda
 - **Le vaccin contre le zona** vise un autre virus : ce n'est pas un vaccin contre l'herpès simplex.
 
 ## Suivi | Peu d'examens, une réévaluation par an
+
+> [!RESUME]
+> Revoir à 3 à 5 jours un premier épisode génital ou une forme étendue, à 2 à 4 semaines pour le typage et le bilan d'IST, et chaque année sous traitement suppressif. Adresser aux urgences un signe neurologique, une rétention d'urine ou un enfant qui ne boit plus ; à l'obstétricien, tout épisode pendant la grossesse.
 
 | Moment | Contenu |
 |---|---|
