@@ -41,6 +41,9 @@ misAJour: 2026-12-22
 
 ## Définition, épidémiologie, histoire naturelle | Une sensibilisation sur cinq, définitive
 
+> [!RESUME]
+> Inflammation de la peau provoquée par un agent extérieur, par allergie, par irritation ou par les deux. Environ une personne sur cinq est sensibilisée à au moins un allergène de contact. L'eczéma allergique apparaît 24 à 72 heures après le contact et régresse en quelques jours si l'exposition cesse. La sensibilisation est définitive.
+
 La dermatite de contact est une réaction inflammatoire de la peau provoquée par le contact direct avec un agent extérieur. Elle est allergique, irritative ou mixte [1]. En français, « eczéma de contact » désigne au sens strict la forme allergique. Cette fiche traite les deux.
 
 **Sensibilisation et maladie sont deux choses différentes.** L'allergie de contact est un état immunitaire, souvent silencieux. L'eczéma de contact allergique est la maladie qui apparaît lors d'une nouvelle exposition suffisante [1].
@@ -73,6 +76,9 @@ La dermatite de contact représente 70 à 90 % des dermatoses professionnelles d
 
 ## Physiopathologie | Haptènes et lymphocytes T d'un côté, barrière agressée de l'autre
 
+> [!RESUME]
+> Allergie : une petite molécule, l'haptène, se lie à une protéine de la peau et sensibilise des lymphocytes T, qui réagissent aux contacts suivants. Irritation : agression directe de la barrière, sans mémoire immunitaire, d'abord par le travail humide. L'irritation prépare l'allergie : les deux se traitent ensemble.
+
 L'allergie demande une mémoire immunitaire ; l'irritation n'en a pas besoin. Les deux commencent par un signal de danger venu de l'épiderme [26].
 
 ### Dermatite de contact allergique
@@ -96,6 +102,9 @@ Le **travail humide** est l'irritant le plus fréquent. Il se définit par plus 
 > [!RETENIR] L'irritation prépare l'allergie : une barrière abîmée laisse mieux passer les haptènes [2, 26]. Les deux se traitent ensemble.
 
 ## Clinique | La phase date la lésion, le siège désigne l'allergène
+
+> [!RESUME]
+> Placard érythémateux, vésiculeux et très prurigineux, limité au départ à la zone de contact. Le siège oriente : paupières (vernis, teinture, collyres), lobes, cou et poignets (nickel), pieds (chaussures). L'aspect ne sépare souvent pas l'allergie de l'irritation, surtout aux mains. Sur peau foncée, les plaques sont épaisses et foncées plus que rouges.
 
 Le tableau type est un placard érythémateux, vésiculeux et très prurigineux, limité au départ à la zone de contact. L'atteinte peut ensuite s'étendre à distance ou se généraliser [21].
 
@@ -184,6 +193,9 @@ Ces deux réactions sont immédiates : les tests épicutanés ne les explorent p
 
 ## Allergènes par contexte | Bijoux, cosmétiques, ongles, soins, gants, chaussures
 
+> [!RESUME]
+> À connaître : nickel (bijoux, boutons), parfums, isothiazolinones (cosmétiques, détergents, peintures), méthacrylates des ongles artificiels, acrylates des capteurs de glycémie, paraphénylènediamine (teintures, henné noir), caoutchouc, chrome du cuir. Un eczéma qui résiste au dermocorticoïde ou s'aggrave fait penser à une allergie au corticoïde lui-même.
+
 Partir du siège et des objets, puis tester. Les pourcentages sont les taux de tests positifs chez les patients testés dans 57 à 59 services européens en 2021-2022, France non comprise [12, 39]. Ils ne mesurent pas la fréquence dans la population générale.
 
 ### Objets, vêtements et chaussures
@@ -260,6 +272,9 @@ Partir du siège et des objets, puis tester. Les pourcentages sont les taux de t
 - **Test au tixocortol positif** : éviter aussi hydrocortisone, prednisone, prednisolone et méthylprednisolone par voie générale, sauf urgence [41].
 
 ## Tests épicutanés | Poser 48 heures, lire à J2, J4 et J7, juger la pertinence
+
+> [!RESUME]
+> Devant toute suspicion d'allergie de contact et tout eczéma chronique qui résiste. Batterie standard européenne et produits du patient ; pose de 48 heures, puis lectures à J2, à J3 ou J4 et vers J7. Un test positif prouve une sensibilisation : reste à juger si l'exposition est réelle et explique l'eczéma. Grossesse, poussée sévère ou soleil intense : reporter.
 
 Le test reproduit un eczéma miniature sous occlusion. C'est l'examen de référence de l'allergie de contact. Cette section suit la recommandation européenne de 2026 [1] et signale les écarts avec les documents français.
 
@@ -375,6 +390,9 @@ Se poser deux questions pour chaque test positif : le patient est-il assez expos
 
 ## Diagnostic | Interroger, tester, écarter les pièges
 
+> [!RESUME]
+> Trois éléments : un aspect compatible, une exposition retrouvée, un test positif et pertinent. Interroger sur le premier siège, l'effet des week-ends et des vacances, le travail, les cosmétiques et les loisirs ; faire apporter les produits avec leur emballage. **Œdème du visage avec gêne respiratoire, éruption généralisée, fièvre et douleur vive : avis rapide.**
+
 Le diagnostic repose sur trois éléments : un aspect compatible, une exposition retrouvée, un test épicutané positif et pertinent [1].
 
 ### Interrogatoire
@@ -417,6 +435,9 @@ Demander au patient d'apporter ses produits **avec leur emballage** [56]. Les fi
 
 ## Retentissement et complications | Mains, visage et emploi en première ligne
 
+> [!RESUME]
+> Une forme localisée peut se généraliser, jusqu'à l'érythrodermie. Autres complications : surinfection, allergie ajoutée à un topique, un émollient, un corticoïde ou un gant, troubles pigmentaires. Refaire des tests si l'évolution change. Mains atteintes : voir tôt le médecin du travail.
+
 | Complication | Ce que l'on sait | Conduite |
 | --- | --- | --- |
 | **Extension, érythrodermie** | Une forme localisée peut se généraliser [21] | Voir **Érythrodermie** ; chercher une exposition persistante |
@@ -428,6 +449,9 @@ Demander au patient d'apporter ses produits **avec leur emballage** [56]. Les fi
 **Évaluation.** La recommandation britannique propose le DLQI pour la qualité de vie et le HECSI pour les mains, au début et sous traitement [58].
 
 ## Éviction et information du patient | Un nom, des sources, des produits sûrs
+
+> [!RESUME]
+> Le traitement de fond. Remettre par écrit le nom de l'allergène, ses synonymes, ses sources et une liste de produits possibles, puis faire reformuler. « Hypoallergénique » et « naturel » ne garantissent rien. Nouveau cosmétique : l'essayer près du pli du coude, deux fois par jour pendant 2 semaines.
 
 L'éviction est le traitement de fond. Elle échoue souvent faute d'information retenue : dans une enquête américaine, 24 % seulement des patients ayant au moins trois allergies se les rappelaient toutes, un an environ après les tests [1].
 
@@ -469,6 +493,9 @@ Appliquer le cosmétique non rincé près du pli du coude, deux fois par jour, p
 
 ## Traitements locaux | Dermocorticoïde selon le siège, tacrolimus en relais
 
+> [!RESUME]
+> Ils éteignent la poussée sans remplacer l'éviction : dermocorticoïde fort sur le corps, modéré sur le visage et les paupières, une fois par jour. Tacrolimus si besoin, hors AMM. Dermatite d'irritation : supprimer l'irritant, émollients, gants adaptés. Sans amélioration à 2 semaines, revoir l'exposition, l'observance, une surinfection et une allergie au corticoïde.
+
 Le traitement local éteint la poussée, il ne remplace pas l'éviction. Peu d'essais portent sur l'eczéma de contact : les classes et les durées ci-dessous viennent des recommandations de la SFD sur la dermatite atopique [13], par extrapolation.
 
 ### Dermocorticoïdes
@@ -504,6 +531,9 @@ L'eczéma de contact est une indication où la corticothérapie locale est « te
 
 ## Traitements systémiques | Corticoïde oral court ; le reste hors AMM
 
+> [!RESUME]
+> Aucun n'a d'indication dans l'eczéma de contact allergique. Corticothérapie orale courte réservée aux formes aiguës sévères : lésions étendues, ou œdème important du visage ou des organes génitaux. Méthotrexate et dupilumab sont hors AMM ; avant d'en prescrire, vérifier l'éviction et reprendre les tests.
+
 Aucun traitement systémique n'a d'indication dans l'eczéma de contact allergique [64]. Avant d'en prescrire un, vérifier l'éviction et refaire le point sur les tests.
 
 ### Corticothérapie orale courte
@@ -535,6 +565,9 @@ Aucun traitement systémique n'a d'indication dans l'eczéma de contact allergiq
 
 ## Stratégie thérapeutique et suivi | Traiter la poussée, trouver la cause, vérifier l'éviction
 
+> [!RESUME]
+> Poussée : arrêt du produit suspect et dermocorticoïde. Cause inconnue, récidive ou plus de 3 mois d'évolution : tests épicutanés dès que la peau est calme. Revoir 4 à 8 semaines après les tests. Si l'éviction échoue : exposition oubliée, allergène manquant, irritation associée, autre diagnostic.
+
 | Situation | 1re intention | Alternatives |
 | --- | --- | --- |
 | **Poussée localisée** | Arrêt du produit suspect, dermocorticoïde selon le siège, émollient sans parfum | Tacrolimus (visage, plis), hors AMM |
@@ -558,6 +591,9 @@ Aucun traitement systémique n'a d'indication dans l'eczéma de contact allergiq
 - **Pronostic professionnel** : dans l'eczéma professionnel des mains, la dermatite atopique annonce une évolution moins bonne. La sévérité initiale et un âge de 40 ans ou plus annoncent un arrêt prolongé ou une perte d'emploi. L'allergie de contact n'est pas un facteur de mauvais pronostic [61].
 
 ## Situations particulières | Enfant, grossesse, sujet âgé, immunodéprimé
+
+> [!RESUME]
+> Enfant : mêmes indications des tests ; chercher lingettes, bijoux, henné noir, capteur de glycémie, faux ongles. Grossesse : tests à reporter par précaution. Sujet âgé : tester devant tout eczéma autour d'un ulcère de jambe. Dermatite atopique qui résiste : tester avant un traitement systémique.
 
 ### Enfant
 
@@ -588,6 +624,9 @@ Aucun traitement systémique n'a d'indication dans l'eczéma de contact allergiq
 Tester quand même si la suspicion est forte, en sachant qu'un résultat négatif n'écarte pas l'allergie. Refaire les tests plus tard si possible [1].
 
 ## Maladie professionnelle | Tableaux du régime général, réforme de septembre 2026
+
+> [!RESUME]
+> Un eczéma qui s'améliore en congés et rechute à la reprise fait évoquer le travail. Le médecin rédige le certificat avec les mots du tableau et joint les tests ; le patient déclare. Depuis septembre 2026, le régime général demande une récidive à la réexposition ou « un test », sans préciser lequel. Remplacer le produit passe avant les gants.
 
 Un eczéma qui s'améliore en congés et rechute à la reprise doit faire évoquer le travail [2]. La reconnaissance ouvre des droits ; la déclaration est faite par le patient [72].
 
@@ -631,6 +670,9 @@ Le délai de prise en charge est de **15 jours** pour toutes les lésions eczém
 L'éviction professionnelle se raisonne dans cet ordre : supprimer ou remplacer le produit, protéger la machine, organiser les tâches, puis porter des gants [2].
 
 ## Réglementation | Ce que la loi limite, et ses failles
+
+> [!RESUME]
+> L'Europe limite le nickel des bijoux et le chrome VI du cuir, et interdit la méthylisothiazolinone dans les cosmétiques non rincés. Des failles restent : les lessives et les peintures ne sont pas concernées, et les fabricants de dispositifs médicaux n'ont pas à publier la composition de leurs produits.
 
 | Allergène | Règle européenne | Limite connue |
 | --- | --- | --- |
