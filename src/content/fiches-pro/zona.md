@@ -40,6 +40,9 @@ misAJour: 2026-12-19
 
 ## Définition, épidémiologie, histoire naturelle | Réactivation du VZV, surtout après 50 ans
 
+> [!RESUME]
+> Réactivation du virus varicelle-zona resté latent dans un ganglion sensitif. En France, 346 cas pour 100 000 habitants en 2022. Le premier facteur de risque est l'âge ; viennent ensuite VIH, cancer, greffe, corticoïdes, immunosuppresseurs et inhibiteurs de JAK. Les lésions sèchent en 7 à 10 jours ; des douleurs persistent chez 5 à plus de 30 % des patients.
+
 Le zona est l'expression clinique de la réactivation du virus varicelle-zona (VZV) resté latent dans un ganglion sensitif crânien ou rachidien depuis la varicelle ; le virus chemine le long du nerf sensitif jusqu'au dermatome correspondant [1, 2]. La varicelle est la primo-infection, le zona une récurrence localisée. Un zona peut transmettre une varicelle à un sujet non immunisé ; une varicelle ne donne pas de zona chez un contact [24].
 
 ### Fréquence
@@ -84,6 +87,9 @@ L'âge est le principal facteur de risque : la baisse de l'immunité cellulaire 
 
 ## Agent pathogène, physiopathologie et transmission | Latence ganglionnaire, immunité cellulaire, contagiosité limitée
 
+> [!RESUME]
+> Le virus persiste toute la vie dans les ganglions après la varicelle et se réactive quand l'immunité cellulaire baisse. Il se transmet surtout par le liquide des vésicules, jusqu'au stade croûteux, et moins que la varicelle. Le contact non immunisé fait une varicelle, jamais un zona.
+
 ### Agent pathogène
 
 Le VZV est un virus à ADN de la famille des *Herpesviridae*, strictement humain [1, 25]. Lors de la varicelle, la virémie ensemence de nombreux ganglions sensitifs, où le virus persiste à l'état latent toute la vie [2].
@@ -104,6 +110,9 @@ Le VZV est un virus à ADN de la famille des *Herpesviridae*, strictement humain
 - La contagiosité cesse lorsque toutes les lésions sont croûteuses [2]. Les formes disséminées et celles de l'immunodéprimé exposent à une transmission aérienne (voir « Isolement ») [2].
 
 ## Clinique | Douleur, vésicules en bouquet, topographie unilatérale
+
+> [!RESUME]
+> Douleur ou brûlures, le plus souvent 2 à 3 jours avant, puis vésicules en bouquets sur un dermatome, d'un seul côté ; siège thoracique dans 55 % des cas. Deux formes à ne pas manquer : le zona ophtalmique, qui menace l'œil, et le syndrome de Ramsay Hunt (otalgie, vésicules de la conque, paralysie faciale). Immunodéprimé : formes nécrotiques, étendues ou disséminées.
 
 ### Phase prodromique
 
@@ -160,6 +169,9 @@ Douleur radiculaire unilatérale sans éruption, avec preuve virologique ou sér
 
 ## Diagnostic | Clinique dans la forme typique, PCR en cas de doute
 
+> [!RESUME]
+> Clinique dans la forme typique, sans examen. PCR en cas de doute, surtout au visage et sur les organes génitaux, où l'herpès peut l'imiter, et chez l'immunodéprimé. **À adresser en urgence : atteinte du nez ou de l'œil, paralysie faciale ou vertiges, signes méningés, confusion ou déficit, lésions nécrotiques ou à distance, rétention urinaire.**
+
 ### Diagnostic positif
 
 - Le diagnostic est clinique devant une éruption vésiculeuse unilatérale, radiculaire, douloureuse, précédée de douleurs prodromiques : aucun examen n'est nécessaire dans un zona thoracique ou lombaire typique [7, 36].
@@ -204,6 +216,9 @@ La biopsie n'est utile que dans les formes atypiques (verruqueuses, lichénoïde
 
 ## Diagnostic microbiologique | PCR VZV sur écouvillon de vésicule
 
+> [!RESUME]
+> Écouvillonner le plancher d'une vésicule décapée ou une érosion suintante. La PCR, sensible et spécifique à 95 à 100 %, recherche HSV et VZV sur le même prélèvement. La sérologie est sans intérêt dans un zona typique.
+
 - **Prélèvement** : écouvillonnage du plancher d'une vésicule décapée ou d'une lésion érosive suintante ; les croûtes, ou une lésion sèche écouvillonnée avec un écouvillon humidifié, sont aussi exploitables. Autres prélèvements : biopsie cutanée, liquide cérébrospinal, humeur aqueuse ou vitré, sang [7].
 - **PCR (méthode de référence)** : sensibilité et spécificité de 95 à 100 % ; la PCR multiplex recherche HSV-1, HSV-2 et VZV sur le même prélèvement [2, 7]. La salive et les prélèvements buccaux sont positifs chez jusqu'à 100 % des patients pendant l'éruption et peuvent le rester plusieurs semaines ; le VZV peut aussi être excrété en petite quantité sans symptôme, ce qui impose de confronter un résultat positif à la clinique [7].
 - **Immunofluorescence directe** : sensibilité de 82 à 98 %, spécificité de 76 à 94 % ; résultat en 1 à 3 heures, mais nécessite un prélèvement riche en cellules et un lecteur entraîné [7].
@@ -216,6 +231,9 @@ La biopsie n'est utile que dans les formes atypiques (verruqueuses, lichénoïde
 - **Déclaration obligatoire** : non [25].
 
 ## Complications | Douleurs post-zostériennes, œil, système nerveux, vaisseaux
+
+> [!RESUME]
+> La douleur qui persiste plus de 90 jours, surtout après 50 ans ou quand la douleur initiale est intense. L'œil : kératite ou uvéite, souvent 2 à 3 semaines après l'éruption, avec un risque de perte de vision définitive. Plus rares : paralysies, méningo-encéphalite, myélite, vasculopathie et accident vasculaire cérébral.
 
 | Complication | Fréquence, délai | Éléments clés |
 | --- | --- | --- |
@@ -258,6 +276,9 @@ La biopsie n'est utile que dans les formes atypiques (verruqueuses, lichénoïde
 - **Réponse isotopique de Wolf** : apparition, sur le site d'un zona guéri, d'une autre dermatose : dermatose inflammatoire, infection (y compris un impétigo) ou tumeur, jusqu'au carcinome ; une lésion inhabituelle sur une cicatrice de zona doit faire évoquer une tumeur et biopsier [49].
 
 ## Traitement anti-infectieux | Antiviral précoce, valaciclovir en première intention
+
+> [!RESUME]
+> Antiviral dans les 72 heures à partir de 50 ans et, à tout âge, pour un zona ophtalmique, une douleur intense, une forme étendue ou une immunodépression ; plus tard si de nouvelles vésicules apparaissent. Valaciclovir 1 000 mg trois fois par jour, 7 jours, dose adaptée au rein. Aciclovir intraveineux dans les formes graves. **Brivudine et 5-fluorouracile ou capécitabine : association mortelle.**
 
 ### Objectifs et niveau de preuve
 
@@ -338,6 +359,9 @@ Uniquement en cas de surinfection bactérienne avérée, par voie orale, actifs 
 
 ## Douleur aiguë et douleurs post-zostériennes | Antalgie précoce, traitements des douleurs neuropathiques
 
+> [!RESUME]
+> À la phase aiguë, antalgique adapté d'emblée à l'intensité, sans attendre l'échec d'un palier. Au-delà de 90 jours : gabapentine, tricyclique ou IRSNa, emplâtre de lidocaïne ; avis spécialisé si le soulagement est insuffisant. La vaccination est la seule prévention démontrée ; les corticoïdes ne préviennent pas ces douleurs.
+
 ### Évaluer la douleur
 
 Mesurer l'intensité par une échelle validée (échelle visuelle analogique ou numérique de 0 à 10) à chaque consultation ; un questionnaire de douleur neuropathique (DN4) peut compléter l'évaluation [10, 11].
@@ -385,6 +409,9 @@ Sources : [19, 20].
 
 ## Traitements locaux | Soins simples, pas de topique sur l'éruption
 
+> [!RESUME]
+> Toilette quotidienne à l'eau tiède et au savon doux ; chlorhexidine aqueuse en cas de surinfection. Ni talc, ni crème, ni pommade, ni antiviral local. Couvrir les lésions tant qu'elles ne sont pas croûteuses.
+
 - **Toilette** : douche ou bain quotidien (ou deux fois par jour) à l'eau tiède avec un savon doux sans antiseptique [10, 36].
 - **Antiseptique** : chlorhexidine en solution aqueuse en cas de surinfection, ou pour la prévenir selon le consensus de 1998 [10, 36].
 - **À éviter** : talc, crèmes, pommades et gels, antibiotiques, antiviraux, antiprurigineux et anesthésiques locaux, inutiles et susceptibles de masquer ou de favoriser une surinfection [10, 36].
@@ -393,6 +420,9 @@ Sources : [19, 20].
 - **Œil** : pommade ophtalmique à l'aciclovir et corticoïdes locaux sur avis ophtalmologique (voir « Traitement anti-infectieux ») [10, 11].
 
 ## Stratégie thérapeutique et suivi | Selon l'âge, le territoire et l'immunité
+
+> [!RESUME]
+> Avant 50 ans, zona du tronc peu douloureux : soins locaux et antalgiques. À partir de 50 ans ou si la douleur est intense : valaciclovir 7 jours. Zona ophtalmique : valaciclovir et avis ophtalmologique. Ramsay Hunt : antiviral, corticoïde et avis ORL. Immunodépression sévère ou forme disséminée : hôpital, aciclovir intraveineux. Suivre jusqu'à la disparition de la douleur.
 
 | Situation | Première intention | Alternatives, compléments |
 | --- | --- | --- |
@@ -413,6 +443,9 @@ Sources : [19, 20].
 - **Prévention secondaire** : proposer la vaccination par Shingrix aux patients relevant des recommandations, au moins 1 an après l'épisode chez l'immunocompétent de 65 ans ou plus, plus tôt chez l'immunodéprimé (voir « Vaccination ») [1, 26].
 
 ## Situations particulières | Enfant, grossesse, sujet âgé, immunodéprimé
+
+> [!RESUME]
+> Enfant : zona bénin et peu douloureux, qui fait suite à une varicelle très précoce. Grossesse : pas de risque particulier pour le fœtus ; antiviral non systématique. Sujet âgé : adapter la dose au rein, hydrater, surveiller les troubles neurologiques, éviter les corticoïdes généraux. Immunodéprimé : antiviral pour tout zona.
 
 ### Enfant
 
@@ -446,6 +479,9 @@ Sources : [19, 20].
 
 ## Isolement, contagiosité et prise en charge des contacts | Couvrir les lésions, protéger les sujets à risque
 
+> [!RESUME]
+> Zona localisé : lésions couvertes, pas d'éviction ; éviter femmes enceintes, nouveau-nés et immunodéprimés non immunisés jusqu'aux croûtes. Zona disséminé ou de l'immunodéprimé : précautions air et contact. Contact non immunisé : vaccin contre la varicelle dans les 3 jours ; immunoglobulines dans les 4 jours s'il est immunodéprimé ou enceinte.
+
 ### Malade
 
 - **Zona localisé de l'immunocompétent** : précautions standard et contact, lésions couvertes ; la transmission reste possible malgré ces mesures [2].
@@ -463,6 +499,9 @@ Sources : [19, 20].
 - **Professionnels de santé** : 1 à 8,5 % des soignants seraient non immunisés contre le VZV [25] ; la vaccination contre la varicelle est recommandée aux soignants séronégatifs sans antécédent, en priorité dans les services accueillant des patients à risque [26].
 
 ## Vaccination | Shingrix, deux doses, dès 65 ans ou dès 18 ans si immunodépression
+
+> [!RESUME]
+> Shingrix, vaccin non vivant, 2 doses à 2 mois d'intervalle : à partir de 65 ans, et dès 18 ans en cas d'immunodépression ou avant un immunosuppresseur. Après un zona, attendre au moins 1 an chez l'immunocompétent. Efficacité de 97,2 % à partir de 50 ans, encore de 82 % la 11e année.
 
 ### Vaccins
 

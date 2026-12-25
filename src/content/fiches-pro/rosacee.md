@@ -42,6 +42,9 @@ misAJour: 2026-12-23
 
 ## Définition et classification | Du sous-type au phénotype
 
+> [!RESUME]
+> Maladie inflammatoire chronique du centre du visage et de l'œil. On ne la classe plus en quatre sous-types : on liste les signes présents et on traite chacun. Un érythème centrofacial permanent ou un phyma suffit au diagnostic ; sinon, il faut au moins deux signes majeurs parmi bouffées vasomotrices, papulopustules, télangiectasies et atteinte oculaire.
+
 La rosacée est une maladie inflammatoire chronique qui touche surtout le centre du visage et l'œil [4]. La classification de 2002, en quatre sous-types, est abandonnée : un même patient en cumulait plusieurs, et des signes peu spécifiques suffisaient au diagnostic [19].
 
 | Catégorie | Signes (consensus ROSCO 2017 et 2019) | Valeur |
@@ -64,6 +67,9 @@ Les anciens termes se traduisent ainsi : érythématotélangiectasique (rougeur,
 
 ## Épidémiologie et évolution | Fréquente, peu diagnostiquée, à rechutes
 
+> [!RESUME]
+> Environ 5 % des adultes dans le monde, souvent sans diagnostic. Les bouffées vasomotrices ouvrent la maladie dans 77 % des cas ; l'érythème fixe puis les papulopustules suivent, sans ordre obligatoire. Elle évolue par poussées pendant des années, et aucun traitement ne la guérit.
+
 La rosacée touche environ 5 % des adultes dans le monde, avec un écart considérable selon la méthode de mesure.
 
 | Donnée | Chiffre |
@@ -77,6 +83,9 @@ La rosacée touche environ 5 % des adultes dans le monde, avec un écart consid�
 **Évolution.** Les bouffées vasomotrices ouvrent la maladie dans 77 % des cas ; l'érythème fixe puis les papulopustules suivent [22]. Cet ordre n'est pas obligatoire, et les signes ne sont pas des stades. La maladie évolue par poussées pendant des années. Aucun traitement ne la guérit [17].
 
 ## Physiopathologie | Quatre mécanismes utiles au traitement
+
+> [!RESUME]
+> Quatre mécanismes, dont chacun a ses traitements : immunité innée excessive (cyclines, acide azélaïque, ivermectine), *Demodex* (ivermectine), vaisseaux dilatés (laser, lumière pulsée) et nerfs. La barrière cutanée est fragile, d'où l'intolérance aux cosmétiques. La rosacée n'est pas une infection.
 
 Le terrain compte pour moitié : chez 275 paires de jumeaux, la part génétique du score de rosacée était de 46 % [25].
 
@@ -92,6 +101,9 @@ S'y ajoutent une barrière cutanée fragile, qui explique l'intolérance aux cos
 La rosacée n'est pas une infection : l'acide azélaïque, sans action sur *Demodex*, est efficace [17]. Le mot « antibiotique » mérite donc une explication au patient.
 
 ## Facteurs déclenchants | Beaucoup de déclarations, peu d'études
+
+> [!RESUME]
+> Soleil, stress et chaleur sont les plus cités. Chercher avant tout un corticoïde, premier médicament en cause. Plutôt que de tout interdire, faire tenir un agenda pendant deux à quatre semaines : le patient repère ainsi ses propres déclencheurs.
 
 Deux questions sont à séparer : ce qui **déclenche une poussée** (surtout des déclarations de patients) et ce qui **augmente le risque d'avoir une rosacée** (cohortes).
 
@@ -112,6 +124,9 @@ Deux questions sont à séparer : ce qui **déclenche une poussée** (surtout de
 > [!RETENIR] Une liste d'interdits isole le patient sans preuve de bénéfice. Deux à quatre semaines d'agenda suffisent à repérer ses propres déclencheurs (avis de rédaction).
 
 ## Clinique | Centre du visage, sans comédon
+
+> [!RESUME]
+> Rougeur permanente, bouffées, télangiectasies, papules et pustules des joues, du nez, du menton et du front, sans comédon ; le pourtour des yeux et de la bouche est épargné. Sur peau foncée, la rougeur se voit mal : interroger sur la chaleur, les brûlures et les yeux secs. Un rhinophyma asymétrique, ulcéré ou qui grossit vite se biopsie.
 
 Les lésions occupent les convexités : joues, nez, menton, milieu du front. Le pourtour des yeux et de la bouche est épargné, d'où un aspect de lunettes blanches [17].
 
@@ -148,6 +163,9 @@ La prévalence mesurée est plus basse chez les personnes à peau foncée, en pa
 - **Papules couleur peau** : en Afrique du Sud, les 9 patients de phototype VI d'une série de 15 consultaient pour des papules couleur peau. Les 10 patients biopsiés avaient une histologie granulomateuse [40].
 
 ## Rosacée oculaire | À chercher à chaque visite
+
+> [!RESUME]
+> Présente chez 44 % des patients quand on la cherche, parfois avant la peau. Demander à chaque visite : sensation de sable, yeux secs, vision qui se brouille, chalazions à répétition. **Douleur, photophobie, baisse de vision ou œil rouge d'un seul côté : ophtalmologiste le jour même.** Hygiène des paupières à vie, larmes artificielles, doxycycline si besoin.
 
 L'atteinte de l'œil est fréquente, indépendante de la gravité de la peau, et peut la précéder. Le diagnostic est clinique : aucun examen ne le confirme [3].
 
@@ -201,6 +219,9 @@ Les preuves sont de faible certitude, sauf pour les oméga-3 [14].
 
 ## Formes particulières | Huit situations à reconnaître
 
+> [!RESUME]
+> Rosacée fulminans : papules, pustules et nodules d'apparition brutale, surtout chez la femme ; prednisone puis isotrétinoïne, avec un examen des yeux d'emblée. Pustules du bas du visage sous antibiotique prolongé : penser à un Gram négatif et prélever. Forme induite par un corticoïde : sevrage annoncé, relais par cycline.
+
 ### Rosacée fulminans
 
 C'est une éruption brutale de papules, pustules, nodules confluents et fistules du centre du visage. Dans une revue de 135 cas, 91 % étaient des femmes, d'âge moyen 31 ans. Les déclencheurs cités sont hormonaux, émotionnels et médicamenteux, et la récidive est rare [51].
@@ -227,6 +248,9 @@ C'est une éruption brutale de papules, pustules, nodules confluents et fistules
 Les formes de l'enfant et de la grossesse sont traitées dans Situations particulières.
 
 ## Diagnostic | Clinique, avec des pièges à connaître
+
+> [!RESUME]
+> Clinique, sans examen dans la forme typique. À distinguer surtout de l'acné (comédons), de la dermatite périorale, de la dermatite séborrhéique et du lupus. Fièvre, œdème, faiblesse musculaire, diarrhée ou atteinte d'un seul côté : ce n'est pas une rosacée jusqu'à preuve du contraire. Biopsie en cas de doute avec un lupus, une sarcoïdose ou un lymphome.
 
 Aucun examen n'est nécessaire devant une rosacée typique. L'interrogatoire porte sur quatre points : durée et signes associés des bouffées, produits appliqués, œil, photosensibilité.
 
@@ -278,6 +302,9 @@ La liste des diagnostics suit la recommandation allemande [3]. Les éléments sa
 
 ## Sévérité et retentissement | Demander, avant de compter
 
+> [!RESUME]
+> La gêne ne suit pas la gravité visible : un tiers des patients se disent stigmatisés. Demander l'effet sur la qualité de vie et le travail, et si la maladie leur paraît contrôlée ; DLQI si les réponses sont mauvaises. Suivre avec le compte des papules et pustules, une échelle de 0 à 4 et des photographies.
+
 La gêne ne suit pas la gravité visible [4]. Un tiers des patients interrogés dans quatre pays se disent stigmatisés ; plus de la moitié d'entre eux évitent des situations sociales [65].
 
 - **Quatre questions du consensus de 2019**, sur le dernier mois : effet sur la qualité de vie, temps perdu, effet sur le travail ou les études, contrôle de la maladie [4].
@@ -286,6 +313,9 @@ La gêne ne suit pas la gravité visible [4]. Un tiers des patients interrogés 
 - **Objectif** : IGA à 0. Il n'est pas toujours atteignable, et une amélioration partielle satisfait des patients [4].
 
 ## Comorbidités | Des associations, peu de conséquences pratiques
+
+> [!RESUME]
+> Aucune association ne justifie un bilan systématique. Une seule question est à poser à tous : l'humeur, car la dépression et l'anxiété sont plus fréquentes. L'hypertension et la dyslipidémie le sont aussi, sans preuve de causalité.
 
 Aucune association ne justifie un bilan systématique. Une seule question est à poser à tous : l'humeur.
 
@@ -303,6 +333,9 @@ Aucune association ne justifie un bilan systématique. Une seule question est à
 
 ## Mesures générales et cosmétique | La base de toute ordonnance
 
+> [!RESUME]
+> La base de toute ordonnance : une peau irritée répond mal aux traitements. Laver à l'eau tiède avec un nettoyant sans savon, sans frotter ; hydrater avec une émulsion fluide ; écran solaire à large spectre tous les jours, plutôt teinté. Éviter gommages, alcool, menthol, parfums et crèmes grasses.
+
 Une peau irritée répond mal aux traitements. Ces mesures reposent sur des avis d'experts, avec un consensus fort [3].
 
 - **Laver** : eau tiède, nettoyant sans savon au pH de la peau, sans frotter ; sécher en tamponnant [3].
@@ -315,6 +348,9 @@ Une peau irritée répond mal aux traitements. Ces mesures reposent sur des avis
 - **Couper une bouffée** : glaçon à sucer, eau fraîche en brume [17]. Pas de glace sur la peau.
 
 ## Traitements locaux | Les papulopustules d'abord
+
+> [!RESUME]
+> Ils agissent sur les papulopustules, peu sur la rougeur, pas sur les télangiectasies. Ivermectine 1 % une fois par jour, un peu plus efficace que le métronidazole 0,75 %, seul remboursé. Acide azélaïque en cas de grossesse ou de pigmentation sur peau foncée. La brimonidine expose à un rebond. **Jamais de dermocorticoïde.**
 
 Les topiques agissent sur les papulopustules, peu sur la rougeur de fond et pas du tout sur les télangiectasies [17]. Dans les essais de l'ivermectine, l'excipient seul réduisait déjà les lésions de moitié en 12 semaines [77].
 
@@ -375,6 +411,9 @@ Source des statuts et des prix : fichiers officiels [11].
 
 ## Lasers, lumière pulsée et autres techniques | La rougeur et les vaisseaux
 
+> [!RESUME]
+> Le laser vasculaire est le traitement de fond de la rougeur permanente et des télangiectasies ; la lumière pulsée est une autre option. Une à quatre séances, avec des retouches, car l'effet n'est pas définitif. Contrôler d'abord les papulopustules, éviter le bronzage, préférer l'automne ou l'hiver. À la charge du patient.
+
 Le laser vasculaire est le traitement de fond de l'érythème permanent et des télangiectasies. Les preuves sont de certitude faible à modérée : peu d'essais, 16 à 49 patients chacun [14].
 
 | Technique | Ce que l'on sait |
@@ -397,6 +436,9 @@ Le laser vasculaire est le traitement de fond de l'érythème permanent et des t
 **Toxine botulique intradermique** : 7 études, 167 patients. L'érythème diminue pendant 3 mois ; des paralysies partielles du visage sont décrites [86]. Hors AMM, dose non fixée.
 
 ## Traitements par voie générale | Cycline trois mois, puis isotrétinoïne
+
+> [!RESUME]
+> Papulopustules nombreuses, échec des topiques ou atteinte oculaire : doxycycline 100 mg par jour pendant 3 mois, avec un topique dès le début. En recours, hors AMM : isotrétinoïne 0,25 mg/kg par jour pendant 4 mois, avec le programme complet de prévention de la grossesse. Jamais les deux ensemble. Ni minocycline, ni corticoïde général, sauf rosacée fulminans.
 
 Un traitement général se discute devant des papulopustules nombreuses, un échec des topiques, une atteinte oculaire ou un phyma inflammatoire. Il s'associe à un topique dès le début [3].
 
@@ -454,6 +496,9 @@ C'est le recours des formes papulopustuleuses qui résistent aux cyclines ou rec
 
 ## Bouffées vasomotrices et brûlures | Le signe le plus difficile à traiter
 
+> [!RESUME]
+> Le signe le plus difficile à traiter ; aucun médicament n'a d'AMM. Commencer par l'agenda, l'éviction ciblée et les gestes de refroidissement. Ensuite, carvédilol à petite dose, après avoir écarté asthme, bradycardie, bloc auriculoventriculaire et hypotension ; ne jamais l'arrêter brusquement. Rosacée neurogène : traitements de la douleur neuropathique.
+
 Aucun médicament n'a d'AMM pour les bouffées de la rosacée [17]. En 2019, aucun essai randomisé n'existait sur ce signe [14]. Commencer par l'agenda, l'éviction ciblée et les gestes de refroidissement. L'enquête sur une autre cause est décrite dans **Flushs**.
 
 | Traitement (tous **hors AMM**) | Données | Précautions |
@@ -470,6 +515,9 @@ Aucun médicament n'a d'AMM pour les bouffées de la rosacée [17]. En 2019, auc
 
 ## Phymas | Traiter tôt, opérer le tissu fibreux
 
+> [!RESUME]
+> Tout dépend de l'état du phyma. Inflammatoire (rouge, avec papules) : doxycycline 100 mg par jour ou isotrétinoïne à faible dose. Fibreux (ferme, froid) : chirurgie. Toute pièce opératoire part en examen histologique.
+
 Aucun essai randomisé n'existe [14]. Tout dépend de l'état du phyma.
 
 | État | Traitement | Résultat attendu |
@@ -484,6 +532,9 @@ Aucun essai randomisé n'existe [14]. Tout dépend de l'état du phyma.
 - **Gêne respiratoire** : consultation d'ORL.
 
 ## Stratégie et suivi | Un tableau selon les signes associés
+
+> [!RESUME]
+> Chaque signe a son traitement : laser pour la rougeur et les télangiectasies, topique pour les papulopustules, doxycycline si elles sont nombreuses. Juger à 3 mois ; en cas d'échec, vérifier la prise du traitement, un corticoïde caché, un *Demodex* ou un Gram négatif, et le diagnostic. Prévoir un entretien : plus de 60 % de rechutes à 36 semaines sans lui.
 
 La combinaison des signes commande celle des traitements [4]. Aucune recommandation française n'a été retrouvée ; ce tableau adapte les textes internationaux [3, 4, 103] aux médicaments disponibles en France.
 
@@ -524,6 +575,9 @@ Ce calendrier est un avis de rédaction, sauf le suivi mensuel de l'isotrétino�
 > [!RETENIR] Échec à 3 mois : quatre causes à vérifier avant de monter en puissance. Traitement mal pris, corticoïde caché, *Demodex* ou Gram négatif, erreur de diagnostic.
 
 ## Situations particulières | Enfant, grossesse, sujet âgé
+
+> [!RESUME]
+> Enfant : rare, la rosacée se révèle souvent par l'œil ; chalazions à répétition ou œil rouge chronique demandent un ophtalmologiste sans attendre. Grossesse : elle peut s'aggraver ; métronidazole topique ou acide azélaïque. Sujet âgé : relire l'ordonnance (inhibiteur calcique, dérivé nitré) ; tout phyma asymétrique est suspect.
 
 ### Enfant
 
@@ -570,6 +624,9 @@ La grossesse peut aggraver une rosacée, voire déclencher une forme fulminans [
 - Tout phyma asymétrique est suspect.
 
 ## Information et erreurs à éviter | Ce que le patient doit savoir
+
+> [!RESUME]
+> À dire : maladie fréquente, ni contagieuse, ni signe d'alcoolisme ; une peau nette est possible, la guérison définitive non. À éviter : un dermocorticoïde « juste quelques jours », l'oubli des yeux, une cycline avec l'isotrétinoïne, la minocycline, l'interdiction du café, des épices et du vin à tous.
 
 ### Dire au patient
 
