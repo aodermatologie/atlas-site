@@ -51,7 +51,7 @@ Une thérapie ciblée bloque une protéine de signalisation dont dépend la tume
 ### Ce que recouvre la fiche
 
 - **Inclus** : inhibiteurs de tyrosine kinase et autres petites molécules orales, anticorps monoclonaux non conjugués dirigés contre un récepteur de croissance (EGFR, MET, VEGF).
-- **Exclus, avec renvoi** : anticorps conjugués (fiche Toxicités cutanées des chimiothérapies), inhibiteurs de points de contrôle immunitaire (fiche Immunothérapies), biothérapies des maladies inflammatoires, hormonothérapies, inhibiteurs de JAK.
+- **Exclus, avec renvoi** : anticorps conjugués (fiche Chimiothérapies : toxicités), inhibiteurs de points de contrôle immunitaire (fiche Immunothérapies), biothérapies des maladies inflammatoires, hormonothérapies, inhibiteurs de JAK.
 - **Deux mécanismes** : toxicité « sur cible » (la folliculite des anti-EGFR traduit le blocage de l'EGFR des kératinocytes) et toxicité « hors cible » (l'ibrutinib inhibe aussi l'EGFR et des kinases de la famille TEC) [1, 23]. La première est prévisible, dépendante de la dose et n'est pas une allergie ; elle se traite sans arrêter définitivement le médicament dans la majorité des cas [1, 2].
 
 ### Récepteurs de surface et kinases associées
@@ -279,7 +279,7 @@ L'anticorps bispécifique anti-EGFR et anti-MET, surtout avec le lazertinib, don
 ### Autres atteintes
 
 - **Réaction à la perfusion du cétuximab** : urticaire, bronchospasme et choc dès les premières minutes, liés à des IgE anti-galactose-α-1,3-galactose préexistantes ; rechercher une allergie à la viande rouge ou des morsures de tiques avant la première dose. Une réaction de grade 3 ou 4 contre-indique toute nouvelle administration [27].
-- **Radiothérapie associée** : les radiodermites sévères sont plus fréquentes [29] (fiche Toxicités cutanées de la radiothérapie).
+- **Radiothérapie associée** : les radiodermites sévères sont plus fréquentes [29] (fiche Radiothérapie : toxicités cutanées).
 
 ## Inhibiteurs de BRAF et de MEK | Prolifération sous anti-BRAF, folliculite sous anti-MEK
 
@@ -403,7 +403,7 @@ La réaction main-pied est la toxicité qui limite la dose des multikinases. Ell
 | Siège | Zones de pression et de frottement, plantes surtout [2] | Paumes et plantes entières, parfois dos des mains et plis [2, 18] |
 | Lésion dominante | Bulle puis callosité circonscrite | Érythème et œdème diffus, desquamation |
 | Délai | 2 à 4 semaines [30] | Jours à mois [30] |
-| Renvoi | Cette fiche | Fiche Toxicités cutanées des chimiothérapies |
+| Renvoi | Cette fiche | Fiche Chimiothérapies : toxicités |
 
 **Prévention**
 

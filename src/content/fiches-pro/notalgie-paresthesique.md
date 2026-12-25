@@ -262,7 +262,7 @@ La liste rachidienne vient de la fiche de la HAS sur la lombalgie [43] ; elle es
 | **Autres taches brunes** (post-inflammatoire, papillomatose confluente, dermatose cendrée) | Lésions multiples, prurit faible ou absent | Hyperpigmentations de l'adulte et de l'enfant ; Dermatose cendrée ; Papillomatose confluente et réticulée de Gougerot-Carteaud |
 | **Morphée** | Plaque dure, centre ivoire, bord lilas ; peau qui ne se plisse plus | Morphées (sclérodermies localisées) |
 | **Parapsoriasis, mycosis fongoïde** | Plaques multiples, fines squames, évolution sur des années ; biopsies répétées | Pityriasis lichénoïde (PLEVA, forme chronique) et parapsoriasis ; Mycosis fongoïde et syndrome de Sézary |
-| **Radiodermite chronique du dos** | Antécédent de radioscopie longue (coronarographie) ; peau fine, télangiectasies. Un cas publié imitait une notalgie [44] | Toxicités cutanées de la radiothérapie |
+| **Radiodermite chronique du dos** | Antécédent de radioscopie longue (coronarographie) ; peau fine, télangiectasies. Un cas publié imitait une notalgie [44] | Radiothérapie : toxicités cutanées |
 
 ## Retentissement et évaluation | Mesurer le prurit, le sommeil, l'humeur
 

@@ -144,7 +144,7 @@ L'interrogatoire remonte au moins à 6 mois [1, 2]. Pour les gliptines et les an
 | Médicament | Ce que disent les textes | Conduite proposée |
 | --- | --- | --- |
 | **Gliptine** | PNDS : changer si l'introduction est récente, surtout dans une forme sévère ; poursuite possible si la prise est ancienne et la maladie facile à contrôler [1]. Europe : changement à envisager [2]. Canada : arrêt [6] | Remplacer chez tous quand une autre classe convient (avis d'expert). La metformine peut être gardée [23]. Ne pas prendre une autre gliptine : effet de classe [35] |
-| **Anti-PD-1, anti-PD-L1** | PNDS : traiter sans arrêter si la tumeur répond [1]. Europe, pemphigoïde : poursuite envisageable si la forme est légère ou modérée et contrôlée, arrêt envisageable si elle est étendue et rebelle [2]. Europe, oncodermatologie : suspension dès 10 % de surface atteinte [37] | Décision avec l'oncologue le jour même. Les grades sont détaillés dans la fiche Immunothérapies : présentation et toxicités cutanées |
+| **Anti-PD-1, anti-PD-L1** | PNDS : traiter sans arrêter si la tumeur répond [1]. Europe, pemphigoïde : poursuite envisageable si la forme est légère ou modérée et contrôlée, arrêt envisageable si elle est étendue et rebelle [2]. Europe, oncodermatologie : suspension dès 10 % de surface atteinte [37] | Décision avec l'oncologue le jour même. Les grades sont détaillés dans la fiche Immunothérapies : présentation et toxicités |
 | **Diurétique, amiodarone, neuroleptique** | Pas de règle : selon le délai, la sévérité et l'existence d'un remplaçant [1] | Garder le médicament indispensable. Ne jamais arrêter seul un diurétique de l'anse chez un insuffisant cardiaque (avis d'expert) |
 | **Antibiotique, anti-inflammatoire** | Lien possible [2] | Ne pas represcrire si la chronologie est évocatrice (avis d'expert) |
 
@@ -793,7 +793,7 @@ Le traitement échoue souvent faute de bras. Organiser les soins avant la sortie
 - **Ne pas attendre la bulle** : prurit rebelle ou plaques fixes sous immunothérapie imposent IFD et anticorps.
 - **Réponse au dupilumab** (hors AMM) : 75 % de réponses complètes chez 16 malades américains [117], 84 % chez 19 malades espagnols, dont 11 ont poursuivi ou repris l'immunothérapie [116].
 - **Reprise** : récidive chez 4 des 18 malades publiés, surtout après une forme sévère ou avec atteinte muqueuse [118].
-- Grades, suspension et autres toxicités : fiche Immunothérapies : présentation et toxicités cutanées.
+- Grades, suspension et autres toxicités : fiche Immunothérapies : présentation et toxicités.
 
 ### Nourrisson et enfant [55]
 

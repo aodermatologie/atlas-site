@@ -532,7 +532,7 @@ Ces doses décrivent des cas. **Ce ne sont pas des recommandations.**
 
 - **Statut** : aucune AMM dans le nævus congénital. Mekinist est réservé à des cancers porteurs d'une mutation *BRAF* V600, dont le mélanome dès 12 ans ; Spexotras, aux gliomes *BRAF* V600E dès 1 an, avec le dabrafénib. L'accès compassionnel à la solution buvable a pris fin en mai 2024 [82].
 - **Décision** : réunion pluridisciplinaire avec un centre MAGEC et des oncopédiatres, après identification de la mutation.
-- **Surveillance** : échographie cardiaque avant, à 1 mois, puis régulièrement ; examen des yeux ; foie, muscle, peau ; contraception efficace à l'adolescence [82]. Voir la fiche « Thérapies ciblées : présentation et toxicités cutanées ».
+- **Surveillance** : échographie cardiaque avant, à 1 mois, puis régulièrement ; examen des yeux ; foie, muscle, peau ; contraception efficace à l'adolescence [82]. Voir la fiche « Thérapies ciblées : présentation et toxicités ».
 - **Inhibiteur de BRAF seul** (vémurafénib, dabrafénib) : contre-indiqué sur une tumeur mutée *NRAS*, qu'il peut stimuler [5].
 
 **À l'essai**

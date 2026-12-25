@@ -120,7 +120,7 @@ Un grain de milium sur une cicatrice raconte ce qui s'est passé dessous : le pl
 | **Lichen plan** | Huit cas dans une revue de 2026, surtout pendant la guérison des lésions [13] | « Lichen plan » |
 | **Brûlure, dermabrasion** | Causes classiques [2] | « Brûlures » |
 | **Laser CO2 de tout le visage** | Milium parmi les effets observés chez 10 à 15 % de 500 malades [14] | Prévenir avant le geste |
-| **Radiothérapie** | Un cas : grains limités au champ irradié, sept ans après un cancer du sein [15] | « Toxicités cutanées de la radiothérapie » |
+| **Radiothérapie** | Un cas : grains limités au champ irradié, sept ans après un cancer du sein [15] | « Radiothérapie : toxicités cutanées » |
 | **Cryothérapie** | Un milium en plaque du dos de la main après traitement d'une kératose actinique, guéri seul [16] | Attendre |
 | **Corticoïde local** | Deux malades, deux semaines après le début du clobétasol [8] | Arrêter ou réduire |
 | **Autres topiques** | 5-fluorouracile, hydroquinone, phénol : rare [2] | Arrêter si possible |

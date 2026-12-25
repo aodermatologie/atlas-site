@@ -478,7 +478,7 @@ Doses des protocoles diffusés par la SFD (2016), en J/cm² [67, 68] :
 
 - **Pour quoi** : plaque unique à visée curative ; tumeurs, plaques ulcérées ou épaisses en palliation [2, 6].
 - **Dose** : 8 à 12 Gy en 2 ou 3 séances, avec un contrôle local à 1 an d'au moins 92 % [2]. L'EORTC a publié en 2024 des recommandations propres à la radiothérapie des lymphomes cutanés [71].
-- **Avantage** : la zone peut être réirradiée. Voir « Toxicités cutanées de la radiothérapie ».
+- **Avantage** : la zone peut être réirradiée. Voir « Radiothérapie : toxicités cutanées ».
 
 ### Électronthérapie corporelle totale
 
@@ -603,7 +603,7 @@ Aucun inhibiteur d'histone-désacétylase (vorinostat, romidepsine, resminostat)
 | **Romidepsine** (accès compassionnel) | 14 mg/m² à J1, J8 et J15 par cycle de 28 jours ; 7 ou 5 mg/m² si insuffisance hépatique modérée ou sévère [86] | 34 à 45 % de réponses aux stades avancés [2] | Plaquettes d'au moins 75 G/L et neutrophiles d'au moins 1,5 G/L avant ; allongement du QT, kaliémie [86] |
 
 - **Polychimiothérapie** (CHOP et dérivés) : dernier recours ou pont vers la greffe, réponse brève [2, 3].
-- **Toxicités cutanées** : voir « Toxicités cutanées des chimiothérapies ».
+- **Toxicités cutanées** : voir « Chimiothérapies : toxicités ».
 
 ### Anti-PD-1 et molécules à venir
 

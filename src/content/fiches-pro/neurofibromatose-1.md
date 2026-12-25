@@ -144,7 +144,7 @@ Le lien est ancien et débattu. Il ne justifie pas de surveillance hématologiqu
 - Les données par phototype sont rares. Dans une série sud-africaine de 26 malades, le tableau était proche de celui d'autres cohortes, avec moins de neurofibromes plexiformes et davantage de troubles du développement [39]. Ces écarts reposent sur un très petit effectif.
 - Dans une cohorte de 1 313 malades chinois, le diagnostic était plus tardif que dans une cohorte des États-Unis [40].
 - **Traitement** : prévenir du risque de cicatrice et de trouble pigmentaire avant toute destruction ; les cicatrices dépendent du type de peau [1]. Commencer par une zone d'essai est une proposition de rédaction.
-- **Anti-MEK** : traiter tôt la folliculite limite la pigmentation résiduelle. Voir la fiche Thérapies ciblées : présentation et toxicités cutanées.
+- **Anti-MEK** : traiter tôt la folliculite limite la pigmentation résiduelle. Voir la fiche Thérapies ciblées : présentation et toxicités.
 
 ## Clinique : les autres organes | Selon l'âge, de l'œil au tube digestif
 
@@ -528,11 +528,11 @@ Ils sont presque constants et menacent l'observance. Le dermatologue intervient 
 | Sécheresse | 44 % | 13 % | 17 % | 13 % |
 | Cheveux et poils (chute, couleur, texture) | 29 % | 18 % | Alopécie 14 %, couleur 12 % | Alopécie 12 %, couleur 1 % |
 
-Sources : tableaux des RCP [6, 7]. Les essais donnent des chiffres un peu différents ; voir la fiche Thérapies ciblées : présentation et toxicités cutanées.
+Sources : tableaux des RCP [6, 7]. Les essais donnent des chiffres un peu différents ; voir la fiche Thérapies ciblées : présentation et toxicités.
 
 - **Selon l'âge** : folliculite surtout après la puberté ; sécheresse et paronychies surtout avant 12 ans [6, 81].
 - **Prévention** : émollient quotidien, savon doux, photoprotection, chaussures larges, ongles coupés droit et pas trop court [80, 82].
-- **Folliculite** : antibiotique topique ou dermocorticoïde, puis cycline orale si elle est étendue. **Pas de cycline avant 8 ans** [80]. Les experts de ReNeu proposent chez le malade pubère une prévention par doxycycline ou minocycline 50 mg/j pendant 3 mois (hors AMM, avis d'experts) [82]. Les doses curatives sont dans la fiche Thérapies ciblées : présentation et toxicités cutanées.
+- **Folliculite** : antibiotique topique ou dermocorticoïde, puis cycline orale si elle est étendue. **Pas de cycline avant 8 ans** [80]. Les experts de ReNeu proposent chez le malade pubère une prévention par doxycycline ou minocycline 50 mg/j pendant 3 mois (hors AMM, avis d'experts) [82]. Les doses curatives sont dans la fiche Thérapies ciblées : présentation et toxicités.
 - **Ne pas prescrire d'érythromycine ni de fluconazole par voie orale sous sélumétinib** : ils augmentent son taux [6].
 - **Paronychie** : bains antiseptiques, prélèvement, dermocorticoïde fort (classe III) si elle n'est pas infectée, antibiotique si elle l'est [80].
 - **Adapter la dose** : grade 2 mal toléré ou grade 3, suspendre puis reprendre à la dose inférieure [6, 7].

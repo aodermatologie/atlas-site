@@ -93,7 +93,7 @@ La cause est inconnue. Le système immunitaire attaque le cartilage, qui perd sa
 
 Rare, mais à chercher dans l'ordonnance.
 
-- **Immunothérapies anti-PD-1** : 14 cas de polychondrite médicamenteuse réunis chez des patients atteints de cancer, avec un début 3 à 5 mois après la première cure [29]. L'oreille a guéri à l'arrêt du pembrolizumab chez un malade, puis a rechuté à la reprise [30]. Voir **Immunothérapies : présentation et toxicités cutanées**.
+- **Immunothérapies anti-PD-1** : 14 cas de polychondrite médicamenteuse réunis chez des patients atteints de cancer, avec un début 3 à 5 mois après la première cure [29]. L'oreille a guéri à l'arrêt du pembrolizumab chez un malade, puis a rechuté à la reprise [30]. Voir **Immunothérapies : présentation et toxicités**.
 - **Hydralazine** : un cas après 10 ans de traitement, avec trachéotomie définitive [31].
 
 ## Clinique : les cartilages | Oreille, nez, côtes, articulations, trachée

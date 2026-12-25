@@ -177,9 +177,9 @@ Une revue systématique réunit 247 patients : délai moyen de 7,6 mois, avec de
 
 | Classe | Données |
 | --- | --- |
-| **Inhibiteurs de BRAF** (vémurafénib, dabrafénib) | 74 % des cas de la revue, et 15 % de plus avec un anti-MEK associé [44]. Kératose plantaire chez 39 % des patients traités [45]. L'ajout d'un anti-MEK en réduit la fréquence : voir « Thérapies ciblées : présentation et toxicités cutanées » |
+| **Inhibiteurs de BRAF** (vémurafénib, dabrafénib) | 74 % des cas de la revue, et 15 % de plus avec un anti-MEK associé [44]. Kératose plantaire chez 39 % des patients traités [45]. L'ajout d'un anti-MEK en réduit la fréquence : voir « Thérapies ciblées : présentation et toxicités » |
 | **Autres inhibiteurs de kinases** | 3 % des cas [44] |
-| **Chimiothérapies** | 2 % des cas [44]. Avec la capécitabine, la kératodermie peut suivre un syndrome main-pied [46]. Voir « Toxicités cutanées des chimiothérapies » |
+| **Chimiothérapies** | 2 % des cas [44]. Avec la capécitabine, la kératodermie peut suivre un syndrome main-pied [46]. Voir « Chimiothérapies : toxicités » |
 | **Lithium** | Une lettre isolée de 1991 [47]. Il aggrave aussi un psoriasis : examiner toute la peau |
 
 **Conduite** : ne jamais arrêter seul un anticancéreux ou le lithium ; en parler au prescripteur. Quand le médicament a pu être arrêté, la guérison complète a demandé 2,4 mois en moyenne [44]. S'il est indispensable : pédicurie avant et pendant, urée, décharge, dermocorticoïde si la peau est rouge.
@@ -541,7 +541,7 @@ Dans ce syndrome, le bénéfice dentaire de l'acitrétine repose sur des cas iso
 ### Erlotinib : ce qu'il faut savoir avant d'adresser
 
 - **AMM** : cancers du poumon et du pancréas seulement. Prescription hospitalière, réservée aux spécialistes d'oncologie ou d'hématologie et aux médecins compétents en cancérologie [84]. Le dermatologue ne peut donc pas le prescrire seul.
-- **Tolérance** : éruption acnéiforme, fissures douloureuses des doigts, diarrhée [79, 84]. Voir « Thérapies ciblées : présentation et toxicités cutanées ».
+- **Tolérance** : éruption acnéiforme, fissures douloureuses des doigts, diarrhée [79, 84]. Voir « Thérapies ciblées : présentation et toxicités ».
 - **Enfant** : pas de dose validée ; aucune n'est donnée ici.
 - **Critère de jugement** : fixer avant de commencer un score de douleur et une distance de marche, à revoir à 3 mois.
 

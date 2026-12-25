@@ -117,7 +117,7 @@ Le GEMUB écrit que la langue géographique « n'est pas liée à une allergie �
 
 ### Médicament suspect
 
-- Ne pas arrêter un traitement anticancéreux pour une langue géographique : elle se traite localement (avis de rédaction). Voir la fiche « Thérapies ciblées : présentation et toxicités cutanées ».
+- Ne pas arrêter un traitement anticancéreux pour une langue géographique : elle se traite localement (avis de rédaction). Voir la fiche « Thérapies ciblées : présentation et toxicités ».
 - Déclarer l'effet au centre régional de pharmacovigilance.
 
 ## Clinique | Plaque rouge lisse, liseré blanc, qui se déplace

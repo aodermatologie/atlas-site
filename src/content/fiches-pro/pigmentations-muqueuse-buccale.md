@@ -381,7 +381,7 @@ Un médicament explique 10 à 20 % des pigmentations buccales acquises [8]. Le p
 | **Imatinib** | Gris-bleu du palais dur ; ongles et peau possibles | 89 % de 74 malades examinés ; plus marqué après 72 mois. L'hydroxycarbamide (hydroxyurée) accentue l'effet [11] |
 | **Minocycline** | Gris-bleu ; muqueuse, dents, os [30, 67] | De 2 semaines à 11 ans de traitement [67]. Os alvéolaire noir chez 2 % environ des malades traités 2 mois ou plus [68]. Muqueuse nettement plus claire 9 mois après l'arrêt dans un cas [69] |
 | **Zidovudine** | Taches brunes, joue et lèvres | Pigmentation de la muqueuse buccale classée « rare » dans l'information européenne du produit [70] |
-| **5-fluorouracile, capécitabine, cyclophosphamide, irinotécan, hydroxycarbamide** | Taches brunes ou noires, langue, gencive, palais, joue [67] | Souvent avec peau et ongles. Fiche « Toxicités cutanées des chimiothérapies » |
+| **5-fluorouracile, capécitabine, cyclophosphamide, irinotécan, hydroxycarbamide** | Taches brunes ou noires, langue, gencive, palais, joue [67] | Souvent avec peau et ongles. Fiche « Chimiothérapies : toxicités » |
 | **Kétoconazole, clofazimine, amlodipine, golimumab** | Taches brunes multiples [67] | Cas isolés |
 
 ### Conduite

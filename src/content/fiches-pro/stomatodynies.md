@@ -546,7 +546,7 @@ L'enquête suédoise n'a trouvé aucun cas entre 20 et 29 ans [19]. Chez l'enfan
 
 - **Maladie de Parkinson** : la brûlure apparaît souvent en même temps ou après [25]. Voir le neurologue avant d'ajouter un sédatif.
 - **Vulvodynie, fibromyalgie, trouble temporo-mandibulaire** : demander ces douleurs ; un seul traitement peut servir à plusieurs. Voir « Vulvodynie ».
-- **Cancer traité** : une brûlure sous chimiothérapie ou après radiothérapie relève d'abord de la mucite ou de la bouche sèche. Voir « Toxicités cutanées des chimiothérapies ».
+- **Cancer traité** : une brûlure sous chimiothérapie ou après radiothérapie relève d'abord de la mucite ou de la bouche sèche. Voir « Chimiothérapies : toxicités ».
 
 ## Information du patient | Une page à remettre
 

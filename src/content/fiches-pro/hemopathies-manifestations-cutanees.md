@@ -373,7 +373,7 @@ La pigmentation est diffuse, gris ardoise ou brune, plus marquée sur les zones 
 
 ## Toxicités cutanées des traitements | Un tableau pour identifier le médicament
 
-Le délai et l'aspect désignent souvent la molécule. Les conduites par grade sont dans les fiches Toxicités cutanées des chimiothérapies, Thérapies ciblées : présentation et toxicités cutanées et Immunothérapies : présentation et toxicités cutanées.
+Le délai et l'aspect désignent souvent la molécule. Les conduites par grade sont dans les fiches Chimiothérapies : toxicités, Thérapies ciblées : présentation et toxicités et Immunothérapies : présentation et toxicités.
 
 | Traitement | Atteinte évocatrice | Fréquence, délai | Que faire |
 | --- | --- | --- | --- |
@@ -381,7 +381,7 @@ Le délai et l'aspect désignent souvent la molécule. Les conduites par grade s
 | **Hydroxyurée** | Ulcère malléolaire très douloureux, aphtes, érythème infiltré ; carcinomes et ongles pigmentés au long cours | 8,3 % de 614 malades, à 32 mois en médiane [65] | Ulcère : discuter l'arrêt ; 76 % des atteintes ont guéri, souvent après arrêt [65] |
 | **Imatinib** | Œdème des paupières, pigmentation de type mélasma ou dépigmentation, éruption lichénoïde | Pigmentation 54 %, œdème 19 %, dépigmentation 10 % après 5 ans en moyenne [66] | Poursuite le plus souvent ; photoprotection |
 | **Nilotinib, bosutinib, dasatinib** | Exanthème, prurit, alopécie ; aspect de kératose pilaire (nilotinib) | Risque cutané plus élevé qu'avec l'imatinib : × 2,1 pour le nilotinib ; écart non significatif pour le dasatinib [67] | Traitement local ; avis hématologique si grade 3 |
-| **Ibrutinib** et autres inhibiteurs de BTK | Ecchymoses, œdèmes, ongles cassants, cheveux bouclés, infections | Saignements cutanés 25 %, ongles 18 %, éruption 11 % [68] | Prévenir du risque de saignement avant toute chirurgie cutanée ; pause à discuter avec l'hématologue (voir la fiche Thérapies ciblées : présentation et toxicités cutanées) |
+| **Ibrutinib** et autres inhibiteurs de BTK | Ecchymoses, œdèmes, ongles cassants, cheveux bouclés, infections | Saignements cutanés 25 %, ongles 18 %, éruption 11 % [68] | Prévenir du risque de saignement avant toute chirurgie cutanée ; pause à discuter avec l'hématologue (voir la fiche Thérapies ciblées : présentation et toxicités) |
 | **Lénalidomide** | Exanthème | 27 % ; sévère 3,6 % [69] | Antihistaminique, dermocorticoïde ; arrêt si toxidermie grave |
 | **Rituximab** | Ulcères de type *pyoderma gangrenosum* | 41 des 57 *pyoderma gangrenosum* publiés sous biothérapie [70] | Ulcère : biopsie et cultures, écarter HSV et infection ; discuter l'arrêt |
 | **CAR-T** | Exanthème, purpura, pétéchies ; rares éruptions graves | Médiane de 3 jours après la perfusion ; 2,7 à 5,1 % des signalements [71] | Plaquettes, hémostase ; avis de l'équipe CAR-T |

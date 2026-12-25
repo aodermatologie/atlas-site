@@ -461,7 +461,7 @@ L'AMM couvre les condylomes externes, le petit carcinome basocellulaire superfic
 
 - **Efficacité** : réponse complète chez 97 % de 67 malades [68] ; contrôle local de 75 % à 3 ans dans une série japonaise de 81 malades [69].
 - **Champ large** : jusqu'à 3,5 cm au-delà du bord visible quand c'est possible [4].
-- **Tolérance** : dermite aiguë de grade 3 chez 18 % des malades de Pékin [66] ; lymphœdème de grade 3 possible [69]. Voir **Toxicités cutanées de la radiothérapie**.
+- **Tolérance** : dermite aiguë de grade 3 chez 18 % des malades de Pékin [66] ; lymphœdème de grade 3 possible [69]. Voir **Radiothérapie : toxicités cutanées**.
 - **Place** : meilleure alternative quand la chirurgie est impossible, y compris pour une forme invasive. Elle est définitive sur le champ traité : la garder pour le bon moment.
 
 ### Photothérapie dynamique : hors AMM
@@ -521,7 +521,7 @@ Il n'existe aucun essai comparatif. Le traitement se décide en réunion de conc
 - **Pembrolizumab** : son AMM européenne vise certains cancers à **instabilité des microsatellites**, dont la maladie de Paget ne fait pas partie [82]. Une charge mutationnelle élevée, critère admis aux États-Unis et au Japon, n'ouvre pas droit au produit en Europe. Et elle ne prédit pas bien la réponse [21].
 - **Pistes** : anticorps conjugués anti-TROP2 et anti-nectine-4, encore au laboratoire dans cette maladie [21] ; blocage des androgènes, sur des cas isolés [21] ; en Chine, disitamab védotine associé à un anti-PD-1 ou au bicalutamide, essais ouverts [73].
 
-Effets cutanés des chimiothérapies et des anticorps conjugués : voir **Toxicités cutanées des chimiothérapies** et **Immunothérapies : présentation et toxicités cutanées**.
+Effets cutanés des chimiothérapies et des anticorps conjugués : voir **Chimiothérapies : toxicités** et **Immunothérapies : présentation et toxicités**.
 
 ## Conduite à tenir par situation | Du premier doute à la récidive
 

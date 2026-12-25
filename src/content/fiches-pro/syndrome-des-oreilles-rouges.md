@@ -95,7 +95,7 @@ La revue de 2026 ajoute une forme mixte, avec migraine et cause locale : 21 % de
 
 ### Et la cytarabine ?
 
-Des oreilles rouges et douloureuses des deux côtés, quelques jours après une chimiothérapie par cytarabine, portent le même nom dans la littérature. C'est une autre maladie : une toxicité continue, proche de l'érythème des paumes et des plantes, qui guérit seule [13]. Voir **Toxicités cutanées des chimiothérapies**.
+Des oreilles rouges et douloureuses des deux côtés, quelques jours après une chimiothérapie par cytarabine, portent le même nom dans la littérature. C'est une autre maladie : une toxicité continue, proche de l'érythème des paumes et des plantes, qui guérit seule [13]. Voir **Chimiothérapies : toxicités**.
 
 ## Mécanisme | Le nerf dilate le vaisseau
 
@@ -410,7 +410,7 @@ Ces délais sont des propositions de rédaction.
 - Cumuler gabapentine, amitriptyline et opioïde.
 - Appliquer de la glace sur le pavillon nu.
 
-Renvois : fiches **Polychondrite atrophiante**, **Acrosyndromes vasculaires**, **Érysipèle**, **Zona**, **Nodule douloureux de l'oreille**, **Photodermatose printanière juvénile**, **Eczéma de contact**, **Lupus cutané**, **Flushs**, **Urticaires chroniques inductibles**, **Lyme (maladie de)**, **Ectoparasitoses : myiases, puces, tiques, aoûtats**, **Prurit chronique et prurigo nodulaire**, **Toxicités cutanées des chimiothérapies**.
+Renvois : fiches **Polychondrite atrophiante**, **Acrosyndromes vasculaires**, **Érysipèle**, **Zona**, **Nodule douloureux de l'oreille**, **Photodermatose printanière juvénile**, **Eczéma de contact**, **Lupus cutané**, **Flushs**, **Urticaires chroniques inductibles**, **Lyme (maladie de)**, **Ectoparasitoses : myiases, puces, tiques, aoûtats**, **Prurit chronique et prurigo nodulaire**, **Chimiothérapies : toxicités**.
 
 ## Références | 43 références
 

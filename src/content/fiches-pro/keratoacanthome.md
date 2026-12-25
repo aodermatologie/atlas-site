@@ -390,9 +390,9 @@ Les deux grandes situations, anti-BRAF et anti-PD-1, n'ont ni le même visage ni
 | Terrain | Patients plus jeunes, lésions peu nombreuses [14] | Sujets âgés (79 ans en moyenne), lésions multiples [14, 64] |
 | Siège, symptôme | Tête et cou plus souvent [14] | Jambes, avant-bras, mains ; prurit [14, 33] |
 | Traitement local | Exérèse avec histologie [14] | Biopsier au moins une lésion ; dermocorticoïde, cryothérapie, injections de méthotrexate ou de triamcinolone (celle-ci jamais à la tête), rétinoïde oral [33, 64] |
-| Traitement anticancéreux | Poursuite sans changer la dose ; voir Thérapies ciblées : présentation et toxicités cutanées | Poursuivi ou repris chez 13 patients sur 19 ; amélioration cutanée chez 89,5 % [64] |
+| Traitement anticancéreux | Poursuite sans changer la dose ; voir Thérapies ciblées : présentation et toxicités | Poursuivi ou repris chez 13 patients sur 19 ; amélioration cutanée chez 89,5 % [64] |
 
-- **Sous anti-PD-1**, l'aspect simule des CEC éruptifs : prévenir le pathologiste évite des exérèses mutilantes. Voir Immunothérapies : présentation et toxicités cutanées.
+- **Sous anti-PD-1**, l'aspect simule des CEC éruptifs : prévenir le pathologiste évite des exérèses mutilantes. Voir Immunothérapies : présentation et toxicités.
 - **Sous anti-hedgehog** (vismodégib) : lien fondé sur deux cas ; exérèse et poursuite du traitement dans le premier [32].
 - **Une lésion unique, indurée ou qui grandit** reste un CEC jusqu'à preuve du contraire, quel que soit le médicament.
 

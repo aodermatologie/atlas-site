@@ -63,7 +63,7 @@ La photoallergie est l'une des deux formes de photosensibilisation par une subst
 | Pigmentation | Fréquente | Possible |
 | Conduite | Baisse de dose et photoprotection parfois possibles | Arrêt définitif : baisser la dose ne suffit pas [1] |
 
-Les deux mécanismes coexistent pour certaines substances, comme la chlorpromazine [17]. Les phototoxicités sont traitées dans **Toxidermies** (section « Photosensibilité médicamenteuse »), **Thérapies ciblées : présentation et toxicités cutanées** et **Dermatoses liées aux plantes**.
+Les deux mécanismes coexistent pour certaines substances, comme la chlorpromazine [17]. Les phototoxicités sont traitées dans **Toxidermies** (section « Photosensibilité médicamenteuse »), **Thérapies ciblées : présentation et toxicités** et **Dermatoses liées aux plantes**.
 
 ### Fréquence
 
@@ -244,7 +244,7 @@ Un médicament pris par la bouche est presque toujours phototoxique. Le niveau d
 | **Fluoroquinolones** | Phototoxique ; photoallergie possible | Photoallergie démontrée chez la souris [53] ; 3 patients sous loméfloxacine avec tests positifs [54] | Le risque varie selon la molécule : pas de pouvoir phototoxique retrouvé avec la moxifloxacine [16] |
 | **Sulfamides** | Mal établi | Sulfanilamide dans la batterie française [25] | Cotrimoxazole : pas de soleil jusqu'à 3 jours après l'arrêt [42] |
 | **Voriconazole** | **Phototoxique** | 33 % des enfants d'une série suisse [55] | Carcinomes épidermoïdes en France, 39 mois en moyenne après le début [56] |
-| **Vémurafénib** | **Phototoxique**, UVA | DEM UVA abaissée, DEM en spectre total normale [57] | Régresse en 1 à 2 semaines après l'arrêt [58]. Voir **Thérapies ciblées : présentation et toxicités cutanées** |
+| **Vémurafénib** | **Phototoxique**, UVA | DEM UVA abaissée, DEM en spectre total normale [57] | Régresse en 1 à 2 semaines après l'arrêt [58]. Voir **Thérapies ciblées : présentation et toxicités** |
 | **Doxycycline, amiodarone** | **Phototoxique** | Parmi les plus incriminés dans les revues [51, 59] | Voir **Toxidermies** |
 | **Fénofibrate** | Photoallergique | Photopatch-tests positifs [20, 60] | Croise avec le kétoprofène |
 | **Piroxicam** | Photoallergique | Lien avec le thiomersal [38, 61] | Voir plus haut |

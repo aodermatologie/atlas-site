@@ -437,7 +437,7 @@ Les doses ci-dessous viennent de textes en accès libre. Elles décrivent ce qui
 
 ### Radiothérapie, chirurgie et traitements locaux
 
-- **Lésion unique ou localisée, sans SAM** : radiothérapie, ou exérèse suivie d'une surveillance. Une exérèse a suffi chez un enfant chinois [3]. Voir « Toxicités cutanées de la radiothérapie ».
+- **Lésion unique ou localisée, sans SAM** : radiothérapie, ou exérèse suivie d'une surveillance. Une exérèse a suffi chez un enfant chinois [3]. Voir « Radiothérapie : toxicités cutanées ».
 - **Corticoïde intralésionnel** : à éviter. Il ajoute une atrophie à une maladie déjà atrophiante (avis de rédaction). Au visage et au cuir chevelu, il expose en plus à une cécité : voir l'encadré de la fiche « Chéilites ».
 - **Dépressions séquellaires** : attendre une rémission durable avant tout comblement. Aucun délai n'est validé.
 

@@ -114,7 +114,7 @@ La cause de la forme commune se trouve à l'interrogatoire : toilette, chauffage
 | **Cancer** | Lymphomes surtout ; adénocarcinomes | Voir Quand chercher une cause |
 | **Autres** | Syndrome de Gougerot-Sjögren, réaction chronique du greffon contre l'hôte | Diminution de la sueur [9] |
 
-Un diurétique ou une statine ne s'arrête pas pour un eczéma craquelé localisé : le bénéfice cardiovasculaire prime, et le traitement cutané suffit (avis de rédaction). Voir les fiches Thérapies ciblées et Toxicités cutanées des chimiothérapies.
+Un diurétique ou une statine ne s'arrête pas pour un eczéma craquelé localisé : le bénéfice cardiovasculaire prime, et le traitement cutané suffit (avis de rédaction). Voir les fiches Thérapies ciblées et Chimiothérapies : toxicités.
 
 ## Clinique | Craquelures rouges sur fond sec, d'abord aux tibias
 

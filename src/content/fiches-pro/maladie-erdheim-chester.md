@@ -339,7 +339,7 @@ Ces doses sont celles des textes cités. Ce ne sont pas des recommandations fran
 
 ## Toxicités cutanées des inhibiteurs | Le dermatologue suit toute la durée du traitement
 
-La conduite à tenir par grade est dans la fiche *Thérapies ciblées : présentation et toxicités cutanées*. Ce qui suit est propre à la maladie d'Erdheim-Chester.
+La conduite à tenir par grade est dans la fiche *Thérapies ciblées : présentation et toxicités*. Ce qui suit est propre à la maladie d'Erdheim-Chester.
 
 | Classe | Ce qui est observé | Conduite |
 |---|---|---|

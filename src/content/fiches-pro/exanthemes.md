@@ -232,7 +232,7 @@ Voir les fiches Toxidermies, Syphilis, Rougeole et rubéole, Arboviroses : manif
 
 - **Autres causes** : cytomégalovirus, HHV-6, hépatites B et C, *Mycoplasma pneumoniae*, leptospirose, typhoïde, toxoplasmose [4, 26].
 - **Cas isolé chez un adulte jeune, malade, avec toux et conjonctivite** : rougeole jusqu'à preuve du contraire. En 2025, les plus de 30 ans ont représenté 31 % des hospitalisations et 42 % des complications [6].
-- **Éruption fébrile sous inhibiteur de point de contrôle immunitaire** : une éruption morbilliforme touche 20 à 30 % des patients [30]. Voir la fiche Immunothérapies : présentation et toxicités cutanées.
+- **Éruption fébrile sous inhibiteur de point de contrôle immunitaire** : une éruption morbilliforme touche 20 à 30 % des patients [30]. Voir la fiche Immunothérapies : présentation et toxicités.
 - **Plaques ovales du tronc avec un médaillon plus grand, sans fièvre** : voir la fiche Pityriasis rosé de Gibert ; la syphilis reste le premier diagnostic à écarter.
 
 ### Primo-infection par le VIH et syphilis : toujours y penser

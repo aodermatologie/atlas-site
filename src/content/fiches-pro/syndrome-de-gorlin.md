@@ -538,7 +538,7 @@ Le vismodégib et le sonidégib font fondre les CBC liés à *PTCH1*. Les lésio
 
 ### Effets indésirables
 
-- **Les trois plus fréquents** : crampes, perte des cheveux, perte du goût. Ils sont presque constants, le plus souvent légers ou modérés, et prolongés. Le détail et la conduite figurent dans « Thérapies ciblées : présentation et toxicités cutanées ».
+- **Les trois plus fréquents** : crampes, perte des cheveux, perte du goût. Ils sont presque constants, le plus souvent légers ou modérés, et prolongés. Le détail et la conduite figurent dans « Thérapies ciblées : présentation et toxicités ».
 - **Avant d'arrêter pour de bon** : au moins deux pauses de 2 à 4 semaines, si l'effet est de grade 3 [85].
 - **Poids** : une perte de 20 % ou plus a touché 6 malades dans l'essai américain [14]. Peser à chaque visite.
 - **Muscle** : créatine kinase avant le sonidégib, puis si symptômes ; interruption dès le grade 2 [76].
@@ -757,7 +757,7 @@ Chaque enfant d'une personne atteinte a un risque sur deux d'hériter du variant
 11. **Enlever un ovaire** pour un fibrome qui pourrait être retiré seul.
 12. **Laisser le malade coordonner seul** dentiste, dermatologue, gynécologue et généticien.
 
-**Voir aussi** : « Carcinome basocellulaire », « Xeroderma pigmentosum », « Brooke-Spiegler (syndrome de) », « Birt-Hogg-Dubé (syndrome de) », « Cowden (syndrome de) », « Tumeurs annexielles », « Cancers cutanés du transplanté d'organe », « Photoprotection, prévention et dépistage cutané », « Thérapies ciblées : présentation et toxicités cutanées », « Toxicités cutanées de la radiothérapie ».
+**Voir aussi** : « Carcinome basocellulaire », « Xeroderma pigmentosum », « Brooke-Spiegler (syndrome de) », « Birt-Hogg-Dubé (syndrome de) », « Cowden (syndrome de) », « Tumeurs annexielles », « Cancers cutanés du transplanté d'organe », « Photoprotection, prévention et dépistage cutané », « Thérapies ciblées : présentation et toxicités », « Radiothérapie : toxicités cutanées ».
 
 ## Références | 110 références
 

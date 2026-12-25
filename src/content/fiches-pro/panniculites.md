@@ -396,7 +396,7 @@ Ce tableau liste les causes, l'indice qui fait y penser et la fiche à lire. Les
 | **Froid** | Joues du nourrisson, cuisses des cavalières, vessie de glace | Clinique | Plus bas ; **Nécroses de l'hypoderme** ; engelures : **Acrosyndromes vasculaires** |
 | **Injection** | Lésion au point piqué | Culture, dont mycobactéries | Plus bas |
 | **Médicament** | Délai compatible | Régression à l'arrêt | Plus bas |
-| **Radiothérapie** | Plaque du sein irradié | Biopsie | **Toxicités cutanées de la radiothérapie** |
+| **Radiothérapie** | Plaque du sein irradié | Biopsie | **Radiothérapie : toxicités cutanées** |
 
 ### Infections, dépôts, enfance
 
@@ -453,10 +453,10 @@ L'imputabilité repose sur la chronologie et la régression à l'arrêt : l'hist
 
 | Médicament | Tableau | Conduite |
 |---|---|---|
-| **Anti-BRAF, avec ou sans anti-MEK** | 53 cas revus : la moitié dans le premier mois [61]. Arthralgies chez 44 % et fièvre chez 31 % des 16 malades d'une série [62] | Écarter une infection. Traitement symptomatique ; poursuivre si pas de gravité [61]. Voir **Thérapies ciblées : présentation et toxicités cutanées** |
+| **Anti-BRAF, avec ou sans anti-MEK** | 53 cas revus : la moitié dans le premier mois [61]. Arthralgies chez 44 % et fièvre chez 31 % des 16 malades d'une série [62] | Écarter une infection. Traitement symptomatique ; poursuivre si pas de gravité [61]. Voir **Thérapies ciblées : présentation et toxicités** |
 | **Œstroprogestatifs, sulfamides, autres antibiotiques** | Érythème noueux | Voir **Érythème noueux** |
 | **Interféron bêta** | Nécrose ou abcès au point d'injection [43] | Suspendre, changer de site ; reprise possible dans deux cas français [63] |
-| **Inhibiteurs de points de contrôle** | Cas rares, dont des lymphomes T sous-cutanés | Voir **Immunothérapies : présentation et toxicités cutanées** |
+| **Inhibiteurs de points de contrôle** | Cas rares, dont des lymphomes T sous-cutanés | Voir **Immunothérapies : présentation et toxicités** |
 | **Agonistes du GLP-1** | Panniculite à éosinophiles, cas isolés [64] | Arrêt du produit en cause [64] |
 | **Chimiothérapie, G-CSF, azacitidine** | Sweet sous-cutané [53] | Écarter une infection et une leucémie cutanée |
 

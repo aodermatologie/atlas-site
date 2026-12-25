@@ -148,7 +148,7 @@ Le nombre d'ongles atteints oriente mieux que la couleur.
 | --- | --- | --- |
 | **Hydroxyurée** (hydroxycarbamide) | Bandes, barres ou ongle entier ; 4,3 à 55 % des malades selon les séries ; début moyen de 6 semaines à 11 mois [33] | Pâleur à l'arrêt, parfois incomplète [16]. Ne pas arrêter pour ce seul motif sans avis de l'hématologue |
 | **Zidovudine** | Bandes ou coloration bleu-brun, doigts surtout, après 3 à 8 semaines [16] | S'efface en 6 à 8 semaines, parfois plusieurs mois [16] |
-| **Chimiothérapies** : cyclophosphamide, doxorubicine, daunorubicine, bléomycine, busulfan, 5-fluorouracile, dacarbazine, méthotrexate, taxanes | Barres (une par cure) ou bandes, après 1 à 2 mois [2, 16] | Fiche Toxicités cutanées des chimiothérapies |
+| **Chimiothérapies** : cyclophosphamide, doxorubicine, daunorubicine, bléomycine, busulfan, 5-fluorouracile, dacarbazine, méthotrexate, taxanes | Barres (une par cure) ou bandes, après 1 à 2 mois [2, 16] | Fiche Chimiothérapies : toxicités |
 | **Antipaludéens** : chloroquine, amodiaquine, mépacrine | Barres ; pigment mélanique ou ferrique [2, 16]. Hydroxychloroquine : rare ; 10 doigts atteints après 3 ans dans un cas, pigment encore présent 15 ans plus tard [34] | Pâleur lente à l'arrêt, sur des mois ou des années, parfois incomplète [16] |
 | **Minocycline** | Ongles gris-bleu plutôt que bruns, traitement prolongé ; peut annoncer une pigmentation de la peau [35] | Arrêt dès les premiers signes : certaines pigmentations sont définitives [35] |
 | **PUVA, infliximab** | Barres [2] | Disparition à l'arrêt de la PUVA [2] |
@@ -509,7 +509,7 @@ Aucun rythme n'est validé chez l'adulte.
 9. **Biopsier la tablette, le lit ou une partie de la bande** : le résultat bénin ne vaut rien si la matrice n'est pas dans la pièce [12].
 10. **Oublier les tumeurs non mélanocytaires** : maladie de Bowen, onychomatricome, onychopapillome [37, 39, 41].
 
-Renvois : fiches Ongles, Mélanome, Lésions pigmentées : démarche diagnostique, Pathologie unguéale de l'adulte et de l'enfant, Onychomycoses, Onychopathies mécaniques et traumatiques, Lichen plan pilaire et unguéal, Maladie de Bowen, Nævus, Hyperpigmentations de l'adulte et de l'enfant, Pigmentations de la muqueuse buccale, Toxicités cutanées des chimiothérapies, Toxicités cutanées de la radiothérapie, Mutation JAK2 : manifestations cutanées.
+Renvois : fiches Ongles, Mélanome, Lésions pigmentées : démarche diagnostique, Pathologie unguéale de l'adulte et de l'enfant, Onychomycoses, Onychopathies mécaniques et traumatiques, Lichen plan pilaire et unguéal, Maladie de Bowen, Nævus, Hyperpigmentations de l'adulte et de l'enfant, Pigmentations de la muqueuse buccale, Chimiothérapies : toxicités, Radiothérapie : toxicités cutanées, Mutation JAK2 : manifestations cutanées.
 
 ## Références | 85 références
 

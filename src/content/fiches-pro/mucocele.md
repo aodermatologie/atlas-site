@@ -130,8 +130,8 @@ La morsure ou le choc rompt le canal d'une glande salivaire accessoire. La saliv
 | --- | --- |
 | **Lichen plan buccal** | Association la plus rapportée, surtout avec la forme érosive [10]. Voir **Lichen plan** |
 | **Réaction chronique du greffon contre l'hôte** | Mucocèles chez 43 % des 331 patients ayant une atteinte buccale dans une cohorte américaine [24]. Signe distinctif selon les critères du NIH, mais insuffisant seul pour poser le diagnostic [25]. Voir **Hémopathies : manifestations cutanées** |
-| **Radiothérapie de la tête et du cou** | 1,2 % des patients, entre la 4e et la 6e semaine ; rupture spontanée en 9 jours environ [26]. Voir **Toxicités cutanées de la radiothérapie** |
-| **Inhibiteurs de points de contrôle** | Très rares cas sous pembrolizumab et cémiplimab, au contact d'une réaction lichénoïde ou après un syndrome de Stevens-Johnson [11, 27]. Voir **Immunothérapies : présentation et toxicités cutanées** |
+| **Radiothérapie de la tête et du cou** | 1,2 % des patients, entre la 4e et la 6e semaine ; rupture spontanée en 9 jours environ [26]. Voir **Radiothérapie : toxicités cutanées** |
+| **Inhibiteurs de points de contrôle** | Très rares cas sous pembrolizumab et cémiplimab, au contact d'une réaction lichénoïde ou après un syndrome de Stevens-Johnson [11, 27]. Voir **Immunothérapies : présentation et toxicités** |
 | **Mucite infectieuse ou allergique** | Après une infection à *Mycoplasma pneumoniae*, une stomatite allergique [10] |
 | **Irritants** | Dentifrice antitartre, bain de bouche alcoolisé, tabac : hypothèses fondées sur des cas isolés [10] |
 | **Maladie de Gougerot-Sjögren, lupus** | Un cas de chaque dans une série de 16 patients [11] |

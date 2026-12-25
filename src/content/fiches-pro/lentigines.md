@@ -115,7 +115,7 @@ Il est aussi appelé lentigo solaire réticulé noir. C'est une macule très noi
 - **PUVA** : sur 1 380 malades traités pour un psoriasis, 53 % avaient des lentigos des fesses après 5,7 ans en moyenne. Le risque augmentait avec le nombre de séances, l'âge et le sexe masculin. Il était plus faible aux phototypes V et VI. Ils persistaient chez 17 % des malades, sous une forme modérée ou étendue, plus d'un à deux ans après l'arrêt [18].
 - **Ce que cela implique** : dans la même cohorte, le risque de mélanome augmentait environ 15 ans après la première séance, avec un risque relatif de 5,4 entre 1991 et 1996. Il était plus élevé au-delà de 250 séances [24]. Un malade qui porte des lentigos de PUVA justifie un examen annuel de toute la peau (proposition de rédaction).
 - **Cabines UV** : elles donnent des lentigos proches de la « tache d'encre » [1]. L'Anses juge le risque de cancer avéré et demande de faire cesser cette exposition [25].
-- **Radiothérapie** : les lentigos siègent dans le champ irradié, avec atrophie, fibrose et télangiectasies [1]. Voir la fiche Toxicités cutanées de la radiothérapie.
+- **Radiothérapie** : les lentigos siègent dans le champ irradié, avec atrophie, fibrose et télangiectasies [1]. Voir la fiche Radiothérapie : toxicités cutanées.
 
 ### Lentigines éruptives sur psoriasis guéri
 

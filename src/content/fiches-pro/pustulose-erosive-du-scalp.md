@@ -398,7 +398,7 @@ Cette stratégie est une synthèse des séries publiées ; elle a valeur d'avis 
 
 ### Malade sous inhibiteur de l'EGFR ou amivantamab
 
-- **Fréquence** : jusqu'à 15 % des malades sous amivantamab ont des ulcérations du cuir chevelu [23]. La proportion est plus haute dans les séries recrutées en dermatologie : fiche « Thérapies ciblées : présentation et toxicités cutanées ».
+- **Fréquence** : jusqu'à 15 % des malades sous amivantamab ont des ulcérations du cuir chevelu [23]. La proportion est plus haute dans les séries recrutées en dermatologie : fiche « Thérapies ciblées : présentation et toxicités ».
 - **Délai** : 4 à 13 mois après le début dans une série de trois malades [59].
 - **Particularités** : début aigu, surinfection fréquente, et **repousse des cheveux** possible après l'arrêt [59].
 - **Prélever** : *S. aureus* est souvent présent ; ici, l'infection se traite [60].

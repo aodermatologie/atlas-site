@@ -278,7 +278,7 @@ Les preuves se limitent à des cas isolés. Deux mécanismes sont à distinguer 
 | **Captopril** | Photoallergie, photopatch-test positif [55] | Guérison à l'arrêt |
 | **Imatinib** | Un cas [56] | Imputabilité difficile à juger |
 
-- **Inhibiteurs de points de contrôle immunitaire** (nivolumab, pembrolizumab, ipilimumab) : aucun cas retrouvé dans PubMed et Europe PMC au 23 décembre 2026. Une éruption folliculaire sous ces traitements impose une biopsie avant tout étiquetage. Voir « Immunothérapies : présentation et toxicités cutanées ».
+- **Inhibiteurs de points de contrôle immunitaire** (nivolumab, pembrolizumab, ipilimumab) : aucun cas retrouvé dans PubMed et Europe PMC au 23 décembre 2026. Une éruption folliculaire sous ces traitements impose une biopsie avant tout étiquetage. Voir « Immunothérapies : présentation et toxicités ».
 - **Conduite** : discuter l'arrêt avec le prescripteur, déclarer à la pharmacovigilance, rebiopsier si les lésions persistent après l'arrêt (avis de rédaction).
 
 ## Bilan | Court chez l'enfant, orienté chez l'adulte

@@ -114,7 +114,7 @@ De nombreux nævus apparaissent en quelques semaines ou quelques mois. Sur 179 c
 | **Localisée** | Siège d'une ancienne maladie de peau, bulles surtout [36] | Moins de dix nævus, grands [36] | Aspect souvent alarmant. Dans une série française de 8 malades atteints d'épidermolyse bulleuse, aucun mélanome après 8 ans de suivi (médiane) [38] |
 
 - **Mélanome associé** : 5 cas sur 179. La nature des données ne permet pas de calculer un risque [36].
-- **Inhibiteurs de BRAF** : ils font apparaître et foncer des nævus. Voir la fiche Thérapies ciblées : présentation et toxicités cutanées.
+- **Inhibiteurs de BRAF** : ils font apparaître et foncer des nævus. Voir la fiche Thérapies ciblées : présentation et toxicités.
 - **Mélanotan** (« piqûre ou spray de bronzage » vendu en ligne) : poser la question à l'adolescent.
 
 ## Clinique | Le nævus commun, puis les formes qui inquiètent à tort

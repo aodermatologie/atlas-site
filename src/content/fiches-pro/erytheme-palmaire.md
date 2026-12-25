@@ -176,7 +176,7 @@ La preuve se limite le plus souvent à un ou deux cas publiés. Un délai compat
 | Aspect | Rougeur diffuse et symétrique, puis desquamation | Plaques limitées aux appuis, bulles puis callosités à halo rouge |
 | Début | Médiane de 72 à 79 jours sous capécitabine | Médiane de 15 jours sous régorafénib |
 
-Prévention, grades et adaptation des doses : voir les fiches Toxicités cutanées des chimiothérapies et Thérapies ciblées.
+Prévention, grades et adaptation des doses : voir les fiches Chimiothérapies : toxicités et Thérapies ciblées.
 
 ### Cancers
 
@@ -302,7 +302,7 @@ Une paume rouge n'est un érythème palmaire que si la peau est lisse et indolor
 | **Pityriasis rubra pilaire** | Kératodermie cireuse rouge orangé, papules folliculaires, plaques orangées [41] | Biopsie. Fiche Pityriasis rubra pilaire |
 | **Érythrokératodermies** | Plaques kératosiques fixes et plaques rouges migratrices, dès l'enfance ; kératodermie palmoplantaire une fois sur deux [42] | Génétique (*GJB3*, *GJB4*, *GJA1*) [42] |
 | **Kératodermies palmoplantaires** | Peau épaissie. Type Nagashima, surtout en Asie de l'Est : kératose modérée et rougeur qui déborde sur le dos des mains, sueurs, odeur [43] | Génétique (*SERPINB7*) [43]. Fiche Kératodermies palmoplantaires |
-| **Syndrome mains-pieds** | Dysesthésies puis rougeur douloureuse, sous anticancéreux [30] | Fiches Toxicités cutanées des chimiothérapies, Thérapies ciblées |
+| **Syndrome mains-pieds** | Dysesthésies puis rougeur douloureuse, sous anticancéreux [30] | Fiches Chimiothérapies : toxicités, Thérapies ciblées |
 | **Engelures** | Doigts surtout, plaques violacées, prurit ou douleur, après le froid humide | Fiche Acrosyndromes vasculaires |
 | **Doigts rouges (syndrome des)** | Rougeur fixe des pulpes, au-delà de la paume : VIH, hépatites, néoplasie myéloproliférative [33] | Hémogramme, sérologies. Fiche Doigts rouges |
 | **Purpura palmaire** | **Ne s'efface pas** à la pression | Hémogramme ; avec fièvre, urgence. Fiche Purpuras |

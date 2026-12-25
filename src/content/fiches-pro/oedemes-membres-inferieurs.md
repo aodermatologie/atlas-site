@@ -425,7 +425,7 @@ Ils sont le plus souvent bilatéraux, sans rougeur, et mal reconnus [20].
 | **Œstrogènes, progestatifs, testostérone** | Rétention de sel | Écarter une thrombose sous œstrogène |
 | **Insuline, glitazones** | Rétention de sel, perméabilité | Pioglitazone suspendue en France depuis juin 2011 [66] |
 | **Inhibiteurs de mTOR** (sirolimus, évérolimus) | Défaillance lymphatique | Un seul côté possible, tableau de lymphœdème [20] |
-| **Taxanes, gemcitabine, pémétrexed** | Perméabilité, lymphatiques | Rougeur possible, qui imite une infection [20]. Voir **Toxicités cutanées des chimiothérapies** |
+| **Taxanes, gemcitabine, pémétrexed** | Perméabilité, lymphatiques | Rougeur possible, qui imite une infection [20]. Voir **Chimiothérapies : toxicités** |
 | **Interleukines, certains anticorps monoclonaux** | Fuite capillaire | Choc possible [58] |
 | **Autres antihypertenseurs** : minoxidil, hydralazine, clonidine, méthyldopa, bêtabloquant | Vasodilatation, rétention | Minoxidil : penser aussi à la forme orale prescrite pour l'alopécie (avis de rédaction) |
 | **Agonistes dopaminergiques, IMAO** | Vasodilatation | Souvent oublié chez le parkinsonien |

@@ -331,7 +331,7 @@ Sources : [36-38].
 
 > [!PRECAUTION] **Ne jamais arrêter seul un anticancéreux pour une dépigmentation.** Sous inhibiteur de point de contrôle, elle va de pair avec une meilleure survie ; sous anti-CDK4/6, l'arrêt ne fait pas revenir le pigment [42, 44]. Protéger du soleil, camoufler, traiter localement si le malade le souhaite, prévenir l'oncologue.
 
-Un signal de pharmacovigilance ne donne pas une fréquence : il compare des notifications entre elles. Voir les fiches « Immunothérapies : présentation et toxicités cutanées » et « Thérapies ciblées : présentation et toxicités cutanées ».
+Un signal de pharmacovigilance ne donne pas une fréquence : il compare des notifications entre elles. Voir les fiches « Immunothérapies : présentation et toxicités » et « Thérapies ciblées : présentation et toxicités ».
 
 ## Infections | La lèpre d'abord, puis la syphilis et les causes tropicales
 

@@ -479,7 +479,7 @@ Un médicament atteint presque toujours plusieurs ongles. Le plus souvent, l'ano
 | Signe | Médicaments à chercher | Conduite |
 | --- | --- | --- |
 | **Lignes de Beau, chute de l'ongle** | Chimiothérapies, rétinoïdes, antiépileptiques | Rassurer. Une ligne par cure est attendue |
-| **Décollement douloureux, sang, abcès** | Taxanes | Fiche **Toxicités cutanées des chimiothérapies** : froid préventif, évacuation |
+| **Décollement douloureux, sang, abcès** | Taxanes | Fiche **Chimiothérapies : toxicités** : froid préventif, évacuation |
 | **Repli rouge, bourgeon charnu** | Inhibiteurs de l'EGFR et de MEK, taxanes, rétinoïdes | Garder la dose si possible. Fiche **Thérapies ciblées** |
 | **Décollement après le soleil** | Cyclines, psoralènes, fluoroquinolones, anti-inflammatoires [66] | Arrêt ou photoprotection |
 | **Bandes brunes ou grises multiples** | Chimiothérapies, hydroxycarbamide, zidovudine | Fiche **Mélanonychie** |

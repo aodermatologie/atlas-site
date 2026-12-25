@@ -387,7 +387,7 @@ Le consensus EORTC, USCLC et ISCL de 2025, qui propose 4 Gy d'emblée, porte sur
 - **Choisir 4 Gy (2 × 2 Gy)** : lésion petite, lésions multiples, cuir chevelu où l'alopécie est redoutée, patient âgé ou loin du centre. Prévenir qu'une reprise est nécessaire chez un patient sur quatre environ [13, 58]. Une dose plus forte reste possible ensuite [61].
 - **Choisir 20 à 30 Gy** : lésion unique que l'on veut contrôler durablement, lésion de plus de 2,5 cm [60], échec de 4 Gy.
 - **Évaluer à 3 ou 4 mois**, pas avant [13].
-- **Tolérance aux doses classiques** : réaction cutanée aiguë de grade 1 ou 2 chez 73 % des patients, de grade 3 ou 4 chez 8 % ; séquelles légères chez 20 % (médianes de 8 études) [63]. Voir la fiche « Toxicités cutanées de la radiothérapie ».
+- **Tolérance aux doses classiques** : réaction cutanée aiguë de grade 1 ou 2 chez 73 % des patients, de grade 3 ou 4 chez 8 % ; séquelles légères chez 20 % (médianes de 8 études) [63]. Voir la fiche « Radiothérapie : toxicités cutanées ».
 
 ### Radiothérapie du type jambe
 
@@ -526,7 +526,7 @@ LDGCB : lymphome diffus à grandes cellules B. GemOx : gemcitabine et oxaliplati
 - **Centrofolliculaire de la jambe** : suivre comme un type jambe [17].
 - **Type jambe** : hémogramme et LDH à chaque visite, échographie ganglionnaire et imagerie selon le cas [17]. Aucun rythme d'imagerie n'est validé [8]. Douleur osseuse ou fracture : TEP ou IRM du membre entier [12].
 - **Rebiopsier** : récidive rapide, ulcération, adénopathie, lésion qui résiste au traitement.
-- **Après radiothérapie** : surveiller une radiodermite chronique et un carcinome en zone irradiée. Voir « Toxicités cutanées de la radiothérapie ».
+- **Après radiothérapie** : surveiller une radiodermite chronique et un carcinome en zone irradiée. Voir « Radiothérapie : toxicités cutanées ».
 
 ## Autres formes | Rares, à reconnaître pour ne pas traiter trop ou trop tard
 

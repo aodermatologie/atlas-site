@@ -548,7 +548,7 @@ Le financement d'un médicament hors AMM se vérifie avec la pharmacie de l'hôp
 | --- | --- |
 | **Cœur** : baisse de la fraction d'éjection | Échographie avant, à 1 mois, puis tous les 3 mois environ. Important ici, car le cœur peut déjà souffrir du débit |
 | **Yeux** : décollement de la rétine, occlusion veineuse | Consultation ophtalmologique rapide devant tout trouble visuel ; arrêt définitif si occlusion veineuse |
-| **Peau** : éruption chez 60 % environ, souvent acnéiforme | Soins doux, topiques ; baisse de dose. Voir **Thérapies ciblées : présentation et toxicités cutanées** |
+| **Peau** : éruption chez 60 % environ, souvent acnéiforme | Soins doux, topiques ; baisse de dose. Voir **Thérapies ciblées : présentation et toxicités** |
 | **Hémorragie**, parfois mortelle en cancérologie | Prudence en cas de MAV qui saigne, d'antiagrégant ou d'anticoagulant |
 | **Foie** | Bilan toutes les 4 semaines pendant 6 mois |
 | **Muscle, veines, poumon** | Douleurs musculaires, jambe gonflée ou essoufflement : chercher une rhabdomyolyse, une thrombose, une pneumopathie |

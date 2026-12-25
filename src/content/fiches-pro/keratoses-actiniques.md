@@ -99,7 +99,7 @@ Les nombres précédés de « × » sont des rapports de cotes (odds ratios), is
 - **Hydrochlorothiazide.** Photosensibilisant. Dans un registre danois, une dose cumulée d'au moins 50 000 mg était associée au carcinome épidermoïde (rapport de cotes 3,98), avec un effet-dose [18]. L'ANSM demande d'informer les patients, de surveiller leur peau et de réexaminer la prescription après un cancer cutané [19]. Pour les kératoses, la recommandation européenne cite les diurétiques thiazidiques parmi les facteurs associés [2].
 - **Voriconazole au long cours.** Une enquête nationale française décrit trois étapes sur la même peau : réaction phototoxique la première année, kératoses la deuxième ou la troisième, puis carcinome épidermoïde à partir de la troisième. Des signes de phototoxicité chronique doivent faire discuter l'arrêt avec le prescripteur [20].
 - **Azathioprine.** Elle sensibilise la peau aux UVA et abîme l'ADN [17].
-- **Chimiothérapies.** Une fluoropyrimidine par voie générale peut enflammer des kératoses jusque-là discrètes : voir la fiche Toxicités cutanées des chimiothérapies.
+- **Chimiothérapies.** Une fluoropyrimidine par voie générale peut enflammer des kératoses jusque-là discrètes : voir la fiche Chimiothérapies : toxicités.
 
 ### Papillomavirus
 

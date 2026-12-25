@@ -212,7 +212,7 @@ Une ulcération récente est le plus souvent traumatique, aphteuse ou virale ; e
 | **Nécrolyse épidermique** (Stevens-Johnson, Lyell) | Même bouche, avec fièvre, douleur cutanée, atteinte des yeux ou des organes génitaux | **Urgence.** Fiche « Toxidermies » |
 | **Neutropénie, agranulocytose** | Ulcérations nécrotiques ou à fausses membranes, fièvre | **NFS le jour même** [1, 38] |
 | **Gingivite ulcéronécrotique** | Papilles entre les dents « décapitées », odeur fétide, saignement [1] | Immunodépression dans la plupart des cas : test VIH, NFS [1] |
-| **Mucite des anticancéreux** | Érosions des joues et de la langue après la cure | Fiche « Toxicités cutanées des chimiothérapies » |
+| **Mucite des anticancéreux** | Érosions des joues et de la langue après la cure | Fiche « Chimiothérapies : toxicités » |
 
 ### Ulcérations chroniques
 
@@ -545,7 +545,7 @@ L'interrogatoire porte sur les médicaments récents **et anciens** : un ulcère
 | **Ulcère profond, chronique** | **Nicorandil** | Arrêt **immédiat et définitif**, avec relais décidé par le cardiologue (lettre ANSM, octobre 2025) [82] |
 | **Ulcérations multiples** | **Méthotrexate à faible dose** [83] | **NFS et créatinine le jour même.** Vérifier que la prise est hebdomadaire et non quotidienne |
 | **Ulcérations d'allure aphteuse** | AINS, bêtabloquants, alendronate, anti-EGFR, sirolimus [19] ; évérolimus et autres inhibiteurs de mTOR [84] | Discuter avec le prescripteur. Fiche « Aphtes et aphtoses » |
-| **Mucite** | Chimiothérapies, inhibiteurs d'EGFR [84] | Fiches « Toxicités cutanées des chimiothérapies » et « Thérapies ciblées : présentation et toxicités cutanées » |
+| **Mucite** | Chimiothérapies, inhibiteurs d'EGFR [84] | Fiches « Chimiothérapies : toxicités » et « Thérapies ciblées : présentation et toxicités » |
 | **Lésions lichénoïdes** | AINS, inhibiteurs de points de contrôle, imatinib, anti-TNF, interféron, méthyldopa, D-pénicillamine | Suspecter si début dans l'année. Arrêt en concertation si gêne ; pas d'arrêt si asymptomatique [23] |
 | **Pigmentation du palais** | Hydroxychloroquine, chloroquine, minocycline, imatinib, zidovudine [26, 47] | Bénigne. Biopsie si la tache est unique ou atypique |
 | **Candidose** | Corticoïdes inhalés ou généraux, antibiotiques, immunosuppresseurs [6, 27] | Rincer la bouche après l'inhalation |

@@ -226,7 +226,7 @@ L'éruption est faite de lésions toutes semblables, hors des zones habituelles 
 | **Vitamine B12** | Visage ; 1 semaine à 5 mois après le début. Guérison 3 à 6 semaines après l'arrêt (5 cas) [43] | Arrêter si possible |
 | **Autres** | Androgènes, isoniazide, phénytoïne [12] | Discuter la balance |
 
-Les grades, les anti-EGFR associés et l'amivantamab sont détaillés dans Thérapies ciblées : présentation et toxicités cutanées.
+Les grades, les anti-EGFR associés et l'amivantamab sont détaillés dans Thérapies ciblées : présentation et toxicités.
 
 ## Rasage, épilation, frottement | Le poil et la peau, pas le microbe
 

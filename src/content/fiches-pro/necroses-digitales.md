@@ -618,7 +618,7 @@ Seul le rythme annuel vient d'une source. Les autres échéances sont des propos
 
 - Trois causes à départager : thrombose liée à la tumeur, toxicité du traitement, embolie sur endocardite non infectieuse.
 - Un phénomène de Raynaud qui débute sous gemcitabine ou sous immunothérapie est un avertissement : prévenir l'oncologue avant la perfusion suivante [44, 45].
-- Voir « Toxicités cutanées des chimiothérapies », « Thérapies ciblées : présentation et toxicités cutanées » et « Immunothérapies : présentation et toxicités cutanées ».
+- Voir « Chimiothérapies : toxicités », « Thérapies ciblées : présentation et toxicités » et « Immunothérapies : présentation et toxicités ».
 
 ## Prévention et information du patient | Tabac, froid, mains, signes d'alerte
 

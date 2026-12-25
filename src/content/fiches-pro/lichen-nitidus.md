@@ -165,7 +165,7 @@ En pratique, l'interrogatoire suffit. Une diarrhée chronique, un amaigrissement
 | **Interféron alpha et ribavirine** | Un patient traité pour une hépatite C [17] | Cas isolé |
 | **Lamotrigine** | Un homme de 22 ans ; papules persistantes malgré l'arrêt [41] | Très faible |
 
-L'éruption est bénigne. Elle ne justifie pas à elle seule d'arrêter une immunothérapie anticancéreuse ou une biothérapie efficace : en parler avec le prescripteur (proposition de rédaction). Voir la fiche « Immunothérapies : présentation et toxicités cutanées ».
+L'éruption est bénigne. Elle ne justifie pas à elle seule d'arrêter une immunothérapie anticancéreuse ou une biothérapie efficace : en parler avec le prescripteur (proposition de rédaction). Voir la fiche « Immunothérapies : présentation et toxicités ».
 
 ## Diagnostic | L'œil d'abord, la dermoscopie ensuite, la biopsie si besoin
 

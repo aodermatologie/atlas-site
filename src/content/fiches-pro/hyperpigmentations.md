@@ -233,7 +233,7 @@ Plus de 50 substances sont en cause [6]. Le délai long et les ordonnances multi
 | **Phénothiazines, imipramine, désipramine** | Gris-bleu des zones exposées [5] | Traitements prolongés |
 | **Imatinib** | Gris-bleu du palais dur | 89 % de 74 malades [44] |
 | **Bléomycine** | Stries « en coups de fouet » du tronc | 8 à 20 % ; pigmentation de plusieurs mois [4] |
-| **5-fluorouracile** | Paumes, plantes, langue, ongles, trajet des veines perfusées [40] | Voir la fiche « Toxicités cutanées des chimiothérapies » |
+| **5-fluorouracile** | Paumes, plantes, langue, ongles, trajet des veines perfusées [40] | Voir la fiche « Chimiothérapies : toxicités » |
 | **Busulfan, cyclophosphamide, anthracyclines** | Pigmentation diffuse [5] | Même renvoi |
 | **Analogues des prostaglandines** (collyres) | Paupières et pourtour de l'œil ; iris, de façon définitive [40] | Pigmentation de l'iris à annoncer avant de prescrire |
 | **Setmélanotide** (agoniste MC4R) | Assombrissement de la peau | 10 patients sur 10 dans l'essai du déficit en POMC [45] |
@@ -350,7 +350,7 @@ Le dessin de la pigmentation est souvent plus informatif que sa couleur.
 | --- | --- | --- |
 | **Coulures, gouttes, empreintes** | Phytophotodermatose | Agrumes, figuier, ombellifères, puis soleil ; brun en quelques jours, pour des semaines à des mois [4]. Chez l'enfant, peut imiter une maltraitance |
 | **Stries en coups de fouet du tronc** | Bléomycine ; champignon shiitaké peu cuit | Shiitaké : prurit 24 à 48 heures après le repas [4]. Autres causes : dermatomyosite, maladie de Still |
-| **Trajet d'une veine perfusée** | Chimiothérapie, surtout 5-fluorouracile | Voir la fiche « Toxicités cutanées des chimiothérapies » |
+| **Trajet d'une veine perfusée** | Chimiothérapie, surtout 5-fluorouracile | Voir la fiche « Chimiothérapies : toxicités » |
 | **Ligne médiane de l'abdomen** | *Linea nigra* de la grossesse | Physiologique |
 | **Lignes de Blaschko, dès l'enfance** | Mosaïcisme pigmentaire, stade 3 de l'incontinentia pigmenti, nævus épidermique | Voir ci-dessous |
 | **Bande acquise en réseau, un seul côté** | Hyperpigmentation cribriforme et zostériforme progressive | Isolée, sans atteinte d'organe ; imite le stade 3 de l'incontinentia pigmenti [31] |

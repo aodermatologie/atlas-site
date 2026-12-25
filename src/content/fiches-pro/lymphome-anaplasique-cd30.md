@@ -412,7 +412,7 @@ Le LAGC cutané est très radiosensible : la réponse complète atteint 95 à 97
 - **Pratique réelle** : dans l'enquête de l'EORTC (51 médecins, 19 pays), près des deux tiers prescrivent encore plus de 24 Gy, jusqu'à 46 Gy [70].
 - **Marge de peau saine** : 2 à 3 cm dans la série citée par le consensus de 2011 [1], au moins 2 cm pour l'ESMO en 2013 [68]. Le texte de l'EORTC de 2024 n'a pas pu être consulté.
 - **Réponse lente** : elle se juge à 3 mois au moins. Plus de la moitié des réponses partielles à 12 semaines sont devenues complètes ensuite [69].
-- **Tolérance** : radiodermite de grade 1 ou 2 [1]. Voir la fiche « Toxicités cutanées de la radiothérapie ».
+- **Tolérance** : radiodermite de grade 1 ou 2 [1]. Voir la fiche « Radiothérapie : toxicités cutanées ».
 
 > [!RETENIR] La radiothérapie contrôle la lésion traitée, elle ne prévient pas les récidives ailleurs [14]. Une récidive peut être irradiée à son tour [10], ce qui plaide pour des doses modérées.
 

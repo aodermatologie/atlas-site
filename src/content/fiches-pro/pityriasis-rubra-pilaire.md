@@ -89,7 +89,7 @@ Le lien repose presque toujours sur des cas isolés : il est temporel, rarement 
 | **Infection** | Voies aériennes hautes chez l'enfant [23] ; virus respiratoire syncytial [32] ; streptocoque A dans un groupe d'enfants de type IV [33] ; Covid-19 [3] | Interroger sur les 4 semaines précédentes ; prélèvement de gorge chez l'enfant fébrile |
 | **VIH** | Peut révéler l'infection [34] | Sérologie systématique |
 | **Vaccin** | 30 cas en 24 ans, dont 27 après un vaccin contre la Covid-19 ; délai médian de 10 jours (2 à 30). Aggravation chez 6 des 9 malades revaccinés [35]. Cas français après le vaccin rougeole-oreillons-rubéole chez un nourrisson [36] | Déclarer. Pas de contre-indication générale : décider des rappels au cas par cas, avec le malade |
-| **Médicament** | Inhibiteurs de tyrosine kinase, surtout ponatinib [37, 38] ; inhibiteurs de PI3K [39] ; imiquimod en crème [40]. Voir « Thérapies ciblées : présentation et toxicités cutanées » | Reprendre l'ordonnance des 3 derniers mois. Décider de l'arrêt avec le prescripteur, surtout en cancérologie |
+| **Médicament** | Inhibiteurs de tyrosine kinase, surtout ponatinib [37, 38] ; inhibiteurs de PI3K [39] ; imiquimod en crème [40]. Voir « Thérapies ciblées : présentation et toxicités » | Reprendre l'ordonnance des 3 derniers mois. Décider de l'arrêt avec le prescripteur, surtout en cancérologie |
 | **Cancer** | 23 cas publiés : tumeur solide dans 83 %, poumon le plus souvent ; cancer découvert 9 semaines (médiane) après la peau [41] | Voir « Quel bilan ? » |
 | **Greffe de cellules souches** | Réaction chronique du greffon contre l'hôte à l'aspect de pityriasis rubra pilaire [42] | Biopsie, avis du greffeur |
 | **Soleil** | Poussées en zones découvertes [43, 44] | Voir « Ultraviolets » plus bas |

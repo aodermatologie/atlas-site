@@ -244,13 +244,13 @@ Aucun signe clinique ne sépare ces diagnostics avec certitude. Les critères ci
 | **Ecthyma gangrenosum** | Papule indolore, puis nécrose en 24 heures [2] | Germes dans la paroi des vaisseaux, culture positive. Voir *Ecthyma gangrenosum* |
 | **Infection fongique disséminée** | Neutropénie prolongée, fièvre sous antibiotique. *Fusarium* : macules puis nodules nécrotiques, surtout des membres. *Candida* : papules roses de 0,5 à 1 cm, myosite douloureuse possible [2] | Filaments ou levures au PAS et au Grocott, cultures. Hémocultures positives dans 40 à 50 % des fusarioses avec lésions cutanées [2] |
 | **Leucémides (leucémie cutanée)** | Papules et nodules rouges ou violacés, souvent asymptomatiques [40] | Blastes à marqueurs myéloïdes [40]. Voir *Hémopathies : manifestations cutanées* |
-| **Érythème toxique des chimiothérapies** | Plaques douloureuses des plis, des paumes et des plantes, symétriques | Kératinocytes apoptotiques, vacuolisation basale, syringométaplasie dans 59 % des cas, hidradénite neutrophilique dans 16 % [18]. Voir *Toxicités cutanées des chimiothérapies* |
+| **Érythème toxique des chimiothérapies** | Plaques douloureuses des plis, des paumes et des plantes, symétriques | Kératinocytes apoptotiques, vacuolisation basale, syringométaplasie dans 59 % des cas, hidradénite neutrophilique dans 16 % [18]. Voir *Chimiothérapies : toxicités* |
 | **Toxidermie** | Exanthème maculopapuleux, prurit, nouveau médicament. DRESS : œdème du visage, 2 à 6 semaines après le début | Infiltrat lymphocytaire, éosinophiles. Voir *Toxidermies* |
 | **Vascularite** | Purpura infiltré des jambes, arthralgies | Nécrose fibrinoïde de la paroi, leucocytoclasie. Immunofluorescence directe. Voir *Vascularites cutanées* |
 | **Érythème polymorphe** | Cocardes à trois zones, extrémités, muqueuses, herpès récent | Nécrose kératinocytaire, infiltrat lymphocytaire. Voir *Érythème polymorphe* |
 | **Réaction du greffon contre l'hôte (GVH) aiguë** | Exanthème du tronc, des paumes et des plantes, dans les 100 jours d'une allogreffe, avec diarrhée ou cholestase | Vacuolisation basale et kératinocytes apoptotiques entourés de lymphocytes [41] |
 | **Hidradénite plantaire idiopathique** | Enfant sain, nodules plantaires douloureux après un effort [21] | Diagnostic clinique. Voir la fiche du même nom |
-| **Éruption de reconstitution lymphocytaire** | Exanthème fébrile à la sortie d'aplasie | Infiltrat lymphocytaire. Voir *Toxicités cutanées des chimiothérapies* |
+| **Éruption de reconstitution lymphocytaire** | Exanthème fébrile à la sortie d'aplasie | Infiltrat lymphocytaire. Voir *Chimiothérapies : toxicités* |
 
 Deux diagnostics peuvent coexister : infection et hidradénite [1], Sweet et hidradénite [19], syringométaplasie prise pour une GVH chez un enfant greffé [41].
 

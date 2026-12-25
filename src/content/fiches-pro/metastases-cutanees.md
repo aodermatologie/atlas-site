@@ -198,7 +198,7 @@ Une métastase est suspectée avant l'histologie dans 58 % des cas dans un servi
 | **Lipome** | Nodule ferme, douloureux ou qui grossit | Échographie, biopsie |
 | **Érysipèle** | Pas de fièvre, extension en semaines, aucune amélioration à 72 heures d'antibiotique, cicatrice de mastectomie | Biopsie. Fiche « Érysipèle » |
 | **Zona** | Papules fermes, pas de croûtes en 10 jours, échec de l'antiviral | PCR négative, biopsie. Fiche « Zona » |
-| **Radiodermite, morphée après radiothérapie** | Induration qui dépasse le champ, nodules, aggravation après des mois de stabilité | Biopsie prudente (cicatrisation lente), avis du radiothérapeute. Fiches « Toxicités cutanées de la radiothérapie » et « Morphées » |
+| **Radiodermite, morphée après radiothérapie** | Induration qui dépasse le champ, nodules, aggravation après des mois de stabilité | Biopsie prudente (cicatrisation lente), avis du radiothérapeute. Fiches « Radiothérapie : toxicités cutanées » et « Morphées » |
 | **Tumeur annexielle primitive** (surtout carcinome apocrine ou mucineux) | Nodule unique de l'aisselle, de la paupière ou du cuir chevelu | Immunohistochimie **et** imagerie. Fiche « Tumeurs annexielles » |
 | **Botryomycome** | Malade traité pour un cancer, récidive rapide, base dure | Histologie systématique. Fiche « Botryomycome » |
 | **Angiosarcome** | Plaque ecchymotique du cuir chevelu ou du sein irradié | CD31, ERG, cytokératines. Fiche « Angiosarcomes cutanés » |
@@ -457,7 +457,7 @@ Dans une méta-analyse de 47 études prospectives (4 313 lésions), les traiteme
 - **Cancer du sein localement avancé et symptomatique** (164 malades, 76 % de lésions ulcérées) : amélioration en 3 mois chez 81 %, contrôle local à 1 an de 63 %. Schéma le plus prescrit : 45 Gy en 15 séances ; 18 % ont reçu une seule séance [51].
 - **Une séance ou plusieurs ?** Même contrôle à 1 an, mais une nouvelle irradiation plus fréquente après une séance unique (17 % contre 3 à 4 %) [51]. La séance unique convient à un malade fatigué ou qui saigne.
 - **Plaies tumorales de tous sièges** (101 malades) : objectif atteint chez 84 %, effets de grade 3 chez 11 % [55].
-- **Avant** : signaler toute irradiation passée ; retirer les pansements à l'argent [56]. **Pendant** : voir la fiche « Toxicités cutanées de la radiothérapie ».
+- **Avant** : signaler toute irradiation passée ; retirer les pansements à l'argent [56]. **Pendant** : voir la fiche « Radiothérapie : toxicités cutanées ».
 
 ### Électrochimiothérapie
 

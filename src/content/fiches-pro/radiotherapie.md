@@ -421,7 +421,7 @@ Un traitement systémique donné avec la radiothérapie peut aggraver la radiode
 - **Traitement** (AFSOS) : dermocorticoïde fort ou très fort (classe III ou IV) 1 fois par jour dès le grade 1 ; doxycycline à 200 mg/j pendant 3 à 6 semaines aux grades 2 et 3, puis 100 mg/j [4].
 - Une forme sévère fait vérifier la dose de cétuximab et la dosimétrie [4].
 
-Voir la fiche « Thérapies ciblées : présentation et toxicités cutanées ».
+Voir la fiche « Thérapies ciblées : présentation et toxicités ».
 
 ### Inhibiteurs de BRAF et de MEK
 
@@ -433,7 +433,7 @@ Voir la fiche « Thérapies ciblées : présentation et toxicités cutanées ».
 
 - L'analyse poolée de 68 essais soumis à la FDA ne montre pas d'excès d'effets indésirables graves quand un inhibiteur de point de contrôle est débuté dans les 90 jours suivant une radiothérapie (1 733 patients irradiés) [55].
 - Dans une série de l'Institut Curie (89 patientes, cancer du sein triple négatif), le pembrolizumab concomitant augmentait les radiodermites de grade 1 (83,3 % contre 43,9 %), sans toxicité de grade 3 ou plus [56].
-- Une dermatose du champ sous anti-PD-1 (lichen, pemphigoïde, psoriasis) peut relever de l'immunothérapie autant que de l'irradiation. Voir la fiche « Immunothérapies : présentation et toxicités cutanées ».
+- Une dermatose du champ sous anti-PD-1 (lichen, pemphigoïde, psoriasis) peut relever de l'immunothérapie autant que de l'irradiation. Voir la fiche « Immunothérapies : présentation et toxicités ».
 
 ## Hypersensibilité aux rayons | Quand la radiothérapie est dangereuse
 

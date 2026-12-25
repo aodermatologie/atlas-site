@@ -377,7 +377,7 @@ Voir **Toxidermies**.
 - **Fréquence** : jusqu'à 17 % des malades traités ont une éruption lichénoïde [46].
 - **Formes sévères** : hypertrophique, buccale érosive, bulleuse. Des bulles font chercher un **lichen plan pemphigoïde** : immunofluorescence directe et anticorps anti-BP180 [47].
 - **Traitement** : dermocorticoïde de classe IV, puis UVB ou acitrétine. Le méthotrexate à faible dose et les rétinoïdes sont les traitements généraux les mieux documentés pour épargner les corticoïdes. La revue déconseille les antibiotiques, qui pourraient réduire l'effet de l'immunothérapie [46].
-- **Décision commune** avec l'oncologue. Voir **Immunothérapies : présentation et toxicités cutanées**.
+- **Décision commune** avec l'oncologue. Voir **Immunothérapies : présentation et toxicités**.
 
 ### Contact avec un matériau dentaire
 

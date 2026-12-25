@@ -126,7 +126,7 @@ Une kératose pilaire qui apparaît d'un coup à l'âge adulte doit faire cherch
 
 Le mécanisme est commun avec les RASopathies : un anti-BRAF active de façon paradoxale la voie RAS/MAPK dans les kératinocytes sains [12, 24].
 
-> [!PRECAUTION] **Ne pas arrêter seul un anticancéreux.** L'éruption est presque toujours bénigne et le traitement du cancer prime [12]. Prévenir l'oncologue ou l'hématologue, commencer un émollient et un kératolytique, et surveiller les sourcils et le cuir chevelu. Voir la fiche « Thérapies ciblées : présentation et toxicités cutanées ».
+> [!PRECAUTION] **Ne pas arrêter seul un anticancéreux.** L'éruption est presque toujours bénigne et le traitement du cancer prime [12]. Prévenir l'oncologue ou l'hématologue, commencer un émollient et un kératolytique, et surveiller les sourcils et le cuir chevelu. Voir la fiche « Thérapies ciblées : présentation et toxicités ».
 
 ## Clinique | Une peau de râpe, qui se voit et surtout se sent
 

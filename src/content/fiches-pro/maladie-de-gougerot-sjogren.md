@@ -347,7 +347,7 @@ Le diagnostic associe un tableau évocateur et une preuve auto-immune : anti-SSA
 |---|---|---|
 | **Sécheresse due aux médicaments** | Antihistaminique sédatif, antidépresseur, neuroleptique, opioïde, antiparkinsonien, traitement de l'hyperactivité vésicale | Liste des médicaments, essai d'arrêt avec le prescripteur |
 | **Isotrétinoïne** | Lèvres d'abord, dose récente ; figure dans la liste du PNDS [4] | Régression à l'arrêt |
-| **Inhibiteur de point de contrôle (anti-PD-1, anti-PD-L1)** | 5 à 24 % des malades traités [54] ; début brutal, dans les 3 mois ; bouche plus que l'œil [55] | Anti-SSA chez 2 malades sur 20 [55] ; infiltrat T. Voir « Immunothérapies : présentation et toxicités cutanées » |
+| **Inhibiteur de point de contrôle (anti-PD-1, anti-PD-L1)** | 5 à 24 % des malades traités [54] ; début brutal, dans les 3 mois ; bouche plus que l'œil [55] | Anti-SSA chez 2 malades sur 20 [55] ; infiltrat T. Voir « Immunothérapies : présentation et toxicités » |
 | **Fibromyalgie, anxiété** | Douleurs diffuses, bouche sèche sans hyposialie | Tests de sécheresse normaux |
 | **Âge, ménopause, écrans, tabac** | Pas d'atteinte d'organe | Anticorps négatifs |
 | **Sarcoïdose** | Parotides, uvéite, ganglions des hiles, calcium élevé | Granulomes à la biopsie. Les deux maladies peuvent coexister [56]. Voir « Sarcoïdose » et « Granulomes cutanés » |

@@ -374,7 +374,7 @@ La dermite de rappel est une réaction inflammatoire aiguë limitée à une zone
 - **Conduite** : reporter la cure le temps de la cicatrisation ; dermocorticoïdes ou corticothérapie générale, bien que leur effet sur la durée ne soit pas démontré. L'amélioration survient en 14 jours en médiane [28, 55].
 - **Reprise** : possible si la réaction était légère, à la même dose ou à dose réduite, avec ou sans prémédication par corticoïdes. Elle ne récidive pas toujours [28, 55].
 
-Les réactions de rappel liées aux autres médicaments et la radiodermite elle-même sont traitées dans la fiche Toxicités cutanées de la radiothérapie.
+Les réactions de rappel liées aux autres médicaments et la radiodermite elle-même sont traitées dans la fiche Radiothérapie : toxicités cutanées.
 
 ## Hidradénite neutrophilique eccrine | Plaques du visage et des aisselles, diagnostic histologique
 

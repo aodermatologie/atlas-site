@@ -397,7 +397,7 @@ Une réaction de perfusion n'impose pas toujours l'arrêt du traitement : la gra
 - **Dose test et prémédication systématiques** : abandonnées [29].
 - **Grossesse** : éviter le 1er trimestre [29, 43].
 
-Les autres toxicités sont traitées dans les fiches « Toxicités cutanées des chimiothérapies », « Thérapies ciblées : présentation et toxicités cutanées » et « Immunothérapies : présentation et toxicités cutanées ».
+Les autres toxicités sont traitées dans les fiches « Chimiothérapies : toxicités », « Thérapies ciblées : présentation et toxicités » et « Immunothérapies : présentation et toxicités ».
 
 ## Excipients, vaccins, autres médicaments | Les coupables qu'on oublie
 

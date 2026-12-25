@@ -169,7 +169,7 @@ Le délai habituel est de 2 à 8 semaines [2]. Le PNDS cite :
 - **antibiotiques** : pénicillines, céphalosporines, minocycline, sulfamides, vancomycine, antituberculeux ;
 - **antiépileptiques** : carbamazépine, phénytoïne, phénobarbital, lamotrigine, valproate, gabapentine ;
 - **allopurinol, sulfasalazine, dapsone, anti-inflammatoires non stéroïdiens** ;
-- **immunothérapies du cancer** (voir *Immunothérapies : présentation et toxicités cutanées*) et **dupilumab** ;
+- **immunothérapies du cancer** (voir *Immunothérapies : présentation et toxicités*) et **dupilumab** ;
 - **produits de contraste iodés, phytothérapie, compléments alimentaires** [2].
 
 Après l'arrêt, l'éosinophilie peut mettre jusqu'à 6 mois à disparaître [2].

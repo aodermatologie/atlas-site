@@ -161,7 +161,7 @@ Des kératoses anciennes deviennent rouges, prurigineuses ou brûlantes pendant 
 - **Produits en cause** : cytarabine, docétaxel, gemcitabine, nivolumab [15].
 - **Mécanisme** : les lésions ne sont pas nouvelles. L'inflammation les révèle.
 - **Conduite** : le traitement du cancer peut être poursuivi [15]. Chez un malade traité par ipilimumab et nivolumab, puis nivolumab seul, un dermocorticoïde d'activité moyenne et la cryothérapie ont eu un effet partiel [30].
-- **Piège** : sous inhibiteur de BRAF, des lésions verruqueuses nouvelles ne sont pas forcément des kératoses séborrhéiques. Voir les fiches Thérapies ciblées : présentation et toxicités cutanées, et Toxicités cutanées des chimiothérapies.
+- **Piège** : sous inhibiteur de BRAF, des lésions verruqueuses nouvelles ne sont pas forcément des kératoses séborrhéiques. Voir les fiches Thérapies ciblées : présentation et toxicités, et Chimiothérapies : toxicités.
 
 ### Quel bilan ?
 

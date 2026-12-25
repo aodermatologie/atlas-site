@@ -188,7 +188,7 @@ Le système immunitaire détruit le nævus. La peau blanchit autour, le centre p
 - **Mélanome à halo** : 2 cas sur 475 mélanomes [32]. C'est donc **le centre** qui décide.
 - **Après 40 ans** : le collège français conseille l'exérèse si le halo est irrégulier [1].
 - **Halos multiples et soudains chez l'adulte** : dans un centre danois, la moitié de 16 patients avaient un cancer, dont 5 un mélanome [33]. Ces malades étaient très sélectionnés. Conduite : examen de toute la peau, des muqueuses, des ongles et des aires ganglionnaires. Le TEP-scanner systématique n'est pas validé [33].
-- **Sous immunothérapie** : les nævus pâlissent souvent [34]. Voir **Immunothérapies : présentation et toxicités cutanées**. Pour les taches blanches associées, voir **Vitiligo**.
+- **Sous immunothérapie** : les nævus pâlissent souvent [34]. Voir **Immunothérapies : présentation et toxicités**. Pour les taches blanches associées, voir **Vitiligo**.
 
 ### Nævus de Spitz et de Reed chez l'adulte
 
@@ -754,7 +754,7 @@ Ce décret définit l'acte esthétique comme un acte demandé à des fins **uniq
 9. **Attribuer** un changement à la grossesse, au soleil ou à un médicament sans dermoscopie.
 10. **Arrêter** un traitement utile (biothérapie, analogue du GLP-1, antithrombotique) à cause d'un nævus.
 
-Renvois : fiches Lésions pigmentées : démarche diagnostique, Mélanome, Nævus acquis de l'enfant, Nævus congénital, BAP1 (syndrome de prédisposition tumorale), Mélanonychie, Lentigines et lentiginoses, Mélanocytoses dermiques, Naevus d'Ito, Kératose séborrhéique, Carcinome basocellulaire, Cancers cutanés du transplanté d'organe, Thérapies ciblées : présentation et toxicités cutanées, Immunothérapies : présentation et toxicités cutanées, Photoprotection, prévention et dépistage cutané.
+Renvois : fiches Lésions pigmentées : démarche diagnostique, Mélanome, Nævus acquis de l'enfant, Nævus congénital, BAP1 (syndrome de prédisposition tumorale), Mélanonychie, Lentigines et lentiginoses, Mélanocytoses dermiques, Naevus d'Ito, Kératose séborrhéique, Carcinome basocellulaire, Cancers cutanés du transplanté d'organe, Thérapies ciblées : présentation et toxicités, Immunothérapies : présentation et toxicités, Photoprotection, prévention et dépistage cutané.
 
 ## Références | 99 références
 

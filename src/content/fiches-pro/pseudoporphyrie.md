@@ -308,7 +308,7 @@ Aucun essai n'existe. Tout repose sur des cas et des séries.
 | **Hydrochlorothiazide, chlortalidone** | Oui, avec le médecin traitant | Antihypertenseur d'une autre classe |
 | **Furosémide** | À discuter avec le néphrologue ou le cardiologue | Baisse de dose d'abord si l'arrêt est impossible. Le bumétanide est aussi en cause [26] |
 | **Voriconazole** | Avis pluridisciplinaire demandé par le RCP [33] | Autre antifongique, choisi par l'infectiologue ; fluconazole ou posaconazole dans la série d'enfants greffés [31]. S'il est vital, il a pu être poursuivi : photoprotection stricte et surveillance [31] |
-| **Imatinib, sunitinib, olaparib** | Jamais sans l'oncologue | Photoprotection d'abord si les lésions sont tolérables (avis de rédaction). Voir « Thérapies ciblées : présentation et toxicités cutanées » |
+| **Imatinib, sunitinib, olaparib** | Jamais sans l'oncologue | Photoprotection d'abord si les lésions sont tolérables (avis de rédaction). Voir « Thérapies ciblées : présentation et toxicités » |
 | **Tétracycline, quinolone, rétinoïde** | Oui, en général | Selon l'indication |
 
 - **Furosémide** : chez une femme de 32 ans en dialyse péritonéale, le remplacement de 500 mg par jour par de l'acide étacrynique a suffi, sans rechute à un an [35]. L'acide étacrynique n'est pas vendu en France [27].

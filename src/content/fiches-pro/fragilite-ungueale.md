@@ -165,7 +165,7 @@ La plupart de ces associations reposent sur des séries anciennes ou des avis d'
 | Chimiothérapies | Toxicité sur les cellules de la matrice en division ; onycholyse surtout sous taxanes [34] | Ongles courts, pas de faux ongles, émollient des cuticules ; gants réfrigérés sous taxanes [34] |
 | Antirétroviraux | Onychoschizie rapportée, fréquence non précisée [16] | Interrogatoire |
 
-Renvois : fiches Toxicités cutanées des chimiothérapies et Thérapies ciblées : présentation et toxicités cutanées.
+Renvois : fiches Chimiothérapies : toxicités et Thérapies ciblées : présentation et toxicités.
 
 ## Démarche diagnostique | Interroger, examiner vingt ongles, prescrire peu
 

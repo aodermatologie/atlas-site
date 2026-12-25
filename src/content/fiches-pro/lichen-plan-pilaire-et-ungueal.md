@@ -749,7 +749,7 @@ Le désir d'enfant se discute **avant** de choisir l'acitrétine : la contracept
 
 ### Cancer et immunothérapie
 
-Un LPP est décrit sous nivolumab [39]. La conduite se décide avec l'oncologue ; le traitement local vient d'abord. Voir la fiche Immunothérapies : présentation et toxicités cutanées.
+Un LPP est décrit sous nivolumab [39]. La conduite se décide avec l'oncologue ; le traitement local vient d'abord. Voir la fiche Immunothérapies : présentation et toxicités.
 
 ### Après une greffe de moelle
 

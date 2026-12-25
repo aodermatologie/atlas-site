@@ -186,7 +186,7 @@ Maladie récessive et rare du FGF23. Le phosphate sanguin est trop haut, sans in
 | **Piqûres au talon du nouveau-né** | Grains blancs remarqués vers 4 à 8 mois | Abstention. Fiche « Nodule calcifié sous-épidermique » |
 | **Pâte d'électrodes au chlorure de calcium** (électroencéphalogramme, potentiels évoqués, électromyogramme) | Plaques rouges semées de petites pierres, 1 et 5 jours après l'examen chez deux enfants [19] | Élimination spontanée en 9 et 11 semaines, sans cicatrice [19]. Prévenir le laboratoire : préférer un gel sans calcium et ne pas abraser la peau (avis rédactionnel) |
 | **Héparine calcique** (nadroparine calcique, Fraxiparine) | Nodules aux points d'injection chez cinq insuffisants rénaux au produit phosphocalcique élevé [20] | Changer pour une héparine sans calcium [20], avec le néphrologue |
-| **Anti-FGFR** (pémigatinib, erdafitinib) | Plaques douloureuses des cuisses, des jambes ou des aisselles, 10 jours à 4 mois après le début. Phosphate haut chez 10 des 11 cas publiés ; calciphylaxie chez quatre [21] | Voir ci-dessous et la fiche « Thérapies ciblées : présentation et toxicités cutanées » |
+| **Anti-FGFR** (pémigatinib, erdafitinib) | Plaques douloureuses des cuisses, des jambes ou des aisselles, 10 jours à 4 mois après le début. Phosphate haut chez 10 des 11 cas publiés ; calciphylaxie chez quatre [21] | Voir ci-dessous et la fiche « Thérapies ciblées : présentation et toxicités » |
 
 **Prévenir** : surveiller le site d'une perfusion de calcium, la diluer, préférer une voie centrale pour les fortes doses [18].
 

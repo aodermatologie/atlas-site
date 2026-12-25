@@ -93,7 +93,7 @@ Le patient coupe le coin de l'ongle pour se soulager. Il ne peut pas aller assez
 
 ### Médicaments
 
-- **Anti-EGFR et anti-MEK** : paronychie puis bourgeon qui imitent un ongle incarné, surtout aux pouces et aux gros orteils [23]. Voir **Thérapies ciblées : présentation et toxicités cutanées**.
+- **Anti-EGFR et anti-MEK** : paronychie puis bourgeon qui imitent un ongle incarné, surtout aux pouces et aux gros orteils [23]. Voir **Thérapies ciblées : présentation et toxicités**.
 - **Isotrétinoïne** : péri-onyxis et botryomycome figurent parmi les effets très rares du RCP [24]. Dans une étude de 100 patients traités, 34 avaient une anomalie d'ongle ; 4 d'entre eux un botryomycome ou une paronychie bourgeonnante (calcul), réversibles à l'arrêt [25].
 - **Réflexe utile** : plusieurs ongles atteints en même temps, relire l'ordonnance.
 

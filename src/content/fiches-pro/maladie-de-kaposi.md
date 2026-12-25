@@ -389,7 +389,7 @@ Première ligne pour l'ANRS et la recommandation européenne [8, 10]. Elle est m
 - **Formes sans VIH** : environ 80 % de réponses dans une étude française de 110 malades, autant qu'avec le paclitaxel [1, 41].
 - **Règles** : jamais moins de 10 jours entre deux cures ; compter 2 à 3 mois pour juger, puis poursuivre tant que la réponse le demande. Perfusion de 30 minutes [12]. Réponse évaluée après 3 à 6 cures [8].
 - **Cœur** : ECG et fraction d'éjection avant de commencer, puis surveillance. Dose cumulée proche de 450 mg/m² : passer aux taxanes ou vérifier la fraction d'éjection avant chaque cure [8, 12]. Compter les anthracyclines déjà reçues.
-- **Effets indésirables** : neutropénie, syndrome mains-pieds, stomatite, réaction pendant la perfusion [12]. Voir **Toxicités cutanées des chimiothérapies**.
+- **Effets indésirables** : neutropénie, syndrome mains-pieds, stomatite, réaction pendant la perfusion [12]. Voir **Chimiothérapies : toxicités**.
 - **À savoir** : le RCP contre-indique ce produit si un traitement local ou l'interféron alfa peut suffire. Il ne le recommande pas chez les malades sans rate, ni avant 18 ans [12].
 - **Remboursement** : agréée aux collectivités, service médical rendu important, mais seulement chez l'immunodéprimé par le VIH dont le Kaposi étendu ou viscéral ne répond pas complètement aux antirétroviraux [17]. La HAS cite trois situations : absence de réponse aux antirétroviraux, IRIS sévère, forme très agressive [17].
 
@@ -429,7 +429,7 @@ Première ligne pour l'ANRS et la recommandation européenne [8, 10]. Elle est m
 - **Méta-analyse de 2026** : 91 malades, 5 études sans comparateur, 61 % de réponses [88].
 - **Place en France** : après échec des chimiothérapies, sur avis de RCP et de préférence dans une cohorte. L'ANRS les classe parmi les options de dernier recours (grade C) [8].
 - **Avant de commencer** : éliminer un Castleman, un KICS ou un IRIS (avis de rédaction, compte tenu du décès signalé).
-- **Greffé** : risque majeur de rejet. À ne discuter que pour un rein, avec retour possible en dialyse [1]. Voir **Immunothérapies : présentation et toxicités cutanées**.
+- **Greffé** : risque majeur de rejet. À ne discuter que pour un rein, avec retour possible en dialyse [1]. Voir **Immunothérapies : présentation et toxicités**.
 
 ### Peu ou pas utiles
 

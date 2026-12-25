@@ -410,7 +410,7 @@ La maladie de Grover ne met pas la vie en jeu ; elle ne justifie donc pas, à el
 - **Corticoïde général** : le plus court possible sous immunothérapie. Le dupilumab est une piste d'épargne, hors AMM [45, 56].
 - **Pronostic du cancer** : aucune donnée solide ne permet de lier l'éruption à une meilleure réponse.
 
-Voir Immunothérapies : présentation et toxicités cutanées ; Thérapies ciblées : présentation et toxicités cutanées ; Toxicités cutanées des chimiothérapies.
+Voir Immunothérapies : présentation et toxicités ; Thérapies ciblées : présentation et toxicités ; Chimiothérapies : toxicités.
 
 ## Stratégie et suivi | Monter d'un palier toutes les quatre semaines, pas plus vite
 

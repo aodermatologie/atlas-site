@@ -418,7 +418,7 @@ Les doses de chimiothérapie relèvent de l'oncologue et ne sont pas données ic
 - **Preuves** : 8 cas détaillés à l'ombilic [16]. Dans une série de 101 plaies tumorales de tous sièges, l'objectif fixé a été atteint chez 84 % des malades [47].
 - **Schémas publiés à l'ombilic** : 16 Gy en 2 séances, 20 Gy en 4 ou 5 séances, 30 Gy en 10 séances avec curiethérapie, 45 Gy en 15 à 18 séances [16]. Le radiothérapeute choisit selon l'espérance de vie.
 - **Prudence** : l'ombilic n'a pas de muscle et l'intestin est juste derrière. Une fonte rapide de la tumeur peut faire craindre une perforation [16].
-- **Pansements à l'argent** : à retirer si une radiothérapie est prévue [48]. Voir la fiche « Toxicités cutanées de la radiothérapie ».
+- **Pansements à l'argent** : à retirer si une radiothérapie est prévue [48]. Voir la fiche « Radiothérapie : toxicités cutanées ».
 
 ### Électrochimiothérapie
 

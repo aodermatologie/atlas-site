@@ -166,7 +166,7 @@ Les délais vont d'un jour à plusieurs mois. Dans la base française, la média
 | **Azacitidine** | Non chiffré | Deuxième signal français [39] ; RCP : peu fréquent [41]. Elle traite aussi le VEXAS | Ne pas arrêter sans l'hématologue |
 | **Sulfaméthoxazole-triméthoprime** | Non chiffré | RCP [42] ; premier médicament décrit [2] | Arrêt définitif |
 | **Ruxolitinib** | 3 semaines à 18 mois | 6 cas, tous sur myélofibrose [48] | Corticoïde ; discuter l'arrêt |
-| **Anti-PD-1, anti-CTLA-4** | Non chiffré | 4 cas dans une revue [49] | Fiche Immunothérapies : présentation et toxicités cutanées |
+| **Anti-PD-1, anti-CTLA-4** | Non chiffré | 4 cas dans une revue [49] | Fiche Immunothérapies : présentation et toxicités |
 
 - **Pièges de l'attribution** : l'infection, la MICI ou la leucémie qui ont motivé le médicament donnent aussi un Sweet.
 - **Neutrophiles** : leur hausse manque fréquemment dans la forme médicamenteuse [19].

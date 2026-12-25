@@ -243,7 +243,7 @@ Le délai peut être long et l'ordonnance chargée : l'imputabilité est diffici
 | **Inhibiteurs calciques, bêta-bloquants, inhibiteurs de l'enzyme de conversion, statines** | Réaction interstitielle granulomateuse : plaques violacées des bras, du tronc et des cuisses [3] |
 
 - **Conduite** : l'arrêt fait en général disparaître les lésions, mais il n'est **pas automatique**. Il se décide selon la gravité, l'utilité du traitement et l'existence d'une alternative [16].
-- **Sous immunothérapie** : des granulomes ganglionnaires peuvent passer pour une progression du cancer. Biopsier avant de conclure. Voir Immunothérapies : présentation et toxicités cutanées.
+- **Sous immunothérapie** : des granulomes ganglionnaires peuvent passer pour une progression du cancer. Biopsier avant de conclure. Voir Immunothérapies : présentation et toxicités.
 
 ### Lymphomes
 

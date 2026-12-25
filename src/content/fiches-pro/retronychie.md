@@ -185,7 +185,7 @@ Ils viennent d'une étude de 43 ongles malades et de 167 ongles normaux [7].
 | **Pseudokyste mucoïde** | Bosse translucide, gouttière | Fiche **Pseudokyste mucoïde** |
 | **Désaxement congénital** | Depuis l'enfance, ongle dévié en dehors, sillons transversaux | Fiche **Pathologie unguéale de l'adulte et de l'enfant** |
 | **Arthrite, goutte** | L'articulation est gonflée, pas le repli | Avis rhumatologique |
-| **Médicament** | Plusieurs orteils ; anti-EGFR, rétinoïdes | Fiche **Thérapies ciblées : présentation et toxicités cutanées** |
+| **Médicament** | Plusieurs orteils ; anti-EGFR, rétinoïdes | Fiche **Thérapies ciblées : présentation et toxicités** |
 
 > [!ALERTE] Demander un avis spécialisé et une biopsie devant : un bourgeon qui persiste après l'avulsion ; une masse, une ulcération ou un pigment ; un ongle détruit ; une « rétronychie » d'un doigt sans traumatisme ; une récidive au même endroit malgré une chaussure adaptée.
 
@@ -338,7 +338,7 @@ L'ongle est pris sous le repli : c'est là qu'il faut le libérer. Partir du bor
 - **Grossesse et post-partum** : la lidocaïne est possible à tout terme [50] ; différer l'avulsion si la forme est bien tolérée (avis de rédaction).
 - **Diabète avec neuropathie, artériopathie** : la douleur manque et l'infection est plus grave. Palper les pouls, regarder sous l'ongle, revoir à 48 heures.
 - **Anticoagulant** : pas d'injection de corticoïde [47]. L'avulsion se discute avec le prescripteur, sans arrêt d'office.
-- **Chimiothérapie** : plusieurs ongles, taxanes. Fiche **Toxicités cutanées des chimiothérapies** ; décider avec l'oncologue.
+- **Chimiothérapie** : plusieurs ongles, taxanes. Fiche **Chimiothérapies : toxicités** ; décider avec l'oncologue.
 - **Mycose associée** : la traiter si elle est prouvée, mais ne pas en attendre la guérison de la rétronychie.
 
 ## Informer et suivre | Un an de patience

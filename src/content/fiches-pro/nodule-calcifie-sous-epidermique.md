@@ -53,7 +53,7 @@ La classification usuelle compte quatre types. Beaucoup d'auteurs ajoutent la ca
 | --- | --- | --- | --- |
 | **Dystrophique** (le plus fréquent) | Tissu abîmé avant le dépôt | Normaux | Dermatomyosite, sclérodermie, panniculites, pilomatricome, kystes, piqûres au talon (classées iatrogènes par certains [19]). Fiches « Dermatomyosite », « Sclérodermie systémique », « Nécroses de l'hypoderme » |
 | **Métastatique** | Trop de calcium ou de phosphate, peau saine au départ | Anormaux | Insuffisance rénale, hyperparathyroïdie, excès de vitamine D |
-| **Iatrogène** | Produit riche en calcium ou en phosphate | Le plus souvent normaux | Extravasation de gluconate de calcium, pâte d'électrodes [20]. Anti-FGFR : fiche « Thérapies ciblées : présentation et toxicités cutanées » |
+| **Iatrogène** | Produit riche en calcium ou en phosphate | Le plus souvent normaux | Extravasation de gluconate de calcium, pâte d'électrodes [20]. Anti-FGFR : fiche « Thérapies ciblées : présentation et toxicités » |
 | **Idiopathique** | Aucune cause trouvée | Normaux | **Nodule calcifié sous-épidermique**, forme « milia-like », calcinose du scrotum (fiche « Lésions génitales de l'homme »), calcinose tumorale à phosphate normal. Voir **Calcinoses cutanées** |
 | **Calciphylaxie** | Calcification des petits vaisseaux, nécrose | Variables | Fiche « Calciphylaxie » |
 

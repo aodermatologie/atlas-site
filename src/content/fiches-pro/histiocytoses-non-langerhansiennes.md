@@ -538,7 +538,7 @@ La triamcinolone intralésionnelle est parfois utilisée dans le Rosai-Dorfman c
 | Carcinomes épidermoïdes cutanés (vémurafénib) | Examen dermatologique avant, puis à intervalles réguliers et jusqu'à 6 mois après l'arrêt [18] |
 | Photosensibilité (surtout vémurafénib) | Vêtements couvrants, écran solaire, pas d'exposition directe [18] |
 
-L'éruption acnéiforme est l'effet cutané le plus fréquent des inhibiteurs de MEK : 27 % des 170 malades de la cohorte internationale [77]. Dans cette cohorte, 62 % ont eu un effet indésirable et 15 % ont arrêté définitivement. La prise en charge est décrite dans la fiche *Thérapies ciblées : présentation et toxicités cutanées*.
+L'éruption acnéiforme est l'effet cutané le plus fréquent des inhibiteurs de MEK : 27 % des 170 malades de la cohorte internationale [77]. Dans cette cohorte, 62 % ont eu un effet indésirable et 15 % ont arrêté définitivement. La prise en charge est décrite dans la fiche *Thérapies ciblées : présentation et toxicités*.
 
 ## Stratégie et suivi | Selon la gravité, avec des rythmes peu codifiés
 

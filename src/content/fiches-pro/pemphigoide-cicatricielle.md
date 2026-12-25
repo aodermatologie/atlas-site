@@ -791,7 +791,7 @@ Aucune série de grossesses dans cette maladie n'a été trouvée. Les règles v
 
 - **Tableau** : bouche au premier plan, début vers 3 mois [38].
 - **Forme limitée** : doxycycline et corticoïde local. L'anti-PD-1 a pu être poursuivi chez 3 malades [38].
-- **Larynx, œil, œsophage** : arrêt à discuter en urgence avec l'oncologue. Voir la fiche Immunothérapies : présentation et toxicités cutanées.
+- **Larynx, œil, œsophage** : arrêt à discuter en urgence avec l'oncologue. Voir la fiche Immunothérapies : présentation et toxicités.
 
 ### Avant une opération
 
