@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Définition, épidémiologie, histoire naturelle | Fréquente, imprévisible, réversible
 
+> [!RESUME]
+> Maladie auto-immune du follicule pileux, qui touche environ 1 % des plus de 15 ans en France. La chute, souvent brutale, va de la plaque unique à la perte de toute la pilosité. L'évolution est imprévisible. Le follicule n'est pas détruit : la repousse reste possible même après des années.
+
 La pelade est une maladie chronique à médiation immunitaire. Elle se manifeste par une chute de cheveux ou de poils non cicatricielle, de début souvent brutal, qui va de la plaque unique à la perte de toute la pilosité [2]. « Pelade », « pelade décalvante » et « alopécie areata » désignent la même maladie ; « decalvans totalis » et « universalis » sont les formes étendues à tout le cuir chevelu ou à tout le corps.
 
 ### Fréquence
@@ -77,6 +80,9 @@ Les formes totales et universelles représentaient environ 9 % des cas dans une 
 
 ## Physiopathologie | Perte du privilège immunitaire, interféron gamma, JAK-STAT
 
+> [!RESUME]
+> Le bulbe du cheveu en croissance perd sa protection immunitaire, et des lymphocytes T l'attaquent. L'interféron gamma et l'IL-15 entretiennent la réaction par la voie JAK-STAT, cible des anti-JAK. Le terrain est génétique ; un événement de vie marquant est rapporté par 24 % des patients.
+
 Le bulbe du cheveu en croissance (anagène) échappe normalement à la surveillance immunitaire. Dans la pelade, cette protection s'effondre et des lymphocytes T cytotoxiques attaquent le bulbe [24].
 
 ### Effondrement du privilège immunitaire
@@ -106,6 +112,9 @@ L'inflammation interrompt la phase anagène : la tige s'amincit à sa base et ca
 - **Médicaments.** Des pelades sont apparues sous anti-TNF (adalimumab, infliximab, étanercept) prescrits pour une autre maladie [1].
 
 ## Clinique | Plaques glabres, ophiasis, formes totales, ongles
+
+> [!RESUME]
+> Plaque ronde, glabre et lisse, à peau normale. Des cheveux en point d'exclamation au bord signent une maladie active. L'ophiasis, bande glabre le long de la lisière, est de mauvais pronostic. Examiner aussi la barbe, les sourcils, les cils et les ongles, atteints chez environ 30 % des patients. Sur peau foncée, l'érythème se voit mal.
 
 La lésion typique est une plaque ronde ou ovale, glabre et lisse, à peau normale ou à peine rosée. Les orifices folliculaires sont visibles. L'examen porte sur tout le cuir chevelu, les sourcils, les cils, la barbe, les poils du corps et les ongles [1, 2].
 
@@ -158,6 +167,9 @@ L'atteinte des ongles peut être la plus gênante pour le patient. Elle a une va
 - **Traitement.** L'immunothérapie de contact expose sur peau pigmentée à une hyperpigmentation, une hypopigmentation ou un vitiligo ; en prévenir le patient [1].
 
 ## Diagnostic | Clinique et trichoscopie, biopsie si doute
+
+> [!RESUME]
+> Clinique et trichoscopique : points jaunes, duvets courts, points noirs, cheveux en point d'exclamation. TSH et anticorps anti-TPO au diagnostic. **Squames, pustules, adénopathies ou orifices folliculaires disparus : chercher une teigne, une syphilis secondaire ou une alopécie cicatricielle**, par prélèvement mycologique, sérologie ou biopsie.
 
 Le diagnostic repose sur l'examen clinique, complété par la trichoscopie [2, 27]. Il n'existe ni critères diagnostiques validés ni biomarqueur [2].
 
@@ -221,6 +233,9 @@ La biopsie est utile dans trois cas : forme diffuse, doute avec une alopécie ci
 
 ## Évaluation de la sévérité | SALT, échelle AASc, retentissement
 
+> [!RESUME]
+> Le SALT mesure la part du cuir chevelu sans cheveux : forme sévère à partir de 50 %, seuil retenu pour le remboursement en France. Atteinte des sourcils ou des cils, extension rapide, échec de 6 mois de traitement ou retentissement psychosocial font monter d'un cran. Photographier à chaque consultation.
+
 La sévérité combine l'étendue au cuir chevelu, les autres localisations, la vitesse d'évolution et le retentissement. Le SALT seul ne suffit pas à décider d'un traitement [2, 34].
 
 ### Score SALT (Severity of Alopecia Tool)
@@ -261,6 +276,9 @@ Le consensus international ASAMI (2024) retient en plus : durée d'au moins 12 m
 
 ## Comorbidités | Thyroïde, atopie, auto-immunité, santé mentale
 
+> [!RESUME]
+> Maladies thyroïdiennes, atopie, vitiligo. Plus d'un tiers des patients ont des symptômes anxieux ou dépressifs, et le risque de tentative de suicide est augmenté : poser la question directement à chacun, quelle que soit l'étendue. Mauvais pronostic : forme étendue, début dans l'enfance, ophiasis, atteinte des ongles, atopie, épisode ancien.
+
 La pelade s'associe à des maladies atopiques, auto-immunes et psychiatriques. Dans la cohorte britannique, 37,2 % des patients avaient une maladie atopique (contre 26,7 % des témoins) et 11,5 % une maladie auto-immune (contre 7,9 %) au moment du diagnostic [35].
 
 | Comorbidité | Données | Conduite |
@@ -294,6 +312,9 @@ Le retentissement est aussi professionnel : arrêts de travail 1,6 fois plus fr�
 | Carence en fer, vaccination | Aucun effet démontré | [2] |
 
 ## Traitements locaux et procédures | Dermocorticoïdes, injections, immunothérapie de contact
+
+> [!RESUME]
+> Forme récente et limitée : abstention surveillée possible, dermocorticoïde très fort ou fort 3 mois, ou triamcinolone intralésionnelle à 2,5 à 10 mg/ml. **L'injection à la tête expose à un risque rare de cécité** : prévenir le patient, faible concentration, injection lente et sans pression ; toute baisse de vision est une urgence. Immunothérapie de contact dans les formes étendues.
 
 Les corticoïdes locaux sont le seul traitement topique fortement recommandé [11]. À part les anti-JAK oraux autorisés, les traitements de la pelade sont utilisés en France hors AMM [6, 38]. La revue Cochrane juge très incertaines les preuves d'efficacité de presque tous les traitements locaux [39].
 
@@ -365,6 +386,9 @@ Il épaissit et allonge les cheveux présents, sans agir sur la maladie : c'est 
 | Greffe de cheveux | Ne traite pas la pelade. Contre-indiquée si la pelade est active ; discutable pour une alopécie androgénétique associée après plus de 6 mois sans rechute, en prévenant du risque de réactivation [8] |
 
 ## Traitements systémiques | Bolus, méthotrexate, inhibiteurs de JAK
+
+> [!RESUME]
+> Poussée récente et étendue : bolus de corticoïdes, au mieux avant 3 mois. Forme sévère : baricitinib 4 mg/j chez l'adulte ou ritlécitinib 50 mg/j dès 12 ans. Avant un anti-JAK : facteurs cardiovasculaires, thrombose, cancer, infection, tuberculose, hémogramme, foie, rein, vaccins ; contre-indiqué pendant la grossesse. L'effet est suspensif : à l'arrêt, la plupart des patients rechutent.
 
 Un traitement général se discute dans les situations suivantes chez l'adulte [11] :
 
@@ -474,6 +498,9 @@ Depuis le 22 octobre 2026, l'ordonnance initiale hospitalière annuelle du baric
 
 ## Stratégie thérapeutique et suivi | Selon l'âge, le SALT et la vitesse d'évolution
 
+> [!RESUME]
+> Moins de 20 à 25 % du cuir chevelu : abstention, injections ou dermocorticoïde. De 20 à 49 % : les mêmes, puis bolus ou méthotrexate (hors AMM) en cas d'échec. À partir de 50 % depuis plus de 6 mois : anti-JAK. Ne pas juger avant 3 mois un traitement local, avant 6 à 9 mois un anti-JAK. Ne pas traiter est un choix légitime.
+
 Il n'existe pas de recommandation thérapeutique française publiée pour la pelade : la HAS le constatait en mars 2024 [6], et aucune n'a été retrouvée depuis. Le document de la SFD porte sur la grossesse et la procréation [38]. Le tableau ci-dessous combine la recommandation allemande de 2026, le consensus espagnol de 2026 et les avis de la HAS.
 
 | Situation | 1re intention | Alternatives ou étape suivante |
@@ -511,6 +538,9 @@ La fréquence des consultations au-delà de 9 mois n'est pas fixée par les RCP 
 > [!RETENIR] Expliquer dès le départ que les traitements sont suspensifs et que la première repousse se juge en mois : une évaluation avant 3 mois pour un traitement local, ou avant 6 à 9 mois pour un anti-JAK, expose à arrêter trop tôt.
 
 ## Situations particulières | Enfant, grossesse, sujet âgé, cancer
+
+> [!RESUME]
+> Enfant : écarter d'abord une teigne et une trichotillomanie ; dermocorticoïde ; aucun anti-JAK avant 12 ans. Grossesse : traitements locaux et UVB possibles, méthotrexate et anti-JAK contre-indiqués. À partir de 65 ans ou après un cancer : anti-JAK seulement sans alternative. Pelade sous anti-TNF : discuter un changement de classe.
 
 ### Enfant et adolescent
 
@@ -554,6 +584,9 @@ Après 65 ans, un anti-JAK ne se prescrit qu'en l'absence d'alternative : barici
 - **Pelade sous anti-TNF.** Discuter avec le prescripteur un changement de classe ; l'arrêt n'est pas imposé par une recommandation. La responsabilité du médicament repose sur des observations [1].
 
 ## Prothèses capillaires, soutien et éducation thérapeutique | Proposer d'emblée, sans attendre l'échec
+
+> [!RESUME]
+> À proposer d'emblée, sans attendre l'échec : prothèse sur ordonnance, prise en charge en totalité pour les classes I et II, et soutien psychologique. Dire que la pelade n'est ni contagieuse ni due à une carence. **Idées suicidaires, retrait brutal, déscolarisation : évaluation psychiatrique sans délai.**
 
 ### Prothèses capillaires et accessoires
 

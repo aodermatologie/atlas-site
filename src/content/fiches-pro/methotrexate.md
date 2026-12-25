@@ -45,7 +45,7 @@ misAJour: 2026-12-25
 ## Présentation | Comprimés, seringues, stylos
 
 > [!RESUME]
-> En décembre 2026, comprimés à 2,5 et 10 mg, seringues et stylos de 7,5 à 30 mg [16]. Aucune restriction de spécialité (liste I), mais le RCP réserve la prescription à un médecin qui connaît ce médicament [1, 16]. La voie sous-cutanée est mieux absorbée, surtout à partir de 15 mg [1, 17].
+> Comprimés à 2,5 et 10 mg, seringues et stylos sous-cutanés de 7,5 à 30 mg. La voie sous-cutanée est mieux absorbée, surtout à partir de 15 mg : y passer si la réponse est insuffisante ou en cas de nausées. Écrire la dose en milligrammes, jamais en millilitres. Tout médecin expérimenté peut le prescrire.
 
 ### Mécanisme
 
@@ -97,7 +97,7 @@ Le méthotrexate bloque la dihydrofolate réductase, donc la synthèse de l'ADN 
 ## Indications en dermatologie | AMM et hors AMM
 
 > [!RESUME]
-> L'AMM couvre le psoriasis de l'adulte, avec un libellé qui change selon la spécialité : modéré à sévère pour les stylos, sévère et résistant pour les autres formes [1, 2, 10, 22]. Hors AMM, les fiches de l'Atlas le citent dans près de cinquante maladies, le plus souvent à 10 à 25 mg par semaine.
+> AMM dans le psoriasis de l'adulte et, selon la spécialité, dans le rhumatisme psoriasique. Hors AMM, donc sans remboursement, il sert dans près de cinquante autres maladies, comme la dermatite atopique, le lupus cutané, la dermatomyosite ou la pemphigoïde bulleuse, le plus souvent à 10 à 25 mg par semaine.
 
 ### AMM
 
@@ -181,7 +181,7 @@ Le méthotrexate bloque la dihydrofolate réductase, donc la synthèse de l'ADN 
 ## Posologie et administration | Une prise par semaine
 
 > [!RESUME]
-> Une seule prise par semaine, toujours le même jour [1, 7]. Chez l'adulte de moins de 65 ans au rein normal, commencer à 15 mg, monter à 20 mg si besoin et rarement à 25 [5]. Le RCP est plus prudent : dose test, puis 7,5 mg [1, 9]. Dose divisée par deux entre 30 et 59 mL/min de clairance, interdit en dessous [1]. Acide folique : au moins 5 mg par semaine, un autre jour [10]. Juger à 12 à 16 semaines dans le psoriasis.
+> **Une seule prise par semaine, toujours le même jour, jamais quotidienne.** Adulte de moins de 65 ans au rein normal : 15 mg, 20 mg si besoin, rarement 25 ; le RCP demande une dose test, puis 7,5 mg. Demi-dose entre 30 et 59 mL/min de clairance, interdit en dessous. Acide folique : au moins 5 mg par semaine, un autre jour. Juger à 12-16 semaines dans le psoriasis.
 
 > [!ORDONNANCE] [Ordonnance de méthotrexate](/ordonnances/methotrexate/)
 
@@ -275,7 +275,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Contre-indications | Et précautions selon le terrain
 
 > [!RESUME]
-> Clairance < 30 mL/min, atteinte hépatique sévère, fibrose F2 ou plus, transaminases > 3 N persistantes, alcoolisme, cytopénie, infection grave ou immunodéficience, ulcère digestif ou buccal évolutif, grossesse et allaitement [1, 4]. Novatrex ajoute l'insuffisance respiratoire chronique [10]. Associations interdites : triméthoprime, probénécide, acitrétine, vaccins vivants [10].
+> Clairance < 30 mL/min, atteinte hépatique sévère, fibrose F2 ou plus, transaminases > 3 N persistantes, alcoolisme, cytopénie, infection grave, immunodéficience, ulcère digestif ou buccal évolutif, grossesse, allaitement. Stéatose, obésité et diabète n'en sont pas, mais demandent un FIB-4 avant de commencer. Pour l'alcool, l'abstinence est la consigne la plus sûre.
 
 | Source | Contre-indications |
 | --- | --- |
@@ -315,7 +315,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Bilan avant traitement
 
 > [!RESUME]
-> Hémogramme, transaminases, GGT, bilirubine, albumine, créatinine, hépatites B et C, VIH, radiographie du thorax et test de grossesse [1, 4, 5, 10]. FIB-4 après 50 ans ou si le foie est à risque [4]. IGRA si le risque de tuberculose est réel ou si une biothérapie est prévue [1, 11]. Contraception, vaccins, information sur la prise hebdomadaire [4, 6, 7].
+> Hémogramme, transaminases, GGT, bilirubine, albumine, créatinine, hépatites B et C, VIH, radiographie du thorax, test de grossesse. FIB-4 après 50 ans ou si le foie est à risque. IGRA si le risque de tuberculose est réel ou avant une biothérapie. Vérifier aussi la contraception, les vaccins, les autres médicaments et la bonne compréhension de la prise hebdomadaire.
 
 > [!ORDONNANCE] [Ordonnance du bilan initial](/ordonnances/methotrexate-bilan-initial/)
 
@@ -341,7 +341,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Surveillance | Biologie, foie, poumon
 
 > [!RESUME]
-> Hémogramme, transaminases et créatinine à 2, 4, 8 et 12 semaines, puis tous les 3 mois, et 2 semaines après chaque hausse de dose : c'est la synthèse des textes français, européen et britannique [4, 5, 11]. Le RCP est plus serré les premiers mois [1]. Agir devant des leucocytes < 3 G/L, des neutrophiles < 1 G/L, des plaquettes < 100 G/L ou des transaminases à plus de 2 à 3 fois la valeur de départ [5]. Toux sèche, essoufflement ou fièvre : arrêter et explorer [1].
+> Hémogramme, transaminases et créatinine à 2, 4, 8 et 12 semaines, puis tous les 3 mois, et 2 semaines après chaque hausse de dose. Réagir si leucocytes < 3 G/L, neutrophiles < 1 G/L, plaquettes < 100 G/L, ou transaminases au-delà de 2 à 3 fois la valeur de départ. **Toux sèche, essoufflement ou fièvre : arrêter et explorer.**
 
 > [!ORDONNANCE] [Ordonnance de surveillance](/ordonnances/methotrexate-surveillance/)
 
@@ -403,7 +403,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Effets indésirables
 
 > [!RESUME]
-> Les plus fréquents sont digestifs et hépatiques ; les plus graves sont l'aplasie, la pneumopathie, les infections et la nécrose cutanée [1]. Dans un essai contre placebo de 4 786 personnes, une pancytopénie est survenue chez 0,54 % et une pneumopathie possible chez 0,3 % des patients traités en 2 ans environ [40, 41]. Signes à apprendre au patient : fièvre, maux de gorge, aphtes, diarrhée, vomissements, éruption, saignements, grande fatigue, toux sèche [1, 7].
+> Fréquents : nausées et hausse des transaminases. Graves : aplasie, pneumopathie, infections, nécrose cutanée. **Des plaques de psoriasis qui s'érodent signent une intoxication, pas une poussée.** Devant des nausées, vérifier la prise unique et l'acide folique, puis passer à la voie sous-cutanée.
 
 | Organe | Fréquence | Ce qu'il faut savoir | Conduite |
 | --- | --- | --- | --- |
@@ -420,6 +420,8 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 | **Rein** | Peu fréquent [1] | Rare à faible dose ; moins d'accidents rénaux que sous placebo dans l'essai américain [43] | Chercher une autre cause |
 | **Os** | Rare [1] | Fracture de fatigue | Imagerie si douleur de la jambe ou du pied |
 | **Fertilité** | Règles irrégulières, baisse des spermatozoïdes [1, 6] | Réversibles à l'arrêt | Voir « Grossesse » |
+
+Dans un essai contre placebo de 4 786 personnes, une pancytopénie est survenue chez 0,54 % et une pneumopathie possible chez 0,3 % des patients traités en 2 ans environ [40, 41].
 
 ### Nausées : que faire, dans l'ordre
 
@@ -451,7 +453,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Interactions
 
 > [!RESUME]
-> Quatre associations sont interdites : triméthoprime (dont le cotrimoxazole), probénécide, acitrétine et vaccins vivants [10, 12]. Au-delà de 20 mg par semaine, l'aspirine à dose antalgique est aussi contre-indiquée ; les AINS et les inhibiteurs de la pompe à protons sont déconseillés [10, 51]. Pénicillines, ciprofloxacine et protoxyde d'azote : déconseillés à toute dose [10].
+> **Jamais avec le triméthoprime (dont le cotrimoxazole), le probénécide, l'acitrétine ou un vaccin vivant.** Pénicillines, ciprofloxacine et protoxyde d'azote : déconseillés à toute dose. Au-delà de 20 mg par semaine, aspirine antalgique contre-indiquée, AINS et inhibiteurs de la pompe à protons déconseillés. Contre la douleur, préférer le paracétamol.
 
 | Médicament | Niveau en France | Risque et conduite |
 | --- | --- | --- |
@@ -481,7 +483,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Vaccins et chirurgie | Et infection, voyage
 
 > [!RESUME]
-> Vaccins inactivés permis et recommandés : grippe et Covid-19 chaque année, pneumocoque, zona recombinant dès 18 ans [4, 54, 55]. Suspendre le méthotrexate 1 à 2 semaines après un vaccin inactivé améliore la réponse, si la maladie le permet [4, 56, 57]. Vaccins vivants contre-indiqués [1]. Ne pas arrêter pour une chirurgie courante ; suspendre en cas d'infection sévère [4, 11].
+> Vaccins inactivés recommandés : grippe et Covid-19 chaque automne, pneumocoque, zona recombinant ; suspendre 1 à 2 semaines après l'injection améliore la réponse, si la maladie le permet. Vaccins vivants contre-indiqués. Ne pas arrêter pour une chirurgie courante. Suspendre en cas d'infection sévère ; sauter la prise en cas de diarrhée ou de vomissements.
 
 ### Vaccins
 
@@ -519,7 +521,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Grossesse, allaitement et paternité
 
 > [!RESUME]
-> Contre-indiqué pendant la grossesse : 42,5 % de fausses couches et 6,6 % de malformations majeures après une exposition à faible dose [1, 61]. Les sources divergent sur le délai après l'arrêt : dès la fin du traitement pour le CRAT, 24 heures pour les recommandations françaises, 1 à 3 mois à l'étranger, 6 mois dans le RCP [1, 4, 6]. Chez l'homme, le CRAT, la SFD et l'EULAR autorisent la poursuite à 25 mg par semaine au plus ; le RCP demande 3 mois de contraception après l'arrêt [1, 6, 62].
+> **Contre-indiqué pendant la grossesse : fausses couches et malformations.** Après l'arrêt, le RCP demande 6 mois de contraception ; le CRAT et la SFD admettent une conception dès le cycle suivant. Chez l'homme, poursuite admise à 25 mg par semaine au plus. Grossesse découverte sous traitement : arrêter le jour même, acide folique 5 mg par jour, appeler le CRAT.
 
 | Source | Femme : délai avant conception | Allaitement | Homme |
 | --- | --- | --- | --- |
@@ -533,6 +535,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ### Chez la femme
 
 - **Risque** : malformations du crâne, de la face, des membres et du cœur. Aucune dose n'est sûre [6].
+- **Fréquence** : après une exposition à faible dose, 42,5 % de fausses couches et 6,6 % de malformations majeures [1, 61].
 - **Preuve du délai court** : 136 grossesses commencées après l'arrêt, dans les 3 mois, n'avaient pas plus de fausses couches (14,4 %) ni de malformations (3,5 %) que les témoins [6, 61].
 - **Position de la fiche (à valider)** : pendant le traitement, contraception efficace pour toutes. Sans projet, garder la durée du RCP, 6 mois. **Avec un projet** : arrêter, donner de l'acide folique, attendre la fin du cycle en cours et expliquer l'écart avec la notice. Conception plus précoce, mais après l'arrêt : rassurer [6].
 - **Rein altéré** : élimination plus lente, donc délai plus long, à décider avec un centre de tératovigilance.
@@ -559,7 +562,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Surdosage | Erreurs de prise et antidote
 
 > [!RESUME]
-> Le surdosage vient presque toujours d'une prise quotidienne au lieu d'hebdomadaire ; il peut tuer [7, 8]. Aucun seuil ne rassure : appeler le 15 ou un centre antipoison dès l'erreur connue, sans attendre de signe. L'antidote est l'acide folinique (folinate de calcium), le plus tôt possible, et non l'acide folique [10].
+> **Presque toujours une prise quotidienne au lieu d'hebdomadaire ; il peut tuer.** Dès l'erreur connue, sans attendre de signe : arrêter, appeler le 15 ou un centre antipoison, hémogramme et créatinine le jour même. L'antidote est l'acide folinique, le plus tôt possible, et non l'acide folique. Premiers signes : aphtes, diarrhée, vomissements, fièvre.
 
 > [!ALERTE] **Prise quotidienne, double dose ou aphtes avec fièvre chez un patient traité : c'est une urgence.** Arrêter le méthotrexate. Appeler le **15** ou un centre antipoison (numéro national **01 45 42 59 59**) [63]. Hémogramme, créatinine et transaminases le jour même. Ne pas attendre les signes, ni le dosage sanguin, pour donner l'acide folinique.
 
@@ -596,7 +599,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Usage intralésionnel | Hors AMM
 
 > [!RESUME]
-> Hors AMM. Dans le kératoacanthome, 70 à 92 % de guérisons dans de petites séries, après une biopsie [67, 68]. Dans le psoriasis de l'ongle, efficacité proche de la triamcinolone [69]. Une aplasie est possible après une ou deux injections : mêmes contre-indications et même bilan que la voie générale [67, 70].
+> Hors AMM. Kératoacanthome : 70 à 92 % de guérisons dans de petites séries, après une biopsie. Psoriasis de l'ongle : efficacité proche de celle de la triamcinolone. Une aplasie est possible après une ou deux injections : mêmes contre-indications et même bilan que par voie générale.
 
 | Lésion | Dose publiée | Résultat |
 | --- | --- | --- |
@@ -611,7 +614,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Erreurs à éviter
 
 > [!RESUME]
-> Les plus graves : une prise quotidienne, le cotrimoxazole, la dose non revue quand le rein baisse, l'hépatite B oubliée [7, 10, 12].
+> Les plus graves : une prise quotidienne, le cotrimoxazole, la dose non revue quand le rein baisse, l'hépatite B oubliée. Autres pièges : dose écrite en millilitres, comprimés à 2,5 et 10 mg mélangés, aphtes pris pour un herpès, toux sèche prise pour une bronchite.
 
 | Erreur | Conséquence |
 | --- | --- |
@@ -631,7 +634,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 ## Information du patient | Ce qu'il faut dire, questions fréquentes
 
 > [!RESUME]
-> Trois messages : une prise par semaine, le même jour ; pas d'anti-inflammatoire ni d'antibiotique sans demander ; consulter le jour même en cas d'aphtes, de fièvre, de saignement ou d'essoufflement [7].
+> Trois messages : une prise par semaine, le même jour ; pas d'anti-inflammatoire ni d'antibiotique sans demander ; consulter le jour même en cas d'aphtes, de fièvre, de saignement ou d'essoufflement. Prise oubliée : ne pas doubler la suivante. Deux prises dans la même semaine : appeler le 15 ou un centre antipoison.
 
 - **Ma prise** : le ……… (jour), une seule fois par semaine. Je la note sur ma carte ou mon téléphone [7].
 - **Mon acide folique** : le lendemain, pas le même jour.

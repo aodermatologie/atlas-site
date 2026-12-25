@@ -45,6 +45,9 @@ misAJour: 2026-12-17
 
 ## Définition, épidémiologie, histoire naturelle | Fréquente, liée à l'âge, progressive
 
+> [!RESUME]
+> Première cause d'alopécie dans les deux sexes, non cicatricielle, progressive, liée à l'âge : environ 50 à 60 % des hommes à 50 ans, 29 à 42 % des femmes après 70 ans. Les cheveux s'affinent peu à peu en duvet. Sans traitement, la chute continue ; à l'arrêt du traitement, elle reprend.
+
 L'AAG est une alopécie non cicatricielle, progressive, de topographie caractéristique, liée à la transformation des cheveux terminaux en cheveux fins de type duvet (vellus) [1]. Elle survient à tout âge après la puberté et sa fréquence augmente avec l'âge [1]. Chez la femme, le groupe AE-PCOS recommande le terme « female pattern hair loss » (FPHL) plutôt qu'« alopécie androgénétique », car l'atteinte survient souvent avec des androgènes normaux [2].
 
 ### Fréquence
@@ -78,6 +81,9 @@ L'AAG est moins fréquente et moins sévère chez les Asiatiques, les Amérindie
 
 ## Physiopathologie | Miniaturisation folliculaire, DHT et polygénisme
 
+> [!RESUME]
+> Le follicule se miniaturise et sa phase de croissance raccourcit. Chez l'homme, la dihydrotestostérone, produite par la 5α-réductase, est en cause, sur un terrain très génétique. Chez la femme, le rôle des androgènes est moins net.
+
 ### Cycle pilaire et miniaturisation
 
 - Trois anomalies du cycle pilaire caractérisent l'AAG : raccourcissement progressif de la phase anagène, allongement de la phase de latence après la chute du cheveu télogène (kénogène), et miniaturisation du follicule. Les cheveux terminaux deviennent de plus en plus fins et courts, jusqu'à des cheveux de type vellus [1, 21].
@@ -106,6 +112,9 @@ L'AAG est moins fréquente et moins sévère chez les Asiatiques, les Amérindie
 Le tabagisme, les ultraviolets et les polluants sont évoqués comme facteurs aggravants, sans preuve causale ; le syndrome métabolique est associé à l'AAG (voir Comorbidités) [5, 12].
 
 ## Clinique | Golfes et vertex chez l'homme, raie centrale chez la femme
+
+> [!RESUME]
+> Homme : golfes et vertex. Femme : élargissement de la raie centrale, lisière frontale conservée. Ni inflammation ni cicatrice : prurit, douleur ou érythème orientent vers une alopécie cicatricielle. Chez la femme, chercher hirsutisme, acné et troubles du cycle ; d'ascendance africaine, écarter une alopécie cicatricielle du vertex.
 
 L'AAG associe une raréfaction progressive des cheveux et une diminution de leur diamètre, sans signe inflammatoire ni cicatriciel, dans une topographie caractéristique ; une raréfaction diffuse pariétale et occipitale peut s'y ajouter [1]. Le cuir chevelu est normal, en dehors d'une dermatite séborrhéique fréquemment associée [1].
 
@@ -149,6 +158,9 @@ L'AAG associe une raréfaction progressive des cheveux et une diminution de leur
 - L'association entre AAG et syndrome métabolique est plus forte chez les patients d'origine africaine dans une méta-analyse [12].
 
 ## Diagnostic | Clinique, trichoscopie, bilan hormonal ciblé chez la femme
+
+> [!RESUME]
+> Clinique. En cas de doute, la trichoscopie montre des cheveux de diamètres inégaux, surtout en région frontale. Aucun bilan chez l'homme. Chez la femme, androgènes seulement si des signes d'hyperandrogénie existent, TSH si la chute est diffuse. **Une hyperandrogénie récente, sévère ou qui s'aggrave fait chercher une tumeur ovarienne ou surrénalienne.**
 
 Le diagnostic est clinique : alopécie non cicatricielle de topographie typique. L'examen comprend un test de traction et l'examen des poils et des ongles pour éliminer un effluvium télogène diffus, une pelade ou une alopécie cicatricielle [1]. Les examens complémentaires ne servent qu'en cas de doute diagnostique ou de point d'appel [1, 30].
 
@@ -219,6 +231,9 @@ En pratique :
 
 ## Évaluation de la sévérité | Échelles cliniques et photographies standardisées
 
+> [!RESUME]
+> Hamilton-Norwood, de I à VII, chez l'homme ; Ludwig ou Sinclair chez la femme. En pratique, noter le stade et reprendre les mêmes photographies à chaque évaluation. L'objectif est d'abord de stopper la progression, puis d'obtenir une repousse.
+
 Il n'existe pas de définition universelle de la sévérité ; les échelles de topographie décrivent le stade mais reflètent mal l'évolution sous traitement [1]. En pratique, on combine un stade clinique et des photographies standardisées répétées.
 
 ### Échelle de Hamilton-Norwood (homme)
@@ -260,6 +275,9 @@ La classification BASP (Lee, 2007, 2 213 patients coréens) décrit la forme de 
 
 ## Comorbidités | Syndrome métabolique, risque cardiovasculaire, SOPK
 
+> [!RESUME]
+> Chez l'homme, association au syndrome métabolique et à la maladie coronarienne : vérifier poids, tour de taille, pression artérielle et autres facteurs de risque, surtout si l'alopécie est précoce. Chez la femme, penser au syndrome des ovaires polykystiques. Évaluer le retentissement ; chercher une dysmorphophobie avant tout geste esthétique.
+
 L'AAG est associée au syndrome métabolique et à la maladie coronarienne, avec une relation dose-effet selon la sévérité de l'alopécie [11, 12]. Aucune recommandation ne fixe de dépistage systématique ; une méta-analyse de 2022 conseille de rechercher les facteurs de risque métaboliques [12].
 
 | Comorbidité | Données | Conduite pratique |
@@ -272,6 +290,9 @@ L'AAG est associée au syndrome métabolique et à la maladie coronarienne, avec
 | Retentissement psychologique | Atteinte de l'estime de soi, dépression ; détresse plus forte chez la femme [1] | Évaluer le retentissement ; rechercher une dysmorphophobie avant tout geste esthétique [1] |
 
 ## Traitements locaux et procédures | Minoxidil d'abord, puis gestes en complément
+
+> [!RESUME]
+> Minoxidil topique d'abord : 5 % deux fois par jour chez l'homme, 2 % deux fois par jour chez la femme. Prévenir d'une chute passagère dans les 8 premières semaines. Contre-indiqué pendant la grossesse et l'allaitement ; protéger les nourrissons du contact avec la peau traitée. La greffe améliore durablement, sans arrêter l'évolution : l'associer à un traitement médical.
 
 ### Minoxidil topique
 
@@ -358,6 +379,9 @@ Preuves insuffisantes ; pas de recommandation [1].
 Poudres ou fibres capillaires, sprays colorés, coupes adaptées, compléments capillaires et perruques peuvent améliorer l'apparence quel que soit le stade ; ils s'associent sans difficulté aux traitements.
 
 ## Traitements systémiques | Finastéride, dutastéride, minoxidil oral, antiandrogènes
+
+> [!RESUME]
+> Finastéride 1 mg, homme seulement : l'ANSM juge son rapport bénéfice/risque défavorable, et une attestation d'information signée est obligatoire chaque année. **Changement d'humeur ou idée suicidaire : arrêt et consultation urgente (3114).** Minoxidil oral à faible dose, hors AMM : 1,25 mg/j chez la femme, 2,5 mg/j chez l'homme. Femme avec hyperandrogénie : spironolactone (hors AMM), sous contraception.
 
 ### Finastéride oral 1 mg (homme)
 
@@ -452,6 +476,9 @@ Aucune recommandation pour ou contre les compléments (acides gras, acides amin�
 
 ## Stratégie thérapeutique et suivi | Paliers selon le sexe, le stade et l'hyperandrogénie
 
+> [!RESUME]
+> Homme et femme : minoxidil topique en première intention. Si la réponse reste insuffisante : chez l'homme, finastéride après information, ou minoxidil oral ; chez la femme, minoxidil oral ou spironolactone. Pas de conclusion avant 6 mois. Sous finastéride, interroger sur l'humeur et la sexualité tous les 3 à 6 mois.
+
 Le traitement vise d'abord à stopper la progression, puis à obtenir une repousse ; il doit être poursuivi pour garder son effet [1]. La recommandation européenne (2018) place le minoxidil topique et le finastéride 1 mg au même niveau chez l'homme [1]. En France, l'ANSM juge le rapport bénéfice/risque du finastéride 1 mg défavorable dans l'AAG : il ne se prescrit qu'après une information détaillée, avec l'attestation annuelle [6, 7]. Dans ce contexte, le minoxidil est en pratique le premier choix dans les deux sexes.
 
 | Situation | 1re intention | Alternatives et compléments |
@@ -479,6 +506,9 @@ Le traitement vise d'abord à stopper la progression, puis à obtenir une repous
 
 ## Situations particulières | Grossesse, adolescent, projet d'enfant, sujet âgé
 
+> [!RESUME]
+> Grossesse et allaitement : pas de minoxidil, ni topique ni oral. Femme sous antiandrogène : contraception efficace obligatoire. Homme avec projet d'enfant : en parler avant le finastéride. Avant 18 ans : finastéride et minoxidil topique hors AMM. Sous finastéride : ne pas donner son sang.
+
 | Situation | Conduite |
 | --- | --- |
 | Grossesse et allaitement | Minoxidil topique et oral contre-indiqués [1, 8]. Finastéride et dutastéride contre-indiqués ; une femme enceinte ou susceptible de l'être ne doit pas manipuler de comprimés de finastéride cassés ou écrasés (risque d'anomalie des organes génitaux d'un fœtus masculin) [50]. Antiandrogènes contre-indiqués [1]. Le finastéride présent dans le sperme est en quantité très faible : pas de risque connu pour une partenaire enceinte, préservatif non nécessaire [1] |
@@ -491,6 +521,9 @@ Le traitement vise d'abord à stopper la progression, puis à obtenir une repous
 | Don du sang | Les hommes traités par finastéride ne doivent pas donner leur sang [1] |
 
 ## Éducation thérapeutique et prévention | Attentes réalistes et observance
+
+> [!RESUME]
+> Les traitements freinent sans guérir, et la repousse est partielle : le dire avant de commencer. Appliquer le minoxidil sur cuir chevelu sec, au moins 2 heures avant le coucher, puis se laver les mains. Se méfier des produits vendus en ligne. Proposer camouflage et soutien.
 
 - **Expliquer la maladie** : alopécie génétique, progressive, non dangereuse ; les traitements freinent l'évolution et ne guérissent pas [1].
 - **Fixer des attentes réalistes** : l'objectif premier est la stabilisation ; la repousse est partielle. Les déceptions et l'information insuffisante sur la durée du traitement et les effets indésirables sont les principales causes de mauvaise observance [1].
