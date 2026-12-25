@@ -38,7 +38,7 @@ test('nettoyage : repasser ne change rien', () => {
 });
 
 test('nettoyage : lieu et métier signalés à l’écran, masqués avant l’envoi au modèle', () => {
-  const n = nettoie('maçon, plaques des mains, habite à Rennes');
+  const n = nettoie('maçon, plaques des mains, habite à Trifouillis');
   assert.equal(n.doute.length, 2);
   assert.equal(sansDoute(n), '[métier], plaques des mains, habite à [lieu]'.replace(/^./, (c) => c.toUpperCase()));
 });
@@ -331,4 +331,17 @@ test('nettoyage : l\'âge d\'un adulte devient une tranche, celui d\'un enfant r
   assert.match(t('Homme né le 12/03/1952, bulles'), /^Homme 70-79 ans|^Homme 80-89 ans/);
   assert.match(t('Patiente née en 1952'), /(70-79|80-89) ans/);
   assert.equal(t(t('H58 né en 1968')), t('H58 né en 1968'));
+});
+
+test('nettoyage : une ville devient sa région ou son pays, les origines restent', () => {
+  const t = (q) => nettoie(q).t;
+  assert.equal(t('Habite à Marseille, nodules'), "Habite à [Provence-Alpes-Côte d'Azur], nodules");
+  assert.equal(t('Retour de Dakar, ulcère'), 'Retour de [Sénégal], ulcère');
+  assert.equal(t("Originaire d'Alger, vit à Vannes"), "Originaire d'[Algérie], vit à [Bretagne]");
+  for (const q of ["Originaire d'Algérie, papules", 'Né au Mali, vit en Bretagne', "D'origine maghrébine, phototype V", "Bouton d'Alep, traitement", 'Classification de Vienne', 'Plaques sur Tours de bras']) {
+    assert.equal(t(q), q);
+    assert.deepEqual(nettoie(q).doute, []);
+  }
+  assert.equal(t('Habite 12 rue des Lilas, 13005 Marseille'), "Habite à [Provence-Alpes-Côte d'Azur]");
+  assert.equal(t(t('Habite à Marseille')), t('Habite à Marseille'));
 });

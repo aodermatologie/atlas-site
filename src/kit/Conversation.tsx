@@ -2,7 +2,7 @@
    Aucune conversation n'est conservée par le site. */
 import * as React from 'react';
 import { IconeEnvoyer } from './icones';
-import { AvatarLupus } from './Lupus';
+import { IconeLupus } from './Lupus';
 
 export function BulleQuestion({ children }: { children: React.ReactNode }) {
   return <p className="aod-bulle">{children}</p>;
@@ -22,13 +22,12 @@ export function CarteSource({ numero, source }: { numero: number; source: Source
   );
 }
 
-/** Réponse de Lupus : texte structuré (titres h3, paragraphes, listes), renvois [1] [2] vers les sources, actions. */
+/** Réponse de Lupus : texte structuré (titres h3, paragraphes, listes), renvois [1] [2] vers les sources, actions.
+    Le texte est aligné à gauche ; un petit loup en noir et blanc la signe, en dessous. */
 export function ReponseLupus({ children, sources = [], actions }: { children: React.ReactNode; sources?: Source[]; actions?: React.ReactNode }) {
   return (
     <article className="aod-reponse" aria-label="Réponse de Lupus">
-      <AvatarLupus />
       <div className="aod-reponse__corps">
-        <span className="aod-reponse__nom">Lupus</span>
         {children}
         {sources.length > 0 && (
           <div className="aod-sources">
@@ -38,6 +37,7 @@ export function ReponseLupus({ children, sources = [], actions }: { children: Re
         )}
         {actions && <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>{actions}</div>}
       </div>
+      <span className="aod-reponse__signe"><IconeLupus taille={18} variante="neutre" /></span>
     </article>
   );
 }

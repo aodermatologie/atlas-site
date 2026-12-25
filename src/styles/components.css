@@ -315,10 +315,11 @@
 /* ============ Conversation (Lupus) ============ */
 .aod-fil { display: flex; flex-direction: column; gap: 24px; }
 .aod-bulle { align-self: flex-end; max-width: 82%; margin: 0; padding: 12px 16px; border-radius: 16px 16px 4px 16px; background: var(--aod-surface-beige); font-size: 16px; line-height: 1.5; }
-.aod-reponse { display: flex; gap: 12px; }
+.aod-reponse { display: flex; flex-direction: column; gap: 12px; }
+.aod-reponse__signe { display: block; line-height: 0; }
+.aod-reponse__signe svg { filter: grayscale(1) contrast(1.3); }
 .aod-avatar { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%; background: var(--aod-action-clair); display: flex; align-items: center; justify-content: center; }
 .aod-reponse__corps { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.6; }
-.aod-reponse__nom { min-height: 30px; display: flex; align-items: center; font-size: var(--aod-t-legende); font-weight: 600; }
 .aod-reponse__corps h3 { margin: 4px 0 0; font-family: var(--aod-font-titre); font-size: 18px; font-weight: 500; }
 .aod-reponse__corps p { margin: 0; }
 .aod-reponse__corps ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }

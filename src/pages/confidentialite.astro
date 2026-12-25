@@ -28,7 +28,7 @@ import Page from '../layouts/Page.astro';
     <h2>Lupus, l'assistant</h2>
     <p>Ces règles s'appliquent dès que Lupus est ouvert, essai compris. N'indiquez jamais à Lupus de donnée permettant d'identifier un patient.</p>
     <ul>
-      <li>Votre navigateur retire d'abord ce qu'il reconnaît : noms, dates, téléphones, numéros, hôpitaux, âge exact d'un adulte. Ce tri ne repère pas tout.</li>
+      <li>Votre navigateur retire d'abord ce qu'il reconnaît : noms, dates, téléphones, numéros, adresses, hôpitaux. L'âge exact d'un adulte devient une tranche d'âge, une ville devient sa région ou son pays. Ce tri ne repère pas tout.</li>
       <li>Le message nettoyé est lu par notre serveur, puis peut être transmis à notre service de recherche et à un modèle de langage, celui d'Anthropic (États-Unis), qui choisit la fiche à ouvrir. <span class="aod-a-completer">[À compléter : durée de conservation chez le fournisseur, base légale et encadrement du transfert hors de l'Union européenne]</span></li>
       <li>Atlas ne conserve ni les questions ni les réponses. La discussion disparaît quand vous quittez la page.</li>
       <li>Pour limiter les abus, le serveur garde l'adresse IP en mémoire 10 minutes au plus, sans l'écrire sur disque.</li>
