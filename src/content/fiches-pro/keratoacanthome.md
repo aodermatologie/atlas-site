@@ -438,7 +438,7 @@ Il n'existe pas de calendrier validé pour le kératoacanthome.
 - **Expliquer le doute** : la lésion guérit presque toujours, mais elle ressemble à un cancer de la peau ; l'enlever est le moyen le plus sûr de savoir.
 - **Consulter vite** si une boule grossit en quelques semaines, même sur une cicatrice ou un tatouage.
 - **En cas d'attente ou d'injections** : photographier la lésion chaque semaine ; revenir sans délai si elle grandit, saigne ou fait mal.
-- **Sous méthotrexate intralésionnel** : signaler fièvre, aphtes, bleus, essoufflement ; ne pas prendre de cotrimoxazole ni d'anti-inflammatoire sans avis.
+- **Sous méthotrexate intralésionnel** : signaler fièvre, aphtes, bleus, essoufflement ; jamais de cotrimoxazole ; pas d'anti-inflammatoire sans avis.
 - **Photoprotection, arrêt du tabac, auto-examen** : les facteurs de risque sont ceux des autres carcinomes cutanés [2]. Voir Kératoses actiniques et Carcinome épidermoïde cutané.
 - **Parler de sa famille** : plusieurs lésions semblables chez des parents, ou des cancers du côlon ou de l'endomètre, sont à signaler au dermatologue.
 

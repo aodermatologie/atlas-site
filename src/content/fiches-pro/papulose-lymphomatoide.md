@@ -405,7 +405,7 @@ Un traitement général se discute devant des poussées fréquentes, des cicatri
 - **Après l'arrêt** : rechute chez 63 % des malades [2]. Prévoir une baisse progressive, et des fenêtres sans traitement.
 - **Foie** : fibrose débutante chez 5 des 10 malades explorés, tous traités plus de 3 ans [74]. Une cirrhose peut exister avec des transaminases normales : évaluation non invasive du foie [12].
 
-> [!PRECAUTION] **Méthotrexate** : une seule prise par semaine, jour écrit en toutes lettres sur l'ordonnance. Une prise quotidienne par erreur peut être mortelle. Contre-indications : clairance de la créatinine inférieure à 30 mL/min, alcoolisme, insuffisance hépatique, cytopénie, immunodéficience, infection sévère ou par le VIH, grossesse, allaitement, vaccin vivant. Demi-dose entre 30 et 59 mL/min. Éviter le triméthoprime-sulfaméthoxazole [12]. Aphtes, diarrhée, fièvre ou saignement : arrêter et faire un hémogramme en urgence. Prise quotidienne ou double dose : appeler le 15 ou un centre antipoison sans attendre de signe, car aucun seuil ne rassure.
+> [!PRECAUTION] **Méthotrexate** : une seule prise par semaine, jour écrit en toutes lettres sur l'ordonnance. Une prise quotidienne par erreur peut être mortelle. Contre-indications : clairance de la créatinine inférieure à 30 mL/min, alcoolisme, insuffisance hépatique, cytopénie, immunodéficience, infection sévère ou par le VIH, grossesse, allaitement, vaccin vivant. Demi-dose entre 30 et 59 mL/min. Triméthoprime-sulfaméthoxazole contre-indiqué [12]. Aphtes, diarrhée, fièvre ou saignement : arrêter et faire un hémogramme en urgence. Prise quotidienne ou double dose : appeler le 15 ou un centre antipoison sans attendre de signe, car aucun seuil ne rassure.
 
 | Moment | Examens [12] |
 |---|---|

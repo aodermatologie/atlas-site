@@ -467,7 +467,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Méthotrexate
 
 > [!RESUME]
-> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Cotrimoxazole : déconseillé jusqu'à 20 mg par semaine, contre-indiqué au-delà \[77\]. Surveillance : hémogramme, transaminases, créatinine \[24\].
+> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Cotrimoxazole : contre-indiqué à toute dose selon les RCP ; l'ANSM le déconseillait en 2023 jusqu'à 20 mg par semaine et le contre-indiquait au-delà \[77\]. Détail : [Méthotrexate](/pathologies/methotrexate#detaillee). Surveillance : hémogramme, transaminases, créatinine \[24\].
 
 > [!FICHE] [Méthotrexate](/pathologies/methotrexate)
 
@@ -687,7 +687,7 @@ Compléments des recommandations françaises 2025 \[11\] :
 
 | Traitement | Surveillance | Réagir si |
 | --- | --- | --- |
-| Méthotrexate | Hémogramme, transaminases, créatinine : avant, à 2 semaines, toutes les 4 semaines pendant 2 mois, puis tous les 3 mois \[24\]. Fibrose hépatique chez les patients à risque : FIB-4, score de fibrose NAFLD ou APRI \[11\] | Leucocytes < 3 G/L, neutrophiles < 1 G/L, plaquettes < 100 G/L : réduire ou arrêter. Transaminases > 2-3 fois la valeur initiale : explorer, réduire ou arrêter \[24\] |
+| Méthotrexate | Hémogramme, transaminases, créatinine : avant, à 2 et 4 semaines, puis tous les 3 mois \[11\]. EuroGuiDerm : hémogramme seul à 2 semaines, puis les trois toutes les 4 semaines pendant 2 mois, puis tous les 3 mois \[24\]. Fibrose hépatique chez les patients à risque : FIB-4, score de fibrose NAFLD ou APRI \[11\] | Leucocytes < 3 G/L, neutrophiles < 1 G/L, plaquettes < 100 G/L : réduire ou arrêter. Transaminases > 2-3 fois la valeur initiale : explorer, réduire ou arrêter \[24\] |
 | Ciclosporine | Pression artérielle ; hémogramme, transaminases, ionogramme, créatinine, uricémie à S8, S12, S16, puis toutes les 4 à 8 semaines ; lipides ; clairance si créatinine nettement élevée ou traitement de plus d'un an \[24\] | Hypertension, hausse de la créatinine. Surveiller la peau (carcinomes) après l'arrêt \[24\] |
 | Acitrétine | Transaminases : avant, toutes les 2 semaines pendant 2 mois, puis tous les 3 mois. Cholestérol et triglycérides : avant, à 1 mois, puis tous les 3 mois. Test de grossesse mensuel, puis tous les 1 à 3 mois pendant 3 ans après l'arrêt \[52\] | Transaminases qui ne se normalisent pas, hypertriglycéridémie persistante, signes de pancréatite : arrêt \[52\] |
 | Aprémilast | Poids, humeur \[10, 11\] | Dépression, idées suicidaires : arrêt \[11\] |

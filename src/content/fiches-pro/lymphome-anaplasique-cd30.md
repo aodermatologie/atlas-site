@@ -434,7 +434,7 @@ Un traitement général s'adresse aux lésions multifocales, aux récidives mult
 - **Statut** : **hors AMM**. Les indications françaises sont rhumatologiques, dermatologiques (psoriasis) et, selon la spécialité, la maladie de Crohn ou la leucémie lymphoblastique [73].
 - **Niveau de preuve** : petites séries rétrospectives.
 
-> [!PRECAUTION] **Méthotrexate** : une seule prise par semaine, jour écrit sur l'ordonnance. Une prise quotidienne par erreur peut être mortelle. Contre-indications : clairance de la créatinine inférieure à 30 mL/min, alcoolisme, insuffisance hépatique, cytopénie, immunodéficience, infection sévère ou par le VIH, grossesse, allaitement, vaccin vivant. Demi-dose entre 30 et 59 mL/min. Hémogramme, foie et rein chaque semaine pendant 2 semaines, puis toutes les 2 semaines pendant 1 mois, puis tous les mois pendant 6 mois, puis tous les 3 mois. Éviter le triméthoprime-sulfaméthoxazole [73].
+> [!PRECAUTION] **Méthotrexate** : une seule prise par semaine, jour écrit sur l'ordonnance. Une prise quotidienne par erreur peut être mortelle. Contre-indications : clairance de la créatinine inférieure à 30 mL/min, alcoolisme, insuffisance hépatique, cytopénie, immunodéficience, infection sévère ou par le VIH, grossesse, allaitement, vaccin vivant. Demi-dose entre 30 et 59 mL/min. Hémogramme, foie et rein chaque semaine pendant 2 semaines, puis toutes les 2 semaines pendant 1 mois, puis tous les mois pendant 6 mois, puis tous les 3 mois. Triméthoprime-sulfaméthoxazole contre-indiqué [73].
 
 ### Brentuximab védotine
 
