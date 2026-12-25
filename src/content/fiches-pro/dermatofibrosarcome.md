@@ -356,7 +356,7 @@ L'imatinib, inhibiteur de la tyrosine kinase du récepteur du PDGF, est le seul 
 
 ### Imatinib : dose et surveillance
 
-- **Dose** : le RCP retient 800 mg par jour chez l'adulte [7]. La recommandation européenne 2024 débute à 400 mg par jour, avec augmentation à 600-800 mg selon la réponse [1]. Une revue systématique de 152 patients ne trouve pas de différence de réponse entre 400 et 800 mg (67,5 % contre 67,1 %) [46].
+- **Dose** : le RCP actuel de Glivec part de 400 mg par jour chez l'adulte, 800 mg si la réponse est insuffisante ; celui d'un générique écrit encore 800 mg d'emblée [7] (voir [Thérapies ciblées](/pathologies/therapies-ciblees#detaillee)). La recommandation européenne 2024 débute à 400 mg par jour, avec augmentation à 600-800 mg selon la réponse [1]. Une revue systématique de 152 patients ne trouve pas de différence de réponse entre 400 et 800 mg (67,5 % contre 67,1 %) [46].
 - **Avant de débuter** : fusion *COL1A1::PDGFB* prouvée, recherchée sur la partie fibrosarcomateuse s'il y en a une [1] ; sérologie de l'hépatite B (risque de réactivation) ; NFS, bilan hépatique, poids ; recherche d'une cardiopathie ou d'une insuffisance rénale ; interactions CYP3A4 ; contraception efficace [7].
 - **Pendant** : NFS, bilan hépatique et pesée réguliers, photoprotection (phototoxicité) [7].
 - **Adaptation à 800 mg/j** : arrêt si neutrophiles < 1 × 10⁹/L ou plaquettes < 50 × 10⁹/L, puis reprise à 600 mg après correction, et à 400 mg en cas de nouvelle cytopénie. Arrêt si bilirubine > 3 fois ou transaminases > 5 fois la limite supérieure de la normale, puis reprise à 600 mg [7].
