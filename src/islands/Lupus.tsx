@@ -18,6 +18,7 @@ type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: stri
 type Reponse = {
   voie: 'detresse' | 'urgence' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
+  corrections?: { ecrit: string; lu: string }[];
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
@@ -162,6 +163,7 @@ function Corps({ t, r, onAutreSujet, onEcarter, onRetirer }: { t: Tour; r: Repon
   const entete = (
     <>
       {r.ote.length > 0 && !t.envoi.ecartees.length && <p className="aod-lupus-gris">J’ai retiré {liste(r.ote)} avant de chercher.</p>}
+      {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
       {r.suite && (
         <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}
           <button type="button" className="aod-lupus-lien" onClick={onAutreSujet}>C’est un autre sujet</button>

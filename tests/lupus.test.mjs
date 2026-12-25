@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { composeContexte } from '../src/lib/lupus/cas.mjs';
 import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
+import { cle, Ecriture } from '../src/lib/lupus/ecriture.mjs';
 import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
 import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
@@ -267,4 +268,32 @@ test('repérage : une fiche est reconnue par son nom courant, pas seulement par 
   const r = new Reperage({ fiches: { k: { nom: 'Kaposi (maladie ou sarcome de)' }, kj: { nom: 'Kaposi-Juliusberg (syndrome de)' } }, aVenir: {}, alias: {}, medicaments: { tableau: {}, autres: {} } });
   assert.deepEqual(r.maladiesDe('sarcome de kaposi').fiches, ['k']);
   assert.deepEqual(r.maladiesDe('syndrome de kaposi-juliusberg').fiches, ['kj']);
+});
+
+const ecriture = () => new Ecriture({
+  textes: ['prurit enfant enfant et traitement traitement'], maladies: ['psoriasis', 'syphilis', 'pemphigoide bulleuse', 'gale'],
+  medicaments: new Map([['valaciclovir', 'Valaciclovir'], ['valganciclovir', 'valganciclovir'], ['ivermectine', 'Ivermectine'], ['prednisone', 'Prednisone'], ['prednisolone', 'prednisolone'], ['methotrexate', 'Méthotrexate']]),
+  abreviations: { maladies: { PB: ['pemphigoïde bulleuse', 'maj'], HS: ['hidradénite suppurée'], LP: ['lichen plan', 'maj', 'sans médicament'] }, courantes: { TTT: 'traitement' } },
+});
+
+test('écriture : fautes de frappe et abréviations comprises, et montrées', () => {
+  const e = ecriture();
+  assert.equal(cle('siphilis'), cle('syphilis'));
+  assert.deepEqual(e.lit('psoriazis enfant'), { t: 'psoriasis enfant', corrections: [{ ecrit: 'psoriazis', lu: 'psoriasis' }] });
+  assert.equal(e.lit('galle ttt').t, 'gale traitement');
+  assert.equal(e.lit('PB traitement').t, 'pemphigoïde bulleuse traitement');
+  assert.equal(e.lit('pb traitement').t, 'pb traitement'); // « pb » : problème
+  assert.equal(e.lit('hs traitement').t, 'hidradénite suppurée traitement');
+  assert.equal(e.lit('methotrexate LP').t, 'methotrexate LP'); // libération prolongée
+});
+
+test('écriture : un médicament n\'est jamais pris pour un autre', () => {
+  const e = ecriture();
+  assert.equal(e.lit('valganciclovir').t, 'valganciclovir');
+  assert.equal(e.lit('metotrexate').t, 'methotrexate');
+  assert.equal(e.lit('ivermec').t, 'ivermectine');
+  assert.equal(e.lit('predniso').t, 'predniso'); // deux suites possibles
+  const r = new Reperage({ fiches: {}, aVenir: {}, alias: {}, medicaments: { tableau: { valaciclovir: ['Valaciclovir'] }, autres: { valganciclovir: 'valganciclovir' } } });
+  assert.deepEqual(r.moleculesDe('dose valganciclovir'), []);
+  assert.equal(r.autreMedicament('dose valganciclovir').molecule, 'valganciclovir');
 });
