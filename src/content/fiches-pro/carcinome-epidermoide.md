@@ -32,6 +32,9 @@ misAJour: 2026-12-23
 
 ## Définition et épidémiologie
 
+> [!RESUME]
+> Tumeur maligne des kératinocytes, deuxième cancer de la peau. Environ 34 nouveaux cas pour 100 000 habitants par an en France, surtout après 70 ans. Guérison dans plus de 90 % des cas à 5 ans ; environ 2 % de métastases. La forme in situ s'appelle maladie de Bowen.
+
 Le carcinome épidermoïde cutané (CEC), ou carcinome spinocellulaire, est une tumeur maligne des kératinocytes à différenciation malpighienne, distincte du carcinome basocellulaire. Il naît le plus souvent sur une peau photo-exposée, sur une kératose actinique ou de novo ; plus rarement sur une maladie de Bowen, une cicatrice, une ulcération ou une inflammation chronique \[5\].
 
 ### Terminologie
@@ -60,6 +63,9 @@ Le carcinome épidermoïde cutané (CEC), ou carcinome spinocellulaire, est une 
 - **Un poids collectif réel** : chaque cas a un bon pronostic, mais la fréquence de la maladie rend le nombre total de décès élevé \[9\].
 
 ## Physiopathologie et facteurs de risque
+
+> [!RESUME]
+> La cause principale est l'exposition cumulée aux ultraviolets, sur une peau claire. Le risque augmente aussi avec une greffe d'organe, une LLC, le VIH, une cicatrice ou une inflammation chronique, et certains médicaments : immunosuppresseurs, hydrochlorothiazide, voriconazole, anti-BRAF. Chez tout patient, examiner toute la peau et palper les aires ganglionnaires.
 
 Le CEC résulte surtout de l'accumulation, dans les kératinocytes, de lésions de l'ADN induites par les UV \[10\].
 
@@ -99,6 +105,9 @@ Le CEC résulte surtout de l'accumulation, dans les kératinocytes, de lésions 
 
 ## Lésions précurseurs et formes in situ
 
+> [!RESUME]
+> Kératose actinique : transformation rare, moins de 1 sur 1 000 par an. Maladie de Bowen : plaque squameuse bien limitée, risque d'invasion de 3 à 5 % ; biopsie avant tout traitement non chirurgical. Kératoacanthome : nodule cratériforme qui grandit en quelques semaines ; exérèse complète plutôt que surveillance, car il imite un carcinome.
+
 Les kératoses actiniques et la maladie de Bowen précèdent une partie des CEC ; le kératoacanthome en est le principal diagnostic frontière \[5\].
 
 ### Kératoses actiniques
@@ -133,6 +142,9 @@ Les kératoses actiniques et la maladie de Bowen précèdent une partie des CEC 
 - **Conduite** : exérèse complète plutôt que surveillance. Exérèse carcinologique si la lésion est atypique (infiltration profonde, ulcération centrale, absence de régression). Éviter tout traitement qui empêche le contrôle histologique \[5\].
 
 ## Clinique
+
+> [!RESUME]
+> Lésion kératosique ou ulcérée, indurée, qui grandit sur une peau exposée : tête, cou, avant-bras, dos des mains. Signes d'alerte : douleur ou paresthésies, lésion fixée, adénopathie, diamètre > 20 mm, siège à la lèvre, à l'oreille ou à la tempe. Mesurer la lésion avant tout geste. Sur peau foncée, examiner aussi les jambes, les cicatrices et la région anogénitale.
 
 Le CEC typique est une lésion kératosique ou ulcérée, indurée, qui grandit sur une peau photo-exposée de la tête, du cou, des avant-bras ou du dos des mains \[1, 9\].
 
@@ -181,6 +193,9 @@ Le CEC typique est une lésion kératosique ou ulcérée, indurée, qui grandit 
 
 ## Diagnostic
 
+> [!RESUME]
+> Histologique, sur une biopsie assez profonde ou sur la pièce d'exérèse. Exérèse d'emblée possible pour une lésion typique et facile à enlever. Le compte rendu précise ce qui classe le risque : épaisseur, niveau d'invasion, différenciation, sous-type, engainement périnerveux, invasion lymphatique ou vasculaire, marges.
+
 Le diagnostic est histologique, sur biopsie ou sur pièce d'exérèse \[5, 9\].
 
 ### Biopsie
@@ -227,6 +242,9 @@ Le compte rendu doit permettre de classer le CEC selon son risque \[1\].
 | Lymphoprolifération CD30+ | Hyperplasie épidermique pseudo-infiltrante, grands lymphocytes atypiques | \[15\] |
 
 ## Facteurs pronostiques et classifications
+
+> [!RESUME]
+> Classer d'emblée en faible risque ou risque plus élevé ; un seul critère suffit : diamètre > 20 mm ; lèvre, oreille ou tempe ; épaisseur > 6 mm ou invasion au-delà de l'hypoderme ; engainement périnerveux ; forme peu différenciée ou desmoplasique ; emboles ; immunodépression ; marges envahies. Ce classement fixe les marges, le bilan et le suivi.
 
 Le premier geste est de classer le CEC commun en faible risque ou risque plus élevé : cette distinction fixe les marges, le bilan et le suivi \[1, 4\].
 
@@ -316,6 +334,9 @@ Le test d'expression de 40 gènes peut compléter l'évaluation de certains CEC 
 
 ## Bilan d'extension
 
+> [!RESUME]
+> Faible risque : examen clinique seul. Risque plus élevé : échographie des aires de drainage ou scanner, et discussion en RCP. IRM si une extension périnerveuse est suspectée, scanner ou IRM pour l'os. Le ganglion sentinelle n'est pas un standard.
+
 Le bilan dépend du risque : examen clinique seul pour un CEC à faible risque, imagerie ganglionnaire dès qu'un facteur de risque est présent \[1, 5\].
 
 | Situation | Bilan | Source |
@@ -342,6 +363,9 @@ Le bilan dépend du risque : examen clinique seul pour un CEC à faible risque, 
 - **Patient âgé** : évaluation oncogériatrique avant un traitement lourd \[5\].
 
 ## Chirurgie
+
+> [!RESUME]
+> Premier traitement de toute forme opérable, avec contrôle des marges : 5 mm à faible risque, 6 à 10 mm sinon. Marquer les limites avant d'injecter l'anesthésique. Marges envahies : reprise dès que possible, sans lambeau avant la confirmation histologique. Ni curetage, ni cryothérapie, ni laser sur une forme invasive. Curage si l'atteinte ganglionnaire est résécable.
 
 L'exérèse avec contrôle histologique des marges est le traitement de première intention de tout CEC opérable ; l'objectif est une exérèse complète (R0) confirmée par l'histologie (grade A) \[4\].
 
@@ -385,6 +409,9 @@ L'exérèse avec contrôle histologique des marges est le traitement de premièr
 
 ## Radiothérapie et autres traitements locaux
 
+> [!RESUME]
+> La radiothérapie remplace une chirurgie impossible ou mutilante. Elle complète aussi une exérèse incomplète qu'on ne peut reprendre, et un curage cervical. Elle est contre-indiquée dans les génodermatoses prédisposantes. Électrochimiothérapie : option palliative. Injections intralésionnelles : pas en routine.
+
 La radiothérapie est l'alternative à la chirurgie quand celle-ci est impossible ou mutilante ; elle complète aussi la chirurgie dans certaines situations \[4, 5\].
 
 ### Radiothérapie exclusive
@@ -417,6 +444,9 @@ La radiothérapie est l'alternative à la chirurgie quand celle-ci est impossibl
 - **Place** : pas en routine ; à discuter en RCP au cas par cas \[4\].
 
 ## Formes avancées et traitements systémiques
+
+> [!RESUME]
+> Décision en RCP, obligatoire. Première ligne : un anti-PD-1. Le cémiplimab, 350 mg toutes les 3 semaines, est le seul autorisé en Europe et donne 47,2 % de réponses. Ensuite : cétuximab (hors AMM) ou chimiothérapie à base de platine. Après chirurgie et radiothérapie d'une forme à haut risque de récidive, discuter le cémiplimab adjuvant.
 
 Les anti-PD-1 sont le traitement de première ligne des CEC localement avancés ou métastatiques qui ne relèvent ni de la chirurgie ni de la radiothérapie curatives \[4\].
 
@@ -475,11 +505,17 @@ Les anti-PD-1 sont le traitement de première ligne des CEC localement avancés 
 
 ## Stratégie thérapeutique
 
+> [!RESUME]
+> Faible risque : exérèse simple. Dès un facteur de risque : imagerie ganglionnaire et RCP.
+
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 668" role="img" aria-label="Chirurgie d’abord ; anti-PD-1 quand le CEC n’est plus curable localement" font-size="13"><defs><marker id="cec-cec-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--aod-case-bordure)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--aod-texte)">Chirurgie d’abord ; anti-PD-1 quand le CEC n’est plus curable localement</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"><path d="M368 108V132" marker-end="url(#cec-cec-arrow)"></path><path d="M368 216V244"></path><path d="M104 244H456"></path><path d="M104 244V268" marker-end="url(#cec-cec-arrow)"></path><path d="M280 244V268" marker-end="url(#cec-cec-arrow)"></path><path d="M456 244V268" marker-end="url(#cec-cec-arrow)"></path><path d="M518 174H632V268" marker-end="url(#cec-cec-arrow)"></path><path d="M104 340V364" marker-end="url(#cec-cec-arrow)"></path><path d="M104 436V460" marker-end="url(#cec-cec-arrow)"></path><path d="M280 340V364" marker-end="url(#cec-cec-arrow)"></path><path d="M280 436V460" marker-end="url(#cec-cec-arrow)"></path><path d="M280 548V572" marker-end="url(#cec-cec-arrow)"></path><path d="M456 340V364" marker-end="url(#cec-cec-arrow)"></path><path d="M456 436V460" marker-end="url(#cec-cec-arrow)"></path><path d="M632 340V364" marker-end="url(#cec-cec-arrow)"></path><path d="M632 436V460" marker-end="url(#cec-cec-arrow)"></path></g><g><rect x="188" y="52" width="360" height="56" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="368" y="76" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">CEC invasif confirmé</text><text x="368" y="92" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">Examen de toute la peau, palpation des ganglions</text></g><g><polygon points="218,174 368,132 518,174 368,216" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></polygon><text x="368" y="170" text-anchor="middle" fill="var(--aod-texte)">Curable par chirurgie</text><text x="368" y="186" text-anchor="middle" fill="var(--aod-texte)">ou radiothérapie ?</text></g><text x="376" y="236" font-size="11.5" fill="var(--aod-texte-2)">oui</text><text x="575" y="166" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">non</text><g><rect x="24" y="268" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="104" y="292" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Faible risque</text><text x="104" y="308" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">Aucune imagerie</text></g><g><rect x="24" y="364" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="104" y="388" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Exérèse</text><text x="104" y="404" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">marge 5 mm (4 à 6)</text><text x="104" y="420" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">contrôle histologique</text></g><g><rect x="24" y="460" width="160" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="104" y="484" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Suivi annuel</text><text x="104" y="500" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">dépister les nouveaux</text><text x="104" y="516" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">cancers cutanés</text></g><g><rect x="200" y="268" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="280" y="292" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Risque plus élevé</text><text x="280" y="308" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">au moins 1 facteur</text><text x="280" y="324" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">de risque EADO</text></g><g><rect x="200" y="364" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="280" y="388" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Bilan et RCP</text><text x="280" y="404" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">échographie</text><text x="280" y="420" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">ganglionnaire</text></g><g><rect x="200" y="460" width="160" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="280" y="484" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Exérèse 6 à 10 mm</text><text x="280" y="500" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">ou marges contrôlées</text><text x="280" y="516" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">RT si inopérable</text></g><g><rect x="200" y="572" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="280" y="596" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Marges envahies</text><text x="280" y="612" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">reprise, sinon</text><text x="280" y="628" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">radiothérapie</text></g><g><rect x="376" y="268" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="456" y="292" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Ganglions envahis</text><text x="456" y="308" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">résécables</text></g><g><rect x="376" y="364" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="456" y="388" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Curage</text><text x="456" y="404" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">et radiothérapie</text><text x="456" y="420" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">adjuvante</text></g><g><rect x="376" y="460" width="160" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="456" y="484" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Haut risque</text><text x="456" y="500" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">de récidive (C-POST)</text><text x="456" y="516" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">cémiplimab adjuvant</text><text x="456" y="532" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">discuté en RCP</text></g><g><rect x="552" y="268" width="160" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="632" y="292" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">CEC non curable</text><text x="632" y="308" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">localement avancé</text><text x="632" y="324" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">ou métastatique</text></g><g><rect x="552" y="364" width="160" height="72" rx="8" fill="var(--aod-action)" fill-opacity="0.12" stroke="var(--aod-action)" stroke-width="2"></rect><text x="632" y="388" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Anti-PD-1</text><text x="632" y="404" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">cémiplimab,</text><text x="632" y="420" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">décision en RCP</text></g><g><rect x="552" y="460" width="160" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="632" y="484" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Échec</text><text x="632" y="500" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">essai, cétuximab</text><text x="632" y="516" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">± anti-PD-1,</text><text x="632" y="532" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">chimiothérapie</text></g></svg></div></figure>
 
 Un CEC à faible risque relève d'une exérèse simple ; tout facteur de risque impose une imagerie ganglionnaire et une RCP. Un traitement néoadjuvant, hors AMM, peut se discuter en RCP pour un CEC résécable de stade II à IV. D'après \[1, 4, 5, 8, 24\].
 
 ## Situations particulières
+
+> [!RESUME]
+> Greffé : carcinomes plus nombreux et plus agressifs ; examen au moins une fois par an, photoprotection, acitrétine, immunosuppression revue avec l'équipe de greffe. Un anti-PD-1 expose alors au rejet. Biopsier toute ulcération qui ne guérit pas sur une cicatrice, un ulcère ou une radiodermite. Patient fragile : évaluation oncogériatrique.
 
 Chez le greffé et l'immunodéprimé, les CEC sont plus nombreux et plus agressifs : la prévention repose sur la photoprotection, l'adaptation de l'immunosuppression et l'acitrétine \[1, 3, 9\].
 
@@ -545,6 +581,9 @@ Chez le greffé et l'immunodéprimé, les CEC sont plus nombreux et plus agressi
 - **Épidermolyse bulleuse dystrophique récessive** : CEC agressifs, première cause de décès \[9\].
 
 ## Carcinomes épidermoïdes du pénis et de la vulve
+
+> [!RESUME]
+> Souvent pris pour une inflammation banale. **Biopsier toute lésion qui persiste, s'épaissit, s'ulcère ou saigne, avant tout 5-fluorouracile ou laser.** Deux voies : HPV, ou lichen scléreux et lichen plan. Palper les deux aines et adresser tôt à une équipe experte, avant toute exérèse. Traiter le lichen scléreux au long cours, c'est prévenir.
 
 Ces cancers rares se voient et se palpent, mais ils passent souvent pour une inflammation banale. Dans une étude allemande, le cancer de la vulve était reconnu avec 186 à 328 jours de retard en moyenne, surtout pour cette raison \[30\]. Toute lésion génitale qui persiste se biopsie \[30, 31\].
 
@@ -724,6 +763,9 @@ Ulcère aigu, syphilis, herpès : voir **Lésions génitales de l'homme** et **L
 
 ## Suivi et prévention
 
+> [!RESUME]
+> Faible risque : examen tous les 12 mois pendant 2 ans. Risque plus élevé : examen et échographie ganglionnaire tous les 3 à 6 mois pendant 2 ans, puis examen annuel jusqu'à la 5e année. Un patient sur deux fait un autre cancer cutané dans les 5 ans : photoprotection et auto-examen pour tous.
+
 Le suivi cherche les récidives, surtout dans les 2 premières années, et les nouveaux cancers cutanés, qui touchent un patient sur deux dans les 5 ans \[4, 5\].
 
 ### Calendrier de suivi
@@ -762,6 +804,9 @@ Le suivi cherche les récidives, surtout dans les 2 premières années, et les n
 - **Voriconazole** au long cours, **anti-BRAF** en monothérapie : facteurs de risque à connaître \[1, 9\].
 
 ## Éducation du patient
+
+> [!RESUME]
+> La plupart des carcinomes guérissent par la chirurgie, mais un autre cancer cutané survient souvent. Surveiller sa peau, se protéger du soleil toute l'année, palper les ganglions du côté traité. Consulter sans attendre devant une lésion qui grandit, saigne ou fait mal, ou une croûte qui ne guérit pas en quelques semaines.
 
 Le patient doit savoir que la plupart des CEC guérissent par la chirurgie, mais qu'un autre cancer cutané survient souvent : l'auto-examen et la photoprotection sont son rôle \[1, 5\].
 
