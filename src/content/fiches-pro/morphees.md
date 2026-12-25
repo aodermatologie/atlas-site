@@ -442,7 +442,7 @@ Synthèse des recommandations EDF 2017, SHARE 2019 et S2k allemande 2024 [7, 11,
 ### Grossesse et allaitement
 
 - Dans une série de 10 patientes, la maladie est restée stable chez 7 et s'est réactivée chez 3 ; une seule a eu besoin d'un immunosuppresseur [55].
-- Le méthotrexate et le mycophénolate sont contre-indiqués. Ils s'arrêtent respectivement au moins 6 mois et 6 semaines avant la conception chez la femme [44].
+- Le méthotrexate et le mycophénolate sont contre-indiqués. Ils s'arrêtent avant la conception chez la femme : au moins 6 mois pour le méthotrexate et 6 semaines pour le mycophénolate selon cette source [44] ; pour ce dernier, le RCP de novembre 2026 demande désormais 6 mois (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)).
 - Les dermocorticoïdes et les UVB à spectre étroit sont les options à discuter en premier pendant la grossesse ; aucune étude dédiée à la morphée n'a été retrouvée.
 
 ### Sein irradié
