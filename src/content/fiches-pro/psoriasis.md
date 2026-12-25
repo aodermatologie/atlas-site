@@ -678,7 +678,7 @@ D'après la fiche du groupe Psoriasis de la SFD, qui vaut pour toute biothérapi
 Compléments des recommandations françaises 2025 \[11\] :
 
 - **Tuberculose latente** : la traiter avant (isoniazide et rifampicine pendant 3 mois, commencés au moins 3 semaines avant l'immunosuppression) ; rester vigilant jusqu'à 6 mois après l'arrêt. Si ce traitement est contre-indiqué : anti-IL-17 ou anti-IL-23.
-- **VHB** : chez le patient anti-HBc positif et AgHBs négatif, transaminases au moins tous les 3 mois (surveillance inutile sous acitrétine).
+- **VHB** : chez le patient anti-HBc positif et AgHBs négatif, transaminases au moins tous les 3 mois (surveillance inutile sous acitrétine) ; la HAS et l'EASL demandent l'ADN viral tous les 3 mois (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)).
 - **VHC** : adresser à l'hépatologue.
 - **VIH** : optimiser le traitement antirétroviral jusqu'à charge virale indétectable ; ensuite même algorithme que sans VIH, sauf le deucravacitinib, avec le spécialiste.
 - **Vaccins** : grippe et pneumocoque recommandés sous traitement immunosuppresseur (la recommandation ne vise pas l'acitrétine ni l'aprémilast). Avant un vaccin vivant : suspendre le biomédicament ou le deucravacitinib pendant 2 à 3 demi-vies, le méthotrexate 2 à 4 semaines ; reprendre 2 à 4 semaines après.

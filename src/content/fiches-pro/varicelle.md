@@ -288,7 +288,7 @@ Chez l'enfant immunocompétent, le traitement est uniquement symptomatique : ant
 
 ### Prurit
 
-- Antihistaminiques H1 sédatifs (hydroxyzine, dexchlorphéniramine), en respectant les âges et contre-indications de l'AMM [4, 12].
+- Antihistaminiques H1 sédatifs, quelques nuits, en respectant les âges et contre-indications de l'AMM [4, 12] : hydroxyzine en sirop dès 30 mois, 2 mg/kg/j au plus jusqu'à 40 kg ; dexchlorphéniramine dès 6 ans. Voir [Antihistaminiques](/pathologies/antihistaminiques#detaillee).
 - Ongles propres et coupés court pour limiter le grattage et les surinfections [4, 12].
 
 ### Soins locaux

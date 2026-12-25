@@ -358,7 +358,7 @@ Aucun traitement n'a fait la preuve de son efficacité dans un essai randomisé 
 | --- | --- | --- | --- |
 | Colchicine | 0,5 à 1 mg/j [3] ; IgAV de l'adulte : 1 mg/j, puis 1,5 mg/j après 1 semaine si nécessaire, pendant 6 mois [7] | Un essai randomisé (41 patients) négatif ; séries ouvertes ; avis d'experts [3, 7, 13] | Hors AMM (AMM : goutte, autres accès microcristallins, maladie périodique, maladie de Behçet, péricardite) [60] |
 | Dapsone | 50 à 200 mg/j [3] ; IgAV : 1 à 2 mg/kg/j (50 à 150 mg/j) après dosage de la G6PD [7] | Petites séries ; avis d'experts [3, 7] | Vascularites non citées nommément ; AMM dans « certaines dermatoses à médiation neutrophilique » [61] |
-| Hydroxychloroquine | 200 à 400 mg/j [3] | Séries (vascularite urticarienne) [42, 62] | Non vérifié |
+| Hydroxychloroquine | 200 à 400 mg/j [3] | Séries (vascularite urticarienne) [42, 62] | Hors AMM |
 | Prednisone | 0,5 mg/kg/j sur quelques jours (IgAV cutanée avec bulles hémorragiques) à 0,5-1 mg/kg/j (formes sévères) [3, 7] | Séries, avis d'experts | — |
 | Azathioprine | 1 à 2 mg/kg/j (activité TPMT normale) [3] | Série de 6 VLC cutanées chroniques (5 améliorées) [63] | AMM : vascularites systémiques sévères ; hors AMM si la peau est seule atteinte (fiche « Périartérite noueuse cutanée ») |
 | Méthotrexate | 0,2 à 0,3 mg/kg/semaine, avec acide folique [3] | Séries | Non vérifié |

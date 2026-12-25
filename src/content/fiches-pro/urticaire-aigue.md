@@ -280,13 +280,13 @@ L'urticaire aiguë guérissant spontanément en quelques jours, le traitement vi
 | DCI (exemple de spécialité) | Formes | Âge minimal (RCP France) | Posologie (urticaire) |
 | --- | --- | --- | --- |
 | Desloratadine (Aerius et génériques) | Solution buvable 0,5 mg/ml ; comprimé 5 mg | Plus de 1 an | 1-5 ans : 1,25 mg (2,5 ml) ; 6-11 ans : 2,5 mg (5 ml) ; 12 ans et plus : 5 mg, une prise par jour |
-| Cétirizine (Zyrtec, Virlix) | Gouttes 10 mg/ml ; comprimé 10 mg | 2 ans | 2-6 ans : 2,5 mg (5 gouttes) 2 fois par jour ; 6-12 ans : 5 mg 2 fois par jour ; plus de 12 ans : 10 mg 1 fois par jour. Indication libellée « urticaire chronique idiopathique » |
+| Cétirizine (Zyrtec en gouttes, génériques en comprimés) | Gouttes 10 mg/ml ; comprimé 10 mg | 2 ans | 2-6 ans : 2,5 mg (5 gouttes) 2 fois par jour ; 6-12 ans : 5 mg 2 fois par jour ; plus de 12 ans : 10 mg 1 fois par jour. Indication libellée « urticaire chronique idiopathique » |
 | Bilastine (Bilaska, Inorial) | Comprimés orodispersibles 10 mg, comprimés 20 mg (solution buvable : arrêt de commercialisation déclaré le 25/10/2026) | 2 ans et 15 kg | 2-11 ans et au moins 15 kg : 10 mg ; plus de 12 ans : 20 mg ; à jeun (1 heure avant ou 2 heures après un repas) |
 | Lévocétirizine (Xyzall) | Comprimé 5 mg | 6 ans | 5 mg 1 fois par jour |
 | Ébastine (Kestin) | Comprimé 10 mg, lyophilisat 10 mg | Plus de 12 ans | 10 mg 1 fois par jour |
 | Fexofénadine (Telfast) | Comprimé 180 mg | Plus de 12 ans | 180 mg 1 fois par jour ; indication libellée « prurit au cours de l'urticaire chronique » |
 | Rupatadine (Wystamm) | Comprimé 10 mg | 12 ans | 10 mg 1 fois par jour |
-| Loratadine (Clarityne), mizolastine (Mizollen) | Comprimés | 6 ans (loratadine), 12 ans (mizolastine) | Selon RCP |
+| Loratadine (génériques), mizolastine (Mizollen) | Comprimés | 6 ans (loratadine), 12 ans (mizolastine) | Selon RCP |
 
 Sources : RCP de la base de données publique des médicaments consultés le 19 décembre 2026 [13] ; loratadine et mizolastine d'après l'annexe 8 du document du Centre de preuves de la SFD (2019) [24].
 

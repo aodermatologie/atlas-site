@@ -275,7 +275,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 
 - **Tuberculose latente** : commencer son traitement avant l'inhibiteur de JAK. Les RCP de l'abrocitinib et du ritlécitinib l'exigent ; les autres demandent de l'envisager [14, 15, 16, 17]. La rifampicine fait chuter l'exposition à l'upadacitinib, à l'abrocitinib et au povorcitinib : choisir avec l'infectiologue un schéma sans rifampicine, ou terminer la cure avant [14, 16, 18].
 - **Hépatite B** : sans prophylaxie, la réactivation touche environ 40 % des porteurs de l'antigène HBs, et 1 à 4 % des malades sans antigène HBs mais avec un anticorps anti-HBc, selon la classe de traitement [60]. Avis hépatologique dans le premier cas ; surveillance de l'ADN dans le second [15, 16].
-- Le détail commun à tous les traitements de ce type sera dans la fiche « Avant un immunosuppresseur : bilan, vaccins, prévention » (à venir).
+- Le détail commun à tous les traitements de ce type : [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee).
 
 ### Vaccins
 
@@ -397,7 +397,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 
 - **Méthotrexate** : l'association vient de la rhumatologie. Dans la dermatite atopique, elle n'a pas été étudiée ; EuroGuiDerm la juge connue par l'expérience de la polyarthrite [12]. Dans le rhumatisme psoriasique, le tofacitinib se prescrit avec lui [26]. Voir la fiche [Méthotrexate](/pathologies/methotrexate#detaillee).
 - **Corticoïdes oraux** : une cure courte reste possible en relais ; au long cours, ils ajoutent un risque de perforation digestive [14, 15].
-- **Photothérapie** : pas d'interdiction ; compter les séances et examiner la peau. Le RCP du ruxolitinib crème ne se prononce pas sur les UVB [2].
+- **Photothérapie** : pas d'interdiction dans les RCP. S'abstenir dans la dermatite atopique ; à l'étude dans le vitiligo (avis de rédaction). Compter les séances et examiner la peau. Voir [Photothérapies](/pathologies/phototherapie#detaillee). Le RCP du ruxolitinib crème ne se prononce pas sur les UVB [2].
 
 ## Grossesse, allaitement, paternité, enfant | Contraception oui, interruption systématique non
 
@@ -453,7 +453,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 | **Fièvre ≥ 38,5 °C ou malade fatigué** | Consultation le jour même, pause jusqu'au diagnostic (avis de rédaction) |
 | **Pneumonie, érysipèle étendu, pyélonéphrite, sepsis** | Arrêt, hospitalisation selon la gravité ; reprise après guérison [14] |
 | **Zona, eczéma herpeticum** | Antiviral et pause |
-| **Contact avec une varicelle**, malade non immunisé | Avis le jour même : prophylaxie antivirale courte, à débuter dans les 7 jours ; immunoglobulines à discuter dans les 96 heures (PNDS des interféronopathies) [52] |
+| **Contact avec une varicelle**, malade non immunisé | Avis le jour même : immunoglobulines dans les 96 heures de préférence [52] ; si elles manquent, valaciclovir du 7e au 14e jour après le contact, hors AMM (voir [Antiviraux](/pathologies/antiviraux#detaillee)) |
 | **Interféronopathie** | Ne pas suspendre pour une infection bénigne : risque de rebond [52] |
 
 ### Chirurgie et soins dentaires

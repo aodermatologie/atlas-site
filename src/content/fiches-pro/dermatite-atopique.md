@@ -387,7 +387,7 @@ Le RCP n'exige aucun examen.
 Le GREAT propose un bilan minimal : NFS, bilans hépatique et rénal, sérologies VHB, VHC et VIH \[[34](https://www.sfdermato.org/upload/groupe/bloc/bilan-pre-therapeutique-biotherapies-dermatite-atopique-great-20250717.pdf)\]. Il recommande aussi :
 
 - de rechercher un diagnostic différentiel (Netherton ou hyper-IgE chez l'enfant, lymphome cutané chez l'adulte), avec biopsie et clonalité en cas de doute ;
-- de mettre à jour les vaccinations, et de ne pas débuter dans les 3 semaines suivant un vaccin vivant ;
+- de mettre à jour les vaccinations, et de ne pas débuter dans les 3 semaines suivant un vaccin vivant (4 semaines selon d'autres textes, 6 pour la varicelle : voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)) ;
 - un avis ophtalmologique, pneumologique ou allergologique selon les points d'appel ;
 - un bilan parasitaire si éosinophiles > 1 G/L ou séjour en zone d'endémie \[[34](https://www.sfdermato.org/upload/groupe/bloc/bilan-pre-therapeutique-biotherapies-dermatite-atopique-great-20250717.pdf)\].
 

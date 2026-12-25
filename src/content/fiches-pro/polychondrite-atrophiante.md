@@ -719,7 +719,7 @@ L'infection est l'une des premières causes de décès [20, 34]. Elle se prévie
 - **Pas d'aggravation nette** : la grossesse ne modifie pas la maladie en général [1].
 - **La série de référence** compte 25 grossesses chez 11 femmes : une poussée dans 7 des 24 grossesses suivies, 18 enfants normaux, et 10 grossesses compliquées (grossesse extra-utérine, fausse couche, prématurité) [105].
 - **Préparer** : traitement, vaccins, scanner et EFR **avant** la conception. **Consultation d'anesthésie tôt** si le larynx ou la trachée est touché [1, 101].
-- **À arrêter** : méthotrexate, contraception 6 mois après l'arrêt ; mycophénolate, 6 semaines après [82]. Cyclophosphamide.
+- **À arrêter** : méthotrexate, contraception 6 mois après l'arrêt ; mycophénolate, 6 mois après aussi chez la femme [111]. Cyclophosphamide.
 - **Compatibles** selon l'EULAR (2024) : colchicine, azathioprine, hydroxychloroquine, ciclosporine. Anti-TNF au cas par cas. AINS et corticoïde : usage plus limité [106].
 - **Dapsone** : à éviter faute de données, possible si nécessaire ; éviter l'allaitement [7].
 - **Nouveau-né** : aucun cas de polychondrite dans cette série [105].
@@ -896,3 +896,4 @@ L'infection est l'une des premières causes de décès [20, 34]. Elle se prévie
 108. Rimland CA, Ferrada MA, Sinaii N, Sikora KA, Colbert RA, Grayson PC, et al. Patient-perceived Burden of Disease in Pediatric Relapsing Polychondritis. J Rheumatol. 2019;46(12):1627-1633. doi:10.3899/jrheum.181456. PMID: 31043550. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6824962/)
 109. Belot A, Duquesne A, Job-Deslandre C, Costedoat-Chalumeau N, Boudjemaa S, Wechsler B, et al. Pediatric-onset relapsing polychondritis: case series and systematic review. J Pediatr. 2010;156(3):484-9. doi:10.1016/j.jpeds.2009.09.045. PMID: 19880136. [Lien](https://pubmed.ncbi.nlm.nih.gov/19880136/)
 110. Association francophone contre la polychondrite chronique atrophiante (AFPCA). Site internet. Consulté le 23 décembre 2026. [Lien](https://afpca.fr/site/)
+111. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

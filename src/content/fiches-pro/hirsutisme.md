@@ -346,7 +346,7 @@ Rasage, crème dépilatoire, décoloration, pince, cire : ces gestes retirent ou
 
 ### Réglementation française de l'épilation laser
 
-- Depuis le **décret n° 2024-470 du 24 mai 2024**, l'épilation au laser ou à la lumière pulsée **à visée non thérapeutique** n'est plus réservée aux médecins. Elle est ouverte aux infirmiers diplômés d'État et aux professionnels qualifiés en soins esthétiques, après une formation obligatoire (arrêté du 19 février 2025, modifié le 11 août 2026). Les autres professions en restent exclues [43].
+- Depuis le **décret n° 2024-470 du 24 mai 2024**, l'épilation au laser ou à la lumière pulsée **à visée non thérapeutique** n'est plus réservée aux médecins. Elle est ouverte aux infirmiers diplômés d'État et aux professionnels qualifiés en soins esthétiques, après une formation obligatoire (arrêté du 19 février 2025, modifié le 11 août 2026) ; ceux qui exerçaient déjà ont jusqu'au 1er septembre 2027 pour se former (voir [Lasers et lumière pulsée](/pathologies/lasers#detaillee)). Les autres professions en restent exclues [43].
 - Le Conseil d'État a rejeté le recours contre ce décret le 12 mars 2026 [43].
 - Le professionnel doit remettre une fiche d'information, examiner la peau et le phototype, conseiller une consultation médicale avant la première séance, imposer une protection oculaire et déclarer les incidents graves [43].
 - L'ANSM a contrôlé en 2025 des fabricants et distributeurs d'appareils : la moitié des 18 fabricants identifiés vendait encore des équipements relevant de la seule sécurité générale des produits. Vérifier le marquage CE [44].

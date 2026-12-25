@@ -337,7 +337,7 @@ Les deux premiers tableaux suivent les recommandations françaises de 2025 sur l
 | **Tuberculose latente traitable** | Toutes les classes | — | Isoniazide et rifampicine 3 mois ; commencer la biothérapie après au moins 3 semaines |
 | **Tuberculose latente non traitable, ou forte exposition** | Anti-IL-17, anti-IL-23 | Anti-TNF ; ustékinumab sans recommandation | Avis infectiologue ou pneumologue |
 | **Hépatite B : antigène HBs positif** | Ustékinumab, anti-IL-17, anti-IL-23 | Biothérapie sans avis | Hépatologue avant. Sans prophylaxie, réactivation chez 21 % des malades [64] |
-| **Hépatite B ancienne : anti-HBc isolé** | Ustékinumab, anti-IL-17, anti-IL-23 | Rituximab sans avis [31] | Transaminases au moins tous les 3 mois. Réactivation chez 4 % des malades [64] |
+| **Hépatite B ancienne : anti-HBc isolé** | Ustékinumab, anti-IL-17, anti-IL-23 | Rituximab sans avis [31] | Transaminases au moins tous les 3 mois ; ADN viral tous les 3 mois selon la HAS et l'EASL (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)). Réactivation chez 4 % des malades [64] |
 | **VIH contrôlé** | Même choix que sans VIH | — | Charge virale indétectable avant ; décision avec l'infectiologue |
 | **Greffe d'organe** | Étanercept, ustékinumab, anti-IL-17, anti-IL-23 | — | Avec l'équipe de greffe |
 
@@ -395,7 +395,7 @@ Les deux premiers tableaux suivent les recommandations françaises de 2025 sur l
 ## Avant de commencer | Le minimum, puis une fiche dédiée
 
 > [!RESUME]
-> Interroger, examiner, dépister la tuberculose latente et les hépatites B et C, proposer le VIH, mettre les vaccins à jour [12]. Pour le dupilumab, le tralokinumab et le lébrikizumab, aucun examen n'est obligatoire [72]. Le détail sera dans la fiche « Avant un immunosuppresseur : bilan, vaccins, prévention » (à venir).
+> Interroger, examiner, dépister la tuberculose latente et les hépatites B et C, proposer le VIH, mettre les vaccins à jour [12]. Pour le dupilumab, le tralokinumab et le lébrikizumab, aucun examen n'est obligatoire [72]. Détail : [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee).
 
 | Étape | Biothérapies du psoriasis et de l'hidradénite [1, 12] | Anti-IL-4 et IL-13 [72] | Rituximab [31] |
 | --- | --- | --- | --- |
@@ -405,7 +405,7 @@ Les deux premiers tableaux suivent les recommandations françaises de 2025 sur l
 | **Tuberculose** | Test IGRA et radiographie du thorax | Non | Selon le contexte |
 | **Selon le cas** | Anticorps antinucléaires avant un anti-TNF | Biopsie si eczéma tardif ou atypique | Test de grossesse |
 
-- **Test IGRA** : remboursé avant un anti-TNF. La HAS a donné en mai 2026 un avis favorable à son extension aux thérapies ciblées dont le RCP demande ce dépistage [73]. En attendant, écrire « bilan avant biomédicament » sur l'ordonnance [12].
+- **Test IGRA** : remboursé avant un anti-TNF ou un inhibiteur de JAK. La HAS a donné en mai 2026 un avis favorable à son extension aux thérapies ciblées dont le RCP demande ce dépistage [73]. En attendant, écrire « bilan avant biomédicament » sur l'ordonnance [12].
 - **Éosinophiles élevés ou séjour tropical** : chercher et traiter une anguillulose avant un anti-IL-4 et IL-13, l'omalizumab ou un corticoïde. Voir [Anguillulose](/pathologies/anguillulose#detaillee).
 - **Vaccins inactivés** : grippe, pneumocoque, hépatite B, papillomavirus selon l'âge, Covid-19 [12]. Pneumocoque : une dose de vaccin 20-valent ou 21-valent chez l'adulte sous biothérapie [74].
 - **Zona** : vaccin Shingrix dès 18 ans en cas d'immunodépression, deux doses à 2 mois ; 1 mois suffit avant un traitement, avec une fin idéale 14 jours avant [74].

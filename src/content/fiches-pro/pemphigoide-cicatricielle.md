@@ -611,7 +611,7 @@ Les pourcentages de l'étude britannique comptent des épisodes de traitement, p
 - **Place** : formes modérées rebelles à la dapsone [9], œil peu ou moyennement inflammatoire [3, 51].
 - **Délai** : 6 à 8 semaines [3]. À couvrir par un corticoïde.
 - **Surveillance** : hémogramme chaque semaine le 1er mois, deux fois par mois les 2e et 3e mois, puis chaque mois la première année [79].
-- **Tératogène majeur** : test de grossesse négatif, contraception efficace pendant le traitement et 6 semaines après [79].
+- **Tératogène majeur** : test de grossesse négatif, contraception efficace pendant le traitement et 6 mois après chez la femme [99].
 
 ### Azathioprine
 
@@ -785,7 +785,7 @@ Aucune série de grossesses dans cette maladie n'a été trouvée. Les règles v
 | **Mycophénolate, méthotrexate, cyclophosphamide** | **Contre-indiqués** [79] | **Contre-indiqués** [79] |
 | **Rituximab** | Contraception pendant 12 mois après la dernière perfusion [91] | Avis spécialisé |
 
-**Contraception** : jusqu'à 6 semaines après le mycophénolate et 6 mois après le méthotrexate chez la femme [79].
+**Contraception** : chez la femme, jusqu'à 6 mois après le mycophénolate [99] ou le méthotrexate [79]. Voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee).
 
 ### Sous immunothérapie anticancéreuse
 
@@ -938,3 +938,4 @@ Traiter même en phase sévère : pulpite, abcès, dent à extraire [3]. Sous da
 96. Nanda A, Tedbirt B, Bodemer C, Bolling MC, El Hachem M, Nikolić M, et al. European S2k guidelines on management of autoimmune blistering diseases in children and adolescents. J Eur Acad Dermatol Venereol. 2026;40(7):1137-1161. doi:10.1111/jdv.70308. PMID: 41678328. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13308672/)
 97. Filière FIMARAD. Centres MALIBUL : centres de référence et de compétence des maladies bulleuses auto-immunes. Consulté le 23 décembre 2026. [Lien](https://fimarad.org/centres-malibul/)
 98. Service-public.gouv.fr. Prise en charge d'une affection de longue durée (ALD) par l'Assurance maladie. Consulté le 23 décembre 2026. [Lien](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068). Ordre national des pharmaciens. Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur ; 2026. [Lien](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)
+99. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

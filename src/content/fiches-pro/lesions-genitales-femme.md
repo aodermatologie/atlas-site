@@ -518,7 +518,7 @@ La plupart des dermatoses de la vulve se traitent par deux mesures : supprimer l
 - **Sécher en tamponnant.** Sous-vêtements en coton, vêtements amples ; éviter les protège-slips quotidiens.
 - **Traiter les fuites urinaires** et la constipation.
 - **Préservatif** : les corps gras fragilisent le latex ; appliquer les topiques à distance des rapports [10].
-- **Prurit de nuit** : ongles courts, compresses fraîches. L'hydroxyzine le soir est proposée par les recommandations européennes et britanniques [10, 14]. Elle a l'**AMM** dans le prurit : 100 mg par jour au plus, 50 mg par jour chez le sujet âgé, en commençant plus bas. Contre-indiquée pendant la grossesse et si le QT est long ou à risque de s'allonger [76].
+- **Prurit de nuit** : ongles courts, compresses fraîches. L'hydroxyzine le soir est proposée par les recommandations européennes et britanniques [10, 14]. Elle a l'**AMM** dans le prurit : 100 mg par jour au plus, 50 mg par jour chez le sujet âgé, en commençant plus bas. Contre-indiquée si le QT est long ou à risque de s'allonger [76]. Pendant la grossesse, préférer un antihistaminique de 2e génération (voir [Antihistaminiques](/pathologies/antihistaminiques#detaillee)).
 
 ### Dermocorticoïdes : comment les appliquer
 

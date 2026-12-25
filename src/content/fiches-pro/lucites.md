@@ -475,7 +475,7 @@ Une cure plus courte, de 6 à 10 séances, peut donc suffire dans les formes mod
 - **Poussée pendant la cure** : 24 % des malades à Graz [15], jusqu'à 62 % dans un essai sous UVB [59]. Prévenir le malade. Appliquer un dermocorticoïde fort, réduire la progression, sauter une ou deux séances si la poussée est forte [14, 59].
 - **Forme très réactive** : un dermocorticoïde fort après chaque séance prévient la poussée. Une équipe a couvert les deux premières semaines par 40 à 50 mg de prednisolone [59].
 - **Après la cure** : garder une exposition régulière et modérée, sinon l'effet se perd en 4 à 6 semaines [10].
-- **Avant une PUVA** : examen de toute la peau, liste des médicaments photosensibilisants, antinucléaires, examen des yeux (avis de rédaction, d'après les contre-indications du RCP). Lunettes anti-UVA pendant les séances et au moins 8 à 10 heures après la prise [11].
+- **Avant une PUVA** : examen de toute la peau, liste des médicaments photosensibilisants, antinucléaires, examen des yeux (avis de rédaction, d'après les contre-indications du RCP). Lunettes anti-UVA dès la prise et pendant 12 heures, 24 heures en cas de dermatite atopique. Voir [Photothérapies](/pathologies/phototherapie#detaillee).
 - **Répétition** : la recommandation britannique déconseille la PUVA chaque année, pour le risque de cancer cutané [59]. Noter la dose et le nombre de séances cumulés.
 - **Ne pas associer à la ciclosporine** : le RCP de Néoral l'exclut [11].
 

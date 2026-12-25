@@ -472,7 +472,7 @@ HR : rapport des risques instantanés ; au-dessus de 1, la guérison est plus ra
 | --- | --- | --- |
 | **Técovirimat** | Quatre essais négatifs chez des malades surtout immunocompétents | **Hors AMM.** À New York, déconseillé seul ; discuté en association si immunodépression avancée [41] |
 | **Brincidofovir** (oral) | Aucun essai publié retrouvé | Pas d'AMM en Europe dans le mpox [11] ; autorisé aux États-Unis dans la variole. Le HCSP le plaçait en deuxième intention, s'il est disponible [27] |
-| **Cidofovir** (intraveineux) | Pas de preuve d'efficacité | AMM européenne éteinte depuis 2014, accès compassionnel dans d'autres infections [27]. Toxicité rénale et hématologique, risque pour la reproduction |
+| **Cidofovir** (intraveineux) | Pas de preuve d'efficacité | Pas d'AMM dans le mpox ; en France, AMM dans la rétinite à CMV du sida et cadre de prescription compassionnelle dans l'herpès ou le CMV en échec [27]. Toxicité rénale et hématologique, risque pour la reproduction |
 | **Immunoglobulines anti-vaccine** (intraveineuses) | Cas isolés | Pas d'AMM en Europe ; États-Unis seulement. Envisagées par le HCSP chez la femme enceinte et l'enfant de moins de 13 kg [27] |
 
 - **Aucune dose n'est donnée ici** : aucune n'est validée dans le mpox. La décision est collégiale (infectiologue référent, clinicien, et au besoin ANSM et CNR) [27].

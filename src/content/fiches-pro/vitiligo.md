@@ -177,7 +177,7 @@ La lésion élémentaire est une macule achromique blanc lait, bien limitée, as
 - Le contraste est maximal et le diagnostic facile, y compris celui du vitiligo universel [6]. La stigmatisation et le retentissement psychosocial sont plus lourds [4].
 - La lampe de Wood reste utile pour explorer les paumes et les plantes [6].
 - Le vitiligo hypochrome n'a été décrit que chez des sujets de phototype V–VI ; il faut éliminer un mycosis fongoïde hypopigmenté [38].
-- Photothérapie UVB : la dose initiale est plus élevée (400 à 500 mJ/cm²) [12]. Le consensus français ne fixe pas de nombre maximal de séances chez l'adulte à peau foncée [17].
+- Photothérapie UVB : même dose de départ que les autres dans le protocole français de 2024 (200 mJ/cm²) ; le texte international part de 400 à 500 mJ/cm² [12]. Voir [Photothérapies](/pathologies/phototherapie#detaillee). Le consensus français ne fixe pas de nombre maximal de séances chez l'adulte à peau foncée [17].
 - Dans une étude américaine appariée, le risque de carcinome épidermoïde cutané pourrait être accru chez les patients noirs atteints de vitiligo (HR 2,16 ; analyse exploratoire) [42].
 - La dépigmentation thérapeutique soulève des questions socioculturelles à aborder avant tout projet [12].
 
@@ -357,7 +357,7 @@ Les topiques (dermocorticoïdes, tacrolimus, ruxolitinib) traitent les formes li
 
 - **Place** : pierre angulaire du traitement selon le consensus français de 2026 (Société française de photodermatologie, experts français du vitiligo, Centre de preuves de la SFD) [17]. Traitement de première intention des formes étendues ou rapidement progressives, et des formes insuffisamment améliorées par les topiques [9, 12]. Une mise en route précoce est encouragée, car les UVB arrêtent l'activité et induisent la repigmentation, en particulier dans les formes segmentaires et acrales [12].
 - **Protocole** (Task Force internationale) [12] :
-  - dose initiale fixe, sans test de dose érythémateuse minimale : 200 mJ/cm² sur peau claire, 400 à 500 mJ/cm² sur peau foncée ;
+  - dose initiale fixe, sans test de dose érythémateuse minimale : 200 mJ/cm² quel que soit le phototype dans le protocole français de 2024 ; le texte international part de 400 à 500 mJ/cm² sur peau foncée ;
   - augmentation de 10 à 20 % par séance selon l'érythème ;
   - dose maximale de 1 500 mJ/cm² au visage et de 3 000 mJ/cm² sur le corps ;
   - idéalement 3 séances par semaine, 2 acceptables ;
@@ -488,7 +488,7 @@ Le choix dépend de la forme (non segmentaire ou segmentaire), de l'activité, d
 - Le tacrolimus reste hors AMM partout. En France, il dispose d'un cadre de prescription compassionnelle avec prise en charge [12, 13, 61].
 - Le schéma des minipulses diffère : doses fixes selon la Task Force, 0,1 mg/kg selon la recommandation britannique [9, 12].
 - Nombre maximal de séances d'UVB : pas de consensus international ; le consensus français ne fixe pas de plafond chez l'adulte à peau foncée [12, 17].
-- Âge minimal pour la photothérapie : dès 3 ans selon la Task Force, en général pas avant 5 ans selon la recommandation britannique [9, 12].
+- Âge minimal pour la photothérapie : dès 3 ans selon la Task Force, en général pas avant 5 ans selon la recommandation britannique [9, 12]. Le protocole français de 2024 ne fixe pas d'âge : l'enfant doit pouvoir rester dans la cabine sans ôter ses lunettes (voir [Photothérapies](/pathologies/phototherapie#detaillee)).
 
 ### Rythme et contenu du suivi
 

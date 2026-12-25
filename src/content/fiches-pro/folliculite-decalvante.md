@@ -429,7 +429,7 @@ Une cure courte peut aider dans une forme très active [1]. Un schéma publié a
 
 ### Hydroxychloroquine et ciclosporine
 
-- **Hydroxychloroquine.** Traitement d'appoint, surtout si le tableau est lichénoïde [25]. Une étude rétrospective de 49 malades sur 5 ans conclut à un bénéfice possible comme adjuvant [52]. Hors AMM. Ne pas dépasser 6,5 mg/kg/j de poids idéal ; surveillance ophtalmologique et QT selon le RCP [21].
+- **Hydroxychloroquine.** Traitement d'appoint, surtout si le tableau est lichénoïde [25]. Une étude rétrospective de 49 malades sur 5 ans conclut à un bénéfice possible comme adjuvant [52]. Hors AMM. Ne pas dépasser 5 mg/kg/j de poids réel et 400 mg/j ; surveillance de l'œil et du QT : voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee).
 - **Ciclosporine.** Contrôle chez tous les malades d'une petite série, mais rechute 4 à 5 mois après l'arrêt. Traitement de sauvetage court [25].
 
 ### Anti-TNF

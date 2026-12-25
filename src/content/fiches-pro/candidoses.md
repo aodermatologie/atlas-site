@@ -348,7 +348,7 @@ Un traitement général est indiqué si l'atteinte est étendue, inaccessible à
 - **Itraconazole** : alternative dans la VVC aiguë (200 mg 2 fois en un jour) ou en entretien de la VVC récidivante (50 à 100 mg/j, grade 2C) ; résistance croisée fréquente avec le fluconazole [3] ; davantage d'effets indésirables que le fluconazole [5]. Solution buvable 200 mg/j dans la candidose oropharyngée résistante au fluconazole [12].
 - **Posaconazole, voriconazole, échinocandines, amphotéricine B intraveineuse** : candidoses oropharyngées ou œsophagiennes réfractaires au fluconazole, chez l'immunodéprimé, idéalement guidées par l'identification de l'espèce et l'antifongigramme [12, 31].
 - **Kétoconazole oral** : n'est plus recommandé en raison de son hépatotoxicité [3].
-- **Terbinafine orale** : inefficace sur *Candida* ; ne pas l'utiliser pour un onyxis candidosique [19].
+- **Terbinafine orale** : peu active sur *Candida*, même si l'AMM cite les candidoses de la peau ; ne pas l'utiliser pour un onyxis candidosique [19]. Préférer un azolé.
 
 ### Nouvelles molécules (non disponibles en France)
 

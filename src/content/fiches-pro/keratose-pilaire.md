@@ -377,7 +377,7 @@ Les lasers réduisent le relief ou la rougeur selon leur cible, mais les essais 
 - **Lecture des scores** : rugosité et rougeur cotées de 0 à 3 par des médecins qui ne savaient pas quel bras avait été traité ; valeur médiane du côté traité, puis du côté témoin.
 - **Suivi** : 12 semaines au plus après la dernière séance dans les essais randomisés. **Aucun ne montre un effet durable.**
 - **Microdermabrasion** : jamais évaluée seule dans ces études.
-- **Avant la séance** : phototype, bronzage, photos, zone test, devis écrit. Pas de laser sur peau bronzée.
+- **Avant la séance** : phototype, bronzage, photos, zone test, devis écrit puis 5 jours de réflexion (voir [Lasers et lumière pulsée](/pathologies/lasers#detaillee)). Pas de laser sur peau bronzée.
 
 ### Peelings, en cabinet
 

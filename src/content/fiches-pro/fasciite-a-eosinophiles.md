@@ -413,7 +413,7 @@ Aucun essai randomisé n'existe. Les preuves viennent de séries rétrospectives
 
 | Traitement | Dose publiée | Données dans la fasciite | Statut en France ou en Europe |
 | --- | --- | --- | --- |
-| **Hydroxychloroquine** | 200 mg/j [2]. RCP : ne pas dépasser 6,5 mg/kg/j de poids idéal [49] | Utilisée chez 45 % des patients de la Mayo Clinic, toujours sans comparaison [3]. Effet propre incertain [1] | AMM lupus, polyarthrite rhumatoïde, lucites [49]. Hors AMM |
+| **Hydroxychloroquine** | 200 mg/j [2]. Au plus 5 mg/kg/j de poids réel et 400 mg/j (voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee)) | Utilisée chez 45 % des patients de la Mayo Clinic, toujours sans comparaison [3]. Effet propre incertain [1] | AMM lupus, polyarthrite rhumatoïde, lucites [49]. Hors AMM |
 | **Ciclosporine** | 150 à 300 mg/j [2] | Cas isolés (2D) [1]. Logique si une aplasie est associée, avec l'hématologue [10] | AMM greffe, psoriasis, dermatite atopique, polyarthrite rhumatoïde [49]. Hors AMM |
 | **Azathioprine** | 1 à 2 mg/kg/j, après dosage de la TPMT [2] | Cas isolés (2D) [1] | AMM dans plusieurs maladies auto-immunes, sans la fasciite [49]. Hors AMM |
 | **Immunoglobulines IV** | 0,4 g/kg/j, 5 jours par mois, pendant 6 mois [2] | Série américaine : amélioration durable chez 5 patients sur 6 suivis [53] | Absentes du tableau de l'ANSM du 20/05/2025 ; la sclérodermie systémique y est jugée non justifiée [54] |

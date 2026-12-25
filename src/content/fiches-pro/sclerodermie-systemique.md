@@ -459,7 +459,7 @@ Statuts vérifiés en décembre 2026, sauf mention contraire.
 
 | Molécule | Bilan et surveillance | Grossesse | Statut dans la ScS |
 | --- | --- | --- | --- |
-| Mycophénolate mofétil (CellCept et génériques) | NFS (cytopénies rares) [6] | Contre-indiqué ; contraception fiable chez la femme jusqu'à 6 semaines après l'arrêt ; chez l'homme ou sa partenaire, jusqu'à 90 jours après [55] | Hors AMM [1] |
+| Mycophénolate mofétil (CellCept et génériques) | NFS (cytopénies rares) [6] | Contre-indiqué ; contraception fiable chez la femme jusqu'à 6 mois après l'arrêt [66] ; chez l'homme ou sa partenaire, jusqu'à 90 jours après [55] | Hors AMM [1] |
 | Méthotrexate | NFS, foie, rein ; ulcérations buccales [1] | Tératogène : à arrêter et remplacer avant la conception [1] ; délai selon le RCP | Hors AMM [1] |
 | Cyclophosphamide | NFS, bandelette urinaire ; fertilité à discuter avant ; prévention de la pneumocystose [1] | Tératogène : à arrêter et remplacer avant la conception [1] ; délai selon le RCP | Hors AMM [1] |
 | Rituximab (MabThera et biosimilaires) | Sérologie de l'hépatite B [56] ; vaccins à jour avant la première perfusion [1] | Contraception jusqu'à 12 mois après l'arrêt [56] | Hors AMM : la ScS ne figure pas dans les indications européennes [56] |
@@ -609,3 +609,4 @@ Le patient doit savoir reconnaître une crise rénale, une ischémie digitale et
 63. Taraborelli M, Ramoni V, Brucato A, Airò P, Bajocchi G, Bellisai F, et al. Brief report: successful pregnancies but a higher risk of preterm births in patients with systemic sclerosis: an Italian multicenter study. Arthritis Rheum. 2012;64(6):1970-7. doi:10.1002/art.34350. PMID: 22213060. [Lien](https://pubmed.ncbi.nlm.nih.gov/22213060/)
 64. Foeldvari I, Torok KS, Antón J, Blakley M, Constantin T, Cutolo M, et al. Best clinical practice in the treatment of juvenile systemic sclerosis: expert panel guidance - the result of the International Hamburg Consensus Meeting December 2022. Expert Rev Clin Immunol. 2024;20(4):387-404. doi:10.1080/1744666X.2023.2298354. PMID: 38149621. [Lien](https://pubmed.ncbi.nlm.nih.gov/38149621/)
 65. VIDAL. Prescription dans le cadre des affections de longue durée (ALD). [Lien](https://www.vidal.fr/infos-pratiques/regles-generales-de-prescription-et-de-delivrance-prescription-dans-le-cadre-des-affections-a-longue-duree-ald-id14187.html) (consulté le 22 décembre 2026).
+66. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)
