@@ -527,7 +527,7 @@ Un traitement général se discute devant des lésions multiples, affichantes ou
 ### Hydroxychloroquine
 
 - **Données** : cinq cas de réponse recensés en 2022, avec 200 à 400 mg/j. Délai de 3 à 4 mois dans les cas détaillés [4, 64]. Des échecs sont aussi publiés, chez les patients devenus réfractaires [41, 65, 68] et dans une forme post-vaccinale [17].
-- **Dose** : 200 à 400 mg/j, sans dépasser 6,5 mg/kg/j de poids idéal, plafond fixé par le RCP [11].
+- **Dose** : 200 à 400 mg/j, sans dépasser 5 mg/kg/j de poids réel et 400 mg/j (voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee)).
 - **AMM** : polyarthrite rhumatoïde, lupus et prévention des lucites. L'HLR n'y figure pas [11].
 - **Avant et pendant** : chercher une anomalie ophtalmologique avant le début ou dans les premières semaines, puis suivi annuel, plus rapproché en cas de facteur de risque. Vérifier les médicaments qui allongent le QT, dont le citalopram, l'escitalopram et l'hydroxyzine, contre-indiqués [11].
 - **Position des auteurs** : à envisager quand la cause est inconnue et l'exérèse impossible [4].

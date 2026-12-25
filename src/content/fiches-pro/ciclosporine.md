@@ -425,7 +425,7 @@ Les recommandations françaises de 2025 demandent un accès direct aux traitemen
 | **Diltiazem, vérapamil, nicardipine** | Vérapamil : × 2 à 3 [2] | Précaution | Amlodipine ou isradipine |
 | **Amiodarone** | Très augmentée, longtemps après l'arrêt [2] | Déconseillée | Autre traitement de la maladie de peau |
 | **Pamplemousse** | Augmentée | Déconseillé | Aucun pendant le traitement |
-| **Chloroquine, danazol** | Augmentée ; danazol + 50 % [2] | Précaution | Créatinine, dosage |
+| **Hydroxychloroquine, chloroquine, danazol** | Augmentée ; danazol + 50 % [2] | Précaution | Créatinine, dosage |
 | **Contraceptif oral, allopurinol, cannabidiol, imatinib** | Augmentée [2] | — | Créatinine 2 à 4 semaines après l'ajout |
 
 ### Médicaments qui diminuent la ciclosporine

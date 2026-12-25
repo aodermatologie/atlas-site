@@ -376,7 +376,8 @@ Schémas de l'EDF [7]. SHARE propose 1 à 2 mg/kg/j pendant 2 à 3 mois puis une
 | Inhibiteurs de JAK (tofacitinib, baricitinib, ruxolitinib) | Revue de 17 patients : amélioration dans 88 % des cas, rechute dans 33 % ; un lymphome B sous tofacitinib [14]. Ruxolitinib efficace dans les formes familiales liées à *STAT4* [23] | Formes réfractaires, avis spécialisé |
 
 - Ces résultats sont exposés au biais de publication : les échecs sont rarement rapportés. Aucun essai randomisé n'a été retrouvé pour ces trois classes.
-- Ciclosporine, hydroxychloroquine, azathioprine, rétinoïdes, immunoglobulines intraveineuses, rituximab et infliximab n'ont pour eux que des cas ou de petites séries [2, 7].
+- L'hydroxychloroquine a pour elle une série de 84 malades sans autre traitement général : 43 % de réponses complètes, avec un effet maximal à 12 mois. Voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee).
+- Ciclosporine, azathioprine, rétinoïdes, immunoglobulines intraveineuses, rituximab et infliximab n'ont pour eux que des cas ou de petites séries [2, 7].
 - **Non recommandés** par l'EDF : calcitriol oral, D-pénicillamine, pénicilline, interféron gamma intralésionnel [7].
 
 ## Chirurgie, comblement et traitement des séquelles | Uniquement sur une maladie éteinte

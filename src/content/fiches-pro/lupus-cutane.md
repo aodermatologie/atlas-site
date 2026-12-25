@@ -681,7 +681,7 @@ L'hydroxychloroquine est le premier traitement général de toutes les formes [1
 ### Chloroquine
 
 - **Accès** : plus commercialisée en France depuis septembre 2022. Une préparation magistrale remboursable est possible : gélules de 160 mg de phosphate, soit 100 mg de chloroquine base, deux par jour au départ [1, 28].
-- **Attention à la dose** : le PNDS cite 3 à 4 mg/kg/j [1], l'EDF plafonne à 2,3 mg/kg/j de poids réel [9]. Si l'on compte en chloroquine base, 200 mg/j dépassent ce plafond en dessous de 87 kg : ajuster et surveiller la rétine.
+- **Attention à la dose** : le PNDS cite 3 à 4 mg/kg/j [1], l'EDF plafonne à 2,3 mg/kg/j de poids réel [9]. Deux gélules par jour dépassent presque toujours ce plafond : les réserver à une période courte, avec avis spécialisé et examen de l'œil. Calcul dans [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee).
 - **Comprimés importés** : l'accès compassionnel de l'ANSM ne vise que le paludisme à *Plasmodium vivax* [75].
 - **Intérêt** : le PNDS réserve le changement à l'intolérance [1]. Après un échec, 56 % des malades répondaient à 3 mois, mais la réponse durait 9 mois en médiane [76].
 - **Ne jamais associer** chloroquine et hydroxychloroquine : les toxicités rétiniennes s'ajoutent [9].

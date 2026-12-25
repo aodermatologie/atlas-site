@@ -498,7 +498,7 @@ Le PNDS de 2016 et l'avis de la HAS de 2022 classent l'azathioprine hors AMM [3,
 
 L'hydroxychloroquine est un traitement de la peau seule ; elle n'agit pas sur la myosite [19].
 
-- **Place.** Le PNDS la propose seule, en complément ou en relais des topiques, à 6 mg/kg/j. L'effet apparaît en 6 à 8 semaines [3]. Ne pas dépasser 6,5 mg/kg/j de poids idéal [62].
+- **Place.** Le PNDS la propose seule, en complément ou en relais des topiques, à 6 mg/kg/j. L'effet apparaît en 6 à 8 semaines [3]. Au long cours, ne pas dépasser 5 mg/kg/j de poids réel et 400 mg/j (voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee)).
 - **Statut.** Hors AMM : l'AMM vise le lupus, la polyarthrite rhumatoïde et la prévention des lucites [62].
 - **Surveillance** ophtalmologique selon le résumé des caractéristiques du produit.
 

@@ -324,7 +324,7 @@ Les résumés des caractéristiques du produit consultés ne mentionnent pas la 
 
 | Molécule | Dose usuelle (AMM dans d'autres indications) | Avant et pendant le traitement | AMM et remboursement (décembre 2026) |
 | --- | --- | --- | --- |
-| Hydroxychloroquine (Plaquenil) | Au plus 6,5 mg/kg/j de poids idéal | Examen ophtalmologique au début puis, à faible risque, une fois par an | Polyarthrite rhumatoïde, lupus cutané et systémique, lucites ; 65 % [39] |
+| Hydroxychloroquine (Plaquenil) | Au plus 5 mg/kg/j de poids réel et 400 mg/j (voir [Hydroxychloroquine](/pathologies/hydroxychloroquine#detaillee)) | Examen ophtalmologique dans les premiers mois, puis chaque année à partir de 5 ans, plus tôt si facteur de risque | Polyarthrite rhumatoïde, lupus cutané et systémique, lucites ; 65 % [39] |
 | Dapsone (Disulone) | 50 à 100 mg/j, dose minimale efficace | G6PD avant traitement ; hémogramme et réticulocytes chaque semaine le 1er mois, chaque mois pendant 5 mois, puis tous les 3 mois ; méthémoglobinémie chaque semaine le 1er mois | « Certaines dermatoses à médiation neutrophilique », ce qui peut couvrir la DPNG mais non la DIG ; 65 % [39] |
 | Méthotrexate | 7,5 à 15 mg **une fois par semaine**, 25 mg au plus, avec acide folique | Hémogramme, fonctions hépatique et rénale ; grossesse exclue, contraception | Polyarthrite rhumatoïde, psoriasis sévère, rhumatisme psoriasique ; 100 % [39] |
 | Colchicine | 0,5 à 1 mg/j (dose du RCP dans la prophylaxie de la goutte) | Fonctions rénale et hépatique ; interactions (inhibiteurs du CYP3A4 et de la P-gp) ; arrêt ou réduction si diarrhée | Goutte, maladie périodique, maladie de Behçet, péricardite ; 65 % [39] |
