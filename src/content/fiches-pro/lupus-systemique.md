@@ -642,7 +642,7 @@ Mettre à jour le plus tôt possible, avant l'immunosuppresseur, de préférence
 | **Grippe** | Malade immunodéprimé ou ayant une atteinte rénale | Chaque automne [2] |
 | **Covid-19** | Immunodéprimés | Automne, et dose supplémentaire au printemps [89] |
 | **Papillomavirus** | 11 à 14 ans, rattrapage jusqu'à 26 ans révolus, filles et garçons | 2 doses avant 15 ans, 3 doses ensuite [89] |
-| **Vaccins vivants** (rougeole-oreillons-rubéole, varicelle, fièvre jaune) | **Contre-indiqués** sous immunosuppresseur, biothérapie, ou prednisone à plus de 10 mg/j depuis plus de 2 semaines | Attendre 3 mois après l'arrêt, 6 mois après rituximab [2] |
+| **Vaccins vivants** (rougeole-oreillons-rubéole, varicelle, fièvre jaune) | **Contre-indiqués** sous immunosuppresseur, biothérapie, ou prednisone à plus de 10 mg/j depuis plus de 2 semaines | Attendre 3 mois après l'arrêt, 6 mois après rituximab [2] ; 6 mois aussi après azathioprine ou cyclophosphamide selon leurs RCP (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)) |
 
 Dans une cohorte française de 224 malades, 13,4 % avaient eu un zona [90].
 
@@ -701,7 +701,7 @@ Une grossesse est possible quand le lupus est calme, avec un suivi spécialisé 
 | **Prednisone** | Possible, 5 à 7 mg/j au plus si l'état le permet [2] | Éviter les corticoïdes fluorés hors indication fœtale [2] |
 | **Azathioprine, ciclosporine, tacrolimus** | Possibles [2, 98] | — |
 | **Aspirine à faible dose** | Recommandée, avant 16 semaines [33] | Prévention de la prééclampsie |
-| **Mycophénolate** | **Interdit** | Arrêt 6 semaines avant la conception [2, 9] |
+| **Mycophénolate** | **Interdit** | Arrêt 6 semaines avant la conception [2, 9] ; le RCP de novembre 2026 demande 6 mois de contraception après l'arrêt |
 | **Méthotrexate** | **Interdit** | Contraception 6 mois après l'arrêt chez la femme, 3 mois chez l'homme, selon le RCP [9] |
 | **Cyclophosphamide** | **Interdit** | Contraception 6 mois après l'arrêt [9] |
 | **Thalidomide, lénalidomide** | **Interdits** | Test de grossesse négatif avant toute prescription [2] |

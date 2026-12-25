@@ -719,7 +719,7 @@ L'infection est l'une des premières causes de décès [20, 34]. Elle se prévie
 - **Pas d'aggravation nette** : la grossesse ne modifie pas la maladie en général [1].
 - **La série de référence** compte 25 grossesses chez 11 femmes : une poussée dans 7 des 24 grossesses suivies, 18 enfants normaux, et 10 grossesses compliquées (grossesse extra-utérine, fausse couche, prématurité) [105].
 - **Préparer** : traitement, vaccins, scanner et EFR **avant** la conception. **Consultation d'anesthésie tôt** si le larynx ou la trachée est touché [1, 101].
-- **À arrêter** : méthotrexate, contraception 6 mois après l'arrêt ; mycophénolate, 6 semaines après [82]. Cyclophosphamide.
+- **À arrêter** : méthotrexate, contraception 6 mois après l'arrêt ; mycophénolate, 6 mois après chez la femme (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) [82]. Cyclophosphamide.
 - **Compatibles** selon l'EULAR (2024) : colchicine, azathioprine, hydroxychloroquine, ciclosporine. Anti-TNF au cas par cas. AINS et corticoïde : usage plus limité [106].
 - **Dapsone** : à éviter faute de données, possible si nécessaire ; éviter l'allaitement [7].
 - **Nouveau-né** : aucun cas de polychondrite dans cette série [105].

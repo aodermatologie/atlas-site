@@ -497,7 +497,7 @@ Ce tableau transpose le PNDS du pemphigus superficiel à cette forme (avis d'exp
 | Dapsone | Déconseillée en théorie, faute de données, mais admise si nécessaire ; éviter l'allaitement si possible [55] |
 | Azathioprine | Pas sans réévaluer sa nécessité et chercher une alternative ; contraception conseillée jusqu'à 3 mois après l'arrêt ; allaitement décidé au cas par cas [50] |
 | Rituximab | À éviter ; contraception pendant le traitement et **12 mois** après [12] |
-| Mycophénolate | **Contre-indiqué**, tératogène majeur ; contraception jusqu'à 6 semaines après l'arrêt chez la femme [50] |
+| Mycophénolate | **Contre-indiqué**, tératogène majeur ; contraception jusqu'à 6 mois après l'arrêt chez la femme (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) [50] |
 | Méthotrexate | **Contre-indiqué** ; contraception jusqu'à 6 mois après l'arrêt chez la femme [50] |
 
 ### Sujet âgé

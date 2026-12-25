@@ -199,7 +199,7 @@ Le risque dépend de la sérologie, de la dose et de la durée. Le RCP du Kenaco
 | **10 mg/j ou plus** | Risque élevé : antiviral recommandé | Risque modéré : antiviral proposé, ou surveillance |
 | **Moins de 10 mg/j** | Risque modéré : antiviral proposé, ou surveillance | Risque faible : surveillance |
 
-- **Surveillance** : ADN du virus et transaminases tous les 1 à 3 mois [25]. L'antiviral se poursuit au moins 6 mois après la fin du corticoïde [25].
+- **Surveillance** : ADN du virus et transaminases tous les 1 à 3 mois [25]. L'antiviral se poursuit au moins 6 mois après la fin du corticoïde pour ce texte [25], 12 mois pour la HAS (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)).
 - **Cure d'une semaine au plus** : risque faible, quelle que soit la dose [25].
 - **En pratique** : antigène HBs positif, avis de l'hépatologue avant de commencer, ou en même temps si l'urgence l'impose. Rituximab associé : règles plus strictes, voir [Pemphigus](/pathologies/pemphigus#detaillee).
 

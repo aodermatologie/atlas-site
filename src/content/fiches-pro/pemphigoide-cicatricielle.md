@@ -785,7 +785,7 @@ Aucune série de grossesses dans cette maladie n'a été trouvée. Les règles v
 | **Mycophénolate, méthotrexate, cyclophosphamide** | **Contre-indiqués** [79] | **Contre-indiqués** [79] |
 | **Rituximab** | Contraception pendant 12 mois après la dernière perfusion [91] | Avis spécialisé |
 
-**Contraception** : jusqu'à 6 semaines après le mycophénolate et 6 mois après le méthotrexate chez la femme [79].
+**Contraception** : chez la femme, jusqu'à 6 mois après le mycophénolate (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) et 6 mois après le méthotrexate [79]. Voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee).
 
 ### Sous immunothérapie anticancéreuse
 

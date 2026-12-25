@@ -572,7 +572,7 @@ Aucune publication sur la maladie de Kimura pendant la grossesse n'a été trouv
 | **Inhibiteurs de JAK** | **Contre-indiqués** [16, 65] | À éviter |
 | **Radiothérapie** | **À exclure** | Sans objet |
 
-- **Contraception** : elle se poursuit 6 mois après l'arrêt du méthotrexate, 6 semaines après celui du mycophénolate [17], 4 semaines après celui du tofacitinib et 1 semaine après celui du baricitinib [65].
+- **Contraception** : elle se poursuit 6 mois après l'arrêt du méthotrexate, 6 mois après celui du mycophénolate chez la femme (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) [17], 4 semaines après celui du tofacitinib et 1 semaine après celui du baricitinib [65].
 
 ### Patient venu d'une zone d'endémie parasitaire
 

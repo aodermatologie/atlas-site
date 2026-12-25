@@ -459,7 +459,7 @@ Statuts vérifiés en décembre 2026, sauf mention contraire.
 
 | Molécule | Bilan et surveillance | Grossesse | Statut dans la ScS |
 | --- | --- | --- | --- |
-| Mycophénolate mofétil (CellCept et génériques) | NFS (cytopénies rares) [6] | Contre-indiqué ; contraception fiable chez la femme jusqu'à 6 semaines après l'arrêt ; chez l'homme ou sa partenaire, jusqu'à 90 jours après [55] | Hors AMM [1] |
+| Mycophénolate mofétil (CellCept et génériques) | NFS (cytopénies rares) [6] | Contre-indiqué ; contraception fiable chez la femme jusqu'à 6 mois après l'arrêt (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) ; chez l'homme ou sa partenaire, jusqu'à 90 jours après [55] | Hors AMM [1] |
 | Méthotrexate | NFS, foie, rein ; ulcérations buccales [1] | Tératogène : à arrêter et remplacer avant la conception [1] ; délai selon le RCP | Hors AMM [1] |
 | Cyclophosphamide | NFS, bandelette urinaire ; fertilité à discuter avant ; prévention de la pneumocystose [1] | Tératogène : à arrêter et remplacer avant la conception [1] ; délai selon le RCP | Hors AMM [1] |
 | Rituximab (MabThera et biosimilaires) | Sérologie de l'hépatite B [56] ; vaccins à jour avant la première perfusion [1] | Contraception jusqu'à 12 mois après l'arrêt [56] | Hors AMM : la ScS ne figure pas dans les indications européennes [56] |

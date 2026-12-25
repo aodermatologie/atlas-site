@@ -275,7 +275,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 
 - **Tuberculose latente** : commencer son traitement avant l'inhibiteur de JAK. Les RCP de l'abrocitinib et du ritlécitinib l'exigent ; les autres demandent de l'envisager [14, 15, 16, 17]. La rifampicine fait chuter l'exposition à l'upadacitinib, à l'abrocitinib et au povorcitinib : choisir avec l'infectiologue un schéma sans rifampicine, ou terminer la cure avant [14, 16, 18].
 - **Hépatite B** : sans prophylaxie, la réactivation touche environ 40 % des porteurs de l'antigène HBs, et 1 à 4 % des malades sans antigène HBs mais avec un anticorps anti-HBc, selon la classe de traitement [60]. Avis hépatologique dans le premier cas ; surveillance de l'ADN dans le second [15, 16].
-- Le détail commun à tous les traitements de ce type sera dans la fiche « Avant un immunosuppresseur : bilan, vaccins, prévention » (à venir).
+- Le détail commun à tous les traitements de ce type : [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee).
 
 ### Vaccins
 

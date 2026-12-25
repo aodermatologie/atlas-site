@@ -292,7 +292,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 | **Alcool** | Voir ci-dessous |
 | **Maladie pulmonaire** | Évaluer la fonction respiratoire avant, chez le fumeur, en cas de fibrose ou de dilatation des bronches [10]. La BSR ne contre-indique plus les pathologies pulmonaires en bloc [11] : décider avec le pneumologue |
 | **Cytopénie, macrocytose** | Chercher la cause avant : alcool, B12, folates, hémopathie |
-| **Hépatite B** | AgHBs ou ADN positif : hépatologue avant de commencer [4]. Anticorps anti-HBc isolés : transaminases au moins tous les 3 mois, AgHBs et ADN si elles montent [4] |
+| **Hépatite B** | AgHBs ou ADN positif : hépatologue avant de commencer [4]. Anticorps anti-HBc isolés : transaminases au moins tous les 3 mois, AgHBs et ADN si elles montent [4] ; la HAS et l'EASL demandent l'ADN viral tous les 3 mois (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)) |
 | **Hépatite C** | Sérologie positive : ARN, puis hépatologue avant de commencer [4, 5] |
 | **VIH** | Contre-indiqué par le RCP [1]. Les recommandations françaises l'admettent avec un infectiologue si la charge virale est contrôlée [4] |
 | **Tuberculose** | Active : interdit [1]. Latente : prudence, avis spécialisé [1] |

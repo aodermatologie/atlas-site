@@ -593,7 +593,7 @@ L'*IgG4-RD Responder Index* cote 25 domaines, avec un poids plus fort pour les a
 ## Situations particulières | Enfant, grossesse, vaccins
 
 - **Enfant et adulte jeune** : très rare, sans prédominance masculine, avec des formes surtout ophtalmologiques. Discuter une maladie génétique, en particulier un syndrome H ou un déficit immunitaire. Avis d'un centre expert [1].
-- **Grossesse** : données très limitées, sans interaction connue. La planifier pour adapter le traitement [1]. Mycophénolate et méthotrexate sont contre-indiqués. La contraception se poursuit 6 semaines après l'arrêt du premier, 6 mois après celui du second [66], 6 mois après l'inébilizumab [68] et 12 mois après le rituximab [67].
+- **Grossesse** : données très limitées, sans interaction connue. La planifier pour adapter le traitement [1]. Mycophénolate et méthotrexate sont contre-indiqués. La contraception se poursuit 6 mois après l'arrêt du premier, selon son RCP de novembre 2026 (6 semaines dans les textes plus anciens), et 6 mois après celui du second [66], 6 mois après l'inébilizumab [68] et 12 mois après le rituximab [67].
 - **Sujet âgé** : c'est le terrain habituel. Diabète, ostéoporose et infections pèsent en faveur d'une épargne précoce des corticoïdes.
 - **Vaccins** : rappels à jour, pneumocoque, zona (vaccin recombinant), Covid-19 [1]. Les faire si possible avant un traitement anti-B [60]. Pas de vaccin vivant sous rituximab ni sous inébilizumab [67, 68].
 - **Pneumocystose** : prévention par cotrimoxazole à discuter sous corticoïdes et rituximab [1].
