@@ -248,7 +248,7 @@ L'ulcère radique naît sur une peau atrophique et ischémique, spontanément ou
 
 - **Biopsie** : un ulcère qui résiste au traitement est considéré comme un cancer jusqu'à preuve du contraire [9].
 - **Bilan** : recherche d'une infection, d'une ostéoradionécrose sous-jacente (imagerie) et d'une récidive tumorale.
-- **Traitement local** : pansement adapté à l'exsudat, pansement à l'argent si infection, détersion prudente, antalgiques [9].
+- **Traitement local** : pansement adapté à l'exsudat, détersion prudente, antalgiques [9]. L'argent est cité par cette source en cas d'infection ; la HAS ne recommande aucun type de pansement dans une plaie infectée (voir [Pansements](/pathologies/pansements#detaillee)).
 - **Chirurgie** : elle est souvent nécessaire. Dans une série de 64 ulcères de la paroi thoracique, 8 ont guéri par les seuls soins et une chirurgie limitée ; les autres ont reçu un lambeau, le plus souvent musculocutané, avec 4 nécroses distales limitées [40].
 - **Oxygénothérapie hyperbare** : la revue Cochrane de 2023 (18 essais, 1 071 participants) suggère une amélioration des lésions tardives (RR 1,39) et moins de désunions après chirurgie des tissus mous de la tête et du cou (RR 0,24), avec un faible niveau de confiance [41].
 
