@@ -1,6 +1,6 @@
 ---
-titre: "Thérapies ciblées : présentation et toxicités cutanées"
-famille: therapeutiques
+titre: "Thérapies ciblées : présentation et toxicités"
+famille: traitements
 statut: brouillon
 chapo: "Inhibiteurs de tyrosine kinase, autres petites molécules et anticorps dirigés contre un récepteur de croissance, les thérapies ciblées du cancer touchent la peau, les ongles, les cheveux ou la bouche de la plupart des patients. Chaque cible a sa signature : folliculite des anti-EGFR et des anti-MEK, tumeurs kératosiques des anti-BRAF, réaction main-pied des antiangiogéniques, stomatite des inhibiteurs de mTOR. L'enjeu est de prévenir et de traiter ces toxicités pour maintenir le traitement anticancéreux, et de reconnaître la rare toxidermie grave qui impose son arrêt."
 essentiel: []

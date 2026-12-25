@@ -1,6 +1,6 @@
 ---
-titre: "Toxicités cutanées de la radiothérapie"
-famille: therapeutiques
+titre: "Radiothérapie : toxicités cutanées"
+famille: traitements
 statut: brouillon
 chapo: "La radiothérapie provoque une réaction cutanée chez la grande majorité des patients traités : radiodermite aiguë pendant ou juste après le traitement, puis atrophie, télangiectasies, fibrose ou ulcère des mois ou des années plus tard. L'enjeu est de prévenir et de traiter ces réactions sans interrompre l'irradiation, et de reconnaître dans un champ irradié, même ancien, une dermatite de rappel, une morphée, une maladie bulleuse ou un cancer radio-induit."
 essentiel: []

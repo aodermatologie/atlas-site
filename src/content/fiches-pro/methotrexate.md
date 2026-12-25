@@ -1,6 +1,6 @@
 ---
 titre: "Méthotrexate"
-famille: medicaments
+famille: traitements
 statut: brouillon
 chapo: "Antifolique utilisé à faible dose, une fois par semaine, comme immunomodulateur. C'est le traitement systémique de référence du psoriasis et une option dans plusieurs autres dermatoses. Cette fiche rassemble ce qui vaut pour toutes les indications : contre-indications, bilan, surveillance, interactions, grossesse et surdosage."
 essentiel: []

@@ -67,7 +67,7 @@ Chaque pathologie a un fichier `src/content/fiches/<nom>.md`. Le nom du fichier 
 ```markdown
 ---
 titre: Acné
-famille: inflammatoires          # inflammatoires · infections · tumeurs · bulleuses · autres
+famille: inflammatoires          # inflammatoires · infections · tumeurs · bulleuses · genodermatoses · autres · therapeutiques · traitements · semiologie
 statut: brouillon                # a-rediger · brouillon · relue
 chapo: Une ou deux phrases de présentation.
 essentiel:

@@ -1,5 +1,5 @@
 ---
-titre: "Toxicités cutanées des chimiothérapies"
-famille: therapeutiques
+titre: "Chimiothérapies : toxicités"
+famille: traitements
 statut: a-rediger
 ---

@@ -1,5 +1,5 @@
 ---
-titre: "Thérapies ciblées : présentation et toxicités cutanées"
-famille: therapeutiques
+titre: "Thérapies ciblées : présentation et toxicités"
+famille: traitements
 statut: a-rediger
 ---

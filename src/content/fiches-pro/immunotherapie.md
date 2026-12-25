@@ -1,6 +1,6 @@
 ---
-titre: "Immunothérapies : présentation et toxicités cutanées"
-famille: therapeutiques
+titre: "Immunothérapies : présentation et toxicités"
+famille: traitements
 statut: brouillon
 chapo: "Les inhibiteurs de points de contrôle immunitaire (anti-PD-1, anti-PD-L1, anti-CTLA-4, anti-LAG-3) lèvent un frein des lymphocytes T contre la tumeur, au prix de toxicités immunomédiées dont la peau est la cible la plus fréquente et souvent la première. L'enjeu est de reconnaître la forme clinique, de la grader, de la traiter de façon ciblée et de préserver l'immunothérapie chaque fois que possible, sans manquer une pemphigoïde ou une toxidermie grave."
 essentiel: []

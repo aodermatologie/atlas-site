@@ -1,5 +1,5 @@
 ---
 titre: "Pustulose exanthématique aiguë localisée (PEAL)"
-famille: inflammatoires
+famille: therapeutiques
 statut: a-rediger
 ---

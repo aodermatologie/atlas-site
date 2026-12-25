@@ -1,6 +1,6 @@
 ---
-titre: "Toxicités cutanées des chimiothérapies"
-famille: therapeutiques
+titre: "Chimiothérapies : toxicités"
+famille: traitements
 statut: brouillon
 chapo: "Les chimiothérapies cytotoxiques abîment les tissus à renouvellement rapide : cheveux, ongles, épiderme, glandes sudorales et muqueuse buccale. La plupart de ces toxicités sont prévisibles et se préviennent ; quelques-unes, comme l'extravasation d'un vésicant, la nécrose épidermique au méthotrexate ou le déficit en DPD méconnu, sont des urgences."
 essentiel: []

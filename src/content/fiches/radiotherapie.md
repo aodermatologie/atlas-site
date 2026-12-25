@@ -1,5 +1,5 @@
 ---
-titre: "Toxicités cutanées de la radiothérapie"
-famille: therapeutiques
+titre: "Radiothérapie : toxicités cutanées"
+famille: traitements
 statut: a-rediger
 ---

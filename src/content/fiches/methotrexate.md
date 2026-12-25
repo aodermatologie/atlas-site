@@ -1,5 +1,5 @@
 ---
 titre: Méthotrexate
-famille: medicaments
+famille: traitements
 statut: a-rediger
 ---

@@ -12,10 +12,10 @@ export const FAMILLES = {
   bulleuses: 'Maladies bulleuses auto-immunes',
   genodermatoses: 'Génodermatoses',
   autres: 'Auto-immunité, pigmentation et phanères',
-  therapeutiques: 'Toxicités des traitements',
+  therapeutiques: 'Toxidermies et allergies',
+  // Fiches transversales d'un médicament, d'une classe ou d'un geste, communes à plusieurs pathologies.
+  traitements: 'Traitements',
   semiologie: 'Sémiologie et situations cliniques',
-  // Fiches transversales d'un médicament, communes à plusieurs pathologies (essai : méthotrexate).
-  medicaments: 'Médicaments',
 } as const;
 
 export const LOCALISATIONS = ['Cuir chevelu', 'Visage', 'Tronc', 'Membres', 'Mains', 'Pieds', 'Ongles', 'Plis', 'Muqueuses', 'Organes génitaux'] as const;
