@@ -28,22 +28,49 @@ const RETRAITS = [
   [/(?:\bl')?\b(?:CHU|CH|[hH][ôo]pital|[cC]linique)(?:\s+(?:de|du|des|la|le|les|Saint|Sainte|d'|\p{Lu}[\p{L}'-]+))*\s+\p{Lu}[\p{L}'-]+/gu, "l'hôpital", 'un hôpital'],
 ];
 
-function trancheDage(texte, ote) {
-  return texte.replace(/(depuis|il y a|pendant|plus de)?(\s*)(?<!\d-)\b(\d{1,3})\s?ans\b(?! ou plus)/gi, (tout, avant, espace, n) => {
-    const age = Number(n);
-    if (avant || age < 18) return tout; // une durée, ou un enfant : l'âge compte pour la dose
-    ote.add("l'âge exact");
-    if (age >= 90) return `${espace}90 ans ou plus`;
-    const dizaine = Math.floor(age / 10) * 10;
-    return espace + (age < 20 ? '18-19 ans' : `${dizaine}-${dizaine + 9} ans`);
+/** Tranche d'âge d'un adulte : elle aide au diagnostic sans donner l'âge exact. La soixantaine est coupée à 65 ans, seuil de plusieurs précautions. */
+function tranche(age) {
+  if (age >= 90) return '90 ans ou plus';
+  if (age < 20) return '18-19 ans';
+  if (age >= 60 && age < 70) return age < 65 ? '60-64 ans' : '65-69 ans';
+  const dizaine = Math.floor(age / 10) * 10;
+  return `${dizaine}-${dizaine + 9} ans`;
+}
+
+/** Une date ou une année de naissance devient un âge : exact chez l'enfant (il compte pour la dose), sinon une tranche. */
+function naissances(texte, ote, jour = new Date()) {
+  return texte.replace(/\b(?:n[ée]+e?s?|naissance|ddn)\s*(?:le|en|:)?\s*(?:(\d{1,2})[/.-](\d{1,2})[/.-])?((?:19|20)\d{2}|\d{2})\b(?![/.-]\d|\s*(?:ans|kg|mg|cm|sa\b))/giu, (tout, j, m, a) => {
+    if (a.length === 2 && !m) return tout; // « né en 52 » : trop ambigu
+    let annee = Number(a);
+    if (a.length === 2) annee += annee > jour.getFullYear() % 100 ? 1900 : 2000;
+    const mois = (jour.getFullYear() - annee) * 12 + (m ? jour.getMonth() + 1 - Number(m) - (jour.getDate() < Number(j) ? 1 : 0) : 0);
+    if (mois < 0 || mois > 1440) return tout;
+    ote.add('une date de naissance');
+    if (m && mois < 24) return `${mois} mois`;
+    const age = Math.floor(mois / 12);
+    return age < 18 ? `${age} ans` : tranche(age);
   });
+}
+
+function trancheDage(texte, ote) {
+  const lire = (n, tout, avant = '') => {
+    const age = Number(n);
+    if (age < 18 || age > 115) return tout; // un enfant : l'âge compte pour la dose
+    ote.add("l'âge exact");
+    return avant + tranche(age);
+  };
+  return texte
+    .replace(/(depuis|il y a|pendant|plus de)?(\s*)(?<!\d-)\b(\d{1,3})\s?(?:ans|yo|y\/o)\b(?! ou plus)/gi, (tout, duree, espace, n) => (duree ? tout : lire(n, tout, espace)))
+    // « femme 45a », « patient (72) », « H58 », « F 45, » : seulement collé à la personne, pour ne pas toucher une dose ni un score.
+    .replace(/(\b(?:homme|femme|patiente?|monsieur|madame)\s*,?\s*)\(?(\d{2,3})\s?a?\)?(?=\s*(?:[,.;:]|$)|\s+[\p{L}])(?!\s*(?:mg|kg|g|cm|mm|ui|sa|j|jours?|mois|sem|semaines?|lesions?|lésions?|plaques?|a(?:ns)?)\b)/giu, (tout, qui, n) => lire(n, tout, qui))
+    .replace(/((?:^|[\s,])[HF]\s?\/?\s?)(\d{2})(?:\s?a)?(?=\s*(?:[,.;:]|$)|\s+\p{Ll})(?!\s*(?:mg|kg|h|j|sa|SA)\b)/gu, (tout, qui, n) => lire(n, tout, qui.replace(/([HF])\s?\/?\s?$/, '$1 ')));
 }
 
 /** Repasser sur un texte déjà nettoyé ne change rien : le serveur refait le travail du navigateur.
  * @returns {{ t: string, ote: string[], doute: [string, string][] }} texte nettoyé, ce qui a été retiré, mots à vérifier */
 export function nettoie(brut) {
   const ote = new Set();
-  let t = ` ${String(brut ?? '')} `;
+  let t = naissances(` ${String(brut ?? '')} `, ote);
   for (const [cherche, remplace, nom] of RETRAITS) {
     const apres = t.replace(cherche, remplace);
     if (apres !== t) ote.add(nom);

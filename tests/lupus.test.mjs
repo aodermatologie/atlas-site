@@ -316,3 +316,19 @@ test('urgences : embolie pulmonaire chez un patient, pas en antécédent ni en q
 test('repérage : « syndrome » seul ne désigne aucune fiche', () => {
   assert.deepEqual(nomsCourants('VEXAS (syndrome)').noms, ['vexas']);
 });
+
+test('nettoyage : l\'âge d\'un adulte devient une tranche, celui d\'un enfant reste', () => {
+  const t = (q) => nettoie(q).t;
+  assert.equal(t('Homme 70 ans, nécrose'), 'Homme 70-79 ans, nécrose');
+  assert.equal(t('Homme 70-79 ans, nécrose'), 'Homme 70-79 ans, nécrose');
+  assert.equal(t('Femme 45a prurit'), 'Femme 40-49 ans prurit');
+  assert.equal(t('Patient (72), bulles'), 'Patient 70-79 ans, bulles');
+  assert.equal(t('H58, plaques'), 'H 50-59 ans, plaques');
+  assert.equal(t('Femme de 67 ans'), 'Femme de 65-69 ans');
+  assert.equal(t('Fille de 8 ans, 25 kg'), 'Fille de 8 ans, 25 kg');
+  assert.equal(t('Psoriasis depuis 20 ans'), 'Psoriasis depuis 20 ans');
+  assert.equal(t('Femme 40 mg de prednisone'), 'Femme 40 mg de prednisone');
+  assert.match(t('Homme né le 12/03/1952, bulles'), /^Homme 70-79 ans|^Homme 80-89 ans/);
+  assert.match(t('Patiente née en 1952'), /(70-79|80-89) ans/);
+  assert.equal(t(t('H58 né en 1968')), t('H58 né en 1968'));
+});

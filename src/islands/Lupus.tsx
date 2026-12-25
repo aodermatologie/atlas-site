@@ -38,6 +38,8 @@ const EXEMPLES = ['mtx pso clairance 45', 'éviction scolaire teigne', 'homme, p
 const VERS = [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']] as const;
 
 const minuscule = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+/** Remplacés par une tranche d'âge plutôt que supprimés. */
+const EN_TRANCHE = ["l'âge exact"];
 const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const liste = (l: string[]) => (l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} et ${l.at(-1)}`);
 const section = (p: Passage) => (p.h3 ? `${p.h2}, ${minuscule(p.h3)}` : p.h2);
@@ -164,7 +166,12 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
   const [contexte, setContexte] = React.useState(false);
   const entete = (
     <>
-      {r.ote.length > 0 && !t.envoi.ecartees.length && <p className="aod-lupus-gris">J’ai retiré {liste(r.ote)} avant de chercher.</p>}
+      {r.ote.length > 0 && !t.envoi.ecartees.length && (
+        <p className="aod-lupus-gris">
+          {r.ote.some((x) => !EN_TRANCHE.includes(x)) && <>J’ai retiré {liste(r.ote.filter((x) => !EN_TRANCHE.includes(x)))} avant de chercher. </>}
+          {r.ote.some((x) => EN_TRANCHE.includes(x)) && 'J’ai remplacé l’âge exact par une tranche d’âge.'}
+        </p>
+      )}
       {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
       {r.suite && (
         <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}
