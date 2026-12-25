@@ -494,7 +494,7 @@ Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 8-2 [2]. Le 
 - **Délai** : au mieux dans les 24 à 48 heures ; inutile au-delà de 10 jours après le dernier contact [2].
 - **Quel que soit le statut vaccinal** du contact [2].
 - **Quand remplacer la rifampicine** : contre-indication, résistance documentée, ou nouvel épisode dans la même communauté chez des personnes traitées il y a plus de 10 jours et moins de 5 mois [2].
-- **Rifampicine, à dire au patient** : contraception mécanique pendant le traitement et la semaine suivante chez une femme sous contraception orale ; urines, salive et larmes colorées en rouge ; les lentilles de contact peuvent être tachées définitivement [2].
+- **Rifampicine, à dire au patient** : contraception mécanique pendant le traitement et la semaine suivante chez une femme sous contraception orale [2], alors que le RCP d'avril 2026 demande une contraception non hormonale jusqu'à 6 mois après l'arrêt chez la femme et 3 mois chez l'homme (voir [Antibiotiques en dermatologie](/pathologies/antibiotiques#detaillee)) ; urines, salive et larmes colorées en rouge ; les lentilles de contact peuvent être tachées définitivement [2].
 - **Efficacité** : réduction de 89 % du risque chez les contacts familiaux ; 218 personnes à traiter pour éviter un cas (études observationnelles) [59].
 - **Mesures inutiles** : prélèvement de gorge, éviction scolaire, désinfection ou fermeture des locaux [2].
 - **Vaccination des contacts** : en plus de l'antibiotique si le malade a un sérogroupe A, C, W ou Y, dans les 10 jours, pour l'entourage qui le côtoie de façon répétée. Pas de vaccination autour d'un cas isolé de sérogroupe B [2, 10].

@@ -343,7 +343,7 @@ En France, la HAS recommande une antibiothérapie de 5 jours active sur *S. aure
 
 ### Molécules récentes ayant une AMM européenne dans les infections cutanées bactériennes aiguës
 
-Aucune n'est citée par les recommandations françaises pour l'abcès. Leur statut de remboursement en France n'a pas été vérifié pour cette fiche.
+Aucune n'est citée par les recommandations françaises pour l'abcès. Prescription hospitalière ; dalbavancine : remboursement réservé aux infections graves à résistance à la méticilline prouvée ou fortement suspectée (voir [Antibiotiques en dermatologie](/pathologies/antibiotiques#detaillee)).
 
 | Molécule (nom commercial) | AMM européenne | Schéma | Population |
 | --- | --- | --- | --- |

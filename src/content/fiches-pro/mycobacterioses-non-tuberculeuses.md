@@ -608,7 +608,7 @@ Trois situations doivent faire reconsidérer le diagnostic ou le traitement : ab
 
 - La maladie est due à une bactérie de l'environnement, **non contagieuse** : pas d'isolement, pas d'éviction, pas de dépistage de l'entourage.
 - Le traitement dure **plusieurs mois** et l'arrêt prématuré expose à la rechute et à la résistance.
-- Les antibiotiques ont des effets indésirables précis à connaître : coloration orangée des urines, des larmes et des lentilles souples sous rifampicine ; **baisse de l'efficacité de la pilule** sous rifampicine, imposant un préservatif pendant le traitement et le cycle suivant [75] ; troubles visuels sous éthambutol, à signaler immédiatement ; pigmentation brun-orangé prolongée sous clofazimine [12].
+- Les antibiotiques ont des effets indésirables précis à connaître : coloration orangée des urines, des larmes et des lentilles souples sous rifampicine ; **baisse de l'efficacité de la pilule** sous rifampicine, imposant une contraception non hormonale pendant le traitement et 6 mois après (3 mois chez l'homme) [75] ; troubles visuels sous éthambutol, à signaler immédiatement ; pigmentation brun-orangé prolongée sous clofazimine [12].
 - La cicatrice peut rester visible et, en peau foncée, une hyperpigmentation durable est fréquente [43].
 - Prévention concrète : gants pour l'aquarium, désinfection des mains à l'alcool, protection des plaies [7].
 - Pour une infection survenue après un geste : expliquer la démarche de signalement et son objectif — éviter d'autres cas — sans en faire une mise en cause personnelle de l'opérateur.

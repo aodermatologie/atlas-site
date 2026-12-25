@@ -328,7 +328,7 @@ La voie orale est réservée aux formes graves, pour 7 jours, sans antibiotique 
 - **Plafonds divergents** entre HAS et GPIP pour la céfalexine et le cotrimoxazole : par prudence, retenir le plus bas (avis d'expert).
 - **Ordre en cas d'allergie.** Le GPIP place aussi la céfalexine parmi les alternatives, sauf allergie sévère non explorée [8]. Le cotrimoxazole est le dernier recours, à cause du risque de nécrolyse épidermique [8].
 - **Âge minimal du cotrimoxazole** : 6 semaines selon le résumé des caractéristiques du produit [62], 1 mois selon le GPIP [8]. Contre-indiqué en cas de déficit en G6PD [62].
-- **Ce qui a changé depuis 2019.** La josamycine, proposée en 2019 en cas d'allergie [1], ne figure plus dans la fiche [2] ; ses présentations sont notées « non commercialisées » [53]. Le céfadroxil n'existe plus qu'en gélule de 500 mg [53].
+- **Ce qui a changé depuis 2019.** La josamycine, proposée en 2019 en cas d'allergie [1], ne figure plus dans la fiche [2] ; ses présentations sont notées « non commercialisées » [53]. Une nouvelle spécialité, Josamycine Theradial 500 mg, a une AMM depuis juin 2026 (impétigo compris, dès 6 ans et plus de 40 kg) ; sa vente n'est pas confirmée (voir [Antibiotiques en dermatologie](/pathologies/antibiotiques#detaillee)). Le céfadroxil n'existe plus qu'en gélule de 500 mg [53].
 - **À ne pas prescrire** : amoxicilline seule ou pénicilline V, inactives sur la plupart des staphylocoques [10] ; pénicilline M orale, mal absorbée [8]. L'amoxicilline seule ne se discute que sur un SGA isolé, documenté.
 
 ### Adulte

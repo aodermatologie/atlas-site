@@ -490,7 +490,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 - **Âge** : le RCP ne la recommande pas avant 16 ans en dehors de la greffe et du syndrome néphrotique ; l’expérience dans le psoriasis de l’enfant est limitée \[51\].
 - **Place** : contrôle rapide et court \[11\]. Au-delà de 2 ans, l'atteinte rénale peut devenir irréversible \[24\].
 - **Posologie** : 2,5 à 3 mg/kg/j en entretien \[24\] ; si la réponse est insuffisante à 4-8 semaines, augmenter jusqu'à 5 mg/kg/j au maximum \[7\].
-- **Contre-indications** : insuffisance rénale, hypertension non contrôlée, diabète, insuffisance cardiaque avancée, infection sévère, cancer actif ou récent, transaminases > 3 N persistantes, PUVA associée ou forte exposition UV antérieure, allaitement \[11, 24\].
+- **Contre-indications** : insuffisance rénale, hypertension non contrôlée, diabète, insuffisance cardiaque avancée, infection sévère, cancer actif ou récent, transaminases > 3 N persistantes, PUVA associée ou forte exposition UV antérieure \[11, 24\]. Allaitement : contre-indiqué pour EuroGuiDerm \[24\], admis par la recommandation française \[11\]. Détail : [Ciclosporine](/pathologies/ciclosporine#detaillee).
 - **Interactions** (CYP3A) : macrolides, antifongiques azolés, inhibiteurs calciques, statines, jus de pamplemousse augmentent sa concentration ; rifampicine, carbamazépine, phénytoïne, millepertuis la diminuent \[24\].
 - **Vaccin contre le zona** : recommandé quand la ciclosporine est envisagée \[11\].
 
@@ -688,7 +688,7 @@ Compléments des recommandations françaises 2025 \[11\] :
 | Traitement | Surveillance | Réagir si |
 | --- | --- | --- |
 | Méthotrexate | Hémogramme, transaminases, créatinine : avant, à 2 et 4 semaines, puis tous les 3 mois \[11\]. EuroGuiDerm : hémogramme seul à 2 semaines, puis les trois toutes les 4 semaines pendant 2 mois, puis tous les 3 mois \[24\]. Fibrose hépatique chez les patients à risque : FIB-4, score de fibrose NAFLD ou APRI \[11\] | Leucocytes < 3 G/L, neutrophiles < 1 G/L, plaquettes < 100 G/L : réduire ou arrêter. Transaminases > 2-3 fois la valeur initiale : explorer, réduire ou arrêter \[24\] |
-| Ciclosporine | Pression artérielle ; hémogramme, transaminases, ionogramme, créatinine, uricémie à S8, S12, S16, puis toutes les 4 à 8 semaines ; lipides ; clairance si créatinine nettement élevée ou traitement de plus d'un an \[24\] | Hypertension, hausse de la créatinine. Surveiller la peau (carcinomes) après l'arrêt \[24\] |
+| Ciclosporine | Pression artérielle ; hémogramme, transaminases, ionogramme, créatinine, uricémie à S4, S8, S12, S16, puis toutes les 4 à 8 semaines (recommandation française \[11\] : créatinine à S2 et S4, puis chaque mois) ; lipides ; clairance si créatinine nettement élevée ou traitement de plus d'un an \[24\] | Hypertension, hausse de la créatinine. Surveiller la peau (carcinomes) après l'arrêt \[24\] |
 | Acitrétine | Transaminases : avant, toutes les 2 semaines pendant 2 mois, puis tous les 3 mois. Cholestérol et triglycérides : avant, à 1 mois, puis tous les 3 mois. Test de grossesse mensuel, puis tous les 1 à 3 mois pendant 3 ans après l'arrêt \[52\] | Transaminases qui ne se normalisent pas, hypertriglycéridémie persistante, signes de pancréatite : arrêt \[52\] |
 | Aprémilast | Poids, humeur \[10, 11\] | Dépression, idées suicidaires : arrêt \[11\] |
 | Anti-TNF | Infections, poids, dépistage des cancers \[11\] | Insuffisance cardiaque, signes de démyélinisation \[11\] |

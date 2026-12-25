@@ -655,7 +655,7 @@ Situation en décembre 2026, d'après la base publique des médicaments [50].
 | **Ruxolitinib en crème (Opzelura)** | Hors AMM ; prescription réservée à certains spécialistes | 65 % |
 | **Hydroxychloroquine (Plaquenil)** | Hors AMM | 65 % |
 | **Doxycycline** | Hors AMM | 65 % |
-| **Ciclosporine (Neoral)** | Hors AMM | 100 % |
+| **Ciclosporine (Neoral)** | Hors AMM | Non pris en charge hors AMM (100 % dans l'AMM) |
 | **Dapsone (Disulone)** | Hors AMM | 65 % |
 | **Méthoxsalène (Meladinine)** | Hors AMM | 65 % |
 | **Aminolévulinate de méthyle (Metvixia)** | Hors AMM | 65 % |

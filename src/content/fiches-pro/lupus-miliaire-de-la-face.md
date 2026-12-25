@@ -348,7 +348,7 @@ Ce tableau est une proposition de rédaction, faute de recommandation. Tous les 
 | Prednisone | Si le bénéfice l'emporte ; risque de fente labiale ou palatine peut-être augmenté au premier trimestre |
 | Ivermectine topique | Non recommandée |
 | Dapsone | Déconseillée en principe, envisageable si nécessaire ; éviter l'allaitement si possible |
-| Ciclosporine | Seulement si le bénéfice l'emporte ; allaitement non recommandé |
+| Ciclosporine | RCP : seulement si le bénéfice l'emporte, allaitement non recommandé. CRAT et SFD : possible (voir [Ciclosporine](/pathologies/ciclosporine#detaillee)) |
 | Doxycycline, ruxolitinib crème | Contre-indiqués, comme pendant l'allaitement |
 | Isotrétinoïne | Contre-indication absolue |
 

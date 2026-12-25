@@ -573,7 +573,7 @@ Avant de prescrire : le collagène VII est-il en cause, une muqueuse à risque e
 | --- | --- |
 | Colchicine | Peut être poursuivie pendant la grossesse si la maladie le justifie [9] |
 | Dapsone | Théoriquement déconseillée pendant la grossesse, faute de données ; éviter l'allaitement si possible [33] |
-| Ciclosporine | Seulement si le bénéfice dépasse le risque ; allaitement non recommandé [9] |
+| Ciclosporine | RCP : seulement si le bénéfice dépasse le risque, allaitement non recommandé [9]. CRAT et SFD : possible à tout terme et pendant l'allaitement (voir [Ciclosporine](/pathologies/ciclosporine#detaillee)) |
 | Mycophénolate | **Contre-indiqué** : tératogène majeur ; test de grossesse négatif avant le début et contraception efficace [9] |
 | Rituximab | Projet de grossesse à discuter avec le centre avant la cure (avis d'expert) |
 

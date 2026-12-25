@@ -443,7 +443,7 @@ En dehors du delgocitinib, ces conduites viennent des textes de la SFD sur la de
 | Traitement | Grossesse | Allaitement |
 | --- | --- | --- |
 | **Dermocorticoïde modéré ou fort** | 1re intention [8, 61] | Non précisé par la SFD : consulter le CRAT |
-| **Tacrolimus pommade** | Possible, plutôt sur les zones de peau fine [61] | Non précisé par la SFD : consulter le CRAT |
+| **Tacrolimus pommade** | Possible, plutôt sur les zones de peau fine [61] | Déconseillé par le RCP ; aucun effet suspecté selon la SFD en 2025 (voir [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee)) |
 | **UVB** | 1re intention si les topiques ne suffisent pas [8, 61] | Possible [61] |
 | **PUVA** | Contre-indiquée [61] | Attendre 24 heures après la prise [61] |
 | **Delgocitinib** | À éviter par précaution (moins de 300 grossesses documentées) [9] | Possible ; pas de contact du produit avec le mamelon ni avec l'enfant [9] |
