@@ -479,7 +479,7 @@ Le traitement associe une corticothérapie et un immunosuppresseur ; peu de mol�
 - **Dose** : prednisone 1 mg/kg/j pendant 4 à 6 semaines, puis baisse de 10 % toutes les 2 à 4 semaines, pour atteindre 0,5 mg/kg/j à 3 mois [3]. Les Britanniques proposent 0,5 à 1 mg/kg/j, soit 40 à 60 mg/j [9].
 - **Forme grave** : méthylprednisolone intraveineuse 0,5 à 1 g/j pendant 1 à 3 jours [3].
 - **Forme cutanée pure peu sévère** : on peut se passer de corticoïdes généraux [3].
-- **Os** : évaluer le risque de fracture chez tous [9]. Après 50 ans, traitement antiostéoporotique si la prednisone dépasse 7,5 mg/j [3].
+- **Os** : évaluer le risque de fracture chez tous [9]. Après 50 ans, traitement antiostéoporotique si la prednisone atteint ou dépasse 7,5 mg/j [3]. Détail : [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee).
 
 ### Immunosuppresseurs classiques
 

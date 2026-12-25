@@ -773,7 +773,7 @@ Le rituximab est classé à haut risque de réactivation, même quand seul l'ant
 - **Dose** : Bactrim Forte (800 mg/160 mg), 1 comprimé 3 fois par semaine à 1 comprimé par jour [99]. **AMM** : prévention chez l'immunodéprimé. Diviser par deux si la clairance est de 15 à 30 mL/min [99].
 - **Surveiller** : potassium, créatinine, hémogramme, éruption.
 
-> [!ALERTE] **Cotrimoxazole et méthotrexate ne s'associent pas** [1] : risque d'aplasie. La dapsone et l'atovaquone sont des recours.
+> [!ALERTE] **Cotrimoxazole et méthotrexate ne s'associent pas** [1] : risque d'aplasie. Recours : pentamidine en aérosol (AMM), dapsone, ou atovaquone (hors AMM en prévention). Doses et précautions : [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee).
 
 ### Vaccins
 
@@ -793,7 +793,7 @@ Le rituximab est classé à haut risque de réactivation, même quand seul l'ant
 ### Os
 
 - **Tous** : calcium et vitamine D dès le début du corticoïde [1, 9].
-- **Femme ménopausée et homme de plus de 50 ans** : traitement de l'ostéoporose si l'un de ces facteurs existe : 70 ans ou plus, 7,5 mg/jour ou plus de prednisone pendant plus de 3 mois, fracture de fragilité, T-score de - 2,5 ou moins [101]. **La plupart de ces malades sont donc concernés.**
+- **Femme ménopausée et homme de plus de 50 ans** : traitement de l'ostéoporose si l'un de ces facteurs existe : 70 ans ou plus, 7,5 mg/jour ou plus de prednisone pendant plus de 3 mois, fracture de fragilité, T-score de - 2,5 ou moins [101]. Le GRIO retient en décembre 2026 un T-score de - 1,5 ou moins : voir [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee). **La plupart de ces malades sont donc concernés.**
 - **Avant un bisphosphonate** : panoramique et soins dentaires [1]. Un comprimé oral ne convient pas à une bouche ou à un œsophage érodés (avis d'expert).
 
 ### Surrénales

@@ -686,7 +686,7 @@ Prurit quotidien, excoriations ou plaques sans bulle suffisent (définition plus
 ### Os
 
 - **Vitamine D et calcium** : dès le début d'un corticoïde général [1, 2]. Le PNDS les juge logiques aussi sous clobétasol prolongé, sans étude à l'appui [1].
-- **Traitement de fond de l'ostéoporose** : les recommandations françaises de 2014 le jugent justifié, sous corticoïde général d'au moins 3 mois, chez la femme ménopausée et l'homme de plus de 50 ans, dès qu'il existe **un** des facteurs suivants : 70 ans ou plus, 7,5 mg/jour ou plus de prednisone, antécédent de fracture de fragilité, T-score de - 2,5 ou moins [108]. **Presque tous les malades atteints de pemphigoïde sous prednisone prolongée sont donc concernés.**
+- **Traitement de fond de l'ostéoporose** : les recommandations françaises de 2014 le jugent justifié, sous corticoïde général d'au moins 3 mois, chez la femme ménopausée et l'homme de plus de 50 ans, dès qu'il existe **un** des facteurs suivants : 70 ans ou plus, 7,5 mg/jour ou plus de prednisone, antécédent de fracture de fragilité, T-score de - 2,5 ou moins [108]. Le GRIO retient en décembre 2026 un T-score de - 1,5 ou moins : voir [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee). **Presque tous les malades atteints de pemphigoïde sous prednisone prolongée sont donc concernés.**
 - **Avant un bisphosphonate** : créatinine, calcémie, vitamine D, état dentaire. L'alendronate oral ne convient pas à un malade couché ou qui avale mal (avis d'expert).
 - **Dermocorticoïdes** : le risque de fracture majeure augmente avec la dose cumulée, de 5 % entre 1 et 2 kg à 27 % au-delà de 10 kg d'équivalent mométasone [75].
 
@@ -711,7 +711,7 @@ Prurit quotidien, excoriations ou plaques sans bulle suffisent (définition plus
 - **Vaccins vivants** : contre-indiqués au-delà de 10 mg/jour de prednisone pendant plus de 2 semaines [109] et sous immunosuppresseur.
 - **Pneumocystose** : 1 cas pour 801 malades atteints de maladies bulleuses auto-immunes sans prévention [110]. Pas de prévention systématique. La discuter si la prednisone reste à 20 mg/jour ou plus au-delà de 4 semaines **avec** un immunosuppresseur, sous rituximab, ou en cas de lymphopénie (avis d'expert).
 
-> [!ALERTE] **Cotrimoxazole et méthotrexate ne s'associent pas** [1] : risque d'aplasie. Avant toute prévention ou tout antibiotique, relire l'ordonnance. La dapsone et l'atovaquone sont des recours.
+> [!ALERTE] **Cotrimoxazole et méthotrexate ne s'associent pas** [1] : risque d'aplasie. Avant toute prévention ou tout antibiotique, relire l'ordonnance. Recours : pentamidine en aérosol (AMM), dapsone, ou atovaquone (hors AMM en prévention). Doses et précautions : [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee).
 
 - **Hépatite B ancienne** : avis spécialisé avant rituximab ou corticoïde prolongé.
 

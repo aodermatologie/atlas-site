@@ -575,7 +575,7 @@ Un traitement de plus de 3 mois est probable : la prévention commence avec la p
 
 | Risque | Conduite |
 | --- | --- |
-| **Os** | Vitamine D, apport calcique. Femme ménopausée ou homme de plus de 50 ans : traitement de l'ostéoporose si 70 ans ou plus, prednisone d'au moins 7,5 mg/j plus de 3 mois, fracture de fragilité ou T-score de − 2,5 ou moins [108] |
+| **Os** | Vitamine D, apport calcique. Femme ménopausée ou homme de plus de 50 ans : traitement de l'ostéoporose si 70 ans ou plus, prednisone d'au moins 7,5 mg/j plus de 3 mois, fracture de fragilité ou T-score de − 2,5 ou moins [108]. Seuil de − 1,5 pour le GRIO en 2026 : voir [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee) |
 | **Pneumocystose** | L'EULAR juge la prévention utile au-delà de 15 à 30 mg/j de prednisolone pendant plus de 2 à 4 semaines [109]. Cotrimoxazole en l'absence de contre-indication |
 | **Tuberculose, hépatites** | IGRA, radiographie, AgHBs, anti-HBc, anti-VHC avant la première dose d'anti-TNF, si possible avant le corticoïde [109] |
 | **Anguillulose** | Ivermectine en cas de séjour en zone d'endémie, avant ou avec le corticoïde. Voir Anguillulose (strongyloïdose) |
