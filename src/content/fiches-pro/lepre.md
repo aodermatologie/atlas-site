@@ -526,7 +526,7 @@ Trois principes : ne jamais arrêter les antibiotiques pour une réaction [16], 
 - **Avec la rifampicine quotidienne**, l'exposition à la prednisone baisse : discuter la dose en réunion Lèpre.
 - **Mesures associées** : repos et attelle du membre la nuit en phase aiguë, puis mobilisation passive et kinésithérapie [15].
 
-**Avant la prednisone** : chercher tuberculose, diabète, hypertension, hépatites et VIH [51]. Traiter l'anguillulose à l'aveugle : ivermectine 200 µg/kg en une prise (Saint-Louis) ou albendazole 400 mg deux fois par jour pendant 3 jours (OMS) [15, 51]. Voir la fiche « Anguillulose (strongyloïdose) ».
+**Avant la prednisone** : chercher tuberculose, diabète, hypertension, hépatites et VIH [51]. Traiter l'anguillulose à l'aveugle : ivermectine 200 µg/kg en une prise (Saint-Louis) ou albendazole 400 mg deux fois par jour pendant 3 jours (OMS) [15, 51]. Voir [Anguillulose](/pathologies/anguillulose#detaillee). Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)).
 
 **Si les corticoïdes échouent ou ne peuvent être arrêtés** (tous hors AMM [57]) :
 

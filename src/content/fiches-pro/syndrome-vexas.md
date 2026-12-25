@@ -518,7 +518,7 @@ Ni le PNDS ni le consensus ACR n'abordent ces situations, compte tenu du terrain
 
 - Thromboprophylaxie par HBPM ou fondaparinux lors de toute affection médicale aiguë ; les anticoagulants oraux directs ne sont pas validés dans cette indication [2].
 - Avant un anti-IL-6 : rechercher une diverticulose sigmoïdienne [2].
-- Antécédent de séjour en zone d'endémie de l'anguillulose : ivermectine [2].
+- Antécédent de séjour en zone d'endémie de l'anguillulose : ivermectine [2]. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)).
 
 ## Éducation thérapeutique et prévention
 

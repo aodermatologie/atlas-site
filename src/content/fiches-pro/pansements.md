@@ -369,7 +369,7 @@ RR : rapport de risques ; HR : rapport de risques instantanés ; intervalle de c
 | **Mousse à l'ibuprofène** | Libération locale | Plus de malades soulagés que sous soins usuels (RR 1,63) dans un essai ; pas de différence contre la même mousse sans ibuprofène dans l'autre [60]. Vente en France non vérifiée |
 
 - **Mesurer la douleur avant, pendant et après** : retrait, détersion et pose sont les trois moments à risque [59].
-- **MEOPA en ville** : en 2020, la Société française d'étude et de traitement de la douleur le disait indisponible hors HAD [59].
+- **MEOPA en ville** : en 2020, la Société française d'étude et de traitement de la douleur le disait indisponible hors HAD [59]. L'AMM couvre pourtant la ville : voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee).
 
 ### Compression et décharge
 

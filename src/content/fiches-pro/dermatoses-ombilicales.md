@@ -491,7 +491,7 @@ Le traitement suit la cause ; un antifongique ou un nitrate d'argent répété s
 | **Pemphigoïde gravidique** | Clobétasol 10 à 40 g/j selon la sévérité [14] | Corticothérapie générale 0,5 à 1 mg/kg/j [14] | PNDS |
 | **Éruption polymorphe** | Dermocorticoïde [15] | Cure courte de corticoïde oral dans les formes étendues [15] | Séries |
 | **Pseudoxanthome perforant** | Aucun traitement établi ; exérèse des papules gênantes possible [53] | Suivi de la forme générale | Cas |
-| **Anguillulose disséminée** | Ivermectine : schéma dans la fiche « Anguillulose (strongyloïdose) » | — | — |
+| **Anguillulose disséminée** | Ivermectine : schéma dans [Anguillulose](/pathologies/anguillulose#detaillee). Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)). | — | — |
 | **Vergetures** | Aucun traitement nécessaire | — | — |
 
 ## Conseils et prévention | Laver, sécher, regarder

@@ -631,7 +631,7 @@ La grossesse se programme quand la maladie est contrôlée, avec un suivi obsté
 
 ### Prévention des infections
 
-- Avant traitement : test IGRA, sérologies VHB, VHC et VIH, traitement par ivermectine en cas de séjour en zone d'anguillulose [3].
+- Avant traitement : test IGRA, sérologies VHB, VHC et VIH, traitement par ivermectine en cas de séjour en zone d'anguillulose [3]. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)).
 - Pneumocystose : l'EULAR juge la prophylaxie utile au-delà de 15 à 30 mg/j de prednisone pendant plus de 2 à 4 semaines [74].
 
 ### Vaccinations

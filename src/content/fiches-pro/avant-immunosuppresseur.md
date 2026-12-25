@@ -345,7 +345,7 @@ Règle identique à celle de la fiche [Corticoïdes systémiques](/pathologies/c
 | **Diphtérie, tétanos, polio, coqueluche** | Tous | Rappel **tous les 10 ans** sous immunosuppresseur [13] | Oui | 65 % |
 | **Hépatite B** | Sérologie négative [1] | 3 doses. Immunodéprimé exposé au virus : double dose (40 µg) à 0, 1, 2 et 6 mois [12] | Oui, réponse réduite | 65 % |
 | **Papillomavirus** (Gardasil 9) | 11 à 26 ans révolus, filles et garçons [12] | 2 doses avant 15 ans ; 3 doses ensuite (0, 2, 6 mois) [12] | Oui | 65 % |
-| **Virus respiratoire syncytial** | Dès 75 ans ; dès 65 ans si maladie chronique du cœur ou des poumons [12] | 1 dose | Oui | **Non remboursé** chez l'adulte âgé. Avis favorable de la HAS en 2026, au taux de 30 % [48] |
+| **Virus respiratoire syncytial** | Dès 75 ans ; dès 65 ans si maladie chronique du cœur ou des poumons [12] | 1 dose | Oui | **Non remboursé** chez l'adulte âgé. Avis favorable de la HAS en 2026, au taux de 15 % au 1er janvier 2027 [48] |
 
 - **L'immunodépression seule ne donne pas droit** au vaccin contre le virus respiratoire syncytial avant 75 ans, bien que l'AMM d'Arexvy couvre tous les adultes depuis février 2026 [48].
 - **Enfant de 2 à 17 ans** : la HAS a changé le schéma du pneumocoque en 2026. Une dose de VPC20 chez l'enfant à risque ; chez l'immunodéprimé déjà complètement vacciné, une dose de VPC21 au moins 8 semaines après [47]. Le calendrier de juillet décrit encore l'ancien schéma, VPC13 ou 15 puis VPP23 [12] : suivre la HAS.

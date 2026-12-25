@@ -398,7 +398,7 @@ La nommer « furonculose » exige des furoncles répétés. Devant de simples fo
 | ***Candida*, héroïne** | Hospitalisation ; fluconazole 400 mg/j dans un cas publié [28] | Selon l'infectiologue | Cas | AMM : candidose invasive (800 mg le 1er jour, puis 400 mg/j) [53] |
 | **Herpès** | Valaciclovir 500 mg 2 fois par jour : 3 à 5 jours si récurrence, jusqu'à 10 jours si premier épisode [56] | Immunodéprimé : 1 000 mg 2 fois par jour, au moins 5 jours [56] | RCP | AMM ; adapter à la fonction rénale |
 | **Zona** | Valaciclovir 1 000 mg 3 fois par jour, 7 jours [56] | Voir Zona | RCP | AMM ; adapter à la fonction rénale |
-| ***Demodex*, forme profuse** | Ivermectine orale 200 µg/kg par semaine, jusqu'à 8 semaines [63] | Voir Démodécie | Étude sans témoin | Hors AMM |
+| ***Demodex*, forme profuse** | Ivermectine orale 200 µg/kg par semaine, jusqu'à 8 semaines [63] ; loase écartée (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)) | Voir Démodécie | Étude sans témoin | Hors AMM |
 | **Boutons d'huile** | Éviction, savon doux 2 fois par jour, tenue propre [12] | Traitement d'une acné moyenne [12] | Avis d'expert | — |
 
 > [!PRECAUTION] **Itraconazole** : contre-indiqué en cas d'insuffisance cardiaque et avec la simvastatine ou la lovastatine [53]. Vérifier toutes les associations. **Terbinafine** : bilan hépatique avant le traitement, puis régulièrement [53]. Elle est inefficace par voie orale dans le pityriasis versicolor [53] ; ne pas l'employer contre *Malassezia*.

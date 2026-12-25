@@ -641,7 +641,7 @@ Source : [8].
 - **Sous-groupe EBD récessive** : 44,0 % contre 26,2 % à 45 jours. Seuls 26 patients avaient une EBJ et 20 une EBD dominante [11].
 - **Long cours** : 205 patients suivis 24 mois sans groupe témoin ; surface atteinte réduite de 3,7 points à 24 mois [72].
 - **Emploi** : couche d'environ 1 mm sur la plaie ou le pansement, à chaque réfection. Arrêter sur une plaie infectée ou en cas d'allergie [13].
-- **France** : accès précoce refusé en octobre 2022, avis favorable limité à l'EBD récessive en novembre 2022, taux proposé de 15 % [11, 73]. Une boîte de 30 tubes est déclarée commercialisée depuis le 10 août 2026, sans remboursement affiché [12].
+- **France** : accès précoce refusé en octobre 2022, avis favorable limité à l'EBD récessive en novembre 2022, soit un taux de 5 % au 1er janvier 2027 [11, 73]. Une boîte de 30 tubes est déclarée commercialisée depuis le 10 août 2026, sans remboursement affiché [12].
 
 ### Prademagène zamikéracel (Zevaskyn)
 

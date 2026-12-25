@@ -322,6 +322,8 @@ Deux acaricides locaux sont commercialisés en France, remboursés à 65 % et d�
 
 ## Ivermectine et molécules récentes | 200 µg/kg, deux prises, une balance
 
+Doses selon le poids, interactions, grossesse, disponibilité : voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee).
+
 ### Ivermectine orale (Stromectol et génériques, comprimé à 3 mg)
 
 - **Statut** : autorisée dans la gale, liste II, remboursée à 65 %. Le RCP exige un diagnostic clinique ou parasitologique [13].
@@ -461,7 +463,7 @@ La méta-analyse de 147 études trouve 15,2 % d'échecs, avec une hausse de 0,58
 - **France** : aucune mutation chez 40 malades de deux hôpitaux proches de Paris, dans une étude publiée en 2014 [66]. Entre 2023 et 2025, une étude menée en France, en Belgique, en Tunisie et à Madagascar trouve M918L, G733D ou S916S chez 25 malades sur 45. Les 25 étaient en échec de perméthrine ; les 20 sans mutation ont guéri [17]. La part française n'est pas précisée dans le résumé, et le rôle fonctionnel de S916S reste à établir [17].
 - **Guyane** : la perméthrine seule était associée à l'échec [63].
 - **Interprétation** : une résistance biologique existe, mais sa fréquence en France est inconnue. L'Irlande tient encore les vraies résistances pour rares (décembre 2026) [35]. Aucun test n'est disponible en routine.
-- **Ivermectine** : des résistances ont été décrites en Australie chez deux malades atteints de gale croûteuse, après 38 et 50 prises [1].
+- **Ivermectine** : des résistances ont été décrites en Australie chez deux malades atteints de gale croûteuse, après 30 et 58 prises en 4 ans environ [74].
 
 ### Conduite devant un échec prouvé
 
@@ -744,3 +746,4 @@ Aucun des trois ne figure dans la liste des tensions et ruptures de l'ANSM consu
 71. Nicolas P, Maia MF, Bassat Q, Kobylinski KC, Monteiro W, Rabinovich NR, et al. Safety of oral ivermectin during pregnancy: a systematic review and meta-analysis. Lancet Glob Health. 2020;8(1):e92-e100. doi:10.1016/S2214-109X(19)30453-X. PMID: 31839144. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613514/)
 72. Otero L, Varela JA, Espinosa E, Sánchez C, Junquera ML, del Valle A, et al. Sarcoptes scabiei in a sexually transmitted infections unit: a 15-year study. Sex Transm Dis. 2004;31(12):761-5. doi:10.1097/01.olq.0000145853.35574.18. PMID: 15608592. [Lien](https://pubmed.ncbi.nlm.nih.gov/15608592/)
 73. Agence nationale de sécurité du médicament et des produits de santé. Disponibilité des produits de santé : médicaments [page consultée le 22 décembre 2026]. [Lien](https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments)
+74. Currie BJ, Harumal P, McKinnon M, Walton SF. First documentation of in vivo and in vitro ivermectin resistance in Sarcoptes scabiei. Clin Infect Dis. 2004;39(1):e8-12. doi:10.1086/421776. PMID: 15206075. [Lien](https://pubmed.ncbi.nlm.nih.gov/15206075/) Lu sur résumé.

@@ -264,7 +264,7 @@ Le dermocorticoïde très fort est le premier traitement. Les preuves se limiten
 | --- | --- | --- | --- |
 | **Clobétasol 0,05 %** | Durée de 2 à 20 semaines [1] | 93 % d'amélioration ou de guérison dans les cas publiés, tous sites [42] | Gel : « dermatoses inflammatoires corticosensibles du cuir chevelu », 65 % [43] |
 | **Bétaméthasone** | Avec ou sans antibiotique local [1] | 88 % [42] | Activité forte (classe III) |
-| **Tacrolimus 0,1 %** | Une application par jour [25], 5 à 6 mois [1] | 32 améliorations sur 32 cas publiés [42] | **Hors AMM** ; 15 % dans la dermatite atopique sévère [8] |
+| **Tacrolimus 0,1 %** | Une application par jour [25], 5 à 6 mois [1] | 32 améliorations sur 32 cas publiés [42] | **Hors AMM** ; 5 % au 1er janvier 2027 dans la dermatite atopique sévère [8] |
 | **Dapsone en gel à 5 %** | 2 fois par jour, 4 à 17 semaines [1] | 4 guérisons sur 4 [44] | Pas de spécialité en France [45] |
 | **Calcipotriol** | Crème | Un cas favorable, effet lent [1] | **Hors AMM** ; psoriasis seulement [45] |
 | **Oxyde de zinc, silicone en gel** | En pansement ou en entretien | Cas isolés [1] | Pas d'évaluation comparative |
@@ -335,7 +335,7 @@ Aucun traitement général n'a été évalué contre un autre. Presque tous éta
 | **Acitrétine** | 25 mg/j avec un traitement local : 7 réponses complètes et 2 partielles sur 9. Récidive chez 22 % des malades en entretien, contre 71 % sous tacrolimus ou apparenté [1] | **Hors AMM**. Très petits effectifs |
 | **Isotrétinoïne** | Une malade de 89 ans : 20 puis 40 mg/j avec zinc, guérison en un mois [33]. Échec ou effet partiel ailleurs [14, 35] | **Hors AMM** ; prescription initiale par un dermatologue |
 | **Dapsone orale** | Forme disséminée : 50 mg deux puis trois fois par jour (150 mg/j), guérison en 6 semaines, pas de rechute à 12 mois [17]. Revue : effet nul ou partiel [1] | AMM dans « certaines dermatoses à médiation neutrophilique », sans nommer la maladie ; 65 % [50] |
-| **Zinc** | Sulfate ou gluconate, surtout avec un dermocorticoïde [1, 7]. Une malade carencée : 22 mg deux fois par jour [33] | **Hors AMM** ; 30 % dans ses indications [45] |
+| **Zinc** | Sulfate ou gluconate, surtout avec un dermocorticoïde [1, 7]. Une malade carencée : 22 mg deux fois par jour [33] | **Hors AMM** ; 15 % au 1er janvier 2027 dans ses indications [45] |
 | **Cyclines** | Un succès spectaculaire sous lymécycline seule [51] ; effet nul ou partiel de la minocycline et de la doxycycline chez d'autres [1, 35] | **Hors AMM** |
 | **Ciclosporine** | Cas isolés, effets indésirables limitants [52] | **Hors AMM** |
 | **Anti-JAK** | Tofacitinib par voie orale [1] et upadacitinib [53] : cas publiés, suivis quelques mois. Ruxolitinib en crème : réponse incomplète [22] | **Hors AMM** ; voir la mise en garde |

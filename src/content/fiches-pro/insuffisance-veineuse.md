@@ -470,7 +470,7 @@ Avis de rédaction.
 | Traitement | Preuve dans la dermite de stase | Statut en France |
 |---|---|---|
 | **Bétaméthasone valérate** à 0,1 % (Betneval), activité forte, classe III | Essai jambe contre jambe, 19 malades, mousse à 0,12 %, 28 jours : pas de différence globale avec l'excipient, mais rougeur et pétéchies mieux améliorées [9] | AMM : dermite de stase. 65 % [8] |
-| **Tacrolimus** à 0,1 %, pommade | 1 cas guéri en 5 jours [10] ; 15 malades évalués sur 19, avec doxycycline 100 mg par jour, sans témoin [11] | **Hors AMM** : dermatite atopique seulement. 15 % dans les formes sévères de celle-ci [15] |
+| **Tacrolimus** à 0,1 %, pommade | 1 cas guéri en 5 jours [10] ; 15 malades évalués sur 19, avec doxycycline 100 mg par jour, sans témoin [11] | **Hors AMM** : dermatite atopique seulement. 5 % au 1er janvier 2027 dans les formes sévères de celle-ci [15] |
 | **Pimécrolimus** | Aucun essai trouvé | Aucune spécialité dans la base publique [15] |
 | **Crisaborole** à 2 % | Phase 2a, 65 malades, 6 semaines, 2 fois par jour : score de signes −32,4 % contre −18,1 % en visite (p = 0,03), −52,5 % contre −10,3 % sur photographies (p = 0,0004) [12] | **Indisponible.** AMM européenne (dermatite atopique) retirée le 31 janvier 2022 à la demande de Pfizer, sans commercialisation [13] |
 | **Roflumilast, tapinarof, ruxolitinib locaux** | Aucun essai enregistré dans cette maladie [48] | Sans indication ici |

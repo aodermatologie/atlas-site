@@ -246,7 +246,7 @@ Synthèse de l'INCa, du TNCD, de la SITC et des RCP [1, 4, 5, 14]. Avant tout co
 
 - **Risque** : infection grave chez 7,3 % de 740 patients traités pour un mélanome, surtout sous corticoïdes ou infliximab [30].
 - **Pneumocystose** : triméthoprime-sulfaméthoxazole à partir de 20 mg/j de prednisone pendant 4 semaines ou plus. Elle « peut être envisagée » pour l'INCa ; elle est nécessaire pour le TNCD, qui y ajoute plus de 30 mg/j pendant plus de 3 semaines : suivre le TNCD, plus récent. Ne pas l'associer au méthotrexate. En cas d'allergie aux sulfamides : atovaquone, ou pentamidine en aérosol [1, 4].
-- **Anguillulose** : ivermectine si le patient a séjourné en zone d'endémie [1].
+- **Anguillulose** : ivermectine si le patient a séjourné en zone d'endémie [1]. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)).
 - **Avant une biothérapie** : tuberculose, hépatite B, VIH ; ne pas retarder le traitement d'une forme grave [5].
 - **Estomac** : pas d'IPP systématique, à cause du risque de néphrite ; préférer un anti-H2 si une protection est utile [4].
 - **Os, glycémie, tension** : calcium et vitamine D, glycémie ; évaluer l'os, les lipides et les yeux au-delà de 3 mois à 7,5 mg/j ou plus [1, 4].

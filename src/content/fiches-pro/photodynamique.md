@@ -315,6 +315,7 @@ Le mode d'emploi des crèmes est dans [Imiquimod, 5-fluorouracile et autres topi
 | **Lumière moins intense** | Moins de douleur, même efficacité à 3 mois avec l'acide aminolévulinique [5, 17] | Si la lampe le permet ; allonger la durée pour garder la dose |
 | **Gel ou crème anesthésiants** | Sans effet démontré [5] | Ne pas compter dessus |
 
+- **Blocs et doses maximales** : voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee).
 - **Pendant la séance** : prévenir que le pic vient tôt, puis baisse. Rester à côté. En cas de douleur forte : pause, froid, tension, puis reprise.
 - **Ne pas écourter sans finir la dose** : une séance interrompue est moins efficace [1].
 - **Après** : la brûlure cède en général en 24 heures [1]. Paracétamol si besoin [37]. Une douleur qui revient ou augmente ensuite fait chercher une infection.

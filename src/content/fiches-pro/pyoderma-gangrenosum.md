@@ -370,7 +370,7 @@ Un traitement local seul convient à un ulcère petit, superficiel et peu évolu
 | Traitement | Schéma publié | Résultat | Statut en France |
 | --- | --- | --- | --- |
 | **Clobétasol 0,05 %** (activité très forte, classe IV) | 1 application par jour sur le bord et le fond (proposition) ; le RCP admet 1 à 2 par jour | Cohorte prospective de 66 malades, surtout sous clobétasol : 44 % guéris à 6 mois, 145 jours en médiane, 15 % de récidives [12] | AMM dans les lésions cortico-sensibles **non infectées** et limitées [80] ; 65 % |
-| **Tacrolimus pommade 0,1 %** | 10 malades de la même cohorte [11] ; 2 fois par jour puis baisse chez 5 malades d'une autre série [77] | 5 guérisons sur 5 en 6 semaines dans la petite série [77] | **Hors AMM et déconseillé par le RCP** : le *pyoderma* augmente le passage dans le sang [18] ; 15 % dans l'AMM |
+| **Tacrolimus pommade 0,1 %** | 10 malades de la même cohorte [11] ; 2 fois par jour puis baisse chez 5 malades d'une autre série [77] | 5 guérisons sur 5 en 6 semaines dans la petite série [77] | **Hors AMM et déconseillé par le RCP** : le *pyoderma* augmente le passage dans le sang [18] ; 5 % au 1er janvier 2027 dans l'AMM |
 | **Triamcinolone dans le bord** | 1 mL à 40 mg/mL au pourtour la première fois, puis jusqu'à 2 mL à 10 mg/mL toutes les 4 semaines [11] | Séries de cas, surtout péristomiales | Hors AMM : seule la chéloïde est une indication cutanée [81] |
 | **Timolol, ciclosporine topique, phénytoïne** | Cas publiés | 4 malades sous ciclosporine topique, 3 guéris [77] | Hors AMM |
 
@@ -578,7 +578,7 @@ Un traitement de plus de 3 mois est probable : la prévention commence avec la p
 | **Os** | Vitamine D, apport calcique. Femme ménopausée ou homme de plus de 50 ans : traitement de l'ostéoporose si 70 ans ou plus, prednisone d'au moins 7,5 mg/j plus de 3 mois, fracture de fragilité ou T-score de − 2,5 ou moins [108]. Seuil de − 1,5 pour le GRIO en 2026 : voir [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee) |
 | **Pneumocystose** | L'EULAR juge la prévention utile au-delà de 15 à 30 mg/j de prednisolone pendant plus de 2 à 4 semaines [109]. Cotrimoxazole en l'absence de contre-indication |
 | **Tuberculose, hépatites** | IGRA, radiographie, AgHBs, anti-HBc, anti-VHC avant la première dose d'anti-TNF, si possible avant le corticoïde [109] |
-| **Anguillulose** | Ivermectine en cas de séjour en zone d'endémie, avant ou avec le corticoïde. Voir Anguillulose (strongyloïdose) |
+| **Anguillulose** | Ivermectine en cas de séjour en zone d'endémie, avant ou avec le corticoïde. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)). |
 | **Vaccins** | Pneumocoque (une dose de vaccin 20 ou 21-valent), zona recombinant dès 18 ans (2 doses, 1 mois d'intervalle possible si le traitement presse), grippe, Covid-19 [110]. Vaccins vivants contre-indiqués sous corticoïde général et 3 mois après [16]. Vacciner loin des lésions |
 | **Diabète, tension, potassium** | Glycémie à jeun et après le déjeuner, tension, kaliémie à 1 semaine puis chaque mois |
 | **Estomac** | Protecteur gastrique si antécédent d'ulcère, anticoagulant ou anti-inflammatoire associé. Douleur du ventre sous forte dose : penser à la perforation, que le corticoïde masque |

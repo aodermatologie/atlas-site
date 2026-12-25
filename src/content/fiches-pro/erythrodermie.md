@@ -383,7 +383,7 @@ En attendant la cause, les soins locaux suffisent le plus souvent. Le traitement
 | Autre toxidermie | Arrêt du médicament, dermocorticoïdes ; déclaration de pharmacovigilance, contre-indication écrite | Toxidermies |
 | Mycosis fongoïde, syndrome de Sézary | Réunion de concertation du réseau des lymphomes cutanés ; traitement par stade selon l'EORTC [54]. Éviter dupilumab, inhibiteurs de JAK et ciclosporine [34] | Mycosis fongoïde et syndrome de Sézary |
 | Pityriasis rubra pilaire | Rétinoïde ou méthotrexate, puis biomédicament ; aucun essai randomisé [32] | Pityriasis rubra pilaire |
-| Gale croûteuse | Hospitalisation, isolement ; ivermectine 200 µg/kg par prise associée à un scabicide local, en cures répétées, sans schéma consensuel [26, 55] ; traiter tous les contacts le même jour | Gale |
+| Gale croûteuse | Hospitalisation, isolement ; ivermectine 200 µg/kg par prise (loase écartée, voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)) associée à un scabicide local, en cures répétées, sans schéma consensuel [26, 55] ; traiter tous les contacts le même jour | Gale |
 | Pemphigus, pemphigoïde | Selon les protocoles nationaux ; avis d'un centre de référence | Pemphigus, Pemphigoïde bulleuse |
 | Dermatophytie | Antifongique oral après identification ; guérison rapportée [36] | Dermatophytoses |
 | Dermatomyosite | Corticoïde général et immunosuppresseur, recherche de cancer [33] | Dermatomyosite |

@@ -543,7 +543,7 @@ Avant toute ordonnance chez un malade **ou un porteur** d'une porphyrie aiguë i
 - **Méthoxsalène** : la base l'autorise vis-à-vis des crises, mais son RCP le contre-indique dans les porphyries à cause de la peau [79].
 - **Ces interdits ne concernent ni la porphyrie cutanée tardive** (œstrogènes à part), **ni les protoporphyries, ni la maladie de Günther** [6, 25, 80]. Pour ces deux dernières, éviter les médicaments photosensibilisants [22].
 
-> [!RETENIR] **Petite chirurgie chez un porteur de porphyrie aiguë : ni Xylocaïne injectable, ni tramadol.** Mépivacaïne ou articaïne, paracétamol par la bouche, amoxicilline ou pristinamycine si besoin.
+> [!RETENIR] **Petite chirurgie chez un porteur de porphyrie aiguë : ni Xylocaïne injectable, ni tramadol.** Mépivacaïne ou articaïne, paracétamol par la bouche, amoxicilline ou pristinamycine si besoin. Le RCP de la mépivacaïne contre-indique pourtant les porphyries : appeler le Centre français avant le geste (voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee)).
 
 ## Prévenir les crises et suivre une porphyrie aiguë | Givosiran, foie, rein, tension
 

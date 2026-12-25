@@ -260,6 +260,7 @@ La glace rompt les cellules et les déshydrate ; puis les petits vaisseaux lés�
 
 - **Les sièges les plus douloureux** : plante, pulpe et pourtour de l'ongle, oreille, paupières, lèvres, muqueuses [2]. Au front, à la tempe et au cuir chevelu, un mal de tête peut suivre [2].
 - **Crème lidocaïne-prilocaïne (EMLA)** : dans un essai de 128 enfants et adultes, une heure de crème n'a pas fait mieux que le placebo avant l'azote. Un signal favorable n'apparaît que chez l'enfant, à la paume ou à la plante [45].
+- **Doses maximales, crème, blocs** : voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee).
 - **Condylomes** : la crème suivie d'une injection de lidocaïne à 1 % soulage mieux que chacune seule [46].
 - **Paracétamol** : une prise une heure avant peut aider, selon l'association britannique [4].
 - **Mélange protoxyde d'azote et oxygène (MEOPA)** : possible chez l'enfant, avec un soignant formé. Voir [Nævus de l'enfant](/pathologies/naevus-acquis-enfant#detaillee).
