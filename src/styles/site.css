@@ -263,7 +263,8 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 
 /* Concis : le résumé seul. Précis : le résumé en encadré « En bref », puis le texte complet. */
 .aod-section[data-niveau="concis"] > .aod-section__contenu > .aod-detail,
-.aod-bloc[data-niveau="concis"] > .aod-detail { display: none; }
+.aod-bloc[data-niveau="concis"] > .aod-detail,
+.aod-fiche[data-mode="courte"] .aod-ref { display: none; } /* pas de numéro de référence en concis */
 .aod-section[data-niveau="precis"] > .aod-section__contenu > .aod-resume,
 .aod-bloc[data-niveau="precis"] > .aod-resume {
   display: flex; flex-direction: column; gap: 6px; padding: 14px 16px;

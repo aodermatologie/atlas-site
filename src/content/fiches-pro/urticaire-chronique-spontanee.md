@@ -31,6 +31,9 @@ misAJour: 2026-12-02
 
 ## Définition et épidémiologie
 
+> [!RESUME]
+> Papules ortiées, angioedème ou les deux, sans déclencheur identifiable, chaque jour ou presque, depuis plus de 6 semaines. Elle touche deux fois plus de femmes que d'hommes, surtout entre 20 et 40 ans. Elle dure le plus souvent 1 à 4 ans, parfois plus de 10, et altère nettement la qualité de vie.
+
 L'urticaire chronique spontanée (UCS) associe des papules ortiées, un angioedème ou les deux, qui surviennent sans facteur déclenchant identifiable, chaque jour ou presque, pendant plus de 6 semaines \[1, 2\]. Contrairement à l'urticaire chronique inductible (UCInd), elle n'est pas reproductible par un test de provocation \[3\]. Les deux formes peuvent coexister chez un même patient, jusqu'à 30% \[1, 43\].
 
 ### Fréquence
@@ -51,6 +54,9 @@ L'altération de la qualité de vie est importante. Le coût est lui aussi impor
 
 ## Physiopathologie
 
+> [!RESUME]
+> Maladie du mastocyte cutané, qui libère de l'histamine et d'autres médiateurs. Dans plus de la moitié des cas, l'activation est auto-immune : type I, le plus fréquent, par des IgE ; type IIb, moins de 10 % des patients, par des IgG, avec des IgE totales basses. Chez les autres, la cause de l'activation reste inconnue.
+
 L'UCS est une maladie du mastocyte cutané : sa dégranulation libère l'histamine, le PAF et d'autres médiateurs, responsables de l'œdème, de l'érythème et du prurit \[1\]. Dans plus de la moitié des cas, cette activation est auto-immune \[1, 6\]. Chez les autres patients, l'origine de l'activation reste inconnue.
 
 - **Type I, autoallergique** (le plus fréquent) : production d'IgE dirigées contre la thyroperoxydase (TPO) ou l'IL-24, parmi d'autres. Ces IgE se fixent sur les mastocytes qui dégranulent au contact de ces protéines, comme dans une allergie, mais contre des protéines du soi \[6\].
@@ -69,6 +75,9 @@ L'UCS est une maladie du mastocyte cutané : sa dégranulation libère l'histami
 *Sources : \[1, 6, 7\]. Ces profils orientent mais ne classent pas : aucun biomarqueur n'est assez précis pour un usage courant, et aucun seuil n'est recommandé pour attribuer un endotype \[1\].*
 
 ## Clinique
+
+> [!RESUME]
+> La papule ortiée gratte, change de place et disparaît en moins de 24 heures, sans trace. L'angioedème est plutôt douloureux ou tendu et régresse en 72 heures au plus. **Dyspnée, dysphonie ou dysphagie : urgence.** L'examen est souvent normal le jour de la consultation : les photos du patient aident. Sur peau foncée, l'érythème se voit peu.
 
 Le diagnostic repose sur deux lésions élémentaires, la papule ortiée et l'angioedème, présentes seules ou ensemble \[1\]. Leur caractère fugace est l'élément clé : il faut le rechercher à l'interrogatoire, car les lésions peuvent manquer le jour de la consultation.
 
@@ -100,6 +109,9 @@ La fugacité des lésions, le prurit, et les photos gardent alors toute leur val
 [[photos]]
 
 ## Diagnostic
+
+> [!RESUME]
+> Clinique. NFS et CRP suffisent ; pas de bilan allergologique systématique. Chercher un autre diagnostic devant une lésion fixe plus de 24 heures ou qui laisse une trace (vascularite urticarienne : biopsie), une fièvre ou des arthralgies (maladie auto-inflammatoire), un angioedème sans aucune papule (angioedème bradykinique : IEC, gliptine, forme héréditaire).
 
 Le diagnostic est **clinique**. Le bilan complémentaire est uniquement orienté par l'examen clinique \[1\].
 
@@ -145,6 +157,9 @@ Le diagnostic est **clinique**. Le bilan complémentaire est uniquement orienté
 
 ## Évaluation de l'activité et du contrôle
 
+> [!RESUME]
+> Deux scores suffisent : l'UAS7 pour l'activité, à remplir la semaine avant la consultation, et l'UCT pour le contrôle, à chaque visite. La maladie est contrôlée à partir d'un UCT de 12 sur 16. L'objectif est le contrôle complet : UAS7 = 0 et UCT = 16.
+
 Deux scores suffisent en pratique : l'UAS7 pour l'activité et l'UCT pour le contrôle. Leur usage est recommandé avec un accord fort (> 95 %) \[1\]. Seuls ces deux scores sont validés chez l'enfant \[1\].
 
 | Score | Ce qu'il mesure | Calcul | Seuils |
@@ -164,6 +179,9 @@ Deux scores suffisent en pratique : l'UAS7 pour l'activité et l'UCT pour le con
 
 ## Pronostic
 
+> [!RESUME]
+> Une urticaire inductible associée, une forte activité, une CRP élevée et des angioedèmes annoncent une maladie plus longue et moins sensible aux antihistaminiques. Des IgE totales basses avec des IgG anti-TPO élevées annoncent une réponse lente ou absente à l'omalizumab, mais bonne à la ciclosporine.
+
 ### Facteurs d'évolution prolongée
 
 Une UCInd associée, une activité élevée, une CRP élevée et la présence d'angioedèmes annoncent une évolution prolongée et une réponse moins bonne aux antihistaminiques \[1\].
@@ -175,6 +193,9 @@ Une UCInd associée, une activité élevée, une CRP élevée et la présence d'
 - **Dupilumab** : son efficacité ne dépend pas du taux d'IgE \[1\].
 
 ## Comorbidités et retentissement
+
+> [!RESUME]
+> Les plus fréquentes : urticaire inductible, maladies auto-immunes (thyroïde surtout), syndrome métabolique, allergies. Près d'un patient sur trois a un trouble psychiatrique : interroger sur le sommeil, l'humeur et la vie sexuelle. Un asthme ou une polypose naso-sinusienne oriente vers l'omalizumab ou le dupilumab.
 
 Les comorbidités les plus fréquentes de l'UCS sont l'UCInd, les maladies auto-immunes, le syndrome métabolique et les allergies \[1\]. Le retentissement psychique est fréquent et doit être recherché à chaque consultation.
 
@@ -188,6 +209,9 @@ Les comorbidités les plus fréquentes de l'UCS sont l'UCInd, les maladies auto-
 *La dysfonction sexuelle et les troubles du sommeil font partie des conséquences fréquentes de l'UCS \[1\].*
 
 ## Traitement de première ligne
+
+> [!RESUME]
+> Anti-H1 de 2e génération chaque jour, en continu. Si la dose standard ne suffit pas après 1 à 2 semaines, augmenter jusqu'à 4 fois la dose (hors AMM), avec une seule molécule. Arrêter les AINS s'ils aggravent. À éviter : anti-H1 de 1re génération, association de deux anti-H1, anti-H2, montélukast, corticoïdes au long cours.
 
 Les anti-H1 de 2e génération, pris chaque jour et en continu, sont le traitement de première ligne de toutes les urticaires (accord fort, 100 %) \[1, 2\]. Avant toute escalade, il faut vérifier l'observance et l'absence de prise d'AINS ou de corticoïdes \[15\].
 
@@ -218,6 +242,9 @@ Les anti-H1 de 2e génération, pris chaque jour et en continu, sont le traiteme
 - **Inutiles et/ou non recommandés** : dermocorticoïdes, hydroxychloroquine, dapsone, sulfasalazine, vitamine D, méthotrexate, photothérapie UVB.
 
 ## Traitements de 2e et 3e ligne
+
+> [!RESUME]
+> Après échec des anti-H1 à dose quadruple : omalizumab 300 mg en sous-cutané toutes les 4 semaines, dès 12 ans, remboursé. Alternatives autorisées en Europe : dupilumab, chez les patients jamais traités par anti-IgE, et remibrutinib par voie orale. Ciclosporine, hors AMM, dans les formes réfractaires, sous surveillance de la pression artérielle et du rein.
 
 Si l'UCS reste mal contrôlée sous anti-H1 à dose quadruple, la reco internationale recommande d'ajouter l'omalizumab et suggère le dupilumab ou le remibrutinib comme alternatives \[1\]. La ciclosporine, hors AMM, est réservée aux formes réfractaires ou aux situations où les traitements autorisés sont inefficaces ou indisponibles \[1\]. Tous s'ajoutent aux anti-H1, qui sont poursuivis.
 
@@ -292,6 +319,9 @@ Si l'UCS reste mal contrôlée sous anti-H1 à dose quadruple, la reco internati
 
 ## Stratégie et suivi
 
+> [!RESUME]
+> Un escalier : passer au palier suivant tant que l'UCT reste inférieur à 12, après avoir laissé au traitement le temps d'agir (1 à 2 semaines pour un anti-H1, 1 à 6 mois pour l'omalizumab). Garder l'anti-H1. Réévaluer tous les 3 à 6 mois, diminuer par paliers une fois le contrôle obtenu ; en cas de rechute, reprendre le dernier palier efficace.
+
 La stratégie est un escalier : on passe au palier suivant tant que l'UCT reste inférieur à 12, après avoir laissé à chaque palier le temps d'agir \[1, 2\]. Les anti-H1 sont poursuivis aux paliers 3 et 4 \[1\].
 
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 580" role="img" aria-label="On monte d’un palier tant que l’UCT reste inférieur à 12" font-size="13"><defs><marker id="ucs-ladder-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--aod-case-bordure)"></path></marker></defs><text x="24" y="34" font-size="15" font-weight="600" fill="var(--aod-texte)">On monte d’un palier tant que l’UCT reste inférieur à 12</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"><path d="M144 112V152" marker-end="url(#ucs-ladder-arrow)"></path><path d="M184 208V248" marker-end="url(#ucs-ladder-arrow)"></path><path d="M224 320V360" marker-end="url(#ucs-ladder-arrow)"></path><path d="M64 84H44"></path><path d="M104 180H44"></path><path d="M144 284H44"></path><path d="M184 396H44"></path><path d="M44 84V484H64" marker-end="url(#ucs-ladder-arrow)"></path></g><g><rect x="64" y="56" width="520" height="56" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="80" y="80" font-weight="600" fill="var(--aod-texte)">Palier 1 · Anti-H1 de 2e génération, dose standard</text><text x="80" y="96" font-size="11.5" fill="var(--aod-texte-2)">Prise quotidienne et continue ; arrêter les AINS s’ils aggravent</text></g><g><rect x="104" y="152" width="520" height="56" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="120" y="176" font-weight="600" fill="var(--aod-texte)">Palier 2 · Même anti-H1 jusqu’à 4 fois la dose (hors AMM)</text><text x="120" y="192" font-size="11.5" fill="var(--aod-texte-2)">Pas d’association de deux anti-H1 ; effet maximal en 1 à 2 semaines</text></g><g><rect x="144" y="248" width="520" height="72" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="160" y="272" font-weight="600" fill="var(--aod-texte)">Palier 3 · Ajouter un traitement ciblé aux anti-H1</text><text x="160" y="288" font-size="11.5" fill="var(--aod-texte-2)">Omalizumab 300 mg toutes les 4 semaines (référence, remboursé)</text><text x="160" y="304" font-size="11.5" fill="var(--aod-texte-2)">Alternatives : dupilumab (naïfs d’anti-IgE) ou remibrutinib (adulte)</text></g><g><rect x="184" y="360" width="520" height="72" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="200" y="384" font-weight="600" fill="var(--aod-texte)">Palier 4 · Forme réfractaire</text><text x="200" y="400" font-size="11.5" fill="var(--aod-texte-2)">Omalizumab jusqu’à 600 mg et/ou toutes les 2 semaines (hors AMM)</text><text x="200" y="416" font-size="11.5" fill="var(--aod-texte-2)">Changer de classe, ou ciclosporine 3 à 5 mg/kg/j (hors AMM)</text></g><g><text x="156" y="136" font-size="11.5" fill="var(--aod-texte-2)">UCT inférieur à 12</text><text x="196" y="232" font-size="11.5" fill="var(--aod-texte-2)">UCT inférieur à 12</text><text x="236" y="344" font-size="11.5" fill="var(--aod-texte-2)">UCT inférieur à 12 après un délai suffisant (jusqu’à 6 mois)</text><text x="32" y="284" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)" transform="rotate(-90 32 284)">Si UCT ≥ 12, on reste au palier atteint</text></g><g><rect x="64" y="456" width="640" height="56" rx="8" fill="var(--aod-action)" fill-opacity="0.12" stroke="var(--aod-action)" stroke-width="2"></rect><text x="80" y="480" font-weight="600" fill="var(--aod-texte)">Contrôle obtenu (UCT ≥ 12, idéalement 16)</text><text x="80" y="496" font-size="11.5" fill="var(--aod-texte)">Poursuivre le palier efficace, réévaluer tous les 3 à 6 mois, puis décroître progressivement</text></g><g><text x="64" y="540" font-size="11.5" fill="var(--aod-texte-2)">À tout palier, une exacerbation peut justifier une cure courte de corticoïdes (10 jours au plus)</text><text x="64" y="556" font-size="11.5" fill="var(--aod-texte-2)">selon la reco internationale ; les recommandations françaises ne la recommandent pas.</text></g></svg></div></figure>
@@ -307,6 +337,9 @@ La stratégie est un escalier : on passe au palier suivant tant que l'UCT reste 
 - **Avis spécialisé** dès l'échec du palier 2, l'omalizumab étant réservé aux spécialistes \[27\].
 
 ## Situations particulières
+
+> [!RESUME]
+> Enfant : même stratégie, adaptée à l'âge et au poids. Grossesse : cétirizine, lévocétirizine, loratadine ou desloratadine à dose standard ; avis au cas par cas pour la suite. Sujet âgé : anti-H1 non sédatif, dose adaptée au rein ; des plaques fixes et prurigineuses font évoquer une pemphigoïde.
 
 ### Enfant
 
@@ -335,6 +368,9 @@ Pendant la grossesse, l'UCS s'améliore chez 51,1 % des patientes et s'aggrave c
 Il n'existe pas de recommandation spécifique. En pratique, on préfère les anti-H1 non sédatifs, on adapte la dose à la fonction rénale et on vérifie les interactions, en particulier avec les antithrombotiques sous remibrutinib \[35\]. Devant des plaques fixes et prurigineuses, il faut évoquer une pemphigoïde au stade non bulleux.
 
 ## Éducation et mesures générales
+
+> [!RESUME]
+> À dire : la maladie est bénigne et non contagieuse, ce n'est presque jamais une allergie, et l'anti-H1 se prend tous les jours, même sans lésion. Pas de régime systématique. Appeler le 15 en cas de gêne respiratoire, de voix modifiée ou de difficulté à avaler.
 
 L'information du patient conditionne l'observance : l'UCS est une maladie bénigne, non contagieuse, qui peut s'arrêter spontanément après quelques semaines, mois ou années \[8\]. Aucune étude prospective n'a évalué l'éducation thérapeutique dans l'UCS \[14\].
 

@@ -33,6 +33,9 @@ misAJour: 2026-12-17
 
 ## Définition et épidémiologie
 
+> [!RESUME]
+> La dermatose inflammatoire chronique la plus fréquente : prurit, peau sèche et eczéma, par poussées. Elle touche 10 à 20 % des enfants en Europe et 4 à 5 % des adultes en France. Elle débute surtout la première année, vers 3 mois, mais à l'âge adulte chez 1 adulte atteint sur 4. Une forme de l'enfant sur cinq persiste après 8 ans d'évolution.
+
 La dermatite atopique (DA), ou eczéma atopique, est la dermatose inflammatoire chronique la plus fréquente. Elle associe prurit, xérose et lésions eczémateuses évoluant par poussées \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf), [2](https://pubmed.ncbi.nlm.nih.gov/39955121/)\]. Elle fait partie du terrain atopique, avec l'allergie alimentaire, l'asthme et la rhinoconjonctivite allergique \[[2](https://pubmed.ncbi.nlm.nih.gov/39955121/)\].
 
 ### Fréquence
@@ -51,6 +54,9 @@ La dermatite atopique (DA), ou eczéma atopique, est la dermatose inflammatoire 
 
 ## Physiopathologie
 
+> [!RESUME]
+> Un cercle vicieux : barrière cutanée altérée (filaggrine), inflammation de type 2 (IL-4, IL-13), prurit (IL-31) et colonisation par *Staphylococcus aureus*. Chaque maillon est la cible d'un traitement : dupilumab, tralokinumab, lébrikizumab, némolizumab, anti-JAK.
+
 La DA résulte d'un cercle vicieux entre altération de la barrière épidermique, inflammation de type 2 prédominante, prurit et dysbiose cutanée \[[7](<https://doi.org/10.1016/S0140-6736(20)31286-1>)\].
 
 - **Barrière épidermique** : les mutations perte de fonction du gène de la filaggrine (FLG) hétérozygotes sont le principal facteur génétique identifié \[8\].
@@ -61,6 +67,9 @@ La DA résulte d'un cercle vicieux entre altération de la barrière épidermiqu
 Chaque maillon est devenu une cible : le récepteur de l'IL-4 (dupilumab), l'IL-13 (tralokinumab, lébrikizumab), le récepteur de l'IL-31 (némolizumab) et les Janus kinases, par lesquelles passent les signaux de ces cytokines (anti-JAK) \[9, 10, 74\].
 
 ## Clinique
+
+> [!RESUME]
+> Prurit, plaques d'eczéma mal limitées et peau sèche. Le siège dépend de l'âge : convexités du visage et des membres avant 2 ans, plis ensuite, puis plis, visage, cou et mains chez l'adulte. Avec le temps, la peau s'épaissit et se quadrille. Sur peau foncée, l'érythème est brun, violacé ou gris : le diagnostic est retardé et la sévérité sous-estimée.
 
 Le diagnostic repose sur trois éléments : un prurit, des lésions d'eczéma dont la topographie dépend de l'âge, et une évolution chronique ou récidivante \[[11](https://escholarship.org/uc/item/2z6036qj)\].
 
@@ -117,6 +126,9 @@ Ils orientent le diagnostic sans être spécifiques \[[11](https://escholarship.
 
 ## Diagnostic
 
+> [!RESUME]
+> Clinique, sans examen systématique ni dosage des IgE. Un début tardif fait d'abord éliminer une gale, un eczéma de contact, un lymphome T cutané et, chez le sujet âgé, une pemphigoïde bulleuse ou un eczéma médicamenteux. Biopsie si les lésions ou l'évolution sont atypiques. Chez le nourrisson, infections à répétition, pétéchies ou cassure de la croissance font chercher un déficit immunitaire.
+
 Le diagnostic est **clinique**. Aucun biomarqueur n'est recommandé pour le diagnostic ou la sévérité, et le dosage des IgE n'est pas utile au suivi \[[11](https://escholarship.org/uc/item/2z6036qj)\].
 
 ### Critères de l'UK Working Party
@@ -162,6 +174,9 @@ Les critères de Hanifin et Rajka sont plus longs et servent surtout en recherch
 
 ## Évaluation de la sévérité
 
+> [!RESUME]
+> Trois plans : les signes (SCORAD, sévère au-delà de 50 ; EASI, sévère au-delà de 21), les symptômes (POEM, prurit de 0 à 10) et la qualité de vie (DLQI). Sous traitement systémique, vérifier l'amélioration à 3 mois et viser la cible optimale à 6 mois, par exemple EASI ≤ 7 ; sinon, ajuster ou changer de traitement.
+
 La sévérité s'apprécie sur trois plans \[1\] :
 
 - **Signes** : SCORAD (0–103 ; > 50 = forme sévère) \[1\] ou EASI (0–72 ; sévère au-delà de 21) \[17\].
@@ -183,6 +198,9 @@ Un consensus international fixe deux échéances chez l'adulte sous traitement s
 Les recommandations françaises distinguent le contrôle (réduction satisfaisante des signes sous traitement anti-inflammatoire) de la rémission complète (disparition des signes sans aucun traitement anti-inflammatoire) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 
 ## Complications et comorbidités
+
+> [!RESUME]
+> Toute aggravation brutale fait chercher une surinfection : impétiginisation, ou eczéma herpétiforme devant des vésiculo-pustules ombiliquées, une fièvre ou un mauvais état général. **Dans ce cas, antiviral sans attendre la PCR.** Penser aussi à un eczéma de contact aux topiques. Rechercher asthme, rhinite, allergie alimentaire, anxiété et dépression.
 
 Toute aggravation **brutale** d'une DA doit faire rechercher une surinfection, bactérienne ou herpétique \[[4](https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/capacites/allergo_item114.pdf)\].
 
@@ -213,6 +231,9 @@ Les recommandations françaises demandent une prise en charge globale, pas seule
 Le sommeil, la vie familiale et la sexualité sont aussi affectés ; une dysfonction sexuelle peut être recherchée à l'interrogatoire \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 
 ## Traitements locaux
+
+> [!RESUME]
+> Émollient chaque jour. En poussée, dermocorticoïde une fois par jour jusqu'à disparition des lésions, sans décroissance : fort sur le corps, modéré sur le visage. Tacrolimus sur les paupières, les plis et le visage, dès 2 ans. Récidives fréquentes : poursuivre 2 jours par semaine. Ni antiseptique ni antihistaminique. Plus de 4 tubes de 30 g par mois chez l'adulte : avis spécialisé.
 
 Les émollients au quotidien et les anti-inflammatoires topiques (dermocorticoïdes, tacrolimus) en poussée puis en traitement proactif sont la base du traitement à tout âge \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 
@@ -293,6 +314,9 @@ En cas de récidives fréquentes, l'application est poursuivie 2 jours par semai
 Aux États-Unis, l'AAD recommande fortement ces quatre crèmes \[29\].
 
 ## Photothérapie et traitements systémiques
+
+> [!RESUME]
+> À discuter si les topiques bien suivis ne suffisent pas, après avoir écarté un lymphome T cutané. Chez l'adulte : UVB TL01 ou ciclosporine d'abord, puis biothérapie (dupilumab, tralokinumab, lébrikizumab, némolizumab) ou anti-JAK. Les anti-JAK demandent un bilan, une surveillance et une dose réduite après 65 ans, chez le fumeur ou en cas de risque cardiovasculaire. Pas de corticoïdes oraux.
 
 Un traitement systémique se discute, en décision partagée, si DA mal contrôlée sous traitement local (plus de 4 tubes de 30 g de dermocorticoïde fort chez l'adulte par exemple) ou si ce dernier est impossible à réaliser.
 
@@ -439,6 +463,9 @@ Avant tout traitement systémique, on vérifie l'observance, la corticophobie, u
 
 ## Situations particulières
 
+> [!RESUME]
+> Enfant : mêmes topiques, mais pas de tacrolimus avant 2 ans. Grossesse : dermocorticoïdes, tacrolimus, puis UVB TL01, puis ciclosporine si besoin ; méthotrexate et anti-JAK contre-indiqués. Sujet âgé : éliminer gale, pemphigoïde bulleuse et lymphome ; préférer une biothérapie, éviter la ciclosporine. Visage, paupières et plis : tacrolimus.
+
 ### Nourrisson, enfant et adolescent
 
 - **Topiques** : mêmes règles que chez l'adulte. Dermocorticoïde fort sur le corps, modéré sur le visage, très fort sur les mains et les pieds si besoin, 1 fois par jour jusqu'à guérison sans décroissance \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
@@ -487,6 +514,9 @@ Avant tout traitement systémique, on vérifie l'observance, la corticophobie, u
 - **Mains** : alitrétinoïne suggérée chez l'adulte avec DA sévère prédominant aux mains \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\] ; patch tests si suspicion d'eczéma de contact \[[4](https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/capacites/allergo_item114.pdf)\].
 
 ## Éducation thérapeutique et prévention
+
+> [!RESUME]
+> L'échec des topiques tient souvent à une sous-utilisation : parler de la corticophobie dès la première consultation et montrer la quantité (unité phalangette). Éviter la laine et le tabac, ne pas limiter le sport. Pas de régime d'éviction systématique. Les émollients dès la naissance ne préviennent probablement pas la maladie.
 
 L'échec apparent des topiques tient souvent à une sous-utilisation : la corticophobie est à aborder dès la première consultation \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 
