@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { composeContexte } from '../src/lib/lupus/cas.mjs';
 import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
+import { cle, Ecriture, remplace } from '../src/lib/lupus/ecriture.mjs';
 import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
 import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
@@ -37,7 +38,7 @@ test('nettoyage : repasser ne change rien', () => {
 });
 
 test('nettoyage : lieu et métier signalés à l’écran, masqués avant l’envoi au modèle', () => {
-  const n = nettoie('maçon, plaques des mains, habite à Rennes');
+  const n = nettoie('maçon, plaques des mains, habite à Trifouillis');
   assert.equal(n.doute.length, 2);
   assert.equal(sansDoute(n), '[métier], plaques des mains, habite à [lieu]'.replace(/^./, (c) => c.toUpperCase()));
 });
@@ -267,4 +268,80 @@ test('repérage : une fiche est reconnue par son nom courant, pas seulement par 
   const r = new Reperage({ fiches: { k: { nom: 'Kaposi (maladie ou sarcome de)' }, kj: { nom: 'Kaposi-Juliusberg (syndrome de)' } }, aVenir: {}, alias: {}, medicaments: { tableau: {}, autres: {} } });
   assert.deepEqual(r.maladiesDe('sarcome de kaposi').fiches, ['k']);
   assert.deepEqual(r.maladiesDe('syndrome de kaposi-juliusberg').fiches, ['kj']);
+});
+
+const ecriture = () => new Ecriture({
+  textes: ['prurit enfant enfant et traitement traitement'], maladies: ['psoriasis', 'syphilis', 'pemphigoide bulleuse', 'gale'],
+  medicaments: new Map([['valaciclovir', 'Valaciclovir'], ['valganciclovir', 'valganciclovir'], ['ivermectine', 'Ivermectine'], ['prednisone', 'Prednisone'], ['prednisolone', 'prednisolone'], ['methotrexate', 'Méthotrexate']]),
+  abreviations: { plusieursSens: { EP: ['érythème polymorphe', 'embolie pulmonaire'] }, maladies: { PB: ['pemphigoïde bulleuse', 'maj'], HS: ['hidradénite suppurée'], LP: ['lichen plan', 'maj', 'sans médicament'] }, courantes: { TTT: 'traitement' } },
+});
+
+test('écriture : fautes de frappe et abréviations comprises, et montrées', () => {
+  const e = ecriture();
+  assert.equal(cle('siphilis'), cle('syphilis'));
+  assert.deepEqual(e.lit('psoriazis enfant'), { t: 'psoriasis enfant', corrections: [{ ecrit: 'psoriazis', lu: 'psoriasis' }] });
+  assert.equal(e.lit('galle ttt').t, 'gale traitement');
+  assert.equal(e.lit('PB traitement').t, 'pemphigoïde bulleuse traitement');
+  assert.equal(e.lit('pb traitement').t, 'pb traitement'); // « pb » : problème
+  assert.equal(e.lit('hs traitement').t, 'hidradénite suppurée traitement');
+  assert.equal(e.lit('methotrexate LP').t, 'methotrexate LP'); // libération prolongée
+});
+
+test('écriture : un médicament n\'est jamais pris pour un autre', () => {
+  const e = ecriture();
+  assert.equal(e.lit('valganciclovir').t, 'valganciclovir');
+  assert.equal(e.lit('metotrexate').t, 'methotrexate');
+  assert.equal(e.lit('ivermec').t, 'ivermectine');
+  assert.equal(e.lit('predniso').t, 'predniso'); // deux suites possibles
+  const r = new Reperage({ fiches: {}, aVenir: {}, alias: {}, medicaments: { tableau: { valaciclovir: ['Valaciclovir'] }, autres: { valganciclovir: 'valganciclovir' } } });
+  assert.deepEqual(r.moleculesDe('dose valganciclovir'), []);
+  assert.equal(r.autreMedicament('dose valganciclovir').molecule, 'valganciclovir');
+});
+
+test('écriture : une abréviation à plusieurs sens se demande, elle ne se devine pas', () => {
+  const e = ecriture();
+  assert.deepEqual(e.aPreciser('nécrose, AVK arrêtés, EP'), { ecrit: 'EP', sens: ['érythème polymorphe', 'embolie pulmonaire'] });
+  assert.equal(e.lit('EP traitement').t, 'EP traitement');
+  assert.equal(e.aPreciser('érythème polymorphe, EP récidivant'), null); // déjà dit
+  assert.equal(e.aPreciser('ep traitement'), null);
+  assert.equal(remplace('EP chez un adulte', 'EP', 'embolie pulmonaire'), 'embolie pulmonaire chez un adulte');
+});
+
+test('urgences : embolie pulmonaire chez un patient, pas en antécédent ni en question de cours', () => {
+  assert.equal(lireUrgence('homme 70 ans, nécrose de jambe, AVK arrêtés il y a 5 jours, embolie pulmonaire')?.nom, 'Embolie pulmonaire');
+  assert.equal(lireUrgence('homme 70 ans, antécédent d\'embolie pulmonaire, prurit depuis 2 mois'), null);
+  assert.equal(lireUrgence('risque d\'embolie pulmonaire et pemphigoïde chez un homme'), null);
+});
+
+test('repérage : « syndrome » seul ne désigne aucune fiche', () => {
+  assert.deepEqual(nomsCourants('VEXAS (syndrome)').noms, ['vexas']);
+});
+
+test('nettoyage : l\'âge d\'un adulte devient une tranche, celui d\'un enfant reste', () => {
+  const t = (q) => nettoie(q).t;
+  assert.equal(t('Homme 70 ans, nécrose'), 'Homme 70-79 ans, nécrose');
+  assert.equal(t('Homme 70-79 ans, nécrose'), 'Homme 70-79 ans, nécrose');
+  assert.equal(t('Femme 45a prurit'), 'Femme 40-49 ans prurit');
+  assert.equal(t('Patient (72), bulles'), 'Patient 70-79 ans, bulles');
+  assert.equal(t('H58, plaques'), 'H 50-59 ans, plaques');
+  assert.equal(t('Femme de 67 ans'), 'Femme de 65-69 ans');
+  assert.equal(t('Fille de 8 ans, 25 kg'), 'Fille de 8 ans, 25 kg');
+  assert.equal(t('Psoriasis depuis 20 ans'), 'Psoriasis depuis 20 ans');
+  assert.equal(t('Femme 40 mg de prednisone'), 'Femme 40 mg de prednisone');
+  assert.match(t('Homme né le 12/03/1952, bulles'), /^Homme 70-79 ans|^Homme 80-89 ans/);
+  assert.match(t('Patiente née en 1952'), /(70-79|80-89) ans/);
+  assert.equal(t(t('H58 né en 1968')), t('H58 né en 1968'));
+});
+
+test('nettoyage : une ville devient sa région ou son pays, les origines restent', () => {
+  const t = (q) => nettoie(q).t;
+  assert.equal(t('Habite à Marseille, nodules'), "Habite à [Provence-Alpes-Côte d'Azur], nodules");
+  assert.equal(t('Retour de Dakar, ulcère'), 'Retour de [Sénégal], ulcère');
+  assert.equal(t("Originaire d'Alger, vit à Vannes"), "Originaire d'[Algérie], vit à [Bretagne]");
+  for (const q of ["Originaire d'Algérie, papules", 'Né au Mali, vit en Bretagne', "D'origine maghrébine, phototype V", "Bouton d'Alep, traitement", 'Classification de Vienne', 'Plaques sur Tours de bras']) {
+    assert.equal(t(q), q);
+    assert.deepEqual(nettoie(q).doute, []);
+  }
+  assert.equal(t('Habite 12 rue des Lilas, 13005 Marseille'), "Habite à [Provence-Alpes-Côte d'Azur]");
+  assert.equal(t(t('Habite à Marseille')), t('Habite à Marseille'));
 });

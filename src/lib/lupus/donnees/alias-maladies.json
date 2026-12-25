@@ -209,5 +209,12 @@
   "psoriasis en goutte": ["psoriasis"],
   "psoriasis en gouttes": ["psoriasis"],
   "pso en goutte": ["psoriasis"],
-  "pso en gouttes": ["psoriasis"]
+  "pso en gouttes": ["psoriasis"],
+  "sezary": ["mycosis-fongoide"],
+  "syndrome de sezary": ["mycosis-fongoide"],
+  "necrolyse epidermique toxique": ["toxidermies"],
+  "necrolyse epidermique": ["toxidermies"],
+  "acanthosis": ["acanthosis-nigricans"],
+  "pustulose exanthematique aigue generalisee": ["toxidermies"],
+  "peag": ["toxidermies"]
 }

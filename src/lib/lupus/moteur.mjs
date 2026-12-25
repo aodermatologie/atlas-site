@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
+import { Ecriture, remplace } from './ecriture.mjs';
 import { choisit, configModele, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, MotsCles } from './recherche.mjs';
@@ -22,7 +23,7 @@ const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `
 
 export function lireDonnees(racine = process.cwd()) {
   const lire = (f) => JSON.parse(fs.readFileSync(path.join(racine, 'src/lib/lupus/donnees', f), 'utf8'));
-  return { ...lire('passages.json'), alias: lire('alias-maladies.json'), medicaments: lire('medicaments.json'), doses: lire('doses.json') };
+  return { ...lire('passages.json'), alias: lire('alias-maladies.json'), medicaments: lire('medicaments.json'), doses: lire('doses.json'), abreviations: lire('abreviations.json') };
 }
 
 export class Lupus {
@@ -43,6 +44,9 @@ export class Lupus {
     ];
     this.nbPassages = donnees.passages.length;
     this.motsCles = new MotsCles(this.documents);
+    const medicaments = new Map(Object.entries(donnees.medicaments.autres));
+    for (const [n, m] of Object.entries(donnees.medicaments.tableau)) medicaments.set(n, m[0]);
+    this.ecriture = new Ecriture({ textes: this.documents.flatMap((d) => [d.titre, d.texte]), maladies: this.reperage.maladies.keys(), medicaments, abreviations: donnees.abreviations ?? {} });
     this.sens = new Sens(this.documents.map((d) => (d.type === 'dose' ? `${this.etiquette(d)} ${d.texte}` : `${d.titre}. ${d.texte.split(' ').slice(0, 110).join(' ')}`)), { ...sens, ...this.options });
   }
 
@@ -67,7 +71,7 @@ export class Lupus {
   estSuite(message, avant) {
     if (!avant?.sujet) return false;
     const t = nu(message);
-    const j = jetons(message);
+    const j = jetons(this.ecriture.lit(message).t);
     if (LESION.test(t) && PERSONNE.test(t)) return false; // un nouveau patient repart de zéro
     const maladie = this.reperage.maladiesDe(j).noms.length > 0;
     if (maladie || this.reperage.moleculesDe(j).length || this.reperage.autreMedicament(j)) {
@@ -81,8 +85,9 @@ export class Lupus {
 
   /** Tout ce que les règles savent dire de la question, sans modèle. */
   analyse(texte) {
-    const t = nu(texte);
-    const j = jetons(texte);
+    const { t: lu, corrections } = this.ecriture.lit(texte);
+    const t = nu(lu);
+    const j = jetons(lu);
     const maladies = this.reperage.maladiesDe(j);
     const molecules = this.reperage.moleculesDe(j);
     const autre = molecules.length ? null : this.reperage.autreMedicament(j);
@@ -92,7 +97,7 @@ export class Lupus {
     const cherche = CHERCHE_DIAGNOSTIC.test(t);
     const veutDose = DEMANDE_DOSE.test(t);
     const inconnue = maladies.noms.length && !maladies.fiches.length ? maladies.noms[0] : null;
-    return { t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue };
+    return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue };
   }
 
   /** Voie choisie par les règles seules : sert de repli, et de garde-fou pour les doses. */
@@ -144,10 +149,13 @@ export class Lupus {
    */
   async repond({ question, avant, ecartees = [], nouveau = false }, { avecModele = true } = {}) {
     const propre = nettoie(question);
-    const suite = !nouveau && this.estSuite(propre.t, avant);
-    const sujetBrut = suite ? `${avant.sujet.replace(/[\s.?!]+$/, '')}, ${propre.t.replace(/^et\s+/i, '').replace(/^\p{Lu}(?=\p{Ll}|\s)/u, (c) => c.toLowerCase())}` : propre.t;
-    const base = { suite, propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: nettoie(sujetBrut).t };
-    if (avant?.sujet && !suite && !nouveau) ecartees = []; // un autre patient : ses signes n'ont pas été vérifiés
+    // « embolie pulmonaire », tapé en réponse à « EP, dans quel sens ? », complète la question d'avant.
+    const attendu = avant?.voie === 'precision' && !nouveau ? this.ecriture.aPreciser(avant.sujet) : null;
+    const sensDit = attendu?.sens.find((x) => nu(propre.t).includes(nu(x).split(' (')[0]));
+    const suite = !sensDit && !nouveau && this.estSuite(propre.t, avant);
+    const sujetBrut = sensDit ? remplace(avant.sujet, attendu.ecrit, sensDit) : suite ? `${avant.sujet.replace(/[\s.?!]+$/, '')}, ${propre.t.replace(/^et\s+/i, '').replace(/^\p{Lu}(?=\p{Ll}|\s)/u, (c) => c.toLowerCase())}` : propre.t;
+    const base = { suite: suite || Boolean(sensDit), propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: nettoie(sujetBrut).t };
+    if (avant?.sujet && !base.suite && !nouveau) ecartees = []; // un autre patient : ses signes n'ont pas été vérifiés
 
     // 1. Urgences, par règles : réponse immédiate, sans rien envoyer.
     const regle = lireUrgence(base.sujet, ecartees);
@@ -160,11 +168,24 @@ export class Lupus {
     base.sujet = texte;
     base.ote = [...new Set([...base.ote, ...pseudo.ote])];
     const a = this.analyse(texte);
+    base.corrections = a.corrections;
+    // Une faute de frappe ne doit pas cacher un signe grave.
+    const relue = a.lu === texte ? null : lireUrgence(a.lu, ecartees);
+    if (relue?.type === 'urgence') return { ...base, voie: 'urgence', ...this.#urgence(relue, 'regles') };
+    const precision = this.ecriture.aPreciser(texte);
+    // Le sens le plus grave d'abord : chez un patient, « EP » peut être une embolie pulmonaire.
+    const grave = precision && precision.sens.map((x) => lireUrgence(remplace(texte, precision.ecrit, x), ecartees)).find((u) => u?.type === 'urgence');
     const dehors = sansDoute(nettoie(texte)); // ce qui part vers le modèle
-    const requete = `${texte} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''}`.trim();
+    const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''}`.trim();
     const modele = avecModele && this.modele.pret;
     const relecture = modele ? relitUrgence(this.modele, dehors, ecartees, this.options).then((r) => ({ lue: true, r }), () => ({ lue: false, r: null })) : Promise.resolve({ lue: false, r: null });
-    const sens = await this.#parSens(texte);
+    if (precision) {
+      // On ne cherche pas avant de savoir de quoi on parle, mais la seconde lecture des urgences passe d'abord.
+      const lecture = await relecture;
+      if (lecture.r) return { ...base, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
+      return { ...base, corrections: [], voie: 'precision', precision: { ...precision, urgence: grave?.nom ?? null } };
+    }
+    const sens = await this.#parSens(a.lu);
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))];
     const choix = modele
@@ -175,7 +196,7 @@ export class Lupus {
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     if (lecture.r) return { ...base, traces, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
 
-    const r = this.voieParRegles(a, liste, score, texte);
+    const r = this.voieParRegles(a, liste, score, a.lu);
     const finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
     return { ...base, traces, ...finale, ...this.#contexte(a, finale) };
   }

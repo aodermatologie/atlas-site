@@ -15,6 +15,13 @@ const SUICIDE = /idees? (?:suicid|noires)|envie (?:de |d')(?:mourir|en finir)|en
 // fiche : la fiche idéale, ouverte dès qu'elle existe ; repli : [fiche, titre de section] en attendant.
 export const URGENCES_LUPUS = [
   {
+    // Pas de fiche : hors dermatologie. Un antécédent ancien ne doit pas alerter.
+    nom: 'Embolie pulmonaire', contexte: /\bpatient|\bhomme|\bfemme|\d ans\b|depuis|arret|dyspn|essouffl|suspicion|suspect|douleur|necros|\bavk\b|anticoag/,
+    groupes: [
+      /(?<!(?:antecedents?|atcd|ancienne|histoire|risque) (?:de |d')?(?:une )?)embolie pulmonaire(?! (?:ancienne|en (?:19|20)\d\d|il y a (?:\d+|un|une|quelques|plusieurs) (?:mois|ans?|annees?)))/,
+    ],
+  },
+  {
     nom: 'Purpura fulminans', fiche: 'purpura-fulminans', repli: ['lesions-necrotiques', 'Urgences à reconnaître d\'emblée'],
     groupes: [
       /purpura|taches? (?:violett|violac|pourpre)|petechi/,
@@ -275,6 +282,7 @@ export function lireUrgence(texte, ecartees = []) {
   for (const u of URGENCES_LUPUS) {
     // Hors d'un cas, le nom seul d'une maladie est une question de cours, pas une alerte.
     if (!unCas && (/^Zona|Eczéma/.test(u.nom) || (/Érythro|^Anaphylaxie$/.test(u.nom) && t.split(' ').length > 3))) continue;
+    if (u.contexte && !u.contexte.test(t)) continue;
     const vus = u.groupes.map((g) => present(avecConstantes, g));
     if (!vus.every(Boolean)) continue;
     const chiffres = u.groupes[0] === GRAVITE ? cst.filter((c) => GRAVITE.test(c.mot)).map((c) => c.ecrit) : [];
