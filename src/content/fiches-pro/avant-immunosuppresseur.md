@@ -500,7 +500,7 @@ Règle identique à celle de la fiche [Corticoïdes systémiques](/pathologies/c
 
 *Détail, preuves et divergences : fiches [Méthotrexate](/pathologies/methotrexate#detaillee), [Ciclosporine](/pathologies/ciclosporine#detaillee), [Biothérapies](/pathologies/biotherapies#detaillee), [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee) et [Corticoïdes systémiques](/pathologies/corticoides-systemiques#detaillee). En cas de doute : CRAT (lecrat.fr).*
 
-> [!ALERTE] **Mycophénolate** : deux tests de grossesse négatifs à 8 à 10 jours d'écart avant la première prise, une contraception efficace (deux moyens de préférence), **poursuivie 6 mois** après l'arrêt. Homme traité : 90 jours. Don du sang interdit jusqu'à 6 semaines après l'arrêt, don de sperme jusqu'à 90 jours [18]. Beaucoup de documents plus anciens écrivent encore « 6 semaines » pour la contraception.
+> [!ALERTE] **Mycophénolate** : deux tests de grossesse négatifs à 8 à 10 jours d'écart avant la première prise, une contraception efficace (deux moyens de préférence), **poursuivie 6 mois** après l'arrêt. Homme traité : 90 jours. Don du sang interdit jusqu'à 6 semaines après l'arrêt, don de sperme jusqu'à 90 jours [18]. La notice de certains génériques peut encore indiquer « 6 semaines » pour la contraception (c'était le cas du texte de juin 2026 du générique Biogaran) : prévenir la patiente que le bon délai est de 6 mois.
 
 - **Avant une grossesse programmée** : vaccins à jour, dont la rougeole et la varicelle, un mois au moins avant la conception [12].
 - **Bébé exposé à un biomédicament après 16 semaines de grossesse** : pas de vaccin vivant avant 6 mois, sauf avis spécialisé [4]. Le rotavirus est le premier concerné.

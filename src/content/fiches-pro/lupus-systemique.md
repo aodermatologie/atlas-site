@@ -701,7 +701,7 @@ Une grossesse est possible quand le lupus est calme, avec un suivi spécialisé 
 | **Prednisone** | Possible, 5 à 7 mg/j au plus si l'état le permet [2] | Éviter les corticoïdes fluorés hors indication fœtale [2] |
 | **Azathioprine, ciclosporine, tacrolimus** | Possibles [2, 98] | — |
 | **Aspirine à faible dose** | Recommandée, avant 16 semaines [33] | Prévention de la prééclampsie |
-| **Mycophénolate** | **Interdit** | Arrêt 6 semaines avant la conception [2, 9] ; le RCP de novembre 2026 demande 6 mois de contraception après l'arrêt |
+| **Mycophénolate** | **Interdit** | Arrêt 6 mois avant la conception [103] |
 | **Méthotrexate** | **Interdit** | Contraception 6 mois après l'arrêt chez la femme, 3 mois chez l'homme, selon le RCP [9] |
 | **Cyclophosphamide** | **Interdit** | Contraception 6 mois après l'arrêt [9] |
 | **Thalidomide, lénalidomide** | **Interdits** | Test de grossesse négatif avant toute prescription [2] |
@@ -911,3 +911,4 @@ Le malade doit savoir reconnaître seul les signes d'alerte et ne jamais arrête
 100. Felix A, Delion F, Suzon B, Martin E, Ogrizek A, Mohamed Sahnoun M, et al. Systemic lupus of pediatric onset in Afro-Caribbean children: a cohort study in the French West Indies and French Guiana. Pediatr Rheumatol Online J. 2022;20(1):95. doi:10.1186/s12969-022-00759-7. PMID: 36371201. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9652926/)
 101. Service Public. Prise en charge d'une affection de longue durée (ALD) par l'Assurance maladie. Consulté le 22/12/2026. [Lien](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068)
 102. Ordre national des pharmaciens. Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur. 2026. [Lien](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)
+103. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

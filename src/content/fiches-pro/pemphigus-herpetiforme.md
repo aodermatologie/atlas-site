@@ -497,7 +497,7 @@ Ce tableau transpose le PNDS du pemphigus superficiel à cette forme (avis d'exp
 | Dapsone | Déconseillée en théorie, faute de données, mais admise si nécessaire ; éviter l'allaitement si possible [55] |
 | Azathioprine | Pas sans réévaluer sa nécessité et chercher une alternative ; contraception conseillée jusqu'à 3 mois après l'arrêt ; allaitement décidé au cas par cas [50] |
 | Rituximab | À éviter ; contraception pendant le traitement et **12 mois** après [12] |
-| Mycophénolate | **Contre-indiqué**, tératogène majeur ; contraception jusqu'à 6 mois après l'arrêt chez la femme (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) [50] |
+| Mycophénolate | **Contre-indiqué**, tératogène majeur ; contraception jusqu'à 6 mois après l'arrêt chez la femme [70] |
 | Méthotrexate | **Contre-indiqué** ; contraception jusqu'à 6 mois après l'arrêt chez la femme [50] |
 
 ### Sujet âgé
@@ -602,3 +602,4 @@ Dans le cas publié sous anti-PD-1, l'éruption a cédé sous méthylprednisolon
 67. Schoch JJ, Boull CL, Camilleri MJ, Tollefson MM, Hook KP, Polcari IC. Transplacental Transmission of Pemphigus Herpetiformis in the Setting of Maternal Lymphoma. Pediatr Dermatol. 2015;32(6):e234-7. doi:10.1111/pde.12649. PMID: 26212699. [Lien](https://pubmed.ncbi.nlm.nih.gov/26212699/)
 68. Shah T, Baltabaev A, Geng Y, Ahmed AR. Critical analysis of pemphigus vulgaris in pregnancy. Front Immunol. 2026;17:1788979. doi:10.3389/fimmu.2026.1788979. PMID: 41983144. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13071502/)
 69. Service-public.gouv.fr. Prise en charge d'une affection de longue durée (ALD) par l'Assurance maladie. Consulté le 23 décembre 2026. [Lien](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068). Ordre national des pharmaciens. Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur ; 2026. [Lien](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)
+70. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

@@ -572,7 +572,7 @@ Aucune publication sur la maladie de Kimura pendant la grossesse n'a été trouv
 | **Inhibiteurs de JAK** | **Contre-indiqués** [16, 65] | À éviter |
 | **Radiothérapie** | **À exclure** | Sans objet |
 
-- **Contraception** : elle se poursuit 6 mois après l'arrêt du méthotrexate, 6 mois après celui du mycophénolate chez la femme (RCP de novembre 2026 ; les textes plus anciens disent 6 semaines) [17], 4 semaines après celui du tofacitinib et 1 semaine après celui du baricitinib [65].
+- **Contraception** : chez la femme, elle se poursuit 6 mois après l'arrêt du méthotrexate [17] ou du mycophénolate [66], 4 semaines après celui du tofacitinib et 1 semaine après celui du baricitinib [65].
 
 ### Patient venu d'une zone d'endémie parasitaire
 
@@ -669,3 +669,4 @@ Aucune publication sur la maladie de Kimura pendant la grossesse n'a été trouv
 63. Mai Y, Wang Y, Sun P, Jing Z, Dong P, Liu J. Kimura disease in children: A report of 11 cases and review of the literature. Front Pediatr. 2023;11:1131963. doi:10.3389/fped.2023.1131963. PMID: 36873634. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9982731/)
 64. Viswanatha B. Kimura's disease in children: a 9 years prospective study. Int J Pediatr Otorhinolaryngol. 2007;71(10):1521-5. doi:10.1016/j.ijporl.2007.05.023. PMID: 17586058. [Lien](https://pubmed.ncbi.nlm.nih.gov/17586058/)
 65. Defrance C, Beylot-Barry M. Fiches pratiques d'aide à la prescription des traitements systémiques chez l'adulte en âge de procréer, la femme enceinte et allaitante. Société française de dermatologie, Centre de preuves en dermatologie. Consultées le 22 décembre 2026 : [synthèse des traitements](https://document.sfdermato.org/groupe/centre-de-preuves/outils/fiches-grossesses/vignettes/Synthese-traitements.pdf) ; [biothérapies](https://document.sfdermato.org/groupe/centre-de-preuves/outils/fiches-grossesses/medicaments/biotherapies.pdf) et [ciclosporine](https://document.sfdermato.org/groupe/centre-de-preuves/outils/fiches-grossesses/medicaments/ciclosporine.pdf) (documents de travail).
+66. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

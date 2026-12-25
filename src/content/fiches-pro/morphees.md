@@ -365,7 +365,7 @@ Schémas de l'EDF [7]. SHARE propose 1 à 2 mg/kg/j pendant 2 à 3 mois puis une
 - **Doses** : adulte 0,5 à 2 g/j [22]. Enfant 500 à 1 000 mg/m² selon SHARE, 600 mg/m² deux fois par jour selon CARRA si la surface corporelle est inférieure à 1,25 m² [11, 18].
 - **Preuve** : série rétrospective de 77 patients, majoritairement réfractaires : maladie stable ou améliorée chez 66 sur 73 à 3-6 mois ; troubles digestifs dans 31 % des cas [50].
 - Une cohorte rétrospective de 114 enfants (2026) trouve une activité et un taux de poussées comparables sous mycophénolate et sous méthotrexate, avec moins de nausées (7 % contre 60 %) et moins de fatigue (11 % contre 47 %). Ses auteurs demandent un essai de non-infériorité avant d'en faire une 1re intention [51].
-- **Précautions** : tératogène majeur. Le RCP demande un test de grossesse négatif (deux tests sont conseillés, à 8-10 jours d'intervalle), une contraception efficace pendant le traitement et 6 semaines après chez la femme, 90 jours après chez l'homme. L'hémogramme est hebdomadaire le premier mois, bimensuel les deux mois suivants, puis mensuel la première année [44].
+- **Précautions** : tératogène majeur. Le RCP demande un test de grossesse négatif (deux tests sont conseillés, à 8-10 jours d'intervalle), une contraception efficace pendant le traitement et 6 mois après chez la femme, 90 jours après chez l'homme [56]. L'hémogramme est hebdomadaire le premier mois, bimensuel les deux mois suivants, puis mensuel la première année [44].
 
 ### Biothérapies et inhibiteurs de JAK
 
@@ -442,7 +442,7 @@ Synthèse des recommandations EDF 2017, SHARE 2019 et S2k allemande 2024 [7, 11,
 ### Grossesse et allaitement
 
 - Dans une série de 10 patientes, la maladie est restée stable chez 7 et s'est réactivée chez 3 ; une seule a eu besoin d'un immunosuppresseur [55].
-- Le méthotrexate et le mycophénolate sont contre-indiqués. Ils s'arrêtent avant la conception chez la femme : au moins 6 mois pour le méthotrexate et 6 semaines pour le mycophénolate selon cette source [44] ; pour ce dernier, le RCP de novembre 2026 demande désormais 6 mois (voir [Avant un immunosuppresseur](/pathologies/avant-immunosuppresseur#detaillee)).
+- Le méthotrexate et le mycophénolate sont contre-indiqués. Chez la femme, tous deux s'arrêtent au moins 6 mois avant la conception [44, 56].
 - Les dermocorticoïdes et les UVB à spectre étroit sont les options à discuter en premier pendant la grossesse ; aucune étude dédiée à la morphée n'a été retrouvée.
 
 ### Sein irradié
@@ -524,3 +524,4 @@ Synthèse des recommandations EDF 2017, SHARE 2019 et S2k allemande 2024 [7, 11,
 53. Ulc E, Rudnicka L, Waśkiel-Burnat A, Warszawik-Hendzel O, Niemczyk A, Olszewska M. Therapeutic and Reconstructive Management Options in Scleroderma (Morphea) en Coup de Sabre in Children and Adults. A Systematic Literature Review. J Clin Med. 2021;10(19). doi:10.3390/jcm10194517. PMID: 34640533. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC8509267/)
 54. Hachulla E, Agard C, Allanore Y, Avouac J, Bader-Meunier B, Belot A, et al. Protocole national de diagnostic et de soins : sclérodermie systémique. Filière FAI²R. 2017, révision 2022. [Lien](https://www.sfdermato.org/upload/recommandations/250129092802_pnds-sclerodermie-2022.pdf)
 55. Walker AM, Bermas BL, Jacobe HT. Morphea disease activity during pregnancy: A case series. J Dermatol. 2022;49(12):1278-1283. doi:10.1111/1346-8138.16572. PMID: 36093764. [Lien](https://pubmed.ncbi.nlm.nih.gov/36093764/)
+56. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)

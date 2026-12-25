@@ -775,7 +775,7 @@ Environ quatre malades sur dix ne répondent pas à la première ligne [67]. Ava
 
 - **Dose** : 500 mg deux fois par jour au départ, jusqu'à 3 g/j [9] ; 2 à 3 g/j dans le PNDS [1].
 - **Efficacité** : comparable au méthotrexate dans une cohorte de 73 malades [85].
-- **Contraception** : femme, pendant et 6 semaines après ; homme, pendant et 90 jours après [91].
+- **Contraception** : femme, pendant et 6 mois après ; homme, pendant et 90 jours après [91].
 
 ### Lénalidomide
 
@@ -1031,7 +1031,7 @@ Le suivi répond à quatre questions : la maladie est-elle active, laisse-t-elle
 88. Agence européenne des médicaments. Thalidomide BMS : résumé des caractéristiques du produit. Consulté le 22/12/2026. [Lien](https://www.ema.europa.eu/fr/documents/product-information/thalidomide-bms-epar-product-information_fr.pdf)
 89. Bastuji-Garin S, Ochonisky S, Bouche P, Gherardi RK, Duguet C, Djerradine Z, et al. Incidence and risk factors for thalidomide neuropathy: a prospective study of 135 dermatologic patients. J Invest Dermatol. 2002;119(5):1020-6. doi:10.1046/j.1523-1747.2002.19502.x. PMID: 12445187. [Lien](https://pubmed.ncbi.nlm.nih.gov/12445187/)
 90. Base de données publique des médicaments. Rétinoïdes, résumés des caractéristiques du produit : [Soriatane 25 mg (acitrétine)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64225999/extrait) (09/09/2024) ; [Toctino 30 mg (alitrétinoïne)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69219167/extrait) (09/12/2024) ; [Curacné 10 mg (isotrétinoïne)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62318935/extrait) (25/06/2026). Consulté le 22/12/2026.
-91. Base de données publique des médicaments. Mycophénolate mofétil Biogaran 500 mg : résumé des caractéristiques du produit. Mis à jour le 01/06/2026. Consulté le 22/12/2026. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/63101055/extrait)
+91. Agence européenne des médicaments. CellCept (mycophénolate mofétil) : résumé des caractéristiques du produit, version française, fichier du 9 novembre 2026. Consulté le 25 décembre 2026. [PDF](https://www.ema.europa.eu/fr/documents/product-information/cellcept-epar-product-information_fr.pdf)
 92. Wang J, Liu F, Lou Q, Yang Y, Liu M. Cutaneous efficacy and glucocorticoid-sparing effects of anifrolumab in systemic lupus erythematosus: a systematic review and meta-analysis of randomized controlled trials. Front Immunol. 2026;17:1910969. doi:10.3389/fimmu.2026.1910969. PMID: 42877191. [Lien](https://pubmed.ncbi.nlm.nih.gov/42877191/)
 93. Haute Autorité de santé, Commission de la transparence. Saphnelo (anifrolumab), lupus systémique actif : [avis du 15/04/2026](https://www.has-sante.fr/jcms/p_4016930/fr/saphnelo-anifrolumab-lupus-systemique-actif) (forme sous-cutanée) ; [avis du 07/12/2022](https://www.has-sante.fr/upload/docs/evamed/CT-19785_SAPHNELO_PIC_INS_AvisDef_CT19785.pdf) (forme intraveineuse).
 94. ClinicalTrials.gov. Essais de phase III dans le lupus cutané : [NCT06015737](https://clinicaltrials.gov/study/NCT06015737) (anifrolumab, LAVENDER) ; [NCT05531565](https://clinicaltrials.gov/study/NCT05531565) (litifilimab, AMETHYST) ; [NCT07355218](https://clinicaltrials.gov/study/NCT07355218) et [NCT07332481](https://clinicaltrials.gov/study/NCT07332481) (énpatoran). Consulté le 22/12/2026.
