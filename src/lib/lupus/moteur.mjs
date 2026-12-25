@@ -12,6 +12,7 @@ import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, MotsCles } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
 import { Sens } from './sens.mjs';
+import { SensApi } from './sensApi.mjs';
 import { lireUrgence, present } from './urgences.mjs';
 
 const DEMANDE_DOSE = /combien|poso|\bdos[ea]|mettre|prescri|\bmg\b|rythme|adapt|je peux|clairance|schema|debut|commenc|donner/;
@@ -47,7 +48,8 @@ export class Lupus {
     const medicaments = new Map(Object.entries(donnees.medicaments.autres));
     for (const [n, m] of Object.entries(donnees.medicaments.tableau)) medicaments.set(n, m[0]);
     this.ecriture = new Ecriture({ textes: this.documents.flatMap((d) => [d.titre, d.texte]), maladies: this.reperage.maladies.keys(), medicaments, abreviations: donnees.abreviations ?? {} });
-    this.sens = new Sens(this.documents.map((d) => (d.type === 'dose' ? `${this.etiquette(d)} ${d.texte}` : `${d.titre}. ${d.texte.split(' ').slice(0, 110).join(' ')}`)), { ...sens, ...this.options });
+    const Recherche = sens?.cle ? SensApi : Sens;
+    this.sens = new Recherche(this.documents.map((d) => (d.type === 'dose' ? `${this.etiquette(d)} ${d.texte}` : `${d.titre}. ${d.texte.split(' ').slice(0, 110).join(' ')}`)), { ...sens, ...this.options });
   }
 
   etiquette(d) {
@@ -185,7 +187,7 @@ export class Lupus {
       if (lecture.r) return { ...base, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
       return { ...base, corrections: [], voie: 'precision', precision: { ...precision, urgence: grave?.nom ?? null } };
     }
-    const sens = await this.#parSens(a.lu);
+    const sens = await this.#parSens(sansDoute(nettoie(a.lu))); // lieux et métiers masqués : le service peut être hors du site
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))];
     const choix = modele

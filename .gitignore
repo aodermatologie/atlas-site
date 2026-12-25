@@ -19,3 +19,6 @@ public/medias/
 
 *.zip
 .DS_Store
+
+# Vecteurs de la recherche par le sens (dossier durable)
+/vecteurs/

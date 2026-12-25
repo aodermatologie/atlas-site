@@ -1,3 +1,6 @@
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { composeContexte } from '../src/lib/lupus/cas.mjs';
@@ -8,6 +11,7 @@ import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
 import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
 import { candidats } from '../src/lib/lupus/recherche.mjs';
+import { SensApi } from '../src/lib/lupus/sensApi.mjs';
 import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
 import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
@@ -344,4 +348,31 @@ test('nettoyage : une ville devient sa région ou son pays, les origines restent
   }
   assert.equal(t('Habite 12 rue des Lilas, 13005 Marseille'), "Habite à [Provence-Alpes-Côte d'Azur]");
   assert.equal(t(t('Habite à Marseille')), t('Habite à Marseille'));
+});
+
+test('sens par API : vecteurs calculés une seule fois, le bon passage en tête, rien sans dossier durable', async () => {
+  const dossier = mkdtempSync(join(tmpdir(), 'vecteurs-'));
+  const appels = [];
+  // Faux modèle : « enceinte » et « attend un bébé » donnent la même direction.
+  const vecteur = (t) => Array.from({ length: 1024 }, (_, i) => (/enceinte|bébé/.test(t) ? i % 2 : (i + 1) % 2) + (i % 7) / 100);
+  const faux = async (url, o) => { const { input } = JSON.parse(o.body); appels.push(input.length); return new Response(JSON.stringify({ data: input.map((t, index) => ({ index, embedding: vecteur(t) })) })); };
+  const textes = [...Array.from({ length: 40 }, (_, i) => `passage ${i}`), 'femme enceinte'];
+  const a = new SensApi(textes, { cle: 'x', dossier, fetch: faux });
+  assert.equal(await a.declarer(), true);
+  assert.deepEqual(appels.sort((x, y) => x - y), [16, 25]);
+  const s = await a.scores('elle attend un bébé');
+  assert.equal(s.indexOf(Math.max(...s)), 40);
+  appels.length = 0;
+  const b = new SensApi([...textes, 'nouveau'], { cle: 'x', dossier, fetch: faux });
+  await b.declarer();
+  assert.deepEqual(appels, [1]); // seul le nouveau passage est calculé
+  assert.equal(new SensApi(textes, { cle: 'x', dossier: join(dossier, 'absent'), fetch: faux }).actif, false);
+});
+
+test('sens par API : clé refusée, pas d\'insistance', async () => {
+  let n = 0;
+  const a = new SensApi(['a'], { cle: 'x', dossier: mkdtempSync(join(tmpdir(), 'vecteurs-')), fetch: async () => { n++; return new Response('', { status: 401 }); }, pause: 1 });
+  await assert.rejects(a.declarer());
+  assert.equal(n, 1);
+  assert.equal(await a.scores('q'), null);
 });

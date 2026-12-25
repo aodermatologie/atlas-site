@@ -40,6 +40,14 @@ scripts/                     préparation des photos, empreinte du code
 tests/                       tests automatiques (npm test)
 ```
 
+### Recherche par le sens avec OVHcloud (sans serveur à soi)
+
+1. Chez OVHcloud : projet Public Cloud avec un moyen de paiement, puis AI & Machine Learning > AI Endpoints > clé API.
+2. Chez Clever Cloud : ajouter un FS Bucket, le relier à l'application, puis `CC_FS_BUCKET=/vecteurs:<hôte du bucket>`.
+3. Variables : `LUPUS_SENS_CLE` (la clé), `LUPUS_SENS_DOSSIER=vecteurs`. Redémarrer.
+
+Au premier démarrage, le journal annonce « recherche par le sens : N passages à calculer », puis « prête ». Ensuite, seuls les passages modifiés sont recalculés. Sans clé, sans dossier ou en cas de panne, Lupus continue par mots-clés.
+
 ## Travailler en local
 
 Il faut Node 22.23.4 ou plus récent.
