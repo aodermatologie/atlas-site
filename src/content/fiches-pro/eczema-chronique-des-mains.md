@@ -267,7 +267,7 @@ Ils sont le traitement de première ligne de la poussée (recommandation forte, 
 
 - **Place** : relais ou alternance avec le dermocorticoïde, en cas de résistance, de crainte des effets indésirables ou de forme chronique (recommandation faible) [1]. La molécule pénètre probablement mieux sur le dos des mains que sur la paume [1].
 - **Preuves** : 4 petits essais, 107 patients au total [1]. Avec la pommade à 0,1 %, 14 patients sur 14 étaient améliorés à 3 semaines contre 0 sur 14 avec l'excipient. Brûlure ou prurit chez 4 patients sur 14 [44].
-- **Statut en France** : hors AMM en dehors de l'eczéma atopique [1]. Ordonnance d'exception, par un dermatologue ou un pédiatre. Chez l'adulte, seul le dosage à 0,1 % est remboursé, et seulement dans les poussées de dermatite atopique sévère [8]. Le pimécrolimus n'est pas commercialisé [8].
+- **Statut en France** : hors AMM en dehors de l'eczéma atopique [1]. Prescription par un dermatologue, un pédiatre ou un allergologue. Remboursé à 15 %, seulement dans les poussées de dermatite atopique sévère à partir de 16 ans [8]. Détail : [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee). Le pimécrolimus n'est pas commercialisé [8].
 
 ### Delgocitinib crème (Anzupgo)
 

@@ -700,13 +700,13 @@ Ce tableau est une synthèse de la rédaction à partir des recommandations cit�
 La maladie s'améliore souvent pendant la grossesse et reprend souvent après. L'accouchement par voie basse reste la règle, avec une équipe prévenue.
 
 - **Évolution** : dans une enquête portant sur 206 grossesses, les symptômes ont diminué dans 44 % des cas, puis augmenté après l'accouchement dans 60 % [91].
-- **Avant la conception** : arrêter à temps acitrétine et méthotrexate (délais dans « Traitements généraux »), ainsi que le tacrolimus et les rétinoïdes locaux.
+- **Avant la conception** : arrêter à temps acitrétine et méthotrexate (délais dans « Traitements généraux »), ainsi que les rétinoïdes locaux. Tacrolimus : le RCP le déconseille, la SFD l'accepte dans la dermatite atopique sur une petite surface (voir [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee)).
 - **Traitement** : continuer un dermocorticoïde **fort (classe III)**, à la fréquence la plus basse qui contrôle la maladie [11]. En France, c'est la bétaméthasone. Le RCP du clobétasol permet son emploi pendant la grossesse si nécessaire [4].
 - **Voie basse** : recommandée en l'absence de contre-indication obstétricale [2, 11].
 - **Un signal nouveau.** Une étude danoise de 2026 compare 277 accouchements de femmes malades à 553 témoins. Le risque de déchirure du sphincter anal y est multiplié par 3,4 (intervalle de 1,3 à 8,8). Il augmente avec le rétrécissement de l'orifice vaginal, des symptômes pendant la grossesse et la ventouse [92]. Les recommandations, plus anciennes, ne retenaient pas de différence.
 - **En pratique** : examiner l'orifice vaginal au deuxième ou au troisième trimestre, contrôler la maladie, écrire à la maternité. Une césarienne ne se discute qu'en cas de sténose marquée.
 - **Après l'accouchement** : reprendre l'entretien, revoir à 6 à 12 semaines (proposition de la rédaction). La moitié des femmes de l'enquête étaient anxieuses, et 94 % se disaient mal informées [91].
-- **Allaitement** : dermocorticoïde possible en petite quantité ; ni tacrolimus, ni traitement général [11].
+- **Allaitement** : dermocorticoïde possible en petite quantité ; pas de traitement général ; tacrolimus déconseillé par son RCP [11], sans effet suspecté selon la SFD (voir [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee)).
 
 ### Ménopause
 

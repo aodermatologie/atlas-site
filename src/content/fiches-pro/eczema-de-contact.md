@@ -493,7 +493,7 @@ L'eczéma de contact est une indication où la corticothérapie locale est « te
 
 - **Preuve** : dans un essai randomisé contre excipient sur un modèle d'allergie au nickel, la peau était saine ou presque chez 45 % des patients à 8 semaines, contre 1 % [63].
 - **Place** : si le dermocorticoïde ne convient pas ou ne suffit pas (recommandation britannique, force faible) [58].
-- **Statut en France** : hors AMM dans l'eczéma de contact. L'AMM est limitée à la dermatite atopique [15]. Ordonnance d'exception, par un dermatologue ou un pédiatre. Le remboursement ne concerne que la forme à 0,1 % dans la dermatite atopique sévère de l'adulte [13].
+- **Statut en France** : hors AMM dans l'eczéma de contact. L'AMM est limitée à la dermatite atopique [15]. Prescription par un dermatologue, un pédiatre ou un allergologue. Le remboursement (15 %) ne concerne que les poussées de dermatite atopique sévère à partir de 16 ans [13]. Détail : [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee).
 
 ### Dermatite d'irritation
 

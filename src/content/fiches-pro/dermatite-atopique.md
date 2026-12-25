@@ -257,7 +257,7 @@ Les dermocorticoïdes sont recommandés en première intention, avec le tacrolim
 - **AMM** : pommade à 0,1 % à partir de 16 ans ; à 0,03 % à partir de 2 ans ; contre-indiqué avant 2 ans \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
 - **En poussée aiguë** : commencer plutôt par un dermocorticoïde, pour une meilleure tolérance (suggéré) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 - **Tolérance** : irritation au site d'application chez environ 50 % des patients au début ; risque accru de folliculite, d'acné et d'infections herpétiques. Le risque de lymphome et de cancer cutané n'a pas été confirmé par les études post-AMM, sans pouvoir être totalement exclu \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
-- **Remboursement** : uniquement pour les poussées de DA sévère après réponse insuffisante ou intolérance aux dermocorticoïdes ; ni les poussées de DA modérée de l'adulte ni le traitement d'entretien ne sont remboursés \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
+- **Remboursement** : uniquement pour les poussées de DA sévère après réponse insuffisante ou intolérance aux dermocorticoïdes ; ni les poussées de DA modérée de l'adulte, ni l'enfant de moins de 16 ans, ni le traitement d'entretien ne sont remboursés (détail : [Tacrolimus et pimécrolimus topiques](/pathologies/tacrolimus#detaillee)) \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
 
 ### Traitement proactif
 
@@ -442,7 +442,7 @@ Avant tout traitement systémique, on vérifie l'observance, la corticophobie, u
 ### Nourrisson, enfant et adolescent
 
 - **Topiques** : mêmes règles que chez l'adulte. Dermocorticoïde fort sur le corps, modéré sur le visage, très fort sur les mains et les pieds si besoin, 1 fois par jour jusqu'à guérison sans décroissance \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
-- **Avant 2 ans** : dermocorticoïdes seuls, le tacrolimus étant contre-indiqué \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
+- **Avant 2 ans** : dermocorticoïdes seuls, le RCP demandant de ne pas utiliser le tacrolimus \[[27](https://www.has-sante.fr/upload/docs/evamed/CT-19677_PROTOPIC_PIC_REEV_AvisDef_CT19677.pdf)\].
 - **Photothérapie** : UVB TL01 suggérés chez le préadolescent et l'adolescent après échec des topiques \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 - **Systémiques** : ciclosporine recommandée après 16 ans ; méthotrexate suggéré (hors AMM) à 0,4 mg/kg/semaine sans dépasser 25 mg
 - **Éviter** : azathioprine et corticoïdes oraux \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].

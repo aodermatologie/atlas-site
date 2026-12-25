@@ -278,7 +278,7 @@ Le ruxolitinib topique, le tapinarof et la photothérapie dynamique ne reposent 
 | Érythromycine à 4 %, gel (Erythrogel) | Acné | 15 % | Résistance croisée possible avec les macrolides oraux et la clindamycine : éviter les cures prolongées [43] |
 | Acide azélaïque à 15 % (Finacea) ou 20 % (Skinoren) | Acné, et rosacée pour le gel à 15 % | Non remboursé | Sécurité et efficacité non établies avant 12 ans [43] |
 | Ivermectine à 1 % (Soolantra) | Rosacée de l'adulte | Non remboursée | Arrêt si aucun effet à 3 mois [43] |
-| Tacrolimus à 0,03 % et 0,1 % (Protopic) | Dermatite atopique, dès 2 ans pour le 0,03 % [44] | 15 %, formes sévères de dermatite atopique | Prescription réservée aux spécialistes [43] |
+| Tacrolimus à 0,03 % et 0,1 % (Protopic) | Dermatite atopique, dès 2 ans pour le 0,03 % [44] | 15 %, poussées sévères de dermatite atopique à partir de 16 ans | Prescription réservée aux spécialistes [43] |
 | Pimécrolimus à 1 % (Elidel) | Aucune : AMM de 2003 archivée le 7 mai 2011 [11] | Sans objet | Absent de la base publique ; le tacrolimus à 0,03 % est l'alternative disponible |
 
 Toute prescription est donc **hors AMM**. En informer le patient et le noter dans le dossier.
