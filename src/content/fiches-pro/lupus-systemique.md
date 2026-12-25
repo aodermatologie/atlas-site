@@ -528,7 +528,7 @@ Ces traitements s'ajoutent à l'hydroxychloroquine quand elle ne suffit pas, ou 
 | --- | --- | --- | --- |
 | **Méthotrexate** | Hémogramme, créatinine, foie, albumine, radiographie du thorax, test de grossesse | Hémogramme et transaminases chaque semaine 1 mois, chaque mois 3 mois, puis tous les 3 mois [2] | **Une prise par semaine, jamais par jour.** Noter le jour sur l'ordonnance |
 | **Azathioprine** | Activité ou génotype TPMT [9], hémogramme, foie | Chaque semaine 8 semaines, chaque mois 3 mois, puis tous les 3 mois [2] | **Contre-indiquée avec allopurinol et fébuxostat** [9]. Cancers cutanés : photoprotection, examen annuel |
-| **Mycophénolate** | 2 tests de grossesse, hémogramme, créatinine [9] | Hémogramme chaque semaine 1 mois, chaque mois 3 mois, puis tous les 3 mois ; électrophorèse [2] | Tératogène majeur. Accord de soins et contraception signés |
+| **Mycophénolate** | 2 tests de grossesse, hémogramme, créatinine [9] | Hémogramme chaque semaine 1 mois, 2 fois par mois 2 mois, puis chaque mois jusqu'à un an (RCP) ; électrophorèse [2] | Tératogène majeur. Accord de soins et contraception signés |
 | **Cyclophosphamide** | Test de grossesse, préservation de la fertilité, hémogramme | Hémogramme 7 à 10 jours après chaque perfusion [2] | Dose cumulée à maintenir sous 36 g [33] |
 
 ### Biothérapies et médicaments récents

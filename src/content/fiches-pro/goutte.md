@@ -627,7 +627,7 @@ Des nodules multiples doivent être biopsiés **et mis en culture**, même si l'
 - **Ce n'est pas une punition.** L'alimentation ne change que peu l'uricémie. Une bière l'élève de 0,16 mg/dL environ [18]. Le rein et l'hérédité comptent davantage.
 - **Le médicament de fond se prend tous les jours, même sans douleur.** Une crise au début ne veut pas dire qu'il échoue.
 - **Crise** : prendre le traitement prévu dès les premières heures, mettre du froid, reposer l'articulation. Ne pas dépasser la dose écrite.
-- **Colchicine** : diarrhée ou vomissements, réduire ou arrêter et appeler. Dire à chaque médecin, dentiste et pharmacien que l'on en prend.
+- **Colchicine** : diarrhée ou vomissements, arrêter et appeler le 15 ou un centre antipoison. Dire à chaque médecin, dentiste et pharmacien que l'on en prend.
 - **Allopurinol** : bouton, fièvre ou plaie de la bouche, arrêter et appeler le jour même.
 - **Alcool et sodas sucrés** : les limiter. **Poids** : en perdre s'il est excessif [18]. Aucun régime précis n'a fait la preuve qu'il évitait les crises [5].
 - **Vitamine C** : inutile [18].

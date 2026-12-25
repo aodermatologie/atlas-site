@@ -40,7 +40,7 @@ misAJour: 2026-12-22
 - La complication à prévenir est l'amylose AA rénale. Elle se dépiste par la protéinurie et la créatinine au moins une fois par an [1].
 - Traitement de fond : colchicine tous les jours, à vie. Départ à 1 mg/j chez l'adulte et 0,5 mg/j avant 5 ans [1, 7].
 - **Colchicine et macrolides (azithromycine comprise) ou pristinamycine : association contre-indiquée, potentiellement mortelle** [7]. Un pseudo-érysipèle pris pour un érysipèle expose à cette erreur.
-- Diarrhée ou vomissements sous colchicine : premiers signes de surdosage, il faut réduire ou arrêter [7].
+- Diarrhée ou vomissements sous colchicine : premiers signes de surdosage : arrêter, appeler le 15 ou un centre antipoison, puis reprendre avec le centre expert [7].
 - En cas d'échec malgré une prise régulière, d'intolérance ou de contre-indication : anti-IL-1 (anakinra ou canakinumab), décidé avec un centre expert [8, 9].
 - La colchicine se poursuit pendant la conception, la grossesse et l'allaitement [1, 10].
 
@@ -402,7 +402,7 @@ Les recommandations européennes de 2016 [46] ont été remplacées par la mise 
 
 La marge entre dose efficace et dose toxique est étroite [7].
 
-- **Premiers signes** : diarrhée, nausées, vomissements, 2 à 10 heures après la prise. Réduire ou arrêter la colchicine [7].
+- **Premiers signes** : diarrhée, nausées, vomissements, 2 à 10 heures après la prise. Arrêter la colchicine et appeler [7] ; la reprise se décide avec le centre expert.
 - **Évolution** : hypotension, défaillance de plusieurs organes au 2e ou 3e jour, aplasie médullaire ; alopécie vers le 10e jour [7].
 - **Aucun seuil ne rassure** : l'évolution peut être grave même après une prise modérément excessive, chez l'adulte comme chez l'enfant [50, 51]. L'absence de signe dans les premières heures ne rassure pas non plus.
 - **Traitement** : hospitalisation immédiate, même sans signe. Charbon activé si la prise est récente, puis soins de réanimation. Il n'existe pas d'antidote et l'hémodialyse est inefficace [7].

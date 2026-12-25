@@ -487,7 +487,7 @@ Règle identique à celle de la fiche [Corticoïdes systémiques](/pathologies/c
 | **Prednisone** | Possible à tout terme [56] | Aucune | Non abordé par les sources lues | Possible jusqu'à 60 mg/j (voir la fiche) |
 | **Méthotrexate** | **Contre-indiqué** | RCP : 6 mois [23]. SFD et CRAT : fin du cycle en cours [57] | Poursuivre, 25 mg par semaine au plus [57] ; RCP : 3 mois d'arrêt | À éviter |
 | **Ciclosporine** | Possible [4] | Aucune | Poursuivre [4] | Possible en France ; non selon le RCP |
-| **Azathioprine** | Possible à tout terme si nécessaire [45] ; RCP plus réservé [15] | CRAT : aucune raison d'arrêter [45] ; RCP : 3 mois [15] | RCP : 3 mois [15] | Possible [45] |
+| **Azathioprine** | Possible à tout terme si nécessaire [45] ; RCP plus réservé [15] | CRAT : aucune raison d'arrêter [45] ; sans projet, contraception 6 mois, durée la plus longue des RCP | CRAT : poursuite possible ; RCP : 3 mois [15] | Possible [45] |
 | **Mycophénolate** | **Contre-indiqué** : fausses couches chez 45 à 49 % des femmes exposées [18] | **6 mois** [18] | 90 jours [18] | Contre-indiqué |
 | **Cyclophosphamide** | **Contre-indiqué** [16] | 6 mois au moins, davantage si possible [16] | 6 mois [16] | Contre-indiqué |
 | **Anti-TNF** | Certolizumab en premier ; les autres possibles, arrêt au 3e trimestre si possible [4, 55] | Selon la molécule : 3 semaines à 6 mois (RCP) | Poursuivre [4] | Possible [55] |

@@ -538,7 +538,7 @@ Un traitement général s'ajoute au clobétasol, ou le remplace si personne ne p
 | **Méthotrexate** | 10 à 12,5 mg **par semaine** [1] ; Europe : 5 à 12,5 mg [2] | Essai randomisé [9] | Hors AMM [85] |
 | **Doxycycline** | 200 mg/jour [1, 2] | Essai randomisé [86] | Hors AMM [87] |
 | **Mycophénolate mofétil** | 1 à 3 g/jour selon la forme [1] ; 2 g/jour [2] | Un essai, sans groupe sous corticoïde seul [88] | Hors AMM [89] |
-| **Azathioprine** | 1 à 3 mg/kg/jour selon la TPMT [2], 150 mg/jour au plus [90] | Petits essais, certitude très faible [81] | Hors AMM ; le pemphigus est dans l'AMM, pas la pemphigoïde [90] |
+| **Azathioprine** | 1 à 3 mg/kg/jour selon la TPMT [2], 150 mg/jour au plus [90] | Petits essais, certitude très faible [81] | Dans l'AMM de la suspension buvable Jayempi, hors AMM en comprimé [90] (voir [Azathioprine, mycophénolate, colchicine et thalidomide](/pathologies/azathioprine-mycophenolate-colchicine-thalidomide#detaillee)) |
 | **Dapsone** | 1 à 1,5 mg/kg/jour, 150 mg/jour au plus [2] | Un essai de 54 malades [91] | L'AMM couvre des « dermatoses bulleuses auto-immunes, telles que » trois maladies ; celle-ci n'est pas nommée [92] |
 | **Omalizumab** | 300 mg toutes les 4 semaines [6], ou schéma de l'asthme [1] | Séries, dont 100 malades français [27] | Hors AMM [89] |
 | **Dupilumab** | 600 mg puis 300 mg toutes les 2 semaines [68] | Un essai randomisé, discuté | Hors AMM [93] |
