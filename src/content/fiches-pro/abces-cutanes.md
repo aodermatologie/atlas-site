@@ -360,7 +360,7 @@ La stratégie dépend de trois questions : existe-t-il une collection à drainer
 
 | Situation | 1re intention | Alternatives ou compléments |
 | --- | --- | --- |
-| Folliculite superficielle | Hygiène, antiseptiques [18] | Antibiotique oral seulement dans les formes profuses [18] |
+| Folliculite superficielle | Hygiène, eau et savon ; antiseptique sans intérêt démontré [18] | Antibiotique oral seulement dans les formes profuses [18] |
 | Furoncle isolé non compliqué | Soins locaux, pas d'antibiotique [2] | Incision de la pointe d'un gros furoncle [2] |
 | Furoncle compliqué ou à risque, adulte | Prélèvement, puis clindamycine 600 mg × 3/j ou pristinamycine 1 g × 3/j pendant 5 jours [2] | Adaptation à l'antibiogramme [2] |
 | Furoncle compliqué de l'enfant | Prélèvement, puis amoxicilline-acide clavulanique ou céfalexine pendant 5 jours [2]. Avis pédiatrique hospitalier [1] | Allergie : cotrimoxazole avant 6 ans, clindamycine après 6 ans [2] |

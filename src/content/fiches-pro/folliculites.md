@@ -362,7 +362,7 @@ Le traitement suit la cause. Pour la forme bactérienne, les preuves sont minces
 ### Folliculite staphylococcique superficielle
 
 1. **Toilette quotidienne**, vêtements propres chaque jour, pas de sous-vêtement synthétique serré [1].
-2. **Antiseptique plusieurs fois par jour** [1]. Son intérêt n'est pas démontré ; dans l'impétigo, la HAS ne le recommande pas en plus du savon [2]. Une solution moussante de chlorhexidine, 1 douche par jour pendant 7 jours, est le schéma de la HAS dans la furonculose [58] ; l'employer ici est une extrapolation.
+2. **Antiseptique plusieurs fois par jour** [1]. Son intérêt n'est pas démontré ; dans l'impétigo, la HAS ne le recommande pas en plus du savon [2]. Une solution moussante de chlorhexidine, 1 douche par jour pendant 7 jours, est le schéma de la HAS dans la furonculose [58] ; l'employer ici est une extrapolation. Produits et précautions : [Antiseptiques](/pathologies/antiseptiques#detaillee).
 3. **Sycosis** : mousse à raser antiseptique, rasoir jetable, rasage espacé [1].
 4. **Antibiotique local** : non prévu par le référentiel français. Le Manuel MSD propose mupirocine ou clindamycine locales, ou une toilette au peroxyde de benzoyle à 5 % pendant 5 à 7 jours [11]. En France, la mupirocine n'a d'AMM que dans l'impétigo et les dermatoses impétiginisées [54]. L'usage dans la folliculite est donc hors AMM ; le réserver à quelques lésions, 5 jours (avis d'expert).
 5. **Antibiotique oral, seulement si la forme est profuse** : amoxicilline-acide clavulanique, ou pristinamycine en cas d'allergie [1]. Prélever avant.

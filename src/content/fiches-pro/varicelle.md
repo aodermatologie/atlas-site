@@ -35,7 +35,7 @@ misAJour: 2026-12-19
 - Diagnostic clinique : vésicules en « goutte de rosée » puis ombiliquées et croûteuses, en poussées, éléments d'âges différents, début au cuir chevelu, énanthème, respect des paumes et des plantes ; PCR VZV sur écouvillon de vésicule en cas de doute ou de terrain à risque [4-6].
 - Paracétamol ; aspirine contre-indiquée (syndrome de Reye) ; AINS à proscrire (risque de dermohypodermite et de fasciite nécrosante à streptocoque A, ANSM 2019-2023) [7-9].
 - Une fièvre qui persiste ou réapparaît sans nouvelle poussée doit faire rechercher une surinfection à streptocoque A ; la fasciite nécrosante est une urgence médicochirurgicale [10, 11].
-- Soins locaux réduits à l'eau, au savon doux et à la chlorhexidine aqueuse ; aucun autre topique [4, 12].
+- Soins locaux réduits à l'eau et au savon doux ; chlorhexidine aqueuse sur les seules lésions qui se surinfectent ; aucun autre topique [4, 12]. Voir [Antiseptiques](/pathologies/antiseptiques#detaillee).
 - Pas d'antiviral dans la varicelle simple de l'enfant ; aciclovir IV (10 mg/kg toutes les 8 heures, 15 mg/kg chez la femme enceinte et dans l'encéphalite de l'adulte, 20 mg/kg chez le nouveau-né) pour l'immunodéprimé, le nouveau-né, les formes graves ou compliquées et la femme enceinte proche du terme ; l'aciclovir oral chez l'adolescent et l'adulte vu dans les 24 heures est une option discutée [12-15].
 - Adulte : pneumopathie varicelleuse (1 cas sur 400, mortalité de 10 à 30 %), favorisée par le tabac et la grossesse [16, 17].
 - Grossesse : syndrome de varicelle congénitale (environ 1 % avant 20 SA, 2 % entre 13 et 20 SA, possible jusqu'à 28 SA), varicelle néonatale grave si l'éruption maternelle survient entre J-5 et J+2 de l'accouchement [1, 18, 19].
@@ -347,7 +347,7 @@ En France, l'antiviral n'est pas indiqué dans la varicelle non compliquée de l
 
 | Situation | 1re intention | Alternatives, remarques |
 | --- | --- | --- |
-| Enfant immunocompétent, forme non compliquée | Paracétamol, antihistaminique H1 sédatif, douches, chlorhexidine aqueuse ; pas d'antiviral [4, 12] | Ni AINS ni aspirine ; pas de topique autre que la chlorhexidine [7, 12] |
+| Enfant immunocompétent, forme non compliquée | Paracétamol, antihistaminique H1 sédatif, douches ; pas d'antiviral [4, 12] | Ni AINS ni aspirine ; pas de topique, sauf chlorhexidine aqueuse si surinfection débutante [7, 12] |
 | Nourrisson de moins de 1 an, forme grave | Hospitalisation, aciclovir IV [13] | Nourrisson de plus d'un mois sans comorbidité, forme simple : surveillance [40] |
 | Nouveau-né (varicelle néonatale, ou mère avec éruption de J-5 à J+2) | Hospitalisation, aciclovir IV 20 mg/kg toutes les 8 heures ; immunoglobulines anti-VZV chez le nouveau-né exposé [12, 21, 22] | Isolement [12] |
 | Adolescent ou adulte immunocompétent, forme non compliquée | Traitement symptomatique [12] | Aciclovir oral 800 mg 5 fois par jour pendant 7 jours à discuter si vu dans les 24 heures (RCP ; recommandé aux États-Unis) [11, 14, 58] |

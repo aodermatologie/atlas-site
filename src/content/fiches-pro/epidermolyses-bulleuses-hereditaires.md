@@ -481,7 +481,7 @@ Aucun traitement ne guérit une EBH. Les soins infirmiers sont la base du traite
 
 1. **Préparer.** Tout à portée de main, pièce chauffée, patient calme et nourri. Donner l'antalgique en comptant son délai d'action.
 2. **Retirer** les pansements. S'ils collent : solvant siliconé, vaseline liquide, ou trempage dans le bain.
-3. **Laver.** Savon doux, ou antiseptique doux si les plaies suintent ou croûtent : chlorhexidine à 0,1 %, puis rinçage. Bain à l'hypochlorite de sodium possible, 5 à 10 ml pour 5 l d'eau.
+3. **Laver.** Savon doux, ou antiseptique doux si les plaies suintent ou croûtent : chlorhexidine à 0,1 %, puis rinçage. Bain à l'hypochlorite de sodium possible : 5 à 10 ml d'eau de Javel **à 2,6 %** pour 5 l d'eau ; jamais un berlingot à 9,6 % non dilué. Recette : [Antiseptiques](/pathologies/antiseptiques#detaillee).
 4. **Percer** les bulles tendues au point le plus bas, à l'aiguille stérile. Laisser le toit.
 5. **Panser** sans serrer et tenir avec un jersey tubulaire.
 

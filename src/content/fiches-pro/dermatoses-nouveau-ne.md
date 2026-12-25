@@ -73,7 +73,7 @@ La peau du nouveau-né laisse passer l'eau et les produits d'autant plus facilem
 | Produit | Risque | Règle |
 | --- | --- | --- |
 | **Alcool, dérivés iodés** | Brûlure chimique, nécrose ; surcharge en iode | Contre-indiqués chez tout nouveau-né [17] |
-| **Chlorhexidine** | Brûlure du grand prématuré ; toxicité pour l'œil, l'oreille et le système nerveux | Seule la Biseptine est retenue en France, hors œil, oreille et muqueuses. L'alternative est l'hypochlorite de sodium (Dakin, ou Amukine avant 28 semaines, au-dessous de 1 000 g et dans les 48 premières heures) [17] |
+| **Chlorhexidine** | Brûlure du grand prématuré ; toxicité pour l'œil, l'oreille et le système nerveux | Seule la Biseptine est retenue en France, hors œil, oreille et muqueuses. L'alternative est l'hypochlorite de sodium (Dakin, ou Amukine avant 28 semaines, au-dessous de 1 000 g et dans les 48 premières heures) [17]. Certains RCP (Septéal, Diaseptyl, Cytéal) citent pourtant le nouveau-né : suivre la SF2H (voir [Antiseptiques](/pathologies/antiseptiques#detaillee)) |
 | **Lidocaïne-prilocaïne (EMLA)** | Méthémoglobinémie | Ne pas utiliser chez l'enfant né avant 37 semaines. De la naissance à 2 mois : 1 g sur 10 cm², 1 heure, une seule fois par 24 heures. Ne pas associer, avant 12 mois, à un médicament inducteur de méthémoglobine (sulfamides, phénobarbital) [18] |
 | **Sulfadiazine argentique (Flammazine)** | Ictère nucléaire | Contre-indiquée avant 2 mois [18] |
 | **Acide salicylique** | Intoxication salicylée | Contre-indiqué avant 2 ans dans l'ichtyose, comme tout kératolytique à éviter à cet âge [25] |

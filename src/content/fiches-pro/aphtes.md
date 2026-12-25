@@ -358,7 +358,7 @@ Les traitements locaux sont la première ligne de toute aphtose : ils soulagent 
 
 - **Corticoïdes intralésionnels** : utiles pour un aphte majeur lent à cicatriser, quand les corticoïdes topiques sont insuffisants [2].
 - **Doxycycline locale** : une application unique raccourcit la cicatrisation de 1,8 jour (3 essais) sans effet démontré sur la douleur [56] ; seul topique à accélérer significativement la cicatrisation dans la méta-analyse en réseau [14]. Les bains de bouche de tétracycline exposent à la candidose buccale et aux réactions allergiques [2]. Aucune forme buccale de doxycycline n'est commercialisée en France (préparation magistrale ; à vérifier localement).
-- **Nitrate d'argent** : une application unique soulage la douleur dès le lendemain (70 % contre 11 % sous placebo) sans modifier la cicatrisation (essai de 97 patients) [57].
+- **Nitrate d'argent** : une application unique soulage la douleur dès le lendemain (70 % contre 11 % sous placebo) sans modifier la cicatrisation (essai de 97 patients) [57]. **Hors AMM** : le RCP du crayon contre-indique les muqueuses (voir [Antiseptiques](/pathologies/antiseptiques#detaillee)).
 - **Laser de basse énergie (photobiomodulation)** : diminution de la douleur dans 13 des 14 essais d'une méta-analyse (664 patients), cicatrisation accélérée avec le laser CO₂ [58].
 - **Amlexanox 5 %** : accélère la cicatrisation et la disparition de la douleur (4 essais, 1 335 sujets) [59] ; non commercialisé en France (à vérifier).
 
@@ -424,7 +424,7 @@ Le traitement s'adapte à la fréquence, à la taille et au nombre des aphtes et
 
 | Situation | Première intention | Alternatives |
 | --- | --- | --- |
-| Aphte isolé, ABR mineure peu fréquente | Mesures générales ; antalgique ou protecteur local ; sucralfate en bain de bouche [5] | Corticoïde local dès le prodrome ; nitrate d'argent pour un aphte isolé très douloureux [2, 57] |
+| Aphte isolé, ABR mineure peu fréquente | Mesures générales ; antalgique ou protecteur local ; sucralfate en bain de bouche [5] | Corticoïde local dès le prodrome ; nitrate d'argent, hors AMM, pour un aphte isolé très douloureux [2, 57] |
 | ABR fréquente, aphtes multiples ou herpétiformes | Corticoïdes locaux (clobétasol, bétaméthasone ou prednisolone en bain de bouche) ; dentifrice sans laurylsulfate ; bilan carentiel et correction [5, 8, 29] | Vitamine B12 sublinguale ; doxycycline locale ; laser de basse énergie [56, 58, 81] |
 | Poussée sévère, aphte majeur | Corticoïdes intralésionnels ou cure courte de corticoïdes généraux [2, 4] | Bains de bouche corticoïdes prolongés [5] |
 | ABR sévère ou aphtose complexe récidivant malgré le traitement local ; maladie de Behçet cutanéomuqueuse | Colchicine 1 mg/j, jusqu'à 2 mg/j sur avis spécialisé, au moins 3 à 6 mois [5, 55] | Dapsone (seule ou avec la colchicine), pentoxifylline, montélukast [7, 61, 78, 80] |
