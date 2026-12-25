@@ -415,7 +415,7 @@ L'aciclovir par voie générale est le traitement de référence depuis la conf�
 ### Résistance
 
 - **Quand y penser** : lésions actives malgré un aciclovir IV à bonne dose, surtout après des traitements prolongés chez un malade très immunodéprimé [3].
-- **Conduite** : nouvelle PCR, recherche de résistance par le centre national de référence, avis infectiologique. Foscarnet IV 40 mg/kg toutes les 8 heures chez l'adulte, à adapter à la fonction rénale [6]. Le RCP du foscarnet n'a pas été consulté pour cette fiche.
+- **Conduite** : nouvelle PCR, recherche de résistance par le centre national de référence, avis infectiologique. Foscarnet IV 40 mg/kg toutes les 12 heures chez l'adulte, puis toutes les 8 heures si la réponse est insuffisante (RCP), à adapter à la fonction rénale. Voir [Antiviraux](/pathologies/antiviraux#detaillee).
 
 ## Traitements associés | Antibiotique si besoin, topiques après 48 heures
 

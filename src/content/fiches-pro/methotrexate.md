@@ -468,6 +468,7 @@ Dans l'essai TREAT (103 enfants et jeunes atteints de dermatite atopique sévèr
 | **Sulfamides antibactériens** | Précaution [10] | Toxicité sanguine |
 | **Protoxyde d'azote (MEOPA)** | À éviter [1, 10] | Bloque aussi la voie des folates : prévenir l'anesthésiste et le dentiste |
 | **Ciclosporine** | Précaution [10] | Chacun freine l'élimination de l'autre : créatinine, dosages. Relais bref seulement |
+| **Aciclovir, valaciclovir** | Prudence (RCP du valaciclovir) | Rein, donc accumulation du méthotrexate. Zona ou varicelle : sauter la prise de la semaine, hémogramme et créatinine (avis de rédaction). Voir [Antiviraux](/pathologies/antiviraux#detaillee) |
 | **Léflunomide, azathioprine** | Surveillance renforcée [1] | Foie et moelle |
 | **Alcool** | À éviter [1] | Foie |
 | **Phénytoïne** | Déconseillée [10] | Convulsions, ou toxicité accrue |

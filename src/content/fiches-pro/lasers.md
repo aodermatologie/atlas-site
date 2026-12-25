@@ -344,7 +344,7 @@ Dans une série turque de 52 patients épilés sous isotrétinoïne (34 mg par j
 
 ### Prévention des infections
 
-- **Herpès** : antiviral pour tout laser ablatif, complet ou fractionné, du visage ou des organes génitaux [1, 45]. Schéma le plus partagé par 21 experts : valaciclovir 500 mg par prise, 5 à 7 jours, à partir de la veille ou du jour même [52]. Le nombre de prises par jour n'y est pas précisé ; l'indication est hors AMM. Voir [Herpès cutanéo-muqueux](/pathologies/herpes-cutaneo-muqueux#detaillee).
+- **Herpès** : antiviral pour tout laser ablatif, complet ou fractionné, du visage ou des organes génitaux [1, 45]. Schéma le plus partagé par 21 experts : valaciclovir 500 mg par prise, 5 à 7 jours, à partir de la veille ou du jour même [52]. En pratique : 500 mg 2 fois par jour, 14 jours après un relissage complet, 7 jours après un fractionné (avis de rédaction, d'après le consensus français de 2001), hors AMM. Voir [Antiviraux](/pathologies/antiviraux#detaillee).
 - **Bactéries** : les avis s'opposent. La plupart des 21 experts en prescrivent [52] ; les recommandations sur les micropuits le déconseillent, sauf trouble de la cicatrisation [45]. **Position de la fiche** : pas d'antibiotique systématique pour un fractionné.
 - **Champignons** : pas de prévention [45, 52].
 

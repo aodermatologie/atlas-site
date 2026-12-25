@@ -453,7 +453,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 | **Fièvre ≥ 38,5 °C ou malade fatigué** | Consultation le jour même, pause jusqu'au diagnostic (avis de rédaction) |
 | **Pneumonie, érysipèle étendu, pyélonéphrite, sepsis** | Arrêt, hospitalisation selon la gravité ; reprise après guérison [14] |
 | **Zona, eczéma herpeticum** | Antiviral et pause |
-| **Contact avec une varicelle**, malade non immunisé | Avis le jour même : prophylaxie antivirale courte, à débuter dans les 7 jours ; immunoglobulines à discuter dans les 96 heures (PNDS des interféronopathies) [52] |
+| **Contact avec une varicelle**, malade non immunisé | Avis le jour même : immunoglobulines dans les 96 heures de préférence [52] ; si elles manquent, valaciclovir du 7e au 14e jour après le contact, hors AMM (voir [Antiviraux](/pathologies/antiviraux#detaillee)) |
 | **Interféronopathie** | Ne pas suspendre pour une infection bénigne : risque de rebond [52] |
 
 ### Chirurgie et soins dentaires
