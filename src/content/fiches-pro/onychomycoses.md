@@ -44,6 +44,9 @@ misAJour: 2026-12-23
 
 ## Définition, épidémiologie, évolution | Une infection chronique qui ne guérit pas seule
 
+> [!RESUME]
+> Infection de l'ongle par un dermatophyte, une levure ou une moisissure, chez environ 10 % des Français et 30 % après 70 ans. Elle ne guérit pas seule : elle s'étend et contamine l'entourage. Complications : érysipèle de jambe, plaie du pied diabétique et, chez l'immunodéprimé, infection invasive.
+
 L'onychomycose est l'infection fongique de l'appareil unguéal par un dermatophyte, une levure ou une moisissure [1]. Le terme *tinea unguium* ne désigne que la forme à dermatophyte. Les infections de la peau ont leur fiche : voir **Dermatophytoses** et **Candidoses cutanéo-muqueuses**.
 
 ### Fréquence
@@ -79,6 +82,9 @@ Les écarts tiennent surtout à la preuve exigée : ongle suspect, examen positi
 | **Éruption à distance** | Eczéma des mains ou des jambes entretenu par le foyer | Voir **Réactions « id-like » (auto-eczématisation)** |
 
 ## Agents, transmission, terrain | Dermatophyte aux pieds, Candida aux doigts
+
+> [!RESUME]
+> Aux pieds, un dermatophyte, surtout *Trichophyton rubrum* ; aux doigts, souvent *Candida*. L'espèce guide le traitement : la terbinafine agit sur le dermatophyte, moins sur la levure, rarement sur la moisissure. Terrain : âge, artérite, diabète, psoriasis, traumatisme du pied, et presque toujours une mycose des pieds.
 
 L'espèce guide le traitement : la terbinafine convient au dermatophyte, moins à la levure, et rarement à la moisissure [1, 30].
 
@@ -116,6 +122,9 @@ L'enquête de la Société française de mycologie médicale (SFMM) a réuni 20 
 **Maladies professionnelles** (régime général). Le tableau 77 couvre l'atteinte infectieuse des doigts au contact des fruits sucrés, de leurs jus (plonge en restauration) et dans les abattoirs, ainsi que l'onyxis du gros orteil sur les chantiers et dans les mines [36]. Le tableau 46 couvre les mycoses des orteils, onyxis compris, notamment chez les surveillants de baignade ; il exige un examen direct **et** une culture [36].
 
 ## Clinique | Six formes selon la porte d'entrée
+
+> [!RESUME]
+> Le plus souvent, l'ongle jaunit, s'épaissit et se décolle à partir du bord libre. Une tache blanche qui sort de la lunule fait chercher une immunodépression. Une bande dense, blanche ou jaune (dermatophytome) résiste aux médicaments : il faut ouvrir et cureter. Un seul ongle pigmenté : penser au mélanome.
 
 La forme clinique dépend de l'endroit où le champignon entre dans l'ongle ; elle annonce la difficulté du traitement [1, 37].
 
@@ -176,6 +185,9 @@ L'examen se fait à sec puis avec un gel ; il choisit la zone à prélever, il n
 Après découpe de la partie décollée, les squames du lit aident encore : jaunes, peu adhérentes et mobiles dans la mycose, blanches et très adhérentes dans le psoriasis (60 doigts) [45].
 
 ## Prélever | Le geste qui décide de tout le reste
+
+> [!RESUME]
+> Avant tout traitement, même un vernis : examen direct et culture, après 3 mois sans antifongique local ou oral sur l'ongle. Couper la partie distale, puis gratter à la limite de l'ongle sain. Un résultat négatif n'élimine rien : répéter, ou demander une coupure d'ongle colorée au PAS. Une moisissure se confirme par un second prélèvement.
 
 Le traitement dure des mois : il ne se commence pas sans preuve [1, 7]. La recommandation française de 2007 rend l'examen mycologique obligatoire, même avant un vernis [1]. En 2026, la SFD le dit « préférable » avant tout traitement prolongé [2].
 
@@ -246,6 +258,9 @@ Une moisissure pousse plus vite qu'un dermatophyte et peut le masquer [1]. On la
 
 ## Diagnostic différentiel | Traumatisme et psoriasis d'abord
 
+> [!RESUME]
+> La moitié des ongles épais et jaunes ne sont pas mycosiques : traumatisme de chaussure, psoriasis, lichen. **Un ongle unique qui saigne, s'ulcère, bourgeonne, se fend ou porte une bande pigmentée qui change se biopsie sans attendre**, même si une mycose est prouvée.
+
 Un ongle épais et jaune n'a pas de cause évidente : la moitié de ces ongles n'est pas mycosique, et une mycose peut se greffer sur chacune des maladies ci-dessous [1].
 
 | Diagnostic | Ce qui oriente | Fiche |
@@ -266,6 +281,9 @@ Un ongle épais et jaune n'a pas de cause évidente : la moitié de ces ongles n
 > [!ALERTE] Biopsier sans attendre un ongle unique qui saigne, s'ulcère, bourgeonne, se fend de façon récente ou porte une bande pigmentée qui change. Faire de même si l'ongle ne s'améliore pas après un traitement antifongique bien conduit. Deux malades de 71 et 88 ans avaient à la fois une mycose prouvée et un mélanome invasif du même gros orteil ; le traitement antifongique avait retardé l'un des deux diagnostics [17].
 
 ## Décider de traiter | Étendue, matrice, terrain, souhait du malade
+
+> [!RESUME]
+> Traiter en cas de diabète, d'artérite, d'érysipèles à répétition ou de gêne. L'abstention est licite chez un sujet sain, sans gêne ni demande. Un traitement local seul suffit si la matrice est saine et si moins de la moitié de l'ongle est atteinte, sur 3 ongles au plus. Dans tous les cas, traiter les pieds.
 
 La décision se prend à deux : le bénéfice est réel mais incomplet, et le traitement dure de trois mois à un an [6, 56].
 
@@ -313,6 +331,9 @@ Les textes ne tracent pas la même limite. La matrice saine est leur seul point 
 
 ## Traitements locaux | Retirer l'ongle malade, puis le vernis
 
+> [!RESUME]
+> Retirer d'abord l'ongle malade, par découpe, meulage ou urée à 40 %, puis appliquer un vernis : amorolfine une à deux fois par semaine ou ciclopirox chaque jour, le plus souvent 6 à 12 mois. Le vernis seul guérit peu. Sans amélioration à 3 mois, revoir le diagnostic et la voie.
+
 Le vernis seul guérit peu : il s'emploie après avoir coupé, limé ou ramolli l'ongle malade [1, 62].
 
 ### Réduire l'ongle
@@ -356,6 +377,9 @@ Un essai européen (105 malades) a comparé les deux : l'ongle malade était ent
 - **Plantes et onguents mentholés** : rien ne prouve qu'ils soient sûrs ou plus efficaces que les traitements usuels [57].
 
 ## Traitements oraux | Terbinafine en premier
+
+> [!RESUME]
+> Terbinafine 250 mg/j, 6 semaines aux mains, 12 semaines aux pieds : elle élimine le champignon chez 70 % des patients, mais la guérison complète est de 38 %. Bilan hépatique et rénal avant, foie à 4-6 semaines. Contre-indiquée en cas de maladie du foie ou de clairance < 30 mL/min. **Ictère, urines foncées, fièvre ou éruption étendue : arrêt immédiat.** Vérifier tamoxifène, codéine et tramadol.
 
 La terbinafine guérit plus que les azolés, sans plus d'effets indésirables (preuve modérée) [70]. Les recommandations française, britannique et irlandaise la placent en tête [1, 56, 71].
 
@@ -424,6 +448,9 @@ Pour le fluconazole : allongement du QT ; association contre-indiquée avec le c
 
 ## Associations et gestes | Utiles dans les formes difficiles
 
+> [!RESUME]
+> Associer d'emblée terbinafine, vernis et réduction de l'ongle si la matrice est atteinte, si l'ongle est très épais ou en cas de dermatophytome. Pas d'avulsion totale. Le laser n'a pas fait mieux que le laser factice dans deux essais.
+
 ### Terbinafine et vernis
 
 - **Atteinte de la matrice** : terbinafine 3 mois avec amorolfine une fois par semaine pendant 12 mois, contre terbinafine seule. Guérison à 18 mois : 59 % contre 45 % (249 malades, essai ouvert) [80].
@@ -446,6 +473,9 @@ Pour le fluconazole : allongement du QT ; association contre-indiquée avec le c
 
 ## Résistance à la terbinafine | Rare en France, à chercher devant un échec
 
+> [!RESUME]
+> Rare en France. La chercher devant un ongle toujours positif en culture après une cure bien prise, ou après contact avec un cas résistant : envoyer la souche à un laboratoire de mycologie de CHU. Relais : itraconazole, hors AMM pour l'ongle en France, avec réduction de l'ongle et vernis.
+
 La résistance vient de mutations du gène *SQLE*, qui code la cible de la terbinafine ; Phe397Leu est la plus fréquente [85].
 
 | Pays | Population | Résistance |
@@ -461,6 +491,9 @@ La résistance vient de mutations du gène *SQLE*, qui code la cible de la terbi
 - **Posaconazole, fosravuconazole** : le premier est hors AMM dans l'ongle et réservé aux impasses, à l'hôpital ; le second, approuvé au Japon [38], est absent de la base française [15, 66].
 
 ## Stratégie | Selon la forme, puis selon l'agent
+
+> [!RESUME]
+> Tache superficielle : grattage et vernis. Atteinte distale limitée : découpe et vernis, 6 à 12 mois. Atteinte étendue, proximale ou de la matrice : terbinafine, avec vernis et réduction de l'ongle. *Candida* : garder les mains sèches et traiter la paronychie. Traiter les pieds en même temps.
 
 ### Selon la forme (dermatophyte prouvé)
 
@@ -488,6 +521,9 @@ Dans tous les cas : traiter les pieds en même temps, avec une crème antifongiq
 La lotion d'amphotéricine B, conseillée par la SFD en 2007 pour les moisissures [1], n'apparaît plus dans la base publique des médicaments [66].
 
 ## Suivi, échec, rechute | Juger sur l'ongle qui repousse
+
+> [!RESUME]
+> Juger sur l'ongle sain qui repousse à la base dès 3 mois ; la repousse complète demande 6 à 18 mois. En cas d'échec, vérifier dans l'ordre : le diagnostic, la prise du traitement, un ongle trop épais, les pieds et les chaussures, l'espèce, la résistance. Rechutes fréquentes : amorolfine toutes les 2 semaines en prévention.
 
 ### Calendrier
 
@@ -522,6 +558,9 @@ La lotion d'amphotéricine B, conseillée par la SFD en 2007 pour les moisissure
 - **Traiter une rechute** : nouveau prélèvement d'abord.
 
 ## Situations particulières | Enfant, grossesse, foie, rein, greffe, diabète
+
+> [!RESUME]
+> Enfant : traitement local d'abord ; la terbinafine orale est hors AMM. Grossesse et allaitement : limer, traiter les pieds et reporter la voie orale. Diabète : soins par un professionnel, terbinafine plutôt qu'itraconazole. **Malade en aplasie avec un ongle noir et douloureux et de la fièvre : fusariose possible, avis infectiologique le jour même.**
 
 ### Enfant
 
@@ -580,6 +619,9 @@ Une onychomycose peut attendre : limer, couper, traiter les pieds, et reporter l
 - Traiter la mycose avant une corticothérapie locale de l'ongle (proposition de rédaction) ; surveiller une poussée sous terbinafine [10].
 
 ## Prévention et information | Pieds secs, chaussures traitées, patience
+
+> [!RESUME]
+> Prévenir que l'ongle abîmé ne guérit pas : un neuf le remplace, sans garantie d'aspect. Sécher les pieds et les espaces, porter des sandales à la piscine, traiter les chaussures, laver chaussettes et serviettes à 60 °C. Ne pas renouveler les cures parce que l'ongle reste laid.
 
 ### Ce que le malade doit savoir
 

@@ -40,6 +40,9 @@ misAJour: 2026-12-19
 
 ## Définition, épidémiologie, histoire naturelle | Une personne sur cinq, guérison en quelques jours
 
+> [!RESUME]
+> Papules ortiées, angiœdème ou les deux, depuis 6 semaines au plus. Environ une personne sur cinq en a au moins un épisode dans sa vie. Elle guérit seule : plus de 90 % des patients vus aux urgences vont bien avant 6 semaines. Le passage à l'urticaire chronique ne se prédit pas.
+
 ### Définition
 
 L'urticaire se définit par l'apparition de papules ortiées, d'un angiœdème ou des deux ; elle est dite aiguë quand elle évolue depuis 6 semaines au plus, chronique au-delà. Cette définition est celle de la recommandation internationale EAACI/GA²LEN/EuroGuiDerm/APAAACI de 2022, mise à jour en 2026 [1, 23]. La recommandation internationale distingue en outre les urticaires spontanées, sans facteur déclenchant défini, et les urticaires inductibles, déclenchées de façon reproductible par un stimulus spécifique (froid, frottement, effort…) [1].
@@ -72,6 +75,9 @@ La recommandation internationale ne prévoit aucun bilan systématique dans l'ur
 
 ## Physiopathologie | Activation des mastocytes, allergique ou non
 
+> [!RESUME]
+> Les mastocytes de la peau libèrent de l'histamine : prurit, rougeur et œdème. L'activation passe ou non par les IgE : AINS, opiacés et produits de contraste agissent sans elles. Une cause allergique n'est plausible que dans les minutes, au plus les 2 heures, qui suivent l'exposition.
+
 L'urticaire résulte de l'activation et de la dégranulation des mastocytes cutanés, qui libèrent histamine, facteur d'activation plaquettaire et autres médiateurs, responsables du prurit (stimulation nerveuse), de l'érythème (vasodilatation) et de l'œdème [1, 25].
 
 - **Histologie** : œdème du derme superficiel et moyen avec dilatation et hyperperméabilité des veinules post-capillaires et des lymphatiques ; dans l'angiœdème, les mêmes modifications siègent dans le derme profond et l'hypoderme. L'infiltrat périvasculaire est mixte (lymphocytes T, éosinophiles, neutrophiles, basophiles, macrophages). La nécrose de la paroi vasculaire, propre à la vascularite urticarienne, est absente [1].
@@ -86,6 +92,9 @@ L'urticaire résulte de l'activation et de la dégranulation des mastocytes cuta
 - **Angiœdème bradykinique** : il ne relève pas du mastocyte mais de la bradykinine, issue de la voie kallicréine-kinine et dégradée principalement par l'enzyme de conversion de l'angiotensine ; il ne s'accompagne pas de papules ortiées et ne répond ni aux antihistaminiques ni aux corticoïdes ni à l'adrénaline [11, 34].
 
 ## Causes et facteurs déclenchants | Infections virales d'abord, cause souvent inconnue
+
+> [!RESUME]
+> Les infections virales d'abord, surtout chez l'enfant ; puis les médicaments (AINS, bêtalactamines), les piqûres d'hyménoptères et, plus rarement, les aliments. Chez l'adulte, la cause n'est trouvée que dans moins de la moitié des cas. Ne pas chercher un agent infectieux sans orientation clinique.
 
 Une cause ou un facteur déclenchant n'est identifié que dans moins de la moitié des urticaires aiguës de l'adulte [4, 7]. Aux urgences, un déclencheur a été retrouvé dans 42 % des cas : médicaments 20,7 %, piqûres d'insectes 10,2 %, aliments 7,4 %, urticaire de contact 3,7 % [6]. La fréquence des différentes causes varie avec l'âge et le lieu de recrutement.
 
@@ -124,6 +133,9 @@ Une cause ou un facteur déclenchant n'est identifié que dans moins de la moiti
 
 ## Clinique | Papules fugaces et migratrices, angiœdème, formes de l'enfant
 
+> [!RESUME]
+> Papules rosées, œdémateuses, mobiles, qui grattent et disparaissent chacune en moins de 24 heures sans trace. L'angiœdème est une tuméfaction ferme, tendue, surtout du visage. Chez le nourrisson : grandes plaques annulaires. Des lésions fixes, un purpura, une fièvre ou des arthralgies font chercher un autre diagnostic. Sur peau foncée, l'érythème se voit moins.
+
 Le diagnostic est clinique. Chaque papule ortiée disparaît en moins de 24 heures sans laisser de trace ; c'est la fugacité et la mobilité des lésions qui signent l'urticaire commune [1, 8]. Les lésions étant souvent absentes au moment de l'examen, les photographies prises par le patient sont utiles [1].
 
 [[photos]]
@@ -158,6 +170,9 @@ Le diagnostic est clinique. Chaque papule ortiée disparaît en moins de 24 heur
 - Fièvre, arthralgies ou arthrites, lésions fixes de plus de 24 heures, purpura : ils orientent vers une réaction de type maladie sérique, une vascularite urticarienne ou une maladie auto-inflammatoire (voir Diagnostic) [1, 20, 21].
 
 ## Gravité : anaphylaxie et angiœdème | Adrénaline intramusculaire sans délai
+
+> [!RESUME]
+> **Voix modifiée, hypersalivation, dyspnée, malaise ou vomissements répétés : adrénaline intramusculaire à la cuisse, 0,01 mg/kg (0,5 mg au plus), à renouveler après 5 à 10 minutes, et appel du 15.** Surveiller au moins 6 heures. Un angiœdème sans papule ni prurit, de plus de 24 heures, surtout sous inhibiteur de l'enzyme de conversion, est bradykinique : l'adrénaline n'agit pas.
 
 L'urticaire aiguë est le plus souvent isolée, mais elle peut être la première manifestation d'une anaphylaxie ; à l'inverse, une anaphylaxie peut survenir sans signe cutané [7, 9]. Aux urgences, 6,3 % des urticaires aiguës remplissent les critères d'anaphylaxie [6].
 
@@ -224,6 +239,9 @@ D'après le PNDS « Angioedème héréditaire » (2024), annexe 5 [11].
 
 ## Diagnostic | Clinique, sans bilan le plus souvent
 
+> [!RESUME]
+> Clinique, sans bilan. Tests allergologiques seulement en cas de suspicion d'allergie alimentaire ou médicamenteuse. Lésions de plus de 24 heures : vascularite urticarienne, à biopsier. Cocardes à trois zones : érythème polymorphe. Fièvre et arthralgies après un médicament : réaction de type maladie sérique.
+
 ### Interrogatoire et examen
 
 - L'interrogatoire est la première étape ; il recherche une infection récente (rhume, fièvre), les médicaments pris dans les jours précédents (AINS, antibiotiques, inhibiteurs de l'enzyme de conversion), les aliments ingérés dans les 2 heures précédant l'éruption, une piqûre d'insecte, un contact, un effort ou une exposition physique, et des épisodes antérieurs [1, 8].
@@ -261,6 +279,9 @@ D'après le PNDS « Angioedème héréditaire » (2024), annexe 5 [11].
 | Syndrome BASCULE (taches anémiques de Bier, cyanose, éruption pseudo-urticarienne) | Adolescent ; association possible à une intolérance orthostatique, dont le syndrome de tachycardie orthostatique posturale [57] (voir la fiche « BASCULE (syndrome) ») |
 
 ## Traitement | Antihistaminique H1 de 2e génération, corticoïdes rarement
+
+> [!RESUME]
+> Antihistaminique H1 de 2e génération à dose standard, pris chaque jour jusqu'à la guérison, dès 1 an selon la molécule. Pas d'antihistaminique de 1re génération en première intention. Corticoïde oral exceptionnel, 10 jours au plus : bénéfice modeste, rechutes précoces plus fréquentes. Arrêter le médicament suspect ; éviter les AINS.
 
 L'urticaire aiguë guérissant spontanément en quelques jours, le traitement vise à soulager le prurit et l'œdème jusqu'à la guérison, sans exposer à des effets indésirables ni retarder le diagnostic d'une anaphylaxie [1, 2, 4]. Aucune recommandation française dédiée à l'urticaire aiguë n'a été trouvée : les recommandations du Centre de preuves de la Société française de dermatologie (SFD) portent sur l'urticaire chronique spontanée (2019) et l'urticaire au froid (2024), et la recommandation internationale de 2026 ne consacre que quelques paragraphes à l'urticaire aiguë [1, 24, 58, 59]. Deux revues systématiques de 2024 soulignent la rareté et la petite taille des essais [60, 61].
 
@@ -320,6 +341,9 @@ Sources : RCP de la base de données publique des médicaments consultés le 19 
 
 ## Stratégie thérapeutique et suivi | Traiter, reconnaître l'urgence, adresser à bon escient
 
+> [!RESUME]
+> Forme isolée : antihistaminique, ni bilan ni suivi. Avis d'allergologie après une anaphylaxie, une réaction à un AINS ou à une bêtalactamine, une réaction générale à une piqûre d'hyménoptère, ou une suspicion d'allergie alimentaire. Au-delà de 6 semaines, l'urticaire est chronique.
+
 | Situation | 1re intention | Alternatives et points d'attention |
 | --- | --- | --- |
 | Urticaire aiguë superficielle isolée | Antihistaminique H1 de 2e génération à dose standard, en prise quotidienne pendant l'épisode (7 à 15 jours proposés chez l'enfant) ; éviction d'un déclencheur évident [1, 32] | Pas de bilan [1] ; pas de corticoïde systématique [14, 64] |
@@ -352,6 +376,9 @@ Sources : RCP de la base de données publique des médicaments consultés le 19 
 
 ## Situations particulières | Enfant, grossesse, sujet âgé
 
+> [!RESUME]
+> Enfant sous bêtalactamine pendant une infection virale : rarement une allergie ; ne pas poser cette étiquette sans avis allergologique. Grossesse et allaitement : cétirizine ou loratadine possibles, selon le CRAT. Sujet âgé : éviter les antihistaminiques de 1re génération ; penser à l'angiœdème bradykinique sous inhibiteur de l'enzyme de conversion.
+
 ### Enfant
 
 - Les antihistaminiques de 1re génération ne sont pas recommandés en première intention chez l'enfant, du fait de leur profil de sécurité et de leur effet délétère sur les performances scolaires ; la bilastine, la cétirizine, la desloratadine, la fexofénadine, la lévocétirizine, la loratadine et la rupatadine ont une efficacité et une sécurité démontrées chez l'enfant [1].
@@ -376,6 +403,9 @@ Sources : RCP de la base de données publique des médicaments consultés le 19 
 - La pemphigoïde bulleuse au stade prébulleux fait partie des diagnostics différentiels de l'urticaire, à évoquer chez le sujet âgé [1].
 
 ## Éducation thérapeutique et prévention | Rassurer, éviter, savoir injecter
+
+> [!RESUME]
+> Rassurer : c'est bénin, bref et souvent sans cause retrouvée. Faire photographier les lésions. **Gonflement de la langue ou de la gorge, gêne à avaler, essoufflement, malaise : adrénaline si le patient en a, et appel du 15 ou du 112.**
 
 - **Information** : expliquer le caractère bénin et spontanément résolutif de l'urticaire aiguë, l'inutilité d'un bilan systématique et la fréquence des causes infectieuses ou inconnues [1, 4].
 - **Photographies** : conseiller de photographier les lésions et un éventuel angiœdème, utiles si l'examen est normal [1].
