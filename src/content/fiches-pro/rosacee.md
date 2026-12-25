@@ -390,7 +390,7 @@ Le laser vasculaire est le traitement de fond de l'érythème permanent et des t
 - **Avant** : contrôler papulopustules et *Demodex*, pas de bronzage, arrêter la brimonidine. Choisir l'automne ou l'hiver.
 - **Peau foncée** : des experts évitent le colorant pulsé sur les phototypes IV à VI et la lumière pulsée sur les phototypes V et VI ; le Nd:YAG 1 064 nm est plus sûr, après un essai sur une petite zone [6].
 - **Bouffées et brûlures** : amélioration inconstante [17].
-- **Coût** : non pris en charge par l'Assurance maladie [15]. Demander un devis écrit.
+- **Coût** : non pris en charge par l'Assurance maladie [15]. Demander un devis écrit ; pour un acte demandé pour l'apparence seule, 5 jours de réflexion au moins depuis novembre 2026 (voir [Lasers et lumière pulsée](/pathologies/lasers#detaillee)).
 
 **Photothérapie dynamique** : non inférieure à la minocycline sur les papulopustules dans un essai de 44 patients, moins efficace sur la rougeur (35 % contre 67 %) [85]. Elle provoque rougeur, douleur et suintement : pas en routine (avis de rédaction).
 

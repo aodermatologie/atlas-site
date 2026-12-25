@@ -497,7 +497,7 @@ Le tatouage est une plaie qui doit cicatriser sans infection. Les soins locaux r
 - Selon la position du ministère de la Santé (2015), le détatouage par laser doit être réalisé par un médecin, en général un dermatologue. Le détatouage par électrodermographe, qui détruit l'épiderme, est réservé aux médecins en application du 4° de l'article 2 de l'arrêté du 6 janvier 1962 [26].
 - Depuis le 22 juin 2023, les équipements à laser et à lumière pulsée destinés au détatouage ou à l'épilation à visée esthétique relèvent du règlement européen sur les dispositifs médicaux (annexe XVI). Des dispositions transitoires permettent de commercialiser certains équipements jusqu'au 31 décembre 2028 ou 2029 [58].
 - Depuis 2024, l'épilation au laser est autorisée aux professionnels de l'esthétique [58]. Aucun texte équivalent n'a été retrouvé pour le détatouage.
-- Le détatouage esthétique n'est pas remboursé par l'Assurance maladie ; il fait l'objet d'un devis signé [28].
+- Le détatouage esthétique n'est pas remboursé par l'Assurance maladie ; il fait l'objet d'un devis signé [28], suivi d'au moins 5 jours de réflexion depuis le décret du 12 novembre 2026 (voir [Lasers et lumière pulsée](/pathologies/lasers#detaillee)).
 - Des praticiens non formés et des produits alternatifs sans preuve d'efficacité sont une source de complications [47].
 
 ## Situations particulières | Mineurs, grossesse, dermatoses chroniques, immunodépression
