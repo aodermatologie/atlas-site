@@ -376,3 +376,9 @@ test('sens par API : clé refusée, pas d\'insistance', async () => {
   assert.equal(n, 1);
   assert.equal(await a.scores('q'), null);
 });
+
+test('aiguillage : « prise de sang avant de commencer » demande un bilan, pas une dose', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  assert.notEqual((await l.repond({ question: "prise de sang avant de commencer l'isotrétinoïne" })).voie, 'dose');
+  assert.equal((await l.repond({ question: 'isotrétinoïne dose' })).voie, 'dose');
+});

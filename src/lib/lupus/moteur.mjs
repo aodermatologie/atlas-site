@@ -15,8 +15,10 @@ import { Sens } from './sens.mjs';
 import { SensApi } from './sensApi.mjs';
 import { lireUrgence, present } from './urgences.mjs';
 
-const DEMANDE_DOSE = /combien|poso|\bdos[ea]|mettre|prescri|\bmg\b|rythme|adapt|je peux|clairance|schema|debut|commenc|donner/;
-const AUTRE_QUE_DOSE = /contre-?indic|effets? |tolerance|surveill|bilan|interaction|vaccin|conjonctiv|alcool|mecanisme|efficac/;
+const DEMANDE_DOSE = /combien|poso|\bdos[ea]|\bmg\b|rythme|clairance|schema/;
+// Moins net : « prise de sang avant de commencer l'isotrétinoïne » demande un bilan, pas une dose.
+const PEUT_ETRE_DOSE = /mettre|prescri|adapt|je peux|debut|commenc|donner/;
+const AUTRE_QUE_DOSE = /contre-?indic|effets? |tolerance|surveill|bilan|interaction|vaccin|prise de (?:sang|poids)|conjonctiv|alcool|mecanisme|efficac/;
 const CHERCHE_DIAGNOSTIC = /\b(diagnostic|quoi evoquer|j'evoque|hypothes|pense a quoi|c'est quoi)\b/;
 const PERSONNE = /\b(homme|femme|patiente?|fille|garcon|nourrisson|bebe|enfant)\b/;
 
@@ -97,7 +99,7 @@ export class Lupus {
     const cas = CAS.test(t);
     const lesion = LESION.test(t);
     const cherche = CHERCHE_DIAGNOSTIC.test(t);
-    const veutDose = DEMANDE_DOSE.test(t);
+    const veutDose = DEMANDE_DOSE.test(t) || (PEUT_ETRE_DOSE.test(t) && !AUTRE_QUE_DOSE.test(t));
     const inconnue = maladies.noms.length && !maladies.fiches.length ? maladies.noms[0] : null;
     return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue };
   }
