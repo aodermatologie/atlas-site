@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Définition et épidémiologie | Fréquente, en hausse en Europe, mal mesurée en France
 
+> [!RESUME]
+> Infestation de la couche cornée par *Sarcoptes scabiei*, strictement interhumaine et sans lien avec l'hygiène. Plus de 200 millions de personnes sont atteintes dans le monde ; la maladie augmente en Europe. Elle touche tous les âges, surtout les jeunes enfants et les personnes précaires. Il n'y a pas d'immunité durable : la réinfestation est possible.
+
 La gale humaine, ou scabiose, est une ectoparasitose strictement interhumaine, sans réservoir animal pour la variété *hominis* [1, 2]. L'OMS la classe parmi les maladies tropicales négligées [14]. Pour les autres parasites de la peau, voir « Pédiculoses » et « Ectoparasitoses : myiases, puces, tiques, aoûtats ».
 
 ### Fréquence
@@ -69,6 +72,9 @@ La gale est vécue comme une maladie honteuse, car attribuée à tort à un manq
 Il n'y a pas d'immunité durable : la réinfestation est possible, avec moins de parasites et des signes plus rapides [1, 2]. Sans traitement, la contagiosité dure tant que le parasite est présent [26].
 
 ## Agent, cycle et contagiosité | Pourquoi traiter deux fois, et qui
+
+> [!RESUME]
+> Aucun produit ne détruit sûrement les œufs : il faut traiter deux fois, à 7 à 14 jours d'intervalle. La gale commune se transmet par un contact de peau prolongé, pas par une poignée de main ; la gale croûteuse, par un contact même bref et par le linge. L'incubation est d'environ 3 semaines, et la contagion commence avant les symptômes.
 
 ### Le sarcopte
 
@@ -109,6 +115,9 @@ Le prurit et l'éruption viennent d'une hypersensibilité retardée au parasite 
 - Les solutions hydro-alcooliques ne tuent pas le sarcopte : il faut se laver les mains à l'eau et au savon [2, 28].
 
 ## Clinique | Un prurit partagé, des sièges plus parlants que les lésions
+
+> [!RESUME]
+> Prurit plus intense la nuit, souvent partagé par l'entourage. Chercher sillons et vésicules perlées entre les doigts et aux poignets, puis sur les organes génitaux et les mamelons. Nourrisson : plantes, cuir chevelu, visage. Sujet âgé : dos, parfois aucun symptôme. **Croûtes épaisses ou érythrodermie : gale croûteuse possible, isolement contact immédiat.**
 
 ### Forme commune
 
@@ -183,6 +192,9 @@ Le terme « gale norvégienne » est abandonné [3].
 
 ## Diagnostic | Clinique d'abord, preuve chaque fois que possible
 
+> [!RESUME]
+> Clinique, à confirmer si possible par la dermoscopie (triangle brun au bout du sillon) ou un grattage lu au microscope. Un prélèvement négatif n'élimine pas la gale. La preuve est nécessaire en cas de forme profuse ou croûteuse, d'épidémie ou de doute. Pas de bilan sanguin dans la forme commune, pas de traitement d'épreuve devant un prurit isolé.
+
 Le diagnostic de la gale commune est clinique ; le HCSP encourage sa confirmation par dermoscopie ou prélèvement [1]. Un « traitement d'épreuve » devant un prurit isolé n'est pas justifié : le résumé des caractéristiques du produit (RCP) de l'ivermectine l'écarte explicitement [13].
 
 ### Critères de l'IACS (2020)
@@ -248,6 +260,9 @@ La liste des diagnostics suit l'IACS [6], le HCSP [1] et la recommandation brita
 
 ## Complications | Surtout bactériennes, graves dans la forme croûteuse
 
+> [!RESUME]
+> Surtout la surinfection à *Staphylococcus aureus* et à *Streptococcus pyogenes* : tout impétigo de l'adulte doit faire chercher une gale. Fièvre, douleur cutanée ou altération de l'état général : infection invasive à traiter le jour même. La forme croûteuse est mortelle dans 6 % des cas publiés, souvent par bactériémie.
+
 La surinfection à *Staphylococcus aureus* et à *Streptococcus pyogenes* est la complication principale [1].
 
 | Complication | Données | Conduite |
@@ -263,6 +278,9 @@ La surinfection à *Staphylococcus aureus* et à *Streptococcus pyogenes* est la
 **Mortalité** : 3 décès sur 95 gales sévères en Île-de-France (3,1 %) [31] ; 6 % des 683 cas de gale croûteuse publiés, souvent par bactériémie [32].
 
 ## Traitements locaux | Perméthrine ou benzoate de benzyle, en deux applications
+
+> [!RESUME]
+> Sur toute la peau, deux fois. **Perméthrine à 5 %**, dès 2 mois : toute la nuit, au moins 8 heures, un tube de 30 g par application chez l'adulte. **Benzoate de benzyle à 10 %**, dès 1 mois : 24 heures chez l'adulte. Ne pas oublier les mains, les ongles, les plantes et les organes génitaux. Pas de dermocorticoïde seul avant d'avoir éliminé une gale.
 
 Deux acaricides locaux sont commercialisés en France, remboursés à 65 % et délivrables sans ordonnance ; l'ordonnance reste nécessaire au remboursement [11, 12].
 
@@ -322,6 +340,9 @@ Deux acaricides locaux sont commercialisés en France, remboursés à 65 % et d�
 
 ## Ivermectine et molécules récentes | 200 µg/kg, deux prises, une balance
 
+> [!RESUME]
+> 200 µg/kg par prise, soit 4 comprimés à 3 mg entre 51 et 65 kg. Deux prises, à J0 puis entre J7 et J14 ; hors AMM au-dessous de 15 kg. Avis infectiologique avant la prise après un séjour prolongé en zone de loase. L'associer à un traitement local dans les formes profuses ou croûteuses et en cas d'échec.
+
 ### Ivermectine orale (Stromectol et génériques, comprimé à 3 mg)
 
 - **Statut** : autorisée dans la gale, liste II, remboursée à 65 %. Le RCP exige un diagnostic clinique ou parasitologique [13].
@@ -377,6 +398,9 @@ La moxidectine a une demi-vie plus longue que l'ivermectine : une prise pourrait
 
 ## Stratégie dans la gale commune | Trois options, un choix fondé sur la peau, l'âge et l'observance
 
+> [!RESUME]
+> Perméthrine, benzoate de benzyle ou ivermectine, selon la peau, l'âge et l'observance. Dans l'essai français SCRATCH, 88,5 % des foyers étaient guéris sous perméthrine et 71,8 % sous ivermectine. Préférer l'ivermectine si la peau est eczématisée ou impétiginisée, ou l'observance incertaine. Traiter malade et contacts le même jour ; contrôler à 4 semaines.
+
 ### Ce que disent les essais
 
 | Source | Comparaison | Guérison | Limites |
@@ -427,6 +451,9 @@ Ce tableau est une synthèse de rédaction ; les situations renvoient aux textes
 
 ## Prurit persistant, échec, résistance | Réexaminer avant de retraiter
 
+> [!RESUME]
+> Un prurit qui décroît est banal pendant 4 semaines : émollient et dermocorticoïde quelques jours, sans nouvel acaricide. Sinon, réexaminer et prélever. Chercher d'abord une seconde application oubliée, une quantité ou une dose insuffisante, un contact non traité. Échec prouvé : changer de classe, puis associer ivermectine et traitement local.
+
 ### Prurit persistant
 
 Un prurit qui décroît est banal pendant 4 semaines [11, 12]. Dans une étude citée par la recommandation britannique, il a duré de 4 semaines à 3 mois chez un tiers des malades pourtant débarrassés du parasite [9]. Le HCSP propose la démarche suivante, complétée ici [1, 9, 29].
@@ -473,6 +500,9 @@ La méta-analyse de 147 études trouve 15,2 % d'échecs, avec une hausse de 0,58
 
 ## Gale profuse et gale croûteuse | Hospitaliser, isoler, associer, répéter
 
+> [!RESUME]
+> Forme croûteuse : hospitalisation, isolement contact strict, gants et surblouse. Associer ivermectine répétée (J0, J7 et J14 dans l'essai français) et perméthrine, décaper les croûtes, couper les ongles. Garder l'isolement jusqu'à la négativation des prélèvements. Chercher la cause : corticoïde, immunosuppresseur, VIH, HTLV-1.
+
 ### Organisation
 
 - **Hospitalisation** en milieu spécialisé pour la forme croûteuse, avec isolement contact strict [5]. La recommandation britannique préfère éviter l'hospitalisation sans nécessité clinique, pour protéger le service [9] ; la position française est différente.
@@ -504,6 +534,9 @@ La méta-analyse de 147 études trouve 15,2 % d'échecs, avec une hausse de 0,58
 - Chercher et corriger la cause : corticoïde, immunosuppresseur, VIH, HTLV-1.
 
 ## Entourage, linge, éviction | Le même jour pour tous
+
+> [!RESUME]
+> Traiter le même jour le malade et le premier cercle (foyer, partenaires sexuels, soins de nursing), même sans symptôme. Linge des 72 dernières heures : lavage à 60 °C, ou sac fermé 3 jours ; dans les formes profuses ou croûteuses, linge des 10 derniers jours et sac 8 jours. Gale commune : éviction jusqu'à 3 jours après le traitement local.
 
 ### Qui traiter ?
 
@@ -556,6 +589,9 @@ Le HCSP répartit les contacts en trois cercles [5] :
 
 ## Collectivités et EHPAD | Confirmer, recenser, traiter tout le monde en même temps
 
+> [!RESUME]
+> Deux cas à moins de six semaines d'intervalle : c'est une épidémie. Confirmer par un prélèvement, isoler, recenser résidents et personnel, puis traiter tout le monde le même jour. Signaler selon la structure (équipe d'hygiène, ARS, portail national) ; la gale n'est pas à déclaration obligatoire. Chez les soignants, elle peut être reconnue en maladie professionnelle (tableau 76).
+
 ### Définir l'épidémie
 
 - **Épidémie** : deux cas de gale à moins de six semaines d'intervalle dans la même communauté [1].
@@ -593,6 +629,9 @@ En milieu scolaire, la définition des contacts est plus étroite : il faut évi
 - Un accident du travail peut être déclaré selon les circonstances d'exposition [2].
 
 ## Situations particulières | Moins de 15 kg, grossesse, allaitement, IST
+
+> [!RESUME]
+> Moins de 2 mois : perméthrine, hors AMM. Moins de 15 kg : l'ivermectine est hors AMM. Grossesse : perméthrine, ou benzoate de benzyle en une seule couche ; ivermectine possible aux 2e et 3e trimestres si la peau est en mauvais état. Après 65 ans, traiter aussi le visage et le cuir chevelu. Proposer un dépistage des IST.
 
 ### Enfant de moins de 15 kg
 
@@ -637,6 +676,9 @@ Recommandation de la SFD et de la Société française de dermatologie pédiatri
 - Chez l'enfant, la contamination vient presque toujours d'un contact familial non sexuel [3].
 
 ## Information du patient et prévention | Expliquer, écrire, dédramatiser
+
+> [!RESUME]
+> La gale guérit et n'est pas une maladie de la saleté. Tout le foyer et les partenaires se traitent le même jour, deux fois, sur toute la peau. La démangeaison peut durer un mois. Remettre une ordonnance par personne, avec le poids, la quantité et les deux dates.
 
 ### Messages clés
 

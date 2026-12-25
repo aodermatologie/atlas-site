@@ -42,6 +42,9 @@ misAJour: 2026-12-23
 
 ## Définition, épidémiologie, évolution | Maladie du grand âge, en augmentation
 
+> [!RESUME]
+> La plus fréquente des maladies bulleuses auto-immunes, surtout après 70 ans, souvent chez un malade atteint de démence, de maladie de Parkinson ou d'accident vasculaire cérébral. Elle évolue par poussées, sur des mois ou des années, et guérit sans cicatrice atrophique. Le traitement dure un an en moyenne ; 29 % des malades rechutent la première année.
+
 La pemphigoïde bulleuse est la plus fréquente des maladies bulleuses auto-immunes. Le décollement se fait sous l'épiderme, d'où des bulles tendues et une guérison habituelle sans cicatrice atrophique [1].
 
 **Frontières** : une atteinte qui prédomine sur les muqueuses est classée ailleurs (fiche Pemphigoïde cicatricielle), de même que la maladie de la femme enceinte (fiche Pemphigoïde gravidique) et celle à anticorps anti-p200 (fiche Pemphigoïde à anti-p200).
@@ -86,6 +89,9 @@ La pemphigoïde bulleuse est la plus fréquente des maladies bulleuses auto-immu
 
 ## Physiopathologie | Anticorps contre l'hémidesmosome, inflammation de type 2
 
+> [!RESUME]
+> Des anticorps visent deux protéines qui attachent l'épiderme : BP180, cible majeure, et BP230. Ils activent le complément et les mastocytes ; éosinophiles et neutrophiles décollent alors l'épiderme. BP180 est aussi présent dans le tissu nerveux, une piste pour le lien avec les maladies neurologiques.
+
 Deux protéines de l'hémidesmosome, qui rivent les cellules basales à la membrane basale, deviennent la cible du système immunitaire [2].
 
 ### Les deux antigènes
@@ -112,6 +118,9 @@ Deux protéines de l'hémidesmosome, qui rivent les cellules basales à la membr
 - **Cerveau** : BP180 est aussi présent, en faible quantité, dans le tissu nerveux. Une lésion du cerveau pourrait donc rompre la tolérance envers cette protéine. L'hypothèse n'est pas prouvée : les anticorps de malades atteints d'Alzheimer ou de sclérose en plaques ne visent pas les mêmes régions que ceux de la pemphigoïde [26].
 
 ## Médicaments et facteurs déclenchants | Gliptine et anti-PD-1 à chercher chez tous
+
+> [!RESUME]
+> Chercher chez tous une gliptine (surtout la vildagliptine), un anti-PD-1 ou anti-PD-L1, un diurétique, un neuroleptique, en remontant à la première prise : le délai peut dépasser un an. Remplacer la gliptine quand une alternative existe ; décider avec l'oncologue pour l'immunothérapie. Traiter sans attendre l'effet d'un arrêt.
 
 L'interrogatoire remonte au moins à 6 mois [1, 2]. Pour les gliptines et les anti-PD-1, il remonte à la première prise, car le délai peut dépasser un an [2].
 
@@ -167,6 +176,9 @@ Aucune de ces études n'est randomisée. Le remplacement a peu d'inconvénients 
 - **Agression locale** : des formes localisées suivent un traumatisme ou une infection de la peau [43].
 
 ## Clinique | Du prurit nu aux bulles tendues
+
+> [!RESUME]
+> Prurit intense et bulles tendues sur des plaques rouges ou urticariennes, symétriques, aux membres et à l'abdomen. **Certains malades n'ont jamais de bulle : un prurit, un « eczéma » ou une « urticaire » qui persiste après 70 ans est une pemphigoïde possible.** Muqueuses touchées chez 10 à 20 % des malades. Sur peau foncée, l'érythème peut manquer.
 
 La forme typique associe un prurit intense et des bulles tendues sur des plaques rouges ou urticariennes, de façon symétrique [1]. Elle manque au départ chez 17 % des malades [44].
 
@@ -243,6 +255,9 @@ Un « impétigo », une varicelle ou un pieds-mains-bouche qui traîne doit y fa
 - **Penser à l'épidermolyse bulleuse acquise**, surreprésentée chez les malades à peau noire. Voir la fiche Épidermolyse bulleuse acquise.
 
 ## Diagnostic | Deux biopsies et un sérum, avant tout traitement général
+
+> [!RESUME]
+> Deux biopsies et un tube de sérum, avant toute corticothérapie générale : une bulle récente dans le formol ; une peau non bulleuse, jamais dans le formol, pour l'immunofluorescence directe (IFD). Un dépôt linéaire d'IgG ou de C3 est indispensable au diagnostic. Forme typique après 70 ans : commencer le clobétasol sans attendre les résultats.
 
 L'IFD positive est indispensable, à de très rares exceptions près [1, 2]. Le sérum situe les anticorps et sert de point de départ au suivi.
 
@@ -324,6 +339,9 @@ Chez un malade qui a des dépôts linéaires d'IgG ou de C3 en IFD, le diagnosti
 
 ## Diagnostic différentiel | Autres pemphigoïdes, puis les prurits sans bulle
 
+> [!RESUME]
+> Devant des bulles : surtout l'épidermolyse bulleuse acquise et la pemphigoïde à anti-p200, que la peau clivée repère (anticorps au plancher), et la pemphigoïde cicatricielle si les muqueuses sont au premier plan. Devant un prurit sans bulle : gale, eczéma, urticaire, toxidermie, maladie de Grover.
+
 ### Devant des bulles
 
 | Diagnostic | Clinique | Examens qui tranchent |
@@ -361,6 +379,9 @@ Les lignes sans référence reprennent les fiches correspondantes de l'Atlas et 
 
 ## Sévérité et activité | Compter les bulles, mesurer le prurit, coter l'état général
 
+> [!RESUME]
+> Compter les nouvelles bulles par jour, en moyenne sur 3 jours : moins de 10, forme peu étendue ; plus de 10, forme étendue. Sans bulle, se guider sur la surface des plaques et sur le prurit, coté de 0 à 10. Pour le pronostic, l'état général (indice de Karnofsky) pèse plus que l'étendue.
+
 Le nombre de nouvelles bulles par jour, en moyenne sur 3 jours, suffit à choisir le traitement [1].
 
 ### Trois formes selon l'étendue
@@ -393,6 +414,9 @@ Le nombre de nouvelles bulles par jour, en moyenne sur 3 jours, suffit à choisi
 Le PNDS accepte moins de 3 nouvelles bulles par jour comme maladie contrôlée [1].
 
 ## Pronostic, complications et maladies associées | L'infection et l'état général d'abord
+
+> [!RESUME]
+> Mortalité à un an de 38 % en France dans les années 2000, de 19 à 21 % dans les cohortes allemande et suédoise plus récentes. L'âge et l'état général pèsent plus que l'étendue des lésions. Prévenir infection, thrombose veineuse, dénutrition, escarre et effets des corticoïdes. Ces chiffres adaptent le projet de soins, ils ne justifient pas de refuser un traitement.
 
 ### Mortalité
 
@@ -431,6 +455,9 @@ Un indice de 40 correspond à un malade qui a besoin d'une aide et de soins part
 
 ## Soins locaux et prurit | Une demi-heure à trois quarts d'heure par soin
 
+> [!RESUME]
+> Un soin dure 30 à 45 minutes : antalgique si besoin, comptage des bulles, perçage des grosses à l'aiguille stérile en laissant le toit, crème, interface sur les érosions. **Jamais d'adhésif sur la peau.** Seul le traitement de la maladie calme durablement le prurit ; éviter l'hydroxyzine et les antihistaminiques sédatifs chez le sujet âgé.
+
 Les soins infirmiers durent 30 à 45 minutes : bain, comptage et perçage des bulles, application du dermocorticoïde [1]. Ils font partie du traitement.
 
 ### Déroulement d'un soin
@@ -462,6 +489,9 @@ Les soins infirmiers durent 30 à 45 minutes : bain, comptage et perçage des bu
 - **Prurit qui revient** chez un malade contrôlé : rechute jusqu'à preuve du contraire [1]. Penser aussi à la gale.
 
 ## Clobétasol 0,05 % | Traitement de première intention, en grammes et par écrit
+
+> [!RESUME]
+> Première intention, sur tout le corps sauf le visage : 20 à 30 g/jour si moins de 10 bulles par jour, 30 à 40 g/jour au-delà ; 10 g/jour sur la zone dans la forme localisée ; moins si le malade pèse moins de 45 kg. Continuer jusqu'à 15 jours après le contrôle, puis espacer sur 4 mois. **Prescrire en grammes, pas en tubes.**
 
 Le propionate de clobétasol appliqué sur tout le corps contrôle la maladie chez 98 à 100 % des malades en 3 semaines [8, 80]. C'est un dermocorticoïde très fort (classe IV).
 
@@ -527,6 +557,9 @@ Le propionate de clobétasol appliqué sur tout le corps contrôle la maladie ch
 - **Contradiction à connaître** : le résumé des caractéristiques du produit contre-indique les lésions ulcérées et demande de réévaluer après 2 semaines [7]. L'usage dans la pemphigoïde repose sur des essais randomisés et sur le PNDS. L'écrire sur l'ordonnance évite un refus de délivrance (avis d'expert).
 
 ## Traitements généraux | Corticoïde à dose moyenne, méthotrexate, puis avis d'un centre
+
+> [!RESUME]
+> Ils s'ajoutent au clobétasol, ou le remplacent si personne ne peut l'appliquer. Prednisone 0,5 mg/kg/jour, pas 1 mg/kg/jour. Méthotrexate 10 à 12,5 mg, **une seule prise par semaine** : moins de rechutes, davantage d'effets graves. Doxycycline 200 mg/jour si ces options sont exclues. Omalizumab et dupilumab, hors AMM, avec un centre de référence.
 
 Un traitement général s'ajoute au clobétasol, ou le remplace si personne ne peut l'appliquer.
 
@@ -627,6 +660,9 @@ Un traitement général s'ajoute au clobétasol, ou le remplace si personne ne p
 
 ## Stratégie thérapeutique | L'étendue, la personne, puis l'aide disponible
 
+> [!RESUME]
+> Trois questions : combien de bulles par jour, quelles contre-indications, qui appliquera la crème ? Forme localisée : clobétasol sur la zone. Moins de 10 bulles par jour : clobétasol sur le corps entier. Plus de 10 : hospitalisation, clobétasol à 30 à 40 g/jour, avec prednisone ou méthotrexate au besoin.
+
 Trois questions décident : combien de bulles par jour, quelles contre-indications, et **qui appliquera la crème ?**
 
 | Situation | Première intention | Alternative ou étape suivante |
@@ -645,6 +681,9 @@ Trois questions décident : combien de bulles par jour, quelles contre-indicatio
 **Méthotrexate d'emblée ou plus tard ?** Le PNDS place l'association dès le départ parmi les options [1]. L'essai de 2026 confirme moins de rechutes, au prix d'une toxicité doublée [9]. **Proposition** : l'associer d'emblée à une forme étendue ou à un malade chez qui des mois de soins locaux sont irréalistes, si le rein, le foie et l'entourage le permettent ; sinon, l'ajouter à la première rechute (avis d'expert).
 
 ## Suivi et arrêt du traitement | Chaque semaine, puis chaque mois, puis tous les trimestres
+
+> [!RESUME]
+> Chaque semaine jusqu'au contrôle, chaque mois pendant 3 mois, puis tous les 2 à 3 mois. La clinique guide le traitement, pas un taux d'anticorps isolé. L'arrêt se discute en rémission, à faible dose ; un taux d'anti-BP180 élevé ou une IFD encore positive le fait retarder. Un prurit quotidien ou des plaques sans bulle suffisent à parler de rechute.
 
 ### Rythme
 
@@ -682,6 +721,9 @@ L'arrêt se discute chez un malade en rémission sous prednisone à 7 mg/jour ou
 Prurit quotidien, excoriations ou plaques sans bulle suffisent (définition plus haut). Avant d'augmenter les doses, vérifier l'observance, un médicament nouveau, une gale, une infection, et le diagnostic si les muqueuses sont atteintes.
 
 ## Prévention des complications | Os, surrénales, infections, nutrition, chute
+
+> [!RESUME]
+> Vitamine D et calcium dès le début d'un corticoïde général, vaccins avant un immunosuppresseur, protéines, marche, prévention des chutes. À l'arrêt d'un corticoïde, même en crème, fatigue brutale, vomissements, hypotension ou confusion font craindre une insuffisance surrénale aiguë. **Jamais de cotrimoxazole avec le méthotrexate.**
 
 ### Os
 
@@ -738,6 +780,9 @@ Prurit quotidien, excoriations ou plaques sans bulle suffisent (définition plus
 
 ## Organisation des soins | Infirmier, HAD, prise en charge à 100 %, aidants
 
+> [!RESUME]
+> Le traitement échoue souvent faute de bras : organiser les soins avant la sortie. Ordonnance infirmière précise (bain, comptage et perçage des bulles, grammes de clobétasol, pas d'adhésif, dimanches compris) et hospitalisation à domicile si les soins dépassent 30 minutes par jour. Demander l'ALD. Ne pas confier le soin quotidien au seul aidant.
+
 Le traitement échoue souvent faute de bras. Organiser les soins avant la sortie compte autant que choisir la molécule (avis d'expert).
 
 ### Hôpital ou domicile ?
@@ -787,6 +832,9 @@ Le traitement échoue souvent faute de bras. Organiser les soins avant la sortie
 
 ## Situations particulières | Cancer, enfant, femme jeune, psoriasis
 
+> [!RESUME]
+> Sous anti-PD-1 : un prurit rebelle ou des plaques fixes imposent IFD et anticorps, sans attendre la bulle. Nourrisson et enfant : dermocorticoïde fort une fois par jour. Femme enceinte : penser à la pemphigoïde gravidique ; méthotrexate contre-indiqué. Trouble cognitif : une autre personne prépare et donne le méthotrexate.
+
 ### Malade sous anti-PD-1 ou anti-PD-L1
 
 - **Délai** : souvent long, 13 mois en médiane dans une série espagnole [116]. L'éruption peut débuter après la fin du traitement [47].
@@ -819,6 +867,9 @@ L'association est rapportée. Le méthotrexate traite les deux maladies. Un cort
 - **Méthotrexate** : seulement si une autre personne prépare et donne la dose.
 
 ## Éducation et erreurs à éviter | Compter, étaler, ne rien coller, ne pas arrêter seul
+
+> [!RESUME]
+> La maladie dure des mois à des années et se contrôle le plus souvent en 2 à 4 semaines. Noter les bulles neuves chaque matin et continuer la crème quand elles ont disparu. À éviter : attendre la bulle pour faire l'IFD, mettre son fragment dans le formol, prescrire 1 mg/kg/jour de prednisone d'emblée, écrire « 4 tubes par jour », coller un adhésif.
 
 ### À expliquer
 

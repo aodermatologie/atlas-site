@@ -45,6 +45,16 @@ misAJour: 2026-12-22
 
 ## Conduite immédiate | Étape par étape, au lit du malade
 
+> [!RESUME]
+> **Adrénaline à 1 mg/ml, non diluée, en intramusculaire à la face antérolatérale de la cuisse, même en cas de doute :**
+>
+> - moins de 6 mois : 0,01 mg/kg
+> - 6 mois à 6 ans : 0,15 mg
+> - 6 à 12 ans : 0,3 mg
+> - plus de 12 ans et adulte : 0,5 mg
+>
+> Même dose après 5 minutes si les signes persistent. Arrêter l'exposition, appeler le 15 ou le 112, allonger sans jamais lever, oxygène, remplissage si l'hypotension dure. Antihistaminiques et corticoïdes ne remplacent jamais l'adrénaline.
+
 L'adrénaline intramusculaire est le traitement de première ligne dans tous les lieux de soins. Elle s'injecte avant la pose d'une voie veineuse et sans attendre un bilan [1, 4]. Aucun essai randomisé contre placebo n'a évalué son efficacité dans l'anaphylaxie : la recommandation repose sur des études observationnelles, pharmacologiques et de mortalité [1].
 
 > [!ALERTE] Doute entre anaphylaxie et réaction allergique plus bénigne, avec un signe respiratoire ou circulatoire : injecter l'adrénaline intramusculaire. Une dose unique est bien tolérée ; un défaut ou un retard d'injection est un facteur de risque de décès [1, 4].
@@ -125,6 +135,9 @@ L'anaphylaxie est dite réfractaire quand les signes respiratoires ou circulatoi
 
 ## Reconnaître l'anaphylaxie | Critères, grades et formes trompeuses
 
+> [!RESUME]
+> Clinique, en quelques secondes : atteinte brutale d'au moins deux organes, ou atteinte respiratoire ou circulatoire isolée après exposition à un allergène connu. La peau est normale dans 10 à 20 % des cas. Des signes cutanés seuls ne sont pas une anaphylaxie, mais se surveillent. L'adrénaline peut s'injecter avant que les critères soient remplis.
+
 Le diagnostic est clinique et se fait en quelques secondes : atteinte brutale d'au moins deux organes, ou atteinte respiratoire ou circulatoire isolée après exposition à un allergène connu. Aucun signe initial ne prédit la gravité, et le décès peut survenir en quelques minutes quel que soit le symptôme inaugural ; plus les signes sont précoces après l'exposition, plus la réaction est sévère [1].
 
 ### Critères cliniques
@@ -189,6 +202,9 @@ Le grade I isolé n'est pas une anaphylaxie au sens des critères actuels [1, 2]
 
 ## Diagnostic différentiel | Ce qui oriente en une minute
 
+> [!RESUME]
+> Malaise vagal (pâleur, pouls lent, récupération rapide allongé), urticaire aiguë sans autre atteinte, angiœdème bradykinique (sans urticaire, insensible à l'adrénaline), exacerbation d'asthme, attaque de panique, intoxication histaminique. Avec un signe de détresse et une exposition compatible, traiter comme une anaphylaxie, puis corriger le diagnostic.
+
 Aucun signe n'est spécifique ; en présence d'un signe de détresse et d'une exposition compatible, traiter comme une anaphylaxie, puis corriger le diagnostic [4].
 
 | Diagnostic | Pour | Contre une anaphylaxie |
@@ -204,6 +220,9 @@ Aucun signe n'est spécifique ; en présence d'un signe de détresse et d'une ex
 | **Autres urgences** | Embolie pulmonaire, infarctus, choc septique ou hémorragique, corps étranger, dysfonction des cordes vocales, hypoglycémie, épilepsie [2, 11] | Contexte, ECG, glycémie, imagerie |
 
 ## Surveillance et prélèvements | Six heures au moins, tryptase horodatée
+
+> [!RESUME]
+> À l'hôpital, au moins 6 heures après la résolution, 12 à 24 heures si l'atteinte était respiratoire sévère ou cardiovasculaire : les signes reprennent dans 4,7 % des cas. Tryptase entre 30 minutes et 2 heures après le début, puis au moins 24 heures après la résolution. Un taux normal n'exclut rien.
 
 ### Durée de surveillance
 
@@ -244,6 +263,9 @@ La tryptase confirme après coup l'activation mastocytaire ; elle ne sert ni au 
 
 ## Définition, épidémiologie, évolution | Décès rares, récidives fréquentes
 
+> [!RESUME]
+> Réaction d'hypersensibilité systémique grave, d'installation rapide. Les décès sont rares, mais l'arrêt cardiaque survient vite : 5 minutes en médiane pour un médicament, 15 pour une piqûre d'hyménoptère, 30 pour un aliment. Une adrénaline absente ou retardée et un lever précoce aggravent le pronostic. Les récidives sont fréquentes, de gravité imprévisible.
+
 ### Définition
 
 L'anaphylaxie est une réaction d'hypersensibilité systémique grave, d'installation habituellement rapide, qui peut entraîner la mort [2]. Le terme remplace « choc anaphylactique », trop centré sur l'atteinte circulatoire et responsable de diagnostics manqués quand les signes sont respiratoires ou digestifs [1, 7]. Il s'applique quel que soit le mécanisme, allergique ou non : le traitement d'urgence est le même [1].
@@ -273,6 +295,9 @@ Une récidive survient chez 26,5 à 54 % des patients sur un suivi de 1,5 à 25 
 
 ## Physiopathologie | Mastocytes, médiateurs, fuite plasmatique
 
+> [!RESUME]
+> Libération brutale de médiateurs, dont l'histamine, par les mastocytes et les basophiles, le plus souvent par la voie des IgE. Vasodilatation, fuite capillaire et bronchoconstriction en résultent : jusqu'à 35 % du volume sanguin peut quitter les vaisseaux en 10 minutes. D'où l'adrénaline, le remplissage et la position allongée.
+
 L'anaphylaxie résulte de la libération brutale de médiateurs par les mastocytes et les basophiles, par une voie dépendante ou non des IgE [2].
 
 - **Voie IgE** (la plus fréquente) : après une sensibilisation silencieuse, l'allergène ponte les IgE fixées au récepteur de forte affinité FcεRI [1, 2].
@@ -283,6 +308,9 @@ L'anaphylaxie résulte de la libération brutale de médiateurs par les mastocyt
 - **Effet de l'adrénaline** : vasoconstriction et réduction de l'œdème (α), effet inotrope et chronotrope (β1), bronchodilatation et frein à la dégranulation mastocytaire (β2) [1, 4].
 
 ## Causes et cofacteurs | Aliments chez l'enfant, venins et médicaments chez l'adulte
+
+> [!RESUME]
+> Aliments chez l'enfant (lait, œuf, arachide, noix de cajou) ; venins d'hyménoptères et médicaments chez l'adulte, surtout bêtalactamines et AINS. Chercher un cofacteur : effort, alcool, AINS, infection. Réaction retardée après de la viande : penser à l'alpha-gal ; anaphylaxie sévère après une piqûre : à une mastocytose. La cause reste inconnue dans environ 20 % des cas.
 
 La cause se cherche dans les minutes ou les heures qui précèdent, sans oublier les réactions retardées à l'alpha-gal et les cofacteurs. Elle reste inconnue dans environ 20 % des cas [1].
 
@@ -333,6 +361,9 @@ Répartition des anaphylaxies sévères du registre germanophone (8 046 cas, mar
 C'est un diagnostic d'exclusion, porté dans 6,5 à 35 % des séries [2]. Rechercher un allergène caché (alpha-gal, gliadine ω5, oléosines), un cofacteur et une maladie mastocytaire [2, 42]. Les formes récidivantes sont souvent traitées par antihistaminique au long cours ; l'omalizumab est une option dans les formes résistantes, sur des données limitées [11, 42].
 
 ## Sortie et prévention des récidives | Auto-injecteurs, plan d'action, allergologue
+
+> [!RESUME]
+> Aucun patient ne sort sans deux auto-injecteurs d'adrénaline et leur démonstration, des consignes écrites et un rendez-vous d'allergologie. Consigne : injecter dans la cuisse, même à travers les vêtements, s'allonger, appeler le 15 ou le 112. Désensibilisation pour les venins d'hyménoptères. Projet d'accueil individualisé à l'école.
 
 Aucun patient ne quitte l'hôpital sans auto-injecteur (sauf exception ci-dessous), sans consignes écrites et sans rendez-vous d'allergologie [1, 9].
 
@@ -425,6 +456,9 @@ Les recommandations nord-américaines de 2023 admettent de ne pas appeler imméd
 
 ## Situations particulières | Enfant, grossesse, sujet âgé, bêtabloquant
 
+> [!RESUME]
+> Nourrisson : signes trompeurs (hypotonie, somnolence, vomissements), même dose par kilo. Grossesse : même traitement, mêmes doses, couchée sur le côté gauche dès 20 semaines. Bêtabloquant : répéter l'adrénaline plus tôt, glucagon si échec. Au long cours, ne pas arrêter d'office un bêtabloquant ou un IEC.
+
 | Situation | Particularités | Conduite |
 | --- | --- | --- |
 | **Nourrisson et jeune enfant** | Hypotonie, somnolence, vomissements ; hypotension tardive [1, 27] | Même dose par kilo ; ampoule et seringue sous 7,5 kg [12]. Risque d'injection intraosseuse avec un AIA sous 15 kg [2]. Hospitalisation en pédiatrie [9] |
@@ -436,6 +470,9 @@ Les recommandations nord-américaines de 2023 admettent de ne pas appeler imméd
 | **Mastocytose** | Collapsus sans signe cutané [1] | Après une anaphylaxie, deux AIA à portée de main (0,3 mg sous 60 kg, 0,5 mg au-delà) ; tryptase basale connue ; précautions avant anesthésie [25] |
 
 ## Prévention au cabinet de dermatologie | Injections, anesthésie locale, biothérapies
+
+> [!RESUME]
+> Aucun cabinet qui injecte sans adrénaline à portée de main : ampoules à 1 mg/ml, seringues de 1 ml, aiguilles de 25 mm, tableau des doses, protocole affiché, équipe entraînée. Avant le geste, demander une réaction antérieure, un asthme, une mastocytose, un bêtabloquant. Installer le patient allongé et l'observer après l'injection.
 
 Le risque est faible pour chaque geste, mais aucun cabinet qui injecte ne devrait travailler sans adrénaline à portée de main ni équipe entraînée [4, 11].
 

@@ -34,6 +34,9 @@ Granulomatose systémique de cause inconnue. La peau est touchée dans un tiers 
 
 ## Définition et généralités
 
+> [!RESUME]
+> Granulomatose de cause inconnue qui peut toucher tous les organes, d'abord le poumon et le médiastin (plus de 90 % des patients). Trois critères : un tableau compatible, un granulome épithélioïde sans nécrose caséeuse, l'exclusion des autres granulomatoses. La biopsie est inutile dans un syndrome de Löfgren typique.
+
 Granulomatose systémique pouvant toucher tous les organes.
 
 - Poumon et médiastin atteints chez plus de 90 % des patients, avec une atteinte extrapulmonaire dans près de la moitié des cas (peau, œil, système nerveux, cœur) \[[1](https://www.has-sante.fr/jcms/p_3921776/fr/sarcoidose-pulmonaire), [2](https://www.larevuedupraticien.fr/article/sarcoidose-pulmonaire-recos-pour-le-mg)\].
@@ -50,6 +53,9 @@ Granulomatose systémique pouvant toucher tous les organes.
 
 ## Physiopathologie
 
+> [!RESUME]
+> Chez un sujet prédisposé, un antigène non identifié active des lymphocytes T CD4+, dont les cytokines transforment les macrophages en granulomes. Le TNF-α y joue un rôle central : cela explique l'effet des anti-TNF et des anti-JAK, et les réactions sarcoïdosiques sous immunothérapie.
+
 La cause reste inconnue : la maladie traduit une réponse immunitaire excessive, chez un sujet génétiquement prédisposé, à un ou plusieurs antigènes non identifiés.
 
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 312" role="img" aria-label="Une réponse T CD4 excessive à un antigène inconnu construit le granulome" font-size="13"><defs><marker id="sarco1-meca-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--aod-case-bordure)"></path></marker></defs><text x="24" y="34" font-size="15" font-weight="600" fill="var(--aod-texte)">Une réponse T CD4 excessive à un antigène inconnu construit le granulome</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"><path d="M240 108H270" marker-end="url(#sarco1-meca-arrow)"></path><path d="M488 108H518" marker-end="url(#sarco1-meca-arrow)"></path><path d="M628 144V214" marker-end="url(#sarco1-meca-arrow)"></path><path d="M520 252H490" marker-end="url(#sarco1-meca-arrow)"></path></g><g><rect x="24" y="72" width="216" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="132" y="96" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Antigène inconnu</text><text x="132" y="112" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">inhalé ou microbien ?</text><text x="132" y="128" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">+ terrain génétique (HLA)</text></g><g><rect x="272" y="72" width="216" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="380" y="96" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Cellule présentatrice</text><text x="380" y="112" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">macrophage ou cellule</text><text x="380" y="128" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">dendritique (HLA classe II)</text></g><g><rect x="520" y="72" width="216" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="628" y="96" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Lymphocyte T CD4+</text><text x="628" y="112" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">polarisation Th1 / Th17</text><text x="628" y="128" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">sécrète des cytokines</text></g><g><rect x="520" y="216" width="216" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="628" y="240" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Macrophages activés</text><text x="628" y="256" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">deviennent cellules</text><text x="628" y="272" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">épithélioïdes et géantes</text></g><g><rect x="272" y="216" width="216" height="72" rx="8" fill="var(--aod-action)" fill-opacity="0.12" stroke="var(--aod-action)" stroke-width="2"></rect><text x="380" y="240" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Granulome</text><text x="380" y="256" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">épithélioïde, sans nécrose</text><text x="380" y="272" text-anchor="middle" font-size="11.5" fill="var(--aod-texte)">couronne lymphocytaire</text></g><g><text x="616" y="176" text-anchor="end" font-size="11.5" font-weight="600" fill="var(--aod-texte)">IFN-γ, TNF-α, IL-2</text><text x="616" y="194" text-anchor="end" font-size="11.5" fill="var(--aod-texte-2)">cibles : anti-TNF, anti-JAK</text></g></svg></div><figcaption>Schéma simplifié, d'après Andolfi 2025 et Damsky 2022.</figcaption></figure>
@@ -64,6 +70,9 @@ Pourquoi c'est utile en pratique : ce schéma explique l'efficacité des anti-TN
 
 ## Épidémiologie
 
+> [!RESUME]
+> Maladie rare en France : environ 30 cas pour 100 000 habitants. Elle touche surtout l'adulte de 20 à 60 ans, et environ 3 fois plus souvent les personnes noires.
+
 En France, la sarcoïdose est une maladie rare : prévalence proche de 30/100 000 habitants \[[2](https://www.larevuedupraticien.fr/article/sarcoidose-pulmonaire-recos-pour-le-mg), [9](https://www.larevuedupraticien.fr/article/sarcoidose)\].
 
 | Paramètre | Données |
@@ -76,6 +85,9 @@ En France, la sarcoïdose est une maladie rare : prévalence proche de 30/100 00
 | Formes familiales | Rares (maladie polygénique) |
 
 ## Facteurs déclenchants et maladies associées
+
+> [!RESUME]
+> Chercher un médicament : interféron, anti-PD-1 et anti-PD-L1, anti-BRAF, anti-TNF, en général dans les 2 ans qui suivent leur début. Près de 90 % de ces réactions régressent, seules ou à l'arrêt.
 
 Causes iatrogènes classiques : interféron et ribavirine, responsables de formes systémiques et cutanées ; les anti-TNF α donnent des réactions paradoxales. Les thérapies ciblées anticancéreuses occupent une place croissante parmi les réactions sarcoïdosiques médicamenteuses, situation fréquente en dermatologie oncologique \[[5](https://www.mdpi.com/2075-4418/15/13/1658)\].
 
@@ -91,6 +103,9 @@ Causes iatrogènes classiques : interféron et ribavirine, responsables de forme
 
 ## Manifestations cutanées non spécifiques
 
+> [!RESUME]
+> L'érythème noueux surtout : il annonce une forme aiguë, de bon pronostic. Le biopsier n'apporte rien, car il ne contient pas de granulome sarcoïdosique.
+
 Ces lésions ne montrent **pas de granulome sarcoïdosique** à l'histologie : les biopsier ne prouve pas la sarcoïdose.
 
 **Érythème noueux** — marqueur des formes aiguës :
@@ -105,6 +120,9 @@ Ces lésions ne montrent **pas de granulome sarcoïdosique** à l'histologie : l
 **Autres atteintes non spécifiques** : érythème polymorphe, hippocratisme digital, prurigo, vascularite, calcifications secondaires à l'hypercalcémie, dermite granulomateuse neutrophilique palissadique.
 
 ## Manifestations cutanées spécifiques
+
+> [!RESUME]
+> Papules, nodules ou plaques fermes, jaune ocre à violet foncé, indolores, sans prurit, souvent au visage ; parfois sur une cicatrice ancienne ou un tatouage. Le lupus pernio (nez, joues, oreilles, doigts) annonce une forme chronique, résistante, avec atteinte viscérale. Plus la lésion est chronique et centrale au visage, plus il faut chercher les organes.
 
 Présentes chez environ 20 % des patients, avec un pic vers 50 ans et une prédominance sur peau noire ; elles s'observent surtout au cours des formes systémiques chroniques. L'histologie montre un **granulome épithélioïde et gigantocellulaire sans nécrose caséeuse**.
 
@@ -143,6 +161,9 @@ Présentes chez environ 20 % des patients, avec un pic vers 50 ans et une prédo
 [[photos]]
 
 ## Manifestations extra-cutanées et syndromes
+
+> [!RESUME]
+> Une autre atteinte existe chez 70 à 75 % des patients qui consultent pour la peau. Syndrome de Löfgren : adénopathies hilaires bilatérales et érythème noueux ou arthrite des chevilles ; il guérit en 2 ans, sous AINS si besoin. **Syncope, palpitations ou trouble de conduction : chercher une atteinte cardiaque par IRM.**
 
 Chez un patient ayant une sarcoïdose cutanée, une autre localisation est retrouvée dans environ 70 à 75 % des cas ; la peau reste la seule atteinte dans 25 à 30 % \[[27](https://pmc.ncbi.nlm.nih.gov/articles/PMC8408061)\]. Parmi les patients ayant une atteinte cutanée, les lésions précèdent ou accompagnent l'atteinte systémique dans 80 % des cas \[[18](https://mattioli1885journals.com/index.php/sarcoidosis/article/download/2798/2393/6422)\].
 
@@ -200,6 +221,9 @@ Forme aiguë de l'adulte jeune, jusqu'à 30 % des sarcoïdoses selon les populat
 
 ## Forme systémique : atteintes d'organe
 
+> [!RESUME]
+> Œil, cœur, système nerveux, rein et calcium sont les atteintes à ne pas manquer : elles peuvent être silencieuses et engager la vue ou la vie. La plupart existent dès le début ; le lupus pernio et l'atteinte des doigts surviennent plutôt après plusieurs années.
+
 Section rédigée d'après la revue de l'hôpital Avicenne sur les sarcoïdoses extrapulmonaires \[[27](https://pmc.ncbi.nlm.nih.gov/articles/PMC8408061)\] et le BTS Clinical Statement \[[4](https://hull-repository.worktribe.com/OutputFile/3670953)\]. Une atteinte extrapulmonaire existe chez 30 à 50 % des patients, le plus souvent associée à l'atteinte thoracique ; la maladie reste purement extrapulmonaire chez 8,3 % d'entre eux.
 
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 510" role="img" aria-label="Hors poumon, chaque atteinte reste minoritaire, et les plus graves sont rares" font-size="12.5"><text x="24" y="30" font-size="15" font-weight="600" fill="var(--aod-texte)">Hors poumon, chaque atteinte reste minoritaire, et les plus graves sont rares</text><text x="24" y="52" font-size="11.5" fill="var(--aod-texte-2)">Atteintes cliniquement patentes, en % des patients. Point : valeur centrale arrondie ; trait : fourchette entre grandes cohortes</text><g><line x1="230" x2="230" y1="78" y2="440" stroke="var(--aod-case-bordure)" stroke-width="1"></line></g><g><text x="24" y="100" fill="var(--aod-texte)">Poumon et médiastin</text><g><line x1="597.8399999999999" x2="648" y1="96" y2="96" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="597.8399999999999" x2="597.8399999999999" y1="91" y2="101" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="648" x2="648" y1="91" y2="101" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="622.9200000000001" cy="96" r="4.5" fill="var(--aod-inactif)"><title>Poumon et médiastin : 83,6 à 95 %</title></circle><text x="660" y="100" font-size="12" font-weight="400" fill="var(--aod-texte-2)">90 %</text></g><g><text x="24" y="130" fill="var(--aod-texte)">Peau, érythème noueux inclus</text><g><line x1="318" x2="375.20000000000005" y1="126" y2="126" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="318" x2="318" y1="121" y2="131" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="375.20000000000005" x2="375.20000000000005" y1="121" y2="131" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="346.6" cy="126" r="4.5" fill="var(--aod-inactif)"><title>Peau, érythème noueux inclus : 20 à 33 %</title></circle><text x="387.20000000000005" y="130" font-size="12" font-weight="400" fill="var(--aod-texte-2)">25 %</text></g><g><text x="24" y="160" fill="var(--aod-texte)">Peau, lésions spécifiques</text><g><line x1="299.96000000000004" x2="302.15999999999997" y1="156" y2="156" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="299.96000000000004" x2="299.96000000000004" y1="151" y2="161" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="302.15999999999997" x2="302.15999999999997" y1="151" y2="161" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="301.06" cy="156" r="4.5" fill="var(--aod-inactif)"><title>Peau, lésions spécifiques : 15,9 à 16,4 %</title></circle><text x="314.15999999999997" y="160" font-size="12" font-weight="400" fill="var(--aod-texte-2)">15 %</text></g><g><text x="24" y="190" fill="var(--aod-texte)">Ganglions périphériques</text><g><line x1="279.72" x2="296.88" y1="186" y2="186" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="279.72" x2="279.72" y1="181" y2="191" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="296.88" x2="296.88" y1="181" y2="191" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="288.3" cy="186" r="4.5" fill="var(--aod-inactif)"><title>Ganglions périphériques : 11,3 à 15,2 %</title></circle><text x="308.88" y="190" font-size="12" font-weight="400" fill="var(--aod-texte-2)">15 %</text></g><g><text x="24" y="220" fill="var(--aod-texte)">Œil</text><g><line x1="260.36" x2="281.92" y1="216" y2="216" stroke="var(--aod-alerte)" stroke-width="2"></line><line x1="260.36" x2="260.36" y1="211" y2="221" stroke="var(--aod-alerte)" stroke-width="1.5"></line><line x1="281.92" x2="281.92" y1="211" y2="221" stroke="var(--aod-alerte)" stroke-width="1.5"></line></g><circle cx="271.14" cy="216" r="5.5" fill="var(--aod-alerte)"><title>Œil : 6,9 à 11,8 %</title></circle><text x="293.92" y="220" font-size="12" font-weight="600" fill="var(--aod-alerte)">9 %</text></g><g><text x="24" y="250" fill="var(--aod-texte)">Foie</text><g><line x1="241" x2="280.6" y1="246" y2="246" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="241" x2="241" y1="241" y2="251" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="280.6" x2="280.6" y1="241" y2="251" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="260.8" cy="246" r="4.5" fill="var(--aod-inactif)"><title>Foie : 2,5 à 11,5 %</title></circle><text x="292.6" y="250" font-size="12" font-weight="400" fill="var(--aod-texte-2)">7 %</text></g><g><text x="24" y="280" fill="var(--aod-texte)">Cœur</text><circle cx="252" cy="276" r="5.5" fill="var(--aod-alerte)"><title>Cœur : 5 %</title></circle><text x="264" y="280" font-size="12" font-weight="600" fill="var(--aod-alerte)">5 %</text></g><g><text x="24" y="310" fill="var(--aod-texte)">Système nerveux</text><g><line x1="243.2" x2="252" y1="306" y2="306" stroke="var(--aod-alerte)" stroke-width="2"></line><line x1="243.2" x2="243.2" y1="301" y2="311" stroke="var(--aod-alerte)" stroke-width="1.5"></line><line x1="252" x2="252" y1="301" y2="311" stroke="var(--aod-alerte)" stroke-width="1.5"></line></g><circle cx="247.6" cy="306" r="5.5" fill="var(--aod-alerte)"><title>Système nerveux : 3 à 5 %</title></circle><text x="264" y="310" font-size="12" font-weight="600" fill="var(--aod-alerte)">4 %</text></g><g><text x="24" y="340" fill="var(--aod-texte)">Nez et sinus</text><g><line x1="237.04" x2="256.4" y1="336" y2="336" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="237.04" x2="237.04" y1="331" y2="341" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="256.4" x2="256.4" y1="331" y2="341" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="246.72" cy="336" r="4.5" fill="var(--aod-inactif)"><title>Nez et sinus : 1,6 à 6 %</title></circle><text x="268.4" y="340" font-size="12" font-weight="400" fill="var(--aod-texte-2)">4 %</text></g><g><text x="24" y="370" fill="var(--aod-texte)">Parotides</text><g><line x1="238.8" x2="252" y1="366" y2="366" stroke="var(--aod-inactif)" stroke-width="2"></line><line x1="238.8" x2="238.8" y1="361" y2="371" stroke="var(--aod-inactif)" stroke-width="1.5"></line><line x1="252" x2="252" y1="361" y2="371" stroke="var(--aod-inactif)" stroke-width="1.5"></line></g><circle cx="245.4" cy="366" r="4.5" fill="var(--aod-inactif)"><title>Parotides : 2 à 5 %</title></circle><text x="264" y="370" font-size="12" font-weight="400" fill="var(--aod-texte-2)">4 %</text></g><g><text x="24" y="400" fill="var(--aod-texte)">Rein (granulomatose)</text><g><line x1="233.08" x2="248.92" y1="396" y2="396" stroke="var(--aod-alerte)" stroke-width="2"></line><line x1="233.08" x2="233.08" y1="391" y2="401" stroke="var(--aod-alerte)" stroke-width="1.5"></line><line x1="248.92" x2="248.92" y1="391" y2="401" stroke="var(--aod-alerte)" stroke-width="1.5"></line></g><circle cx="241" cy="396" r="5.5" fill="var(--aod-alerte)"><title>Rein (granulomatose) : 0,7 à 4,3 %</title></circle><text x="260.91999999999996" y="400" font-size="12" font-weight="600" fill="var(--aod-alerte)">3 %</text></g><g><text x="24" y="430" fill="var(--aod-texte)">Os</text><circle cx="232.2" cy="426" r="4.5" fill="var(--aod-inactif)"><title>Os : 0,5 %</title></circle><text x="244.2" y="430" font-size="12" font-weight="400" fill="var(--aod-texte-2)">&lt; 1 %</text></g><g><circle cx="30" cy="466" r="5.5" fill="var(--aod-alerte)"></circle><text x="42" y="470" font-size="11.5" fill="var(--aod-texte)">Atteinte potentiellement grave (risque vital ou fonctionnel)</text><text x="24" y="494" font-size="11.5" fill="var(--aod-texte-2)">Cœur : 20 à 30 % d’atteintes infracliniques à l’autopsie ou en combinant les examens sensibles.</text></g></svg></div><figcaption>D'après Valeyre et al., Adv Ther 2021 (cohortes ACCESS, européenne et espagnole).</figcaption></figure>
@@ -226,6 +250,9 @@ La peau reste le 2e organe atteint, qu'on compte seulement les lésions spécifi
 
 ## Dermoscopie
 
+> [!RESUME]
+> Zones orangées translucides, sans structure, parcourues de vaisseaux linéaires bien nets. Cet aspect oriente vers une dermatose granulomateuse, sans être propre à la sarcoïdose : seule la biopsie fait le diagnostic.
+
 Aucun signe n'est spécifique de la sarcoïdose : la dermoscopie oriente vers une dermatose granulomateuse \[[31](https://www.pubmed.gov/20375489/), [32](https://scielo.br/j/abd/a/7TjdYHTTcCcNNgQLGqcK7Lv/?lang=en)\].
 
 - **Globules ou zones orange translucides**, sans structure : signe principal, reflet probable du granulome dermique.
@@ -235,6 +262,9 @@ Aucun signe n'est spécifique de la sarcoïdose : la dermoscopie oriente vers un
 Limite : même aspect dans le lupus tuberculeux, la leishmaniose, la nécrobiose lipoïdique et la rosacée granulomateuse. Seule la biopsie fait le diagnostic.
 
 ## Histologie
+
+> [!RESUME]
+> Granulome épithélioïde et gigantocellulaire sans nécrose caséeuse, à épiderme intact. Demander des colorations pour les mycobactéries et les champignons, et envoyer un fragment frais en culture. Un corps étranger visible en lumière polarisée n'exclut pas la maladie.
 
 La lésion élémentaire est un **granulome épithélioïde et gigantocellulaire sans nécrose caséeuse**.
 
@@ -251,6 +281,9 @@ La lésion élémentaire est un **granulome épithélioïde et gigantocellulaire
 - En l'absence de lésion cutanée accessible : biopsie ganglionnaire, nodule conjonctival, ou prélèvements pulmonaires par endoscopie bronchique ; pour les ADP médiastinales, l'écho-endoscopie (EBUS) est préférée à la médiastinoscopie \[[1](https://www.has-sante.fr/jcms/p_3921776/fr/sarcoidose-pulmonaire), [3](https://guidelinecentral.com/guideline/41120)\].
 
 ## Bilan diagnostique et bilan d'extension
+
+> [!RESUME]
+> Pour tous, même sans symptôme : calcémie, calciurie, créatinine, hémogramme, phosphatases alcalines, radiographie du thorax, explorations fonctionnelles respiratoires avec DLCO, ECG et examen ophtalmologique. IRM cardiaque au moindre signe d'appel. Éliminer une tuberculose. Avis systématique d'un pneumologue ou d'un interniste.
 
 Le bilan a deux buts : éliminer les diagnostics différentiels et rechercher systématiquement les atteintes d'organe, même asymptomatiques. **Pour tous les patients, y compris un syndrome de Löfgren ou une forme cutanée isolée**, un bilan minimal suffit : calcémie, créatinine, phosphatases alcalines, NFS, ECG et examen ophtalmologique \[[3](https://guidelinecentral.com/guideline/41120)\], plus radiographie thoracique et EFR avec DLCO. Le reste se demande selon le contexte : tableau atypique, doute diagnostique, traitement envisagé.
 
@@ -297,6 +330,9 @@ Le bilan a deux buts : éliminer les diagnostics différentiels et rechercher sy
 
 ## Diagnostics différentiels
 
+> [!RESUME]
+> La tuberculose d'abord, puis les mycobactéries atypiques, la lèpre, la leishmaniose et les mycoses. Ensuite : lupus, rosacée granulomateuse, granulome à corps étranger, granulomatose avec polyangéite, réactions médicamenteuses.
+
 Devant une lésion granulomateuse, l'infection (tuberculose en tête) est le premier diagnostic à écarter.
 
 - **Infections** : tuberculose (ganglionnaire ou pulmonaire ; sur la peau, lupus tuberculeux et tuberculides), mycobactériose atypique, lèpre tuberculeïde, leishmaniose cutanée, syphilides.
@@ -306,6 +342,9 @@ Devant une lésion granulomateuse, l'infection (tuberculose en tête) est le pre
 - **Lésions non granulomateuses qui imitent les papules** : verrues planes, syringomes.
 
 ## Évolution et pronostic
+
+> [!RESUME]
+> Favorable dans 80 % des cas ; environ la moitié des patients n'ont besoin d'aucun traitement. Le pronostic dépend des organes, surtout du poumon et du cœur. La peau est rarement grave, mais chronique et résistante. Bon signe : le syndrome de Löfgren. Mauvais signe : le lupus pernio.
 
 L'atteinte cutanée est souvent bénigne mais chronique et résistante aux traitements, sauf dans le syndrome de Löfgren ; le pronostic dépend surtout des **localisations viscérales**.
 
@@ -319,6 +358,9 @@ L'atteinte cutanée est souvent bénigne mais chronique et résistante aux trait
 
 ## Traitement
 
+> [!RESUME]
+> Suspensif : il contrôle sans guérir, et les récidives à l'arrêt sont fréquentes. Aucun médicament n'a d'AMM spécifique. Local si la forme cutanée est limitée ; général si elle est profuse, défigurante ou si un organe est menacé.
+
 Le traitement est symptomatique et **suspensif** : il contrôle les lésions sans guérir la maladie, et les récidives à l'arrêt sont fréquentes.
 
 - Aucun traitement n'a d'AMM spécifique pour la sarcoïdose ; la prise en charge est mal codifiée et repose sur peu d'études contrôlées.
@@ -326,6 +368,9 @@ Le traitement est symptomatique et **suspensif** : il contrôle les lésions san
 - La décision se partage avec le patient : retentissement esthétique, fonctionnel et psychologique, atteintes viscérales associées.
 
 ### Traitements locaux
+
+> [!RESUME]
+> Dermocorticoïde fort ou très fort, sous occlusion, ou injections de corticoïde dans les lésions épaisses ; tacrolimus en relais. **L'injection à la tête expose à un risque rare de cécité** : prévenir le patient, faible concentration, injection lente et sans pression. Toute baisse de vision est une urgence.
 
 > [!PRECAUTION] **Injection à la tête : risque visuel rare, mais réel.** Le [RCP de Kenacort Retard](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait) (18 août 2026) ne recommande pas l'injection intralésionnelle « à la tête », sans distinguer les zones, après des cas de cécité. Son indication cutanée se limite aux chéloïdes : le geste est ici hors AMM. Le corticoïde injecté dans une artère peut remonter jusqu'à l'artère ophtalmique ou rétinienne par les anastomoses.
 >
@@ -341,6 +386,9 @@ Le traitement est symptomatique et **suspensif** : il contrôle les lésions san
 - Autres options physiques, sur des cas isolés (moins de 10 patients par technique, aucun essai) : PDT, photothérapie (PUVA topique, UVA1), laser à colorant pulsé, laser CO₂ pour le lupus pernio nasal défigurant \[[39](https://medicaljournalssweden.se/actadv/article/view/2914), [40](https://research.manchester.ac.uk/en/publications/co2-laser-vaporization-for-disfiguring-lupus-pernio/)\].
 
 ### Traitements systémiques, peau et organes
+
+> [!RESUME]
+> Prednisone 20 à 40 mg/j pendant 4 à 6 semaines, puis décroissance, pour au moins 1 an au total. Ajouter le méthotrexate (10 à 15 mg par semaine) si la maladie reste active ou rechute, ou l'hydroxychloroquine dans les formes modérées, surtout cutanées. Infliximab ensuite, en centre expert. Attention à la vitamine D et au calcium en cas d'hypercalcémie.
 
 La peau et les organes se traitent avec les mêmes molécules : c'est la gravité qui guide, celle de l'atteinte cutanée ou celle d'une atteinte viscérale associée. Aucune molécule n'a d'AMM dans la sarcoïdose. À partir de la deuxième ligne, le dossier se discute avec un centre de référence ou de compétence \[[1](https://www.has-sante.fr/jcms/p_3921776/fr/sarcoidose-pulmonaire)\].
 
@@ -461,6 +509,9 @@ Une rechute isolée se gère en remontant à la dose seuil ; c'est la rechute r�
 Dans les atteintes menaçantes, l'immunosuppresseur est associé dès le départ plutôt qu'après un échec, sur des données seulement observationnelles (voir Méthotrexate : quand et comment), et le suivi ne s'arrête pas avec le traitement.
 
 ## Suivi et surveillance des traitements
+
+> [!RESUME]
+> Examen tous les 3 à 6 mois tant que la maladie est active, puis pendant au moins 3 ans après l'arrêt des corticoïdes ; au long cours si le cœur ou le système nerveux est touché. Une forme limitée à la peau se surveille aussi : une atteinte d'organe peut apparaître plus tard. Baisser lentement les traitements.
 
 Le suivi associe l'évaluation cutanée, la recherche répétée des atteintes viscérales et la surveillance propre à chaque traitement.
 

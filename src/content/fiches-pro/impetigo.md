@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Conduite en consultation | Cinq questions, puis un tableau
 
+> [!RESUME]
+> Cinq questions : est-ce grave (moins de 1 mois, fièvre, décollement, douleur disproportionnée) ? est-ce étendu ? est-ce creusant ? y a-t-il une maladie dessous (gale, poux, eczéma) ? est-ce la première fois ? Forme limitée : savon et mupirocine 5 jours. Forme grave : prélèvement et antibiotique général, sans attendre le résultat.
+
 Le traitement dépend de la gravité, du terrain et de la maladie sous-jacente ; il commence sans attendre le prélèvement [1].
 
 1. **Est-ce grave ?** Âge inférieur à 1 mois, fièvre, décollement cutané, douleur disproportionnée, placard inflammatoire.
@@ -66,6 +69,9 @@ Le traitement dépend de la gravité, du terrain et de la maladie sous-jacente ;
 > [!ALERTE] Appeler le 15 ou adresser aux urgences : nouveau-né avec bulles ou pustules ; érythème diffus et douloureux avec décollement ; fièvre avec somnolence, marbrures ou hypotension ; douleur intense, zone violacée ou placard qui s'étend en quelques heures ; œdème, hypertension ou urine foncée dans les semaines qui suivent.
 
 ## Définition et épidémiologie | Un enfant avant 10 ans, plutôt l'été
+
+> [!RESUME]
+> Infection bactérienne superficielle de l'épiderme, primitive ou sur une dermatose (impétiginisation). Pic entre 0 et 10 ans, plutôt l'été, souvent sur une peau lésée : gale, poux, eczéma, varicelle, piqûres. Sans antibiotique, elle guérit en 2 à 3 semaines, sans cicatrice ; l'ecthyma, qui atteint le derme, en laisse toujours une.
 
 L'impétigo associe des lésions vésiculopustuleuses, puis croûteuses, d'origine bactérienne et purement épidermiques [1, 3].
 
@@ -100,6 +106,9 @@ L'impétigo associe des lésions vésiculopustuleuses, puis croûteuses, d'origi
 - **Pas d'immunité** : l'infection est auto-inoculable et peut récidiver [3].
 
 ## Germes, résistance et transmission | Staphylocoque doré d'abord, streptocoque A sous les tropiques
+
+> [!RESUME]
+> *Staphylococcus aureus* surtout ; penser au streptocoque A outre-mer, au retour de voyage, ou avec une gale ou une varicelle. En 2024, environ la moitié des souches du clone de l'impétigo bulleux portaient un gène de résistance à la mupirocine. Le SARM ne se couvre pas d'emblée (5 à 10 % des souches). Contagion par contact, jusqu'à 24 à 48 heures de traitement.
 
 L'aspect clinique ne prédit pas le germe [1, 3]. Deux repères seulement : une forme bulleuse est staphylococcique ; un impétigo contracté outre-mer ou en voyage, ou associé à une gale ou à une varicelle, doit faire penser au SGA [1].
 
@@ -139,6 +148,9 @@ L'aspect clinique ne prédit pas le germe [1, 3]. Deux repères seulement : une 
 - **Porteurs sains** : ils transmettent aussi [36]. Une auxiliaire porteuse nasale a été la source d'une épidémie de maternité de 5 mois [37].
 
 ## Clinique | Croûtes jaune miel, bulles flasques, ulcère sous la croûte
+
+> [!RESUME]
+> Croûtes jaune miel autour de la bouche et du nez (environ 70 % des cas), ou bulles flasques, chez un malade en bon état général. Croûte noirâtre des jambes avec ulcération dessous : ecthyma. Sur un eczéma, un prélèvement positif ne prouve pas l'infection. Vésicules ombiliquées, érosions rondes toutes semblables, douleur ou fièvre : penser à l'herpès.
 
 L'impétigo est une dermatose peu douloureuse, parfois prurigineuse, chez un malade en bon état général [3, 17].
 
@@ -191,6 +203,9 @@ Presque tout eczéma atopique porte *S. aureus* : 80 % des patients en peau lés
 
 ## Diagnostic | Clinique ; prélever les formes étendues, creusantes ou récidivantes
 
+> [!RESUME]
+> Clinique. Ne pas prélever un premier épisode peu étendu ; prélever les formes étendues, creusantes ou récidivantes, un échec, un nouveau-né, un immunodéprimé. PCR HSV devant des vésicules groupées ou un échec de l'antibiotique. Si des bulles persistent malgré un antibiotique adapté, biopsie avec immunofluorescence directe.
+
 Le diagnostic est clinique [3, 17].
 
 ### Prélèvement bactériologique
@@ -240,6 +255,9 @@ Les listes viennent de revues et de cas publiés [17, 25, 26] ; les éléments d
 
 ## Complications | Rares, mais trois à reconnaître tout de suite
 
+> [!RESUME]
+> Rares. Rougeur chaude et douloureuse qui dépasse la lésion : infection profonde, antibiotique général. Fièvre et peau rouge douloureuse : épidermolyse staphylococcique, hospitalisation. Pas de bandelette urinaire systématique en métropole ; la faire le jour même devant un œdème, des urines foncées ou une hypertension.
+
 L'impétigo est bénin et se complique rarement [10].
 
 | Complication | Quand y penser | Conduite |
@@ -272,6 +290,9 @@ Le troisième cas est une extrapolation. Médecins Sans Frontières et l'ancien 
 - ***S. aureus* aussi** : une glomérulonéphrite avec microangiopathie thrombotique a été publiée chez une fille après un impétigo staphylococcique [49].
 
 ## Soins et traitements locaux | Savon toujours, mupirocine 5 jours, pas d'antiseptique
+
+> [!RESUME]
+> Eau et savon une ou deux fois par jour, croûtes ramollies à la vaseline, sans les arracher. Pas d'antiseptique. Forme limitée : mupirocine 2 à 3 fois par jour pendant 5 jours. Pas de réponse nette après 3 jours, ou lésions persistantes au 5e jour : prélever, vérifier le diagnostic, passer à la voie orale selon l'étendue, sans refaire de mupirocine.
 
 Le nettoyage à l'eau et au savon est la base du traitement, quelle que soit la forme [1]. Pour le GPIP, nettoyage et détersion sont toujours utiles et souvent suffisants [8].
 
@@ -310,6 +331,9 @@ Le nettoyage à l'eau et au savon est la base du traitement, quelle que soit la 
 Le délai de 3 jours vient de Médecins Sans Frontières [18] ; le passage à la voie orale après échec local, du NICE [9].
 
 ## Antibiotiques oraux | Sept jours, réservés aux formes graves
+
+> [!RESUME]
+> Réservés aux formes graves : ecthyma, lésions nombreuses, étendues ou d'extension rapide. Sept jours, sans antibiotique local. Enfant : amoxicilline-acide clavulanique 80 mg/kg/j ou céfalexine 50 mg/kg/j. Adulte : pristinamycine 1 g 3 fois par jour ou céfalexine 2 à 4 g/j. Jamais de pristinamycine avec la colchicine.
 
 La voie orale est réservée aux formes graves, pour 7 jours, sans antibiotique local associé [2]. Elle est réévaluée au vu du prélèvement [2]. Le niveau de preuve est un accord d'experts [1].
 
@@ -353,6 +377,9 @@ La voie orale est réservée aux formes graves, pour 7 jours, sans antibiotique 
 
 ## Stratégie et suivi | Revoir à 3 jours si doute, à 7 jours si grave
 
+> [!RESUME]
+> Forme limitée : savon et mupirocine 5 jours. Forme grave : antibiotique oral 7 jours. Traiter en même temps la dermatose dessous : dermocorticoïde poursuivi sur un eczéma, entourage traité pour une gale. Revoir à 3 jours en l'absence d'amélioration, vers le 7e jour dans les formes graves.
+
 | Situation | 1re intention | Alternative |
 |---|---|---|
 | Forme limitée, croûteuse ou bulleuse | Savon et mupirocine, 5 jours [2] | Acide fusidique [8] ; voie orale si échec [9] |
@@ -370,6 +397,9 @@ La voie orale est réservée aux formes graves, pour 7 jours, sans antibiotique 
 - **Suivi** : forme limitée, consigne de revenir en l'absence d'amélioration à 3 jours. Forme grave ou ecthyma, contrôle vers le 7e jour avec le résultat du prélèvement (avis d'expert).
 
 ## Récidives et décolonisation | Traiter la cause, puis décoloniser le foyer
+
+> [!RESUME]
+> Chercher d'abord ce qui entretient l'infection : herpès, eczéma, gale, poux, traitement mal suivi, souche résistante. Si *S. aureus* est documenté, décoloniser après la guérison, le malade et le foyer le même jour : mupirocine nasale 2 fois par jour et chlorhexidine moussante pour la peau et les cheveux, 7 jours. Pas d'antibiotique général pour décoloniser.
 
 Devant un impétigo récidivant, chercher d'abord ce qui entretient l'infection.
 
@@ -404,6 +434,9 @@ Il se fait **après guérison** de la poussée, le même jour pour le malade et 
 
 ## École, crèche, entourage | Couvrir suffit ; sinon 3 jours d'éviction
 
+> [!RESUME]
+> Lésions couvertes par un pansement : pas d'éviction. Lésions impossibles à couvrir : 3 jours d'éviction après le début du traitement. Ni signalement obligatoire, ni certificat de guérison. Cas groupés : recenser, prélever plusieurs malades, chercher une gale, prévenir l'ARS si le streptocoque A est en cause.
+
 L'impétigo n'est pas à signalement obligatoire [66]. La règle d'éviction dépend d'une seule question : les lésions peuvent-elles être couvertes ?
 
 | Lésions | Conduite | Textes |
@@ -430,6 +463,9 @@ L'impétigo n'est pas à signalement obligatoire [66]. La règle d'éviction dé
 6. En maternité : alerter l'équipe d'hygiène dès le deuxième cas. Des porteurs parmi les soignants ont été la source d'épidémies [37, 68].
 
 ## Situations particulières | Nouveau-né en urgence, grossesse, outre-mer
+
+> [!RESUME]
+> **Bulles, pustules ou érosions avant 1 mois : avis pédiatrique le jour même et hospitalisation** ; éliminer un herpès et une épidermolyse staphylococcique. Grossesse : mupirocine et céfalexine possibles. Immunodéprimé : prélèvement et antibiotique général d'emblée. Outre-mer : le streptocoque A et la gale sont plus fréquents.
 
 ### Nouveau-né
 
@@ -479,6 +515,9 @@ Le SGA y est plus fréquent, la gale aussi, et les complications rénales ou car
 - **Voyageur** : impétigo ou ecthyma des jambes après piqûres ; prélever [2, 16].
 
 ## Information du patient et prévention | Laver, couvrir, ne pas partager
+
+> [!RESUME]
+> Infection de surface, contagieuse mais bénigne, qui guérit sans cicatrice. Laver les croûtes à l'eau et au savon sans les arracher, couvrir, se laver les mains, ne pas partager le linge. Pommade antibiotique 5 jours, puis arrêt. Revenir si les lésions s'étendent ou ne changent pas.
 
 - C'est une infection de surface, contagieuse mais bénigne. Elle guérit sans cicatrice.
 - Laver les croûtes à l'eau et au savon une à deux fois par jour, rincer, sécher. Ne pas les arracher.

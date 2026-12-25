@@ -41,6 +41,9 @@ misAJour: 2026-12-23
 
 ## Définition, épidémiologie, histoire naturelle | Une infection qui revient, des femmes davantage touchées
 
+> [!RESUME]
+> Infection à *Treponema pallidum*, surtout sexuelle, parfois transmise de la mère au fœtus ; elle n'immunise pas. Elle progresse en France, davantage chez les femmes. Une seule question fixe le traitement : évolue-t-elle depuis moins d'un an (précoce) ou plus d'un an (tardive) ? Une ancienneté inconnue se traite comme une forme tardive.
+
 La syphilis est l'infection due à *Treponema pallidum* sous-espèce *pallidum*. Elle est acquise (surtout par voie sexuelle) ou congénitale (de la mère au fœtus). Elle n'immunise pas : on peut la contracter plusieurs fois [2, 11].
 
 ### Classification : le délai compte plus que le stade
@@ -101,6 +104,9 @@ La fréquence des formes tertiaires varie selon les textes, de 10 % (IUSTI) à u
 
 ## Agent pathogène, transmission et physiopathologie | Une bactérie discrète qui diffuse très tôt
 
+> [!RESUME]
+> Transmission par contact d'une muqueuse ou d'une peau éraflée avec une lésion, parfois sans lésion visible ; le préservatif ne protège que la zone couverte. La bactérie diffuse très tôt dans l'organisme. Elle reste très sensible à la pénicilline, mais résiste souvent aux macrolides.
+
 ### L'agent
 
 - *T. pallidum* est un spirochète long de 5 à 20 µm et large de 0,1 à 0,4 µm : trop fin pour la coloration de Gram, il se voit au microscope à fond noir [22].
@@ -134,6 +140,9 @@ La fréquence des formes tertiaires varie selon les textes, de 10 % (IUSTI) à u
 
 ## Syphilis primaire | Un ulcère propre et induré, souvent atypique
 
+> [!RESUME]
+> Tout ulcère récent des organes génitaux, de l'anus ou de la bouche est une syphilis jusqu'à preuve du contraire. Typique : unique, propre, induré, indolore, avec un ganglion. Mais il est souvent douloureux ou multiple. Faire une PCR de la lésion et les sérologies le jour même.
+
 Le chancre est constant dans la syphilis acquise, mais il passe souvent inaperçu : col, vagin, rectum, pharynx [9, 11].
 
 ### Le chancre typique
@@ -163,6 +172,9 @@ Le chancre est constant dans la syphilis acquise, mais il passe souvent inaperç
 > [!RETENIR] Ulcère de moins d'un mois de la bouche, de l'anus ou des organes génitaux : PCR de la lésion et sérologies le jour même. La SFD et l'IUSTI proposent de traiter tout de suite comme une syphilis, sauf herpès évident, surtout quand le retour du patient est incertain [2, 35].
 
 ## Syphilis secondaire | La grande simulatrice, visible sur la peau et les muqueuses
+
+> [!RESUME]
+> Toute éruption sans cause évidente chez un adulte sexuellement actif justifie une sérologie. Évocateurs : papules cuivrées, paumes et plantes, plaques des muqueuses, condylomes plats, alopécie en clairières, ganglions, fièvre. Le prurit ne l'écarte pas. Sur peau foncée, l'érythème se voit mal : chercher collerette de squames et infiltration.
 
 Le stade secondaire est une diffusion par le sang. Il touche la peau ou les muqueuses dans 90 % des cas [2]. Il peut coexister avec le chancre (forme primo-secondaire) [9].
 
@@ -235,6 +247,9 @@ Dans une série italienne, 26 % des formes symptomatiques étaient atypiques. Le
 
 ## Syphilis latente et tertiaire | Une sérologie, ou des lésions tardives devenues rares
 
+> [!RESUME]
+> Latente : sérologie positive, examen normal ; chercher une date dans les anciennes sérologies et vérifier l'absence de trouble de la vue, de l'audition ou du système nerveux. Tertiaire, devenue exceptionnelle : gommes de la peau et des os, aortite, atteinte neurologique ; ponction lombaire et avis cardiologique au moindre doute.
+
 ### Latente
 
 - Sérologie positive, examen normal : elle se découvre lors d'un dépistage. En CeGIDD, 27 % des syphilis de moins d'un an sont latentes [1].
@@ -254,6 +269,9 @@ Dans une série italienne, 26 % des formes symptomatiques étaient atypiques. Le
 - **Conduite** : auscultation, avis cardiologique au moindre doute, examen neurologique complet, et ponction lombaire dans le bilan d'une forme tertiaire [2, 49].
 
 ## Atteintes neurologique, oculaire et auditive | Trois urgences, à tout stade
+
+> [!RESUME]
+> **Baisse de vision, œil rouge, surdité brusque, vertiges, céphalée fébrile, paralysie faciale, déficit ou confusion : urgence le jour même, à tout stade.** Sérologie, avis spécialisé et hospitalisation. Le traitement est intraveineux ; la benzathine ne suffit pas. Une ponction lombaire normale n'écarte pas une atteinte de l'oreille.
 
 > [!ALERTE] **Le jour même** : baisse de vision, œil rouge ou douloureux, corps flottants ; surdité brusque, acouphènes, vertiges ; céphalée fébrile, paralysie faciale, déficit, confusion. Sérologie, avis spécialisé en urgence, hospitalisation. Ne pas se contenter d'une injection de benzathine [5].
 
@@ -285,6 +303,9 @@ Dans une série italienne, 26 % des formes symptomatiques étaient atypiques. Le
 
 ## Diagnostic : voir la bactérie | PCR sur toute lésion ulcérée ou suintante
 
+> [!RESUME]
+> PCR sur tout chancre, toute lésion érosive et, au besoin, une biopsie, avant tout antiseptique et tout antibiotique. Chercher l'herpès sur le même prélèvement, et mpox ou *Chlamydia* selon le contexte. Porter des gants : les lésions sont contagieuses. Biopsier seulement si le diagnostic est incertain.
+
 | Méthode | Où | Performance | Limites |
 |---|---|---|---|
 | **PCR *T. pallidum*** | Fond d'un chancre, lésion érosive, biopsie, placenta | Chancre : sensibilité 78 %, spécificité 95 % environ [57] | Une PCR négative n'écarte pas la syphilis. **Hors nomenclature** en 2025 : prévoir l'accord du laboratoire [15]. Peu utile sur le sang |
@@ -307,6 +328,9 @@ Dans une série italienne, 26 % des formes symptomatiques étaient atypiques. Le
 - Aucun signe spécifique. Papule cuivrée avec anneau de squames blanches (signe de Biett) et vaisseaux en points [61] ; chancre à fond orangé ou rouge-violet et vaisseaux polymorphes, sur cinq cas [62]. Elle ne remplace ni la PCR ni la sérologie.
 
 ## Diagnostic : lire la sérologie | Deux tests, une date, un titre
+
+> [!RESUME]
+> Test tréponémique en premier ; s'il est positif, VDRL ou RPR avec titre, le seul qui suive l'activité. Au tout début du chancre, les deux peuvent être négatifs : répéter. Éruption évocatrice et VDRL « négatif » : demander le test sur sérum dilué. Le test tréponémique reste positif à vie.
 
 ### Les deux familles
 
@@ -363,6 +387,9 @@ Le panel du CNR réunit des sérums de malades déjà diagnostiqués : dans les 
 
 ## Ponction lombaire et bilan | Peu d'indications, pas de bilan systématique
 
+> [!RESUME]
+> Ponction lombaire devant un signe neurologique ou une forme tertiaire ; pas en cas de forme précoce sans signe, VIH ou non. Aucun autre bilan de routine. Chez tous : VIH, gonocoque et *Chlamydia* sur chaque site exposé, hépatites B et C.
+
 ### Ponction lombaire
 
 | Situation | Conduite |
@@ -399,6 +426,9 @@ Le panel du CNR réunit des sérums de malades déjà diagnostiqués : dans les 
 - Voir « Gonococcie », « Infections à Chlamydia trachomatis », « Lymphogranulomatose vénérienne », « Herpès cutanéo-muqueux », « Mpox (variole du singe) ».
 
 ## Diagnostic différentiel | Ulcère, éruption, bouche, cheveux
+
+> [!RESUME]
+> Ulcère : herpès, mpox, lymphogranulomatose vénérienne, aphte, carcinome. Éruption : pityriasis rosé de Gibert, primo-infection par le VIH, toxidermie, psoriasis en gouttes, lichen plan. Bouche et cheveux : langue géographique, pelade, teigne.
 
 ### Devant un ulcère génital, anal ou buccal
 
@@ -438,6 +468,14 @@ Le panel du CNR réunit des sérums de malades déjà diagnostiqués : dans les 
 | **Nouveau-né** | « Dermatoses du nouveau-né et du nourrisson » |
 
 ## Traitement : molécules et doses | La pénicilline, à la dose du stade
+
+> [!RESUME]
+> **Benzathine benzylpénicilline 2,4 MUI, en intramusculaire seulement, jamais dans une veine :**
+>
+> - forme précoce : une injection
+> - forme tardive : une injection par semaine, 3 semaines
+>
+> Contre-indiquée en cas d'allergie à la pénicilline, au soja ou à l'arachide : doxycycline 200 mg/j, 14 ou 28 jours, hors grossesse. Atteinte neurologique, oculaire ou auditive : benzylpénicilline G intraveineuse, 20 MUI par jour, 10 à 14 jours. Pas d'azithromycine. Fièvre et poussée dans les 24 heures : réaction attendue, pas une allergie.
 
 ### Tableau des schémas
 
@@ -539,6 +577,9 @@ Le RCP contre-indique la lidocaïne **avant 12 mois**, en cas de porphyrie, de b
 
 ## Stratégie et suivi | Le titre du VDRL ou du RPR guide tout
 
+> [!RESUME]
+> Traiter le jour même un tableau typique, et noter le titre du VDRL ou du RPR ce jour-là. Contrôle à 3, 6 et 12 mois, dans le même laboratoire. Objectif : titre divisé par 4 à 6-12 mois. Titre multiplié par 4 : nouvelle contamination. Titre bas et stable : cicatrice, ne pas retraiter.
+
 ### Le jour du diagnostic
 
 1. Examiner la peau, la bouche, l'anus, les organes génitaux, les ganglions ; interroger sur la vue, l'audition et les troubles neurologiques.
@@ -575,6 +616,9 @@ Ce rythme est celui de la HAS [5]. L'IUSTI ajoute un contrôle à un mois ; la S
 - **Neurosyphilis** : tests des fonctions cognitives. Nouvelle ponction lombaire seulement si l'évolution est mauvaise, entre 6 semaines et 6 mois [5]. L'IUSTI la conseillait chez tous les malades à LCS anormal [2].
 
 ## Grossesse | Dépister tôt, traiter le jour même, contrôler chaque mois
+
+> [!RESUME]
+> **Pénicilline le jour du diagnostic : sans traitement, l'enfant est atteint dans 60 à 100 % des formes primaires ou secondaires.** Forme précoce : une dose selon la HAS, deux à une semaine d'intervalle selon la SPILF et le CNGOF. Forme tardive : trois. Dépistage au premier examen, puis au troisième trimestre en cas de risque. Contrôle du titre chaque mois.
 
 ### Pourquoi c'est urgent
 
@@ -625,6 +669,9 @@ Ce rythme est celui de la HAS [5]. L'IUSTI ajoute un contrôle à un mois ; la S
 - **Partenaire** : le traiter, sinon la patiente se recontamine. **Une femme enceinte exposée se traite sans attendre la sérologie** [5].
 
 ## Syphilis congénitale | Un nouveau-né souvent sans signe à la naissance
+
+> [!RESUME]
+> La plupart des nouveau-nés atteints n'ont aucun signe : c'est le traitement de la mère qui décide du risque. **Bulles ou desquamation des paumes et des plantes, rhinite traînante, gros foie : sérologies de la mère et de l'enfant le jour même, et pédiatre.** Forme prouvée : benzylpénicilline G intraveineuse.
 
 ### Quand craindre l'infection ? Le dossier de la mère décide
 
@@ -685,6 +732,9 @@ Sources : [2, 7, 89, 90]. À la naissance, la majorité des enfants atteints n'o
 
 ## Partenaires, information, déclaration | Trois mois en arrière, une semaine de protection
 
+> [!RESUME]
+> Partenaire des 3 derniers mois : traiter d'emblée, de préférence. Au-delà : sérologie. Rapports protégés pendant 7 jours après le début du traitement et jusqu'à la cicatrisation du chancre. Donner au patient un relevé daté de ses titres. La maladie n'est pas à signalement obligatoire.
+
 ### Qui prévenir ?
 
 | Stade du cas index | Période à couvrir [5] |
@@ -726,6 +776,9 @@ Sources : [2, 7, 89, 90]. À la naissance, la majorité des enfants atteints n'o
 
 ## Situations particulières | VIH, soignant exposé, greffe, dermatologie
 
+> [!RESUME]
+> VIH : même sérologie, même traitement, même objectif, contrôle plus serré si les CD4 sont bas. Penser à une sérologie avant de conclure à un psoriasis palmoplantaire, un pityriasis rosé atypique, un lichen, une sarcoïdose ou un lymphome cutané. Sujet âgé : chercher une forme ancienne non traitée.
+
 ### Personne vivant avec le VIH
 
 - **Clinique proche de celle des autres malades.** Chancres multiples et chancre persistant au stade secondaire (25 % contre 14 %) sont un peu plus fréquents [94].
@@ -749,6 +802,9 @@ Sources : [2, 7, 89, 90]. À la naissance, la majorité des enfants atteints n'o
 - Chercher une forme ancienne non traitée : auscultation, démarche, pupilles, mémoire. Une cicatrice sérologique de pian est possible chez une personne née en zone tropicale (avis de rédaction).
 
 ## Prévention | Dépister souvent, doxycycline au cas par cas
+
+> [!RESUME]
+> Dépister au moins une fois par an en cas de partenaires multiples, tous les 3 à 6 mois sous PrEP, et après toute autre infection sexuellement transmissible. La doxycycline après un rapport n'est pas recommandée en règle en France ; elle se discute seulement en cas de risque élevé.
 
 ### Qui dépister, à quel rythme ? (ANRS-MIE et CNS, 2025) [6]
 
@@ -777,6 +833,9 @@ Sources : [2, 7, 89, 90]. À la naissance, la majorité des enfants atteints n'o
 - Préservatif, réduction du nombre de partenaires, traitement des partenaires, vaccins contre les hépatites A et B, le mpox et les papillomavirus selon les indications. Aucun vaccin contre la syphilis.
 
 ## À ne pas faire | Les erreurs qui coûtent cher
+
+> [!RESUME]
+> Écarter un chancre parce qu'il fait mal ; se fier à une sérologie négative devant un ulcère récent ; traiter un œil rouge ou une surdité par la benzathine ; injecter en intramusculaire sous anticoagulant ; oublier l'allergie au soja ou à l'arachide ; donner de l'azithromycine ; oublier le partenaire.
 
 | Erreur | Pourquoi | À la place |
 |---|---|---|

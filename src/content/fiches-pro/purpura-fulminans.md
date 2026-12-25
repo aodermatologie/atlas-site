@@ -46,6 +46,14 @@ misAJour: 2026-12-22
 
 ## Conduite immédiate | Étape par étape, du domicile à la réanimation
 
+> [!RESUME]
+> **Signes infectieux et purpura avec au moins un élément nécrotique ou ecchymotique d'au moins 3 mm : ceftriaxone tout de suite, intraveineuse ou intramusculaire, sans attendre de prélèvement, et appel du 15.**
+>
+> - adulte : 1 g
+> - nourrisson et enfant : 50 mg/kg, sans dépasser 1 g
+>
+> Malade entièrement dévêtu, test du verre, masque. À l'hôpital : hémocultures, céphalosporine à dose méningée, réanimation du choc. Pas de ponction lombaire devant un purpura extensif.
+
 L'antibiotique se fait là où le diagnostic est évoqué, par tout médecin, en même temps que l'appel au 15. La HAS en a fait une recommandation forte en 2025, quel que soit l'âge (niveau de certitude faible) [1, 3].
 
 ### Étape 1. Reconnaître, malade entièrement dévêtu
@@ -106,6 +114,9 @@ Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 6 [2].
 - **Divergence avec le Royaume-Uni** : NICE demande aussi une injection avant l'hôpital (ceftriaxone ou benzylpénicilline) si une méningococcie est fortement suspectée, mais à condition de ne pas retarder le transfert [6]. Les textes français placent l'injection en premier.
 
 ## Définition, formes, épidémiologie et terrain | Trois formes, le méningocoque en tête
+
+> [!RESUME]
+> Purpura d'extension rapide qui évolue vers la nécrose, par thrombose de la microcirculation. Trois formes : infectieuse aiguë, la plus fréquente (chez l'adulte, méningocoque 63,7 %, pneumocoque 21,9 %) ; post-infectieuse de l'enfant, surtout après une varicelle ; néonatale. Le méningocoque frappe le plus souvent sans terrain, le pneumocoque surtout les malades sans rate fonctionnelle.
 
 Le purpura fulminans est un syndrome : des lésions purpuriques d'extension rapide évoluent vers la nécrose cutanée, avec une thrombose de la microcirculation et une consommation des facteurs de coagulation. Il survient dans trois contextes : infection aiguë, suites d'une infection virale, période néonatale [25-27].
 
@@ -168,6 +179,9 @@ Source du tableau : [10].
 
 ## Physiopathologie | Endothélium lésé, protéine C effondrée, microthromboses
 
+> [!RESUME]
+> Les trois formes aboutissent à la thrombose des petits vaisseaux du derme, par défaillance du système protéine C-protéine S : consommation dans le sepsis, auto-anticorps après une virose, déficit constitutionnel chez le nouveau-né. La lésion purpurique contient la bactérie, d'où l'intérêt de la biopsie.
+
 Les trois formes aboutissent au même résultat, la thrombose des petits vaisseaux du derme, par une défaillance du système protéine C-protéine S : consommation et défaut d'activation dans le sepsis, auto-anticorps après une virose, déficit constitutionnel chez le nouveau-né [13, 27, 32].
 
 ### Forme infectieuse aiguë
@@ -193,6 +207,9 @@ Les trois formes aboutissent au même résultat, la thrombose des petits vaissea
 La biopsie montre une thrombose des microvaisseaux du derme, puis une hémorragie périvasculaire et une nécrose, avec peu d'inflammation [27]. Elle sert surtout à identifier la bactérie ; son résultat n'est jamais attendu pour traiter.
 
 ## Clinique | Prodromes trompeurs, puis purpura extensif et choc
+
+> [!RESUME]
+> Le début est banal, comme une virose. Chez l'enfant, douleurs des jambes et mains et pieds froids précèdent le purpura ; la mort peut survenir en 24 heures. Puis taches ecchymotiques ou nécrotiques, douloureuses, qui s'étendent et confluent, et choc. La raideur de nuque manque souvent. Sur peau foncée, examiner les conjonctives.
 
 La fenêtre de diagnostic est étroite : chez l'enfant, les signes restent banals pendant 4 à 6 heures et la mort peut survenir en 24 heures [36].
 
@@ -251,6 +268,9 @@ Source du tableau : [28].
 
 ## Diagnostic | Clinique d'abord, bactérie ensuite
 
+> [!RESUME]
+> Clinique : le traitement précède tout examen. Tout purpura fébrile justifie une hospitalisation en urgence, même si le critère n'est pas rempli. Pour identifier la bactérie : hémocultures, biopsie d'une lésion purpurique, PCR. Protéines C et S en urgence chez le nouveau-né et chez l'enfant.
+
 Le diagnostic est clinique et le traitement précède tout examen. Les examens servent à identifier la bactérie, à mesurer les défaillances et à reconnaître les formes non infectieuses [4].
 
 ### Purpura fébrile : que faire si le critère n'est pas rempli ?
@@ -302,6 +322,9 @@ Toute souche, ou tout extrait d'ADN positif, est adressée au Centre national de
 
 ## Gravité et pronostic | Quatre malades sur dix meurent en réanimation
 
+> [!RESUME]
+> Quatre malades sur dix meurent en réanimation (41,2 % des adultes), surtout par choc réfractaire, dans les 24 à 48 heures. Le pneumocoque expose davantage à l'amputation.
+
 La mort survient surtout par choc réfractaire, dans les 24 à 48 heures suivant l'admission [4].
 
 | Élément | Résultat | Source |
@@ -314,6 +337,9 @@ La mort survient surtout par choc réfractaire, dans les 24 à 48 heures suivant
 | Raideur de nuque | Associée à un risque de décès plus faible | [8] |
 
 ## Traitement hospitalier | Antibiotique à dose méningée et réanimation du choc
+
+> [!RESUME]
+> Céfotaxime ou ceftriaxone à dose méningée, et réanimation du choc septique. Hydrocortisone à faible dose à discuter si le choc résiste aux vasopresseurs. Plasma et plaquettes en cas de saignement ou de geste invasif, pas à titre prophylactique. Aucun traitement de la coagulation n'a réduit la mortalité ni les amputations dans la forme infectieuse.
 
 Le traitement repose sur l'antibiotique et la réanimation, comme pour tout choc septique [4]. Aucun traitement adjuvant de la coagulation n'a démontré qu'il réduit la mortalité ou les amputations dans la forme infectieuse.
 
@@ -366,6 +392,9 @@ Les AMM des concentrés de protéine C portent sur le déficit congénital sév�
 
 ## Prise en charge cutanée et chirurgicale | Sauver la longueur des membres, sans précipiter
 
+> [!RESUME]
+> Deux temps. En urgence : examiner les membres plusieurs fois par jour à la recherche d'un syndrome des loges. Plus tard : attendre une délimitation nette des nécroses, entre 10 jours et 3 semaines, avant de débrider ou d'amputer, en préservant la longueur osseuse. Couverture par greffe de peau le plus souvent. Discuter un centre de brûlés.
+
 La chirurgie suit deux temps : en urgence, la recherche d'un syndrome des loges ; plus tard, le débridement, les amputations et la couverture, une fois les nécroses délimitées [11]. Le niveau de preuve est celui de petites séries rétrospectives.
 
 ### Phase aiguë
@@ -395,6 +424,9 @@ La chirurgie suit deux temps : en urgence, la recherche d'un syndrome des loges 
 - Aucun seuil de surface cutanée propre au purpura fulminans n'a été retrouvé dans une recommandation française.
 
 ## Formes post-infectieuse et néonatale | Remplacer la protéine manquante, anticoaguler
+
+> [!RESUME]
+> **Enfant, varicelle ou virose dans les 15 jours, nécroses bien limitées des membres inférieurs : déficit acquis en protéine S.** Plasma frais congelé et héparine dès le prélèvement fait. Nouveau-né, purpura nécrotique dans les premiers jours : doser protéines C et S, puis concentré de protéine C, ou plasma en l'attendant. Tout retard augmente le risque d'amputation et de cécité.
 
 Dans ces deux formes, le traitement vise la thrombose. Chaque heure compte tant que la lésion est réversible [27].
 
@@ -432,6 +464,9 @@ La varicelle et ses autres complications sont traitées dans la fiche Varicelle.
 
 ## Séquelles et suivi | Cicatrices, croissance, audition, psychisme
 
+> [!RESUME]
+> Cicatrices, amputation, arrêt de croissance d'un cartilage, nécrose de la tête fémorale, surdité. Chez l'enfant, les séquelles orthopédiques apparaissent en moyenne 2 ans après l'épisode : le suivi dure jusqu'à la fin de la croissance. Audiogramme dans les 4 semaines suivant le rétablissement.
+
 Chez l'enfant, les séquelles orthopédiques apparaissent en moyenne 2 ans après l'épisode : le suivi dure jusqu'à la fin de la croissance [54].
 
 | Séquelle | Fréquence | Suivi |
@@ -448,6 +483,9 @@ Chez l'enfant, les séquelles orthopédiques apparaissent en moyenne 2 ans aprè
 
 ## Enquête étiologique | Complément, rate, protéines C et S
 
+> [!RESUME]
+> Dès le premier épisode : le résultat change la vaccination, l'antibioprophylaxie et la conduite devant une nouvelle fièvre. Méningocoque : déficit en complément. Pneumocoque : rate et déficit immunitaire. Nouveau-né, ou enfant sans bactérie : protéines C et S. Doser à nouveau à distance, car la phase aiguë fausse les résultats.
+
 Un purpura fulminans impose de chercher un terrain, dès le premier épisode : le résultat change la vaccination, l'antibioprophylaxie et la conduite à tenir devant une nouvelle fièvre.
 
 | Situation | À chercher | Source |
@@ -463,6 +501,9 @@ Un purpura fulminans impose de chercher un terrain, dès le premier épisode : l
 - **Calendrier** : doser à nouveau le complément et les protéines C et S à distance de l'épisode, car la consommation de la phase aiguë fausse les résultats [14]. Le bilan de thrombophilie complet est décrit dans la fiche Thrombophilies.
 
 ## Isolement, déclaration et contacts | Agir dans les 24 à 48 heures
+
+> [!RESUME]
+> Le jour même : précautions « gouttelettes » pendant 24 heures d'antibiotique, signalement téléphonique à l'ARS même sans bactérie identifiée, rifampicine 2 jours pour les contacts proches (même toit, partenaire, section de crèche), au mieux dans les 24 à 48 heures. Soignants : seulement après bouche-à-bouche, intubation ou aspiration trachéale sans masque.
 
 Le risque de cas secondaire justifie trois actions le jour même : isoler, signaler, traiter les contacts proches [2].
 
@@ -501,6 +542,9 @@ Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 8-2 [2]. Le 
 
 ## Vaccination | Calendrier 2026 et personnes à risque
 
+> [!RESUME]
+> Depuis 2026, les vaccins contre les méningocoques ACWY et B sont obligatoires pour tous les enfants nés à partir du 1er janvier 2023. ACWY est aussi recommandé de 11 à 14 ans, avec rattrapage de 15 à 24 ans. Vacciner les personnes à risque : déficit en complément ou traitement anti-complément, asplénie. Un malade vacciné reste traité comme un cas suspect.
+
 Depuis 2026, les vaccins contre les méningocoques ACWY et B sont obligatoires pour tous les enfants nés à partir du 1er janvier 2023 [60].
 
 | Âge | Méningocoques ACWY | Méningocoque B |
@@ -526,6 +570,9 @@ Source du tableau : [60].
 
 ## Stratégie d'ensemble | Qui fait quoi, et quand
 
+> [!RESUME]
+> Minutes : ceftriaxone et 15. Première heure : réanimation. 24 heures : signalement, contacts, surveillance des loges. De 10 jours à 4 semaines : débridement, amputation, greffes. À distance : complément, rate, vaccins, suivi orthopédique et psychologique.
+
 | Délai | Forme infectieuse aiguë | Forme post-infectieuse | Forme néonatale |
 |---|---|---|---|
 | **Minutes** | Ceftriaxone IV ou IM, appel au 15 | Ceftriaxone si le doute persiste, appel au 15 | Appel au 15 ou au pédiatre de garde ; antibiotique du sepsis néonatal |
@@ -538,6 +585,9 @@ Synthèse des sections précédentes : [1, 3, 11, 13, 15].
 
 ## Situations particulières | Nourrisson, femme enceinte, sujet âgé, voyageur
 
+> [!RESUME]
+> Nourrisson de moins de 6 mois : trop jeune pour être protégé par la vaccination. Femme enceinte : même urgence. Sujet âgé : ne pas prendre le purpura pour un purpura sénile. Asplénie : après une morsure ou un léchage par un chien, penser à *Capnocytophaga*. Sous inhibiteur de C5, toute fièvre est une urgence, même chez un malade vacciné.
+
 - **Nourrisson de moins de 6 mois** : trop jeune pour être protégé par la vaccination ; 20 des 28 IIM W ou Y du nourrisson en 2025 sont survenues avant 6 mois [10].
 - **Femme enceinte** : l'urgence est la même. En prophylaxie, rifampicine, ceftriaxone et ciprofloxacine sont utilisables ; si la rifampicine est prise dans les 3 à 4 jours précédant l'accouchement, donner au nouveau-né 0,5 à 1 mg de vitamine K1 par voie injectable [2].
 - **Sujet âgé** : les IIM W et Y augmentent ; la létalité des IIM atteint 33 % à partir de 80 ans [10]. Le purpura peut être pris pour un purpura sénile ; la fièvre et l'extension doivent alerter (avis d'expert).
@@ -546,6 +596,9 @@ Synthèse des sections précédentes : [1, 3, 11, 13, 15].
 - **Voyageur** : vaccin ACWY avant le pèlerinage à La Mecque et avant un séjour en contact étroit avec la population dans la ceinture africaine de la méningite [33]. Des cas de sérogroupe W ont été importés d'Arabie saoudite en 2024 et 2025 [10].
 
 ## Éducation et prévention | Apprendre le test du verre
+
+> [!RESUME]
+> À dire à tous les parents : devant une fièvre, regarder toute la peau et appuyer un verre sur les taches. Autres signes d'appel : douleurs des jambes, mains et pieds froids, teint gris ou marbré, somnolence, enfant « pas comme d'habitude ». Une éruption peut apparaître dans les heures qui suivent la consultation : faire recontrôler la peau.
 
 - **À dire à tous les parents** : devant une fièvre, regarder toute la peau et appuyer un verre sur les taches. Une tache qui ne s'efface pas impose d'appeler le 15 tout de suite [2, 16].
 - **Autres signes d'appel** : douleurs des jambes, mains et pieds froids, teint gris ou marbré, somnolence, enfant « pas comme d'habitude » [6, 36].

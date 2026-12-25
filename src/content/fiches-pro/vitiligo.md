@@ -24,6 +24,9 @@ misAJour: 2026-12-15
 
 ## Définition, épidémiologie, histoire naturelle
 
+> [!RESUME]
+> Dépigmentation acquise et chronique, par perte des mélanocytes, qui débute avant 30 ans dans près de 70 % des cas. Deux formes à distinguer d'emblée : non segmentaire, bilatérale, imprévisible, par poussées ; segmentaire, d'un seul côté, qui s'étend pendant 6 à 24 mois puis s'arrête. Ni contagieux, ni dangereux pour l'espérance de vie.
+
 Le vitiligo est une dépigmentation acquise et chronique, faite de macules blanc lait liées à la perte des mélanocytes fonctionnels de l'épiderme, parfois aussi des follicules pileux [1, 6]. C'est la plus fréquente des hypomélanoses acquises [6].
 
 La classification consensuelle (Bordeaux 2012, révisée par la Vitiligo Task Force en 2023) distingue trois catégories [6, 7] :
@@ -61,6 +64,9 @@ Le qualificatif « auto-immun » n'est plus utilisé comme catégorie, car toute
 
 ## Physiopathologie
 
+> [!RESUME]
+> Des lymphocytes T CD8+ détruisent les mélanocytes, sur un terrain génétique, après un stress cellulaire. L'interféron γ entretient l'attaque par la voie JAK-STAT, d'où l'effet des inhibiteurs de JAK. Frottements répétés, traumatismes et produits phénoliques peuvent déclencher des lésions ; les anti-PD-1 donnent des dépigmentations du même aspect.
+
 Le vitiligo résulte d'une destruction auto-immune des mélanocytes par des lymphocytes T CD8+ spécifiques. Cette destruction survient sur un terrain génétique polygénique, après un stress mélanocytaire qui active l'immunité innée [1].
 
 ### Génétique
@@ -92,6 +98,9 @@ Le vitiligo résulte d'une destruction auto-immune des mélanocytes par des lymp
 Le mécanisme de la distribution segmentaire reste discuté. Une inflammation a été mise en évidence dans certains vitiligos segmentaires débutants, ce qui suggère une composante immunitaire commune aux deux formes [6].
 
 ## Clinique
+
+> [!RESUME]
+> Macules blanc lait, bien limitées, asymptomatiques, souvent bilatérales : visage, mains, pieds, zones de frottement. **Signes d'activité : phénomène de Koebner, confettis, bords flous.** De nombreuses nouvelles taches en 3 mois définissent le vitiligo rapidement progressif. Des poils blancs dans la macule annoncent une mauvaise réponse au traitement.
 
 La lésion élémentaire est une macule achromique blanc lait, bien limitée, asymptomatique, de quelques millimètres à plusieurs centimètres. Dans la forme non segmentaire, les macules sont souvent bilatérales et tendent à la symétrie [6].
 
@@ -192,6 +201,9 @@ La lésion élémentaire est une macule achromique blanc lait, bien limitée, as
 <!-- Photo à insérer : leucotrichie – mèche de poils blancs au sein d'une plaque de vitiligo du cuir chevelu ou des sourcils. -->
 ## Diagnostic
 
+> [!RESUME]
+> Clinique, confirmé à la lampe de Wood ; biopsie seulement en cas de doute. TSH et anticorps anti-TPO à tous, adultes et enfants. Une tache hypochrome plutôt que blanche, squameuse, infiltrée ou anesthésique fait chercher un autre diagnostic : pityriasis versicolor, mycosis fongoïde, lèpre. Sous anti-PD-1 ou après un mélanome, penser à la leucodermie associée.
+
 Le diagnostic est clinique, confirmé par la lampe de Wood, qui distingue la peau dépigmentée de la peau hypopigmentée. La biopsie est réservée aux doutes diagnostiques [1, 7].
 
 ### Critères diagnostiques
@@ -268,6 +280,9 @@ Sous UVB, l'apparition d'une pigmentation périfolliculaire en dermoscopie préd
 
 ## Évaluation de la sévérité et de l'activité
 
+> [!RESUME]
+> Trois mesures : l'étendue (VASI), l'activité (signes cliniques et comparaison de photographies) et le retentissement sur la qualité de vie. Elles servent à fixer l'objectif avec le patient : arrêter la dépigmentation, repigmenter, puis maintenir.
+
 L'évaluation combine l'étendue (VASI, VES), l'activité (VSAS, comparaison de photographies) et le retentissement (qualité de vie, visibilité perçue). Elle sert à fixer l'objectif thérapeutique en décision partagée [7].
 
 | Outil | Ce qu'il mesure | Modalités et seuils | Usage |
@@ -290,6 +305,9 @@ L'évaluation combine l'étendue (VASI, VES), l'activité (VSAS, comparaison de 
 
 ## Complications et comorbidités
 
+> [!RESUME]
+> Au premier rang, les maladies thyroïdiennes auto-immunes, puis d'autres maladies auto-immunes comme la pelade. La dépression touche un patient sur quatre : la chercher à chaque consultation. Demander aussi une sécheresse oculaire et une baisse d'audition. Les zones dépigmentées prennent des coups de soleil.
+
 Les comorbidités principales sont les maladies auto-immunes, au premier rang thyroïdiennes, et le retentissement psychologique. Une sécheresse oculaire, une hypoacousie et des coups de soleil sur peau dépigmentée sont aussi à rechercher.
 
 | Comorbidité | Risque ou fréquence | Conduite |
@@ -308,6 +326,9 @@ Les comorbidités principales sont les maladies auto-immunes, au premier rang th
 Dans la cohorte italienne, le risque de cancer cutané était nettement plus élevé chez les patients ayant reçu une photothérapie que chez les autres patients atteints de vitiligo [55].
 
 ## Traitements locaux et procédures
+
+> [!RESUME]
+> Forme limitée : dermocorticoïde fort ou très fort une fois par jour, sauf paupières et plis ; tacrolimus 0,1 % deux fois par jour au visage et dans les plis (prescription compassionnelle). Ruxolitinib crème : forme non segmentaire touchant le visage, dès 12 ans. Forme étendue ou évolutive : UVB à spectre étroit, 2 à 3 séances par semaine. Greffes : lésions stables depuis au moins 12 mois.
 
 Les topiques (dermocorticoïdes, tacrolimus, ruxolitinib) traitent les formes limitées. La photothérapie UVB s'y ajoute ou les remplace dans les formes étendues ou évolutives. La chirurgie est réservée aux formes stables, la dépigmentation aux formes très étendues ; le camouflage est utile à tous les stades.
 
@@ -422,6 +443,9 @@ Les topiques (dermocorticoïdes, tacrolimus, ruxolitinib) traitent les formes li
 
 ## Traitements systémiques
 
+> [!RESUME]
+> Minipulses de corticoïdes, 2 jours consécutifs par semaine pendant 3 mois (6 au maximum), pour stopper un vitiligo rapidement progressif : ils arrêtent l'activité, mais repigment peu. L'upadacitinib a une AMM européenne depuis juillet 2026, dès 12 ans, sans remboursement en France dans cette indication ; il est contre-indiqué pendant la grossesse. Aucune biothérapie n'est recommandée.
+
 Les minipulses de corticoïdes oraux visent à stopper un vitiligo rapidement progressif. L'upadacitinib est le premier traitement systémique autorisé dans l'Union européenne (juillet 2026). Les autres immunosuppresseurs reposent sur des preuves faibles.
 
 ### Corticothérapie orale en minipulses
@@ -466,6 +490,9 @@ Les minipulses de corticoïdes oraux visent à stopper un vitiligo rapidement pr
 
 ## Stratégie thérapeutique et suivi
 
+> [!RESUME]
+> Topiques si la forme est limitée, UVB si elle s'étend, minipulses et UVB si elle progresse vite, greffes si elle est segmentaire ou localisée et stable. Réévaluer tous les 3 à 6 mois avec photographies. Après repigmentation, entretien par tacrolimus deux fois par semaine pendant au moins 6 mois : sans lui, les rechutes sont fréquentes.
+
 Le choix dépend de la forme (non segmentaire ou segmentaire), de l'activité, de l'étendue, de la localisation et de l'objectif du patient, fixé en décision partagée. Une simple surveillance est acceptable si le patient la souhaite [7].
 
 | Situation | Première intention | Alternatives |
@@ -505,6 +532,9 @@ Le choix dépend de la forme (non segmentaire ou segmentaire), de l'activité, d
 - **Retentissement** : qualité de vie et détresse psychologique à chaque visite [9].
 
 ## Situations particulières
+
+> [!RESUME]
+> Enfant : traiter tôt ; ruxolitinib crème et upadacitinib à partir de 12 ans seulement. Grossesse et allaitement : dermocorticoïdes sur des surfaces limitées et UVB à spectre étroit possibles ; ni ruxolitinib, ni upadacitinib, ni PUVA. À partir de 65 ans, inhibiteur de JAK oral seulement sans alternative.
 
 ### Enfant
 
@@ -547,6 +577,9 @@ Le choix dépend de la forme (non segmentaire ou segmentaire), de l'activité, d
 Avant un inhibiteur de JAK oral, le calendrier vaccinal est à mettre à jour, dont le zona. Les vaccins vivants atténués sont contre-indiqués pendant le traitement et juste avant [48].
 
 ## Éducation thérapeutique et prévention
+
+> [!RESUME]
+> Expliquer que la maladie n'est pas contagieuse, que des traitements existent et que la repigmentation demande des mois. Éviter les frottements et les traumatismes, protéger les taches du soleil (SPF 50), proposer le camouflage et un soutien psychologique, orienter vers une association de patients.
 
 L'éducation porte sur la nature de la maladie, les objectifs réalistes et les délais des traitements, la prévention du Koebner et des coups de soleil, le camouflage et le soutien psychologique.
 

@@ -46,6 +46,9 @@ misAJour: 2026-12-21
 
 ## Définition, épidémiologie, histoire naturelle | Fréquent, en hausse, guérissable s'il est mince
 
+> [!RESUME]
+> Tumeur maligne des mélanocytes, surtout cutanée, parfois de l'œil ou des muqueuses, et parfois achromique. Près de 17 900 nouveaux cas en France en 2023, en forte hausse. Survie nette à 5 ans de 89 % chez l'homme et de 93 % chez la femme. Le pronostic du primitif tient à l'épaisseur de Breslow, à l'ulcération et à l'index mitotique.
+
 Le mélanome est une tumeur maligne développée aux dépens des mélanocytes. Il naît surtout de la peau, mais aussi de l'œil (uvée, conjonctive), des méninges et des muqueuses ; il est le plus souvent pigmenté, parfois achromique [5]. Il représente 90 % des décès par tumeur cutanée, alors que plus de 85 % des mélanomes ne métastasent pas [5]. Environ 90 % sont diagnostiqués au stade de tumeur primitive sans métastase décelable [5].
 
 ### Fréquence
@@ -74,6 +77,9 @@ Le mélanome est une tumeur maligne développée aux dépens des mélanocytes. I
 - **Stade métastatique** : avec l'association nivolumab-ipilimumab, la médiane de survie globale atteint 71,9 mois dans CheckMate 067, et 37 % des patients étaient vivants à 10 ans [15].
 
 ## Physiopathologie et facteurs de risque | Ultraviolets, nævus, phénotype et gènes
+
+> [!RESUME]
+> Surtout un cancer des ultraviolets, solaires ou de cabine. Le risque monte avec le nombre de nævus, les nævus atypiques, la peau claire, les cheveux roux et les antécédents familiaux ; *CDKN2A* est le principal gène des formes familiales. *BRAF* est muté dans 40 à 50 % des mélanomes cutanés : c'est la cible des thérapies ciblées.
 
 Le mélanome cutané est surtout un cancer des ultraviolets : environ 95 % des mélanomes seraient dus à l'exposition UV dans les populations à peau claire [5]. En France, le CIRC attribuait en 2015 aux UV solaires 83,5 % des mélanomes cutanés après 30 ans (près de 10 340 cas) et aux UV artificiels 3,1 % (plus de 380 cas) [1].
 
@@ -121,6 +127,9 @@ Source du tableau : [5, 24]. Le terme de **mélanocytome** désigne les tumeurs 
 
 ## Clinique | ABCDE, vilain petit canard et règle EFG
 
+> [!RESUME]
+> Examiner toute la peau avec trois approches : l'ABCDE, le « vilain petit canard » et la règle EFG du mélanome nodulaire (surélevé, ferme, qui grossit). La forme à extension superficielle est la plus fréquente (41 %). Sur peau foncée, inspecter toujours les plantes, les paumes et les ongles.
+
 Le diagnostic clinique repose sur trois approches complémentaires : l'examen de tout le tégument à la recherche d'une lésion qui remplit les critères ABCDE, la recherche du « vilain petit canard » (la lésion qui ne ressemble pas aux autres nævus du patient) et l'analyse de l'évolution des lésions lorsqu'une documentation antérieure existe [5].
 
 - **ABCDE** : Asymétrie, Bords irréguliers, Couleur hétérogène, Diamètre supérieur à 5 mm (EADO) ; le E (Évolution) rappelle que le mélanome grandit et change presque toujours de forme ou de couleur [5]. L'ESMO lit le D comme « dynamique » (évolution de la couleur, du relief ou de la taille) [8].
@@ -159,6 +168,9 @@ Fréquences et descriptions : [5]. Les sous-types clinico-pathologiques ne font 
 
 ## Dermoscopie et imagerie non invasive | Un examen à faire sur toutes les lésions
 
+> [!RESUME]
+> À faire sur toutes les lésions, pigmentées ou non, et pas seulement sur celles qui paraissent suspectes. Signes d'alerte : asymétrie, réseau atypique, points ou globules irréguliers, stries ; formes achromiques : vaisseaux polymorphes et lignes blanches brillantes. Photographies et dermoscopie numérique séquentielle pour les sujets à haut risque.
+
 La dermoscopie doit être utilisée pour examiner toutes les lésions pigmentées et non pigmentées, et non seulement celles qui paraissent suspectes à l'œil nu (recommandation EADO de grade A, niveau de preuve 1b) [5]. L'ESMO la recommande lorsqu'elle est pratiquée par un médecin expérimenté [II, A] [8]. Si la dermoscopie n'est pas disponible et que la suspicion clinique est forte, l'exérèse ne doit pas être retardée [5].
 
 - **Performance** : dans la revue Cochrane (104 publications, 42 788 lésions), la dermoscopie ajoutée à l'examen visuel en consultation est plus performante que l'examen visuel seul (rapport des odds ratios diagnostiques 4,7). À spécificité fixée à 80 %, la sensibilité passe de 76 % à 92 % [6]. Une méta-analyse de 22 études citée par l'EADO retrouve, chez les experts, une sensibilité de 89 % et une spécificité de 79 % [5]. Les données en soins primaires sont limitées [6].
@@ -183,6 +195,9 @@ La dermoscopie doit être utilisée pour examiner toutes les lésions pigmentée
 Source du tableau : [5]. L'ESMO juge les données insuffisantes pour recommander largement les outils d'aide au diagnostic assistés par ordinateur [8].
 
 ## Diagnostic | Exérèse complète et compte rendu histologique standardisé
+
+> [!RESUME]
+> Toute suspicion impose une exérèse complète avec une marge étroite de 1 à 3 mm ; la biopsie partielle se réserve aux grandes lésions, notamment le lentigo malin. Le compte rendu donne l'épaisseur de Breslow, l'ulcération, l'index mitotique, les microsatellites et les marges. *BRAF* se recherche aux stades III et IV.
 
 Toute suspicion clinique de mélanome doit être confirmée par l'histologie (accord professionnel EADO) [5].
 
@@ -248,6 +263,9 @@ Liste des diagnostics différentiels selon l'EADO [5]. En cas de doute après de
 > [!ALERTE] Toute lésion surélevée, ferme et qui grossit (règle EFG), toute lésion qui change, toute pigmentation unguéale ou acrale irrégulière et toute lésion pigmentée muqueuse doivent faire l'objet d'une exérèse ou d'une biopsie rapide pour examen histologique [5, 8].
 
 ## Classification AJCC et pronostic | 8e édition, toujours en vigueur en 2026
+
+> [!RESUME]
+> La 8e édition reste en vigueur en 2026 : épaisseur et ulcération (T), ganglions et métastases en transit (N), siège des métastases et LDH (M). Survie spécifique à 10 ans : 98 % au stade IA, 75 % au stade IIC. Les stades II et III se chevauchent en pronostic.
 
 La stadification se fait selon la 8e édition de l'AJCC (2017) [26], recommandée par l'EADO (accord professionnel, consensus 100 %) et l'ESMO [II, A] [5, 8]. Pour les cas diagnostiqués en 2026, l'AJCC n'a pas publié de « version 9 » pour le mélanome cutané, uvéal, conjonctival ou muqueux de la tête et du cou : la 8e édition reste en vigueur [9].
 
@@ -315,6 +333,9 @@ Tableaux T, N, M et stades : [5, 26].
 
 ## Bilan d'extension initial | Proportionné au stade
 
+> [!RESUME]
+> Examen clinique complet à tous les stades : peau, muqueuses, aires ganglionnaires. Aucun examen complémentaire pour un pT1a ; échographie ganglionnaire dès le pT1b ; scanner ou TEP-TDM et IRM cérébrale aux stades III et IV, à envisager dès le stade IIB. Pas de biologie systématique, sauf la LDH au stade IV.
+
 L'examen clinique complet (tout le tégument, les muqueuses accessibles, les aires ganglionnaires, la recherche de satellites, de métastases en transit et d'un second mélanome) est indispensable à tous les stades [5].
 
 | Stade | EADO 2024 et ESMO 2025 | SFD 2016 (stades I-III) |
@@ -334,6 +355,9 @@ Sources de la colonne SFD : [10]. Précisions :
 - La SFD (2016) prévoit des examens plus étendus lorsqu'un ganglion sentinelle ou un traitement adjuvant est envisagé [10]. Ces recommandations françaises, antérieures à l'arrivée de l'adjuvant aux stades IIB-IIC, sont plus restrictives que l'ESMO 2025, qui recommande une IRM cérébrale dès le stade IIB.
 
 ## Chirurgie | Reprise à marges adaptées, ganglion sentinelle, plus de curage
+
+> [!RESUME]
+> Le seul traitement curatif du mélanome localisé. Marge de reprise : 0,5 cm in situ, 1 cm jusqu'à 1 mm d'épaisseur, 1 à 2 cm jusqu'à 2 mm, 2 cm au-delà, jamais plus. Ganglion sentinelle recommandé au-delà de 1 mm, à discuter pour un pT1b ; s'il est positif, plus de curage systématique. **Jamais de laser ni de cryothérapie si un mélanome n'est pas exclu.**
 
 La chirurgie est le seul traitement curatif du mélanome localisé. Si un mélanome ne peut être exclu, aucun traitement destructeur « à l'aveugle » (laser, cryothérapie, topiques) ne doit être utilisé (EADO, consensus 100 %) [7]. Les patients de stade IIB à IV doivent être discutés en réunion de concertation pluridisciplinaire (RCP) (EADO) [7] ; en France, le passage en RCP de tous les dossiers de mélanome est prévu par le Plan cancer [10].
 
@@ -387,6 +411,9 @@ Sources : [5, 7, 8, 11]. Conditions de qualité (ESMO) : centres expérimentés,
 
 ## Traitements adjuvants et néoadjuvants | Anti-PD-1 ou anti-BRAF-MEK pendant un an
 
+> [!RESUME]
+> Pendant 12 mois : anti-PD-1, à envisager dès le stade IIB, ou dabrafénib-tramétinib au stade III si *BRAF* est muté. Ils réduisent les rechutes, sans gain de survie globale démontré pour les anti-PD-1. Stade III avec adénopathie clinique : l'immunothérapie avant la chirurgie est devenue le standard européen, mais sans AMM.
+
 Le traitement adjuvant réduit le risque de rechute après exérèse complète, mais aucun anti-PD-1 n'a encore démontré de bénéfice de survie globale en adjuvant ; la décision se prend en RCP et avec le patient, en mettant en balance le bénéfice en survie sans rechute et le risque de toxicités immunologiques [8]. L'interféron alpha n'est plus proposé en routine [29]. Les toxicités des inhibiteurs de points de contrôle et des thérapies ciblées sont détaillées dans les fiches **Immunothérapie** et **Thérapies ciblées**.
 
 ### Essais adjuvants
@@ -434,6 +461,9 @@ Pour un stade III résécable avec atteinte ganglionnaire cliniquement ou radiol
 - Autres options étudiées : daromun intralésionnel (essai PIVOTAL) pour les stades III avec métastases cutanées, T-VEC néoadjuvant ; données insuffisantes pour un usage courant [8].
 
 ## Mélanome non résécable ou métastatique | Immunothérapie d'abord, thérapie ciblée si BRAF muté
+
+> [!RESUME]
+> Immunothérapie d'abord, que *BRAF* soit muté ou non : nivolumab et ipilimumab de préférence, sinon anti-PD-1 seul, ou nivolumab-relatlimab si PD-L1 < 1 %. Anti-BRAF et anti-MEK si *BRAF* V600 est muté, surtout après échec ou contre-indication de l'immunothérapie. Pas d'arrêt d'une thérapie ciblée hors progression.
 
 Au stade III non résécable ou IV, le choix tient compte du statut *BRAF*, de l'expression de PD-L1, des traitements (néo)adjuvants reçus et du délai de la rechute, du caractère résécable, de l'état général, de la masse tumorale et des métastases cérébrales ; l'inclusion dans un essai est préférée chaque fois que possible [V, A] [8]. Tout patient doit être discuté en RCP [7].
 
@@ -483,6 +513,9 @@ L'EADO cite aussi les TIL parmi les options après échec d'un anti-PD-1 seul (g
 
 ## Radiothérapie et traitements locaux | Contrôle local, sans gain de survie démontré
 
+> [!RESUME]
+> Ils contrôlent la maladie localement, sans gain de survie démontré. La radiothérapie adjuvante de routine n'est pas recommandée ; elle se discute pour un lentigo malin à marges insuffisantes ou des métastases symptomatiques. Métastases en transit : T-VEC, perfusion de membre isolé, électrochimiothérapie.
+
 ### Radiothérapie
 
 | Indication | Position |
@@ -503,6 +536,9 @@ L'EADO cite aussi les TIL parmi les options après échec d'un anti-PD-1 seul (g
 
 ## Métastases cérébrales | Nivolumab-ipilimumab d'emblée, stéréotaxie, plus d'encéphale in toto
 
+> [!RESUME]
+> Plus de 20 % des patients en ont au diagnostic d'une maladie non résécable. Sans symptôme : nivolumab et ipilimumab en première ligne. Radiochirurgie stéréotaxique à évaluer pour tout patient. La radiothérapie de l'encéphale in toto ne doit plus être recommandée.
+
 Plus de 20 % des patients ont des métastases du système nerveux central au diagnostic d'une maladie non résécable [8]. La décision, en RCP de centre de référence, dépend du nombre, de la taille, du siège et de l'œdème des métastases, des symptômes, de la corticothérapie et de la maladie extracrânienne [8].
 
 | Situation | Traitement | Données |
@@ -518,6 +554,9 @@ Plus de 20 % des patients ont des métastases du système nerveux central au dia
 - L'association nivolumab-relatlimab n'est pas retenue par la HAS en présence de métastases cérébrales actives [16].
 
 ## Stratégie thérapeutique et suivi | Par stade, puis surveillance de 10 ans au moins
+
+> [!RESUME]
+> Le stade décide : reprise à marges adaptées, puis ganglion sentinelle, adjuvant ou traitement systémique. À chaque consultation : symptômes, cicatrice, aires ganglionnaires et toute la peau, à la recherche d'une récidive ou d'un second mélanome. Échographie ganglionnaire dès le stade IB ; aucune imagerie systématique après la 3e année.
 
 ### Stratégie par stade
 
@@ -568,6 +607,9 @@ Proposition de calendrier de l'EADO 2024 (tableau 8), à adapter au risque indiv
 
 ## Mélanomes muqueux | Rares, diagnostiqués tard, moins sensibles à l'immunothérapie
 
+> [!RESUME]
+> Rares (0,8 à 3,7 % des mélanomes) et diagnostiqués tard : fosses nasales et sinus, cavité buccale, région anorectale, vulve, vagin. Saignement, masse, obstruction ou lésion pigmentée doivent alerter. Chirurgie à marges saines ; récidives locales fréquentes. *BRAF* y est moins souvent muté, *KIT* davantage, et l'immunothérapie moins efficace.
+
 Les mélanomes muqueux représentent 0,8 à 3,7 % des mélanomes chez les sujets à peau blanche ; leur incidence est stable, plus élevée chez la femme (2,8 contre 1,5 par million) ; plus de 65 % des patients ont plus de 60 ans [17]. Ils ne sont pas liés aux UV [17]. Leur survie à 5 ans est de 10 à 20 % [17], du fait d'un diagnostic tardif et d'une biologie propre [8].
 
 - **Biologie** : moins de mutations *BRAF* (0 à 21 % contre 42 à 50 % dans le mélanome cutané) et *RAS* (5 à 25 %), plus de mutations *KIT* (10 à 15 %), faible charge mutationnelle et nombreux réarrangements structuraux ; mutations de *SF3B1* [8] ; amplifications de *CCND1* [5].
@@ -610,6 +652,9 @@ Les mélanomes muqueux représentent 0,8 à 3,7 % des mélanomes chez les sujets
 
 ## Mélanome conjonctival | Proche du mélanome cutané par sa biologie
 
+> [!RESUME]
+> Il naît le plus souvent d'une mélanose acquise primitive (74 %) et ressemble au mélanome cutané par sa biologie. Exérèse large, avec ou sans cryothérapie ; récidive locale dans 18 à 83 % des cas. Dans les formes avancées, des réponses durables à l'immunothérapie sont rapportées.
+
 - **Fréquence** : incidence de 0,054 pour 100 000 personnes-années [21].
 - **Origine** (série de 382 patients) : mélanose acquise primitive (74 %), nævus préexistant (7 %), de novo (19 %). Métastases à 10 ans : 25 % (mélanose), 26 % (nævus), 49 % (de novo). Facteurs de métastase : origine de novo, localisation palpébrale, forme nodulaire, envahissement orbitaire ; facteurs de décès : origine de novo, localisation au cul-de-sac, forme nodulaire [66].
 - **Évolution** : malgré l'exérèse large avec ou sans cryothérapie, qui reste le traitement de base, récidive locale dans 18 à 83 % des cas, métastases ganglionnaires dans 15 à 41 %, mortalité spécifique d'environ 20 % [21]. L'exentération orbitaire, très mutilante, n'a pas montré de bénéfice de survie [21].
@@ -618,6 +663,9 @@ Les mélanomes muqueux représentent 0,8 à 3,7 % des mélanomes chez les sujets
 - **Traitement des formes localement avancées ou métastatiques** : des réponses durables, parfois complètes, aux anti-PD-1 et à l'association anti-PD-1 + anti-CTLA-4 sont rapportées, y compris pour éviter une exentération ; les données se limitent à des cas et petites séries [21].
 
 ## Mélanome uvéal | Maladie à part, métastases hépatiques, tébentafusp
+
+> [!RESUME]
+> Une maladie à part, sans lien avec les ultraviolets, sauf pour l'iris. Radiothérapie conservatrice quand l'œil peut être gardé, énucléation pour les grosses tumeurs. Jusqu'à 50 % des patients ont des métastases, hépatiques dans 90 % des cas : tébentafusp en première ligne si HLA-A*02:01 est positif, en centre expert.
 
 Le mélanome uvéal est la tumeur maligne intraoculaire primitive la plus fréquente de l'adulte. Contrairement au mélanome cutané, son incidence est stable et il n'est pas lié aux UV, sauf pour l'iris [19]. La recommandation de référence est celle de l'ESMO et d'EURACAN (2026) [19].
 
@@ -660,6 +708,9 @@ Jusqu'à 50 % des patients développent des métastases, hépatiques dans 90 % d
 
 ## Mélanome de l'enfant et de l'adolescent | Rare, souvent atypique, à discuter avec les pédiatres
 
+> [!RESUME]
+> Très rare avant 15 ans, et souvent atypique : 60 % des mélanomes de 0 à 10 ans ne remplissaient pas les critères ABCDE dans une série. Biopsie-exérèse à 1-3 mm, puis reprise et ganglion sentinelle comme chez l'adulte. Décision en RCP avec les oncopédiatres.
+
 - **Fréquence** : environ 0,4 % des mélanomes surviennent avant 19 ans [25] ; en France, les mélanomes sont très rares avant 15 ans [1].
 - **Classification** : mélanome prépubère (congénital et de l'enfant, avant 10 à 12 ans) et mélanome postpubère (adolescent, 10 à 19 ans). L'OMS décrit 4 sous-types : mélanome de novo, sur nævus congénital, tumeurs spitzoïdes et mélanome de Spitz, mélanome de type adulte [5]. Les plus fréquents sont le mélanome à extension superficielle, le mélanome de Spitz et le mélanome sur nævus congénital [25].
 - **Clinique** : dans une série de 70 patients, 60 % des mélanomes de 0 à 10 ans et 40 % de ceux de 11 à 19 ans ne remplissaient pas les critères ABCDE classiques. Critères « ABCD » pédiatriques à ajouter : **A**chromique, **B**ourgeon saignant (*Bleeding, Bump*), **C**ouleur uniforme, **D**e novo, tout **D**iamètre [69]. Dans cette série, 70 % des enfants décédés avaient une lésion achromique [69].
@@ -669,6 +720,9 @@ Jusqu'à 50 % des patients développent des métastases, hépatiques dans 90 % d
 - **Traitements systémiques** : le pembrolizumab adjuvant (stades IIB-III) et le nivolumab adjuvant (stades IIB-IIC), ainsi que le nivolumab-relatlimab au stade avancé, sont autorisés et pris en charge en France dès 12 ans [16, 29, 39] ; dans KEYNOTE-716, la dose pédiatrique était de 2 mg/kg [31].
 
 ## Situations particulières | Grossesse, sujet âgé, prédisposition familiale
+
+> [!RESUME]
+> La grossesse n'augmente ni le risque de mélanome ni celui de récidive ; aucun argument pour la différer après un mélanome de bon pronostic. Sujet âgé : adapter le ganglion sentinelle et l'adjuvant à l'état général. Mélanomes multiples ou familiaux : oncogénétique ; un variant de *CDKN2A* expose aussi au cancer du pancréas.
 
 ### Grossesse et désir de grossesse
 
@@ -703,6 +757,9 @@ Jusqu'à 50 % des patients développent des métastases, hépatiques dans 90 % d
 | Second mélanome primitif | Environ 1 à 2 % par an ; justifie l'examen cutané prolongé [5] |
 
 ## Éducation thérapeutique et prévention | Photoprotection, autoexamen, information familiale
+
+> [!RESUME]
+> Apprendre l'autoexamen de la peau et des aires ganglionnaires, à vie. La plupart des mélanomes sont évitables : ne pas s'exposer pour bronzer, proscrire les cabines, s'habiller ; la crème solaire ne remplace pas les vêtements. Pas de soleil direct avant 6 mois. Informer les apparentés de leur risque accru.
 
 ### Information du patient
 

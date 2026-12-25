@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Définition, statut et épidémiologie | Un précurseur, dans une peau abîmée par le soleil
 
+> [!RESUME]
+> Prolifération de kératinocytes atypiques limitée à l'épiderme, sur une peau exposée au soleil pendant des années. C'est un précurseur, pas un cancer invasif. Autour des lésions, la peau porte déjà des anomalies : ce champ de cancérisation explique que de nouvelles lésions apparaissent après un traitement réussi.
+
 La kératose actinique, ou kératose solaire, est une prolifération de kératinocytes atypiques limitée à l'épiderme, sur une peau exposée au soleil pendant des années [2]. Voir aussi les fiches Héliodermie et Carcinome épidermoïde cutané.
 
 ### Précancer ou carcinome in situ débutant ?
@@ -75,6 +78,9 @@ Les deux lectures existent, mais la conduite est la même.
 - **Délai** : 17 mois en médiane entre l'apparition et le diagnostic en France [13].
 
 ## Causes et facteurs de risque | Le soleil d'abord, puis l'immunité et certains médicaments
+
+> [!RESUME]
+> Les ultraviolets cumulés d'abord, surtout sur peau claire et après 45 ans. Viennent ensuite l'immunodépression, dont la greffe d'organe, et des médicaments à rechercher : hydrochlorothiazide, voriconazole au long cours, azathioprine.
 
 Les ultraviolets cumulés sont la cause principale : les UVB créent des mutations et dérèglent des protéines qui protègent du cancer, comme p53 et p16 [2].
 
@@ -107,6 +113,9 @@ Leur rôle reste discuté. Des bêta-papillomavirus sont trouvés dans plus de l
 
 ## Évolution et risque de transformation | Rare par lésion, fréquent sur une vie
 
+> [!RESUME]
+> Rare par lésion (moins de 1 sur 1 000 en un an), fréquent sur une vie. Le « 10 % à 10 ans » souvent cité concerne une personne ayant en moyenne 7,7 lésions, pas une lésion isolée. Le risque monte avec le nombre de lésions, l'âge, un antécédent de carcinome et l'immunodépression. Une lésion disparue compte encore.
+
 On ne sait pas chiffrer avec fiabilité le risque d'une lésion donnée. C'est la conclusion d'une revue systématique de 24 études, jugées limitées [21].
 
 ### Les chiffres et ce qu'ils mesurent
@@ -135,6 +144,9 @@ On ne sait pas chiffrer avec fiabilité le risque d'une lésion donnée. C'est l
 - **En pratique** : une lésion disparue compte encore comme un marqueur de risque.
 
 ## Clinique | Une rugosité que l'on sent avant de la voir
+
+> [!RESUME]
+> Petite tache ou papule rouge, squameuse, râpeuse comme du papier de verre : elle se sent souvent avant de se voir, sur le visage, les oreilles, le crâne dégarni et le dos des mains. Une forme hypertrophique ou une corne cutanée peut cacher un carcinome débutant. Sur peau foncée, elle est plus rare et plus souvent pigmentée.
 
 La lésion typique est une petite tache ou papule rouge, squameuse et râpeuse, mal limitée, sur une peau déjà abîmée par le soleil [17].
 
@@ -169,6 +181,9 @@ La lésion typique est une petite tache ou papule rouge, squameuse et râpeuse, 
 - **Une lacune** : l'enquête française ne comptait aucun phototype V et un seul phototype VI [13]. Les essais de la tirbanibuline ont surtout inclus des phototypes I à III [6].
 
 ## Diagnostic | Clinique, dermoscopie en appui, biopsie au moindre doute
+
+> [!RESUME]
+> Clinique, avec la dermoscopie en appui. **Biopsier sans attendre une lésion infiltrée, ulcérée, douloureuse, qui saigne ou qui grossit vite.** Biopsier aussi après échec d'un traitement bien conduit, une lésion hypertrophique des mains, ou une lésion pigmentée du visage qui fait douter d'un lentigo malin. Prélever la zone la plus infiltrée, avec sa base.
 
 L'examen suffit dans la plupart des cas ; la biopsie n'est pas systématique [2]. Toute la peau exposée est examinée, à la recherche d'un carcinome associé.
 
@@ -227,6 +242,9 @@ La microscopie confocale et la tomographie par cohérence optique, dont la versi
 
 ## Évaluer la sévérité | Compter, grader, délimiter le champ
 
+> [!RESUME]
+> Noter le siège, le nombre et le grade, avec un schéma ou une photographie. Trois questions suffisent pour choisir : combien de lésions, y a-t-il une lésion épaisse, y a-t-il un champ ?
+
 Noter au dossier le siège, le nombre et le grade, avec un schéma ou une photographie [5]. Compter les lésions une à une est peu reproductible, même entre experts [2].
 
 | Outil | Principe | Limites | Source |
@@ -241,6 +259,9 @@ Noter au dossier le siège, le nombre et le grade, avec un schéma ou une photog
 - **En pratique quotidienne**, trois questions suffisent pour choisir : combien de lésions, y a-t-il une lésion épaisse, y a-t-il un champ ?
 
 ## Traitements locaux et procédures | La lésion, le champ, puis ce qui est remboursé
+
+> [!RESUME]
+> Jusqu'à cinq lésions : cryothérapie. Lésions multiples ou champ : 5-fluorouracile, imiquimod ou photothérapie dynamique sur toute la zone. Lésion épaisse : décaper avant, ou curetage. Le 5-fluorouracile est contre-indiqué en cas de grossesse, de déficit connu en DPD et sous brivudine. Aucun traitement n'est définitif.
 
 Un traitement vise soit une lésion (cryothérapie, curetage, laser), soit toute la zone (crèmes, photothérapie dynamique). Aucun n'est définitif : de nouvelles lésions apparaissent presque toujours avec le temps [5].
 
@@ -380,6 +401,9 @@ Picato, un gel appliqué deux ou trois jours [38], a perdu son autorisation euro
 
 ## Résultats comparés | Le 5-FU en tête à un an sur la tête et le visage
 
+> [!RESUME]
+> Sur la tête, le 5-fluorouracile à 5 % est le plus efficace à un an : 74,7 % de patients sans échec, contre 53,9 % sous imiquimod et 37,7 % après photothérapie dynamique. Rougeur et croûtes traduisent l'effet du traitement : les expliquer avant. Si c'est trop, espacer les applications ou faire une courte pause.
+
 ### L'essai de Jansen (2019)
 
 Cet essai randomisé néerlandais est la comparaison la plus utile : 624 patients, au moins cinq lésions sur 25 à 100 cm² de la tête, quatre traitements [7].
@@ -424,6 +448,9 @@ Ces réactions traduisent l'effet du traitement, pas une allergie [9]. Elles son
 
 ## Traitements par voie générale | Une prévention réservée aux patients à haut risque
 
+> [!RESUME]
+> Aucun n'a sa place pour des kératoses ordinaires. Après plusieurs carcinomes, en consultation spécialisée : nicotinamide chez l'immunocompétent (sans effet chez le greffé), acitrétine ou changement d'immunosuppresseur chez le greffé, sur décision de l'équipe de greffe.
+
 Aucun médicament par voie générale n'a sa place pour traiter des kératoses actiniques ordinaires. La question se pose après plusieurs carcinomes, en consultation spécialisée [2].
 
 ### Nicotinamide (vitamine B3)
@@ -451,6 +478,9 @@ Aucun médicament par voie générale n'a sa place pour traiter des kératoses a
 - **Décision de l'équipe de greffe**, jamais du seul dermatologue, et jamais pour des kératoses isolées. L'arrêt de l'azathioprine fait partie des pistes citées par la recommandation européenne [2].
 
 ## Stratégie et suivi | Trois questions : combien, quelle épaisseur, quel terrain
+
+> [!RESUME]
+> Lésion suspecte : biopsie. Une à 5 lésions fines : cryothérapie. Plus de 5 lésions ou un champ : 5-fluorouracile sur la zone. Lésion épaisse : histologie, puis curetage ou cryothérapie. Contrôler 3 mois après la fin du traitement ; une lésion restante se retraite ou se biopsie.
 
 ### Tableau de décision
 
@@ -486,6 +516,9 @@ Synthèse des recommandations européenne, françaises et britannique ; les choi
 - **Du généraliste au dermatologue** : lésion qui saigne, douloureuse ou épaisse entre les doigts, échec, lésions multiples qui reviennent, immunodépression [5].
 
 ## Situations particulières | Greffés, lèvres, paupières, jambes, grossesse
+
+> [!RESUME]
+> Greffé : ne pas attendre une régression, traiter le champ. Lèvre (chéilite actinique) : biopsier avant de traiter ; l'atteinte étendue relève de la chirurgie. Paupières : avis spécialisé. Grossesse : cryothérapie, ou attendre. Sujet jeune : chercher une immunodépression, un médicament photosensibilisant, un albinisme ou une maladie de la réparation de l'ADN.
 
 ### Greffés d'organe et immunodéprimés
 
@@ -541,6 +574,9 @@ La cryothérapie évite ces médicaments. Pour des lésions fines, attendre la f
 Les kératoses sont absentes, sauf terrain particulier, dans les premières décennies de la vie [27]. Chercher une immunodépression, un médicament photosensibilisant, un albinisme ou une maladie de la réparation de l'ADN [17]. Chez les moins de 50 ans, le risque relatif de carcinome épidermoïde est le plus élevé : près de 7 fois celui des témoins [4]. Voir les fiches Albinisme oculocutané et Xeroderma pigmentosum.
 
 ## Photoprotection, information et prévention | Le traitement de fond
+
+> [!RESUME]
+> Le traitement de fond : ombre au milieu de la journée, chapeau à larges bords, vêtements couvrants, écran d'indice 30 ou plus, pas de cabine. Expliquer que le risque de chaque lésion est faible, mais que d'autres apparaîtront. Une plaie ou une croûte d'une zone exposée qui n'a pas guéri en un mois se montre à un médecin.
 
 ### Se protéger du soleil
 

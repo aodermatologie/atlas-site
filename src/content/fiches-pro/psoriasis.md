@@ -34,7 +34,9 @@ misAJour: 2026-12-07
 ## Définition et épidémiologie
 
 > [!RESUME]
-> Maladie inflammatoire chronique de la peau, à médiation immunitaire, qui évolue par poussées sur un terrain génétique. Elle touche aussi les ongles et les articulations, et s'associe à des comorbidités cardiométaboliques et psychiques \[1, 23\]. En France, sa fréquence va de 1,3 % (patients traités) à 4,4 % (déclaratif) \[2, 3\]. Deux pics de début, avant 40 ans et entre 50 et 69 ans ; tabac et surpoids y sont associés \[25, 26, 27\].
+> Maladie inflammatoire chronique de la peau, à médiation immunitaire, qui évolue par poussées sur un terrain génétique et touche aussi les ongles et les articulations. En France, 1,3 % de patients traités, et 4,4 % selon les déclarations. Deux pics de début, avant 40 ans et entre 50 et 69 ans ; tabac et surpoids y sont associés.
+
+Le psoriasis est une maladie inflammatoire chronique de la peau, à médiation immunitaire, qui évolue par poussées sur un terrain génétique. Il touche aussi les ongles et les articulations, et s'associe à des comorbidités cardiométaboliques et psychiques \[1, 23\].
 
 ### Terminologie
 
@@ -68,7 +70,9 @@ misAJour: 2026-12-07
 ## Physiopathologie
 
 > [!RESUME]
-> Le psoriasis entretient lui-même son inflammation : cellules dendritiques, lymphocytes producteurs d'IL-17 et kératinocytes s'activent en boucle, avec l'axe IL-23/IL-17 comme moteur central \[1\]. Elle se déclenche sur un terrain génétique (HLA-C\*06:02) après un traumatisme cutané, une infection ou un médicament \[1, 20, 23\]. Devant une poussée inexpliquée, revoir l'ordonnance : bêtabloquants, lithium, antipaludéens, arrêt d'une corticothérapie générale \[20\].
+> L'axe IL-23/IL-17 entretient l'inflammation entre cellules dendritiques, lymphocytes et kératinocytes. Déclencheurs : traumatisme cutané, infection, médicament. Devant une poussée inexpliquée, revoir l'ordonnance : bêtabloquants, lithium, antipaludéens, arrêt d'une corticothérapie générale.
+
+Le psoriasis entretient lui-même son inflammation : cellules immunitaires et kératinocytes s'activent en boucle, avec l'axe IL-23/IL-17 comme moteur central \[1\].
 
 ### La cascade
 
@@ -116,7 +120,9 @@ misAJour: 2026-12-07
 ## Clinique
 
 > [!RESUME]
-> Plaque rouge bien limitée, couverte de squames blanches, aux coudes, aux genoux, sur le tronc et le cuir chevelu ; la forme en plaques fait 80 à 90 % des cas \[23, 30\]. Examiner le cuir chevelu (environ 80 % des patients), les ongles (environ la moitié), les plis et les organes génitaux \[4, 5, 30, 32\]. Autres formes : en gouttes, inversée, pustuleuse, érythrodermique. Sur peau foncée, l'érythème se voit moins et les séquelles pigmentaires sont fréquentes \[12, 13, 23, 29\].
+> Plaques rouges bien limitées, à squames blanches, des coudes, des genoux, du tronc et du cuir chevelu : 80 à 90 % des cas. Examiner aussi les ongles, les plis et les organes génitaux. Autres formes : en gouttes, inversée, pustuleuse, érythrodermique. Sur peau foncée, l'érythème se voit moins et les séquelles pigmentaires sont fréquentes.
+
+La lésion typique est une plaque rouge, bien limitée, couverte de squames blanches, sur les zones d'extension. Mais l'aspect change selon la forme, le site et la couleur de peau \[5, 23, 29\].
 
 ### Lésion élémentaire
 
@@ -172,7 +178,9 @@ misAJour: 2026-12-07
 ## Diagnostic
 
 > [!RESUME]
-> Le diagnostic est clinique ; la biopsie se réserve aux lésions atypiques, au doute diagnostique et à certaines peaux très foncées \[6, 29\]. En dermoscopie, des vaisseaux ponctiformes réguliers sur fond rouge clair, sous des squames blanches, sont très évocateurs \[34\]. Principaux diagnostics différentiels : eczéma, pityriasis rosé de Gibert, dermatite séborrhéique, intertrigo, onychomycose \[4, 6\].
+> Clinique ; biopsie seulement si l'aspect est atypique ou en cas de doute. En dermoscopie : vaisseaux ponctiformes réguliers sur fond rouge clair, sous des squames blanches. À distinguer surtout de l'eczéma, du pityriasis rosé de Gibert, de la dermatite séborrhéique, de l'intertrigo et de l'onychomycose.
+
+Le diagnostic est clinique. La biopsie ne sert que devant des lésions atypiques ou un doute diagnostique \[6\].
 
 ### Arguments cliniques
 
@@ -218,7 +226,9 @@ misAJour: 2026-12-07
 ## Évaluation de la sévérité
 
 > [!RESUME]
-> La sévérité tient compte de l'étendue (BSA, PASI), du retentissement (DLQI) et des sites à fort impact ; c'est elle qui fait passer au traitement systémique \[7, 24\]. En France, un seul critère suffit : BSA > 10 %, PASI > 10, DLQI > 10, retentissement important, ou forme localisée non contrôlée sur un site difficile \[7\]. Chaque traitement s'évalue à un délai qui lui est propre, par exemple 12 à 16 semaines pour le méthotrexate \[7\].
+> Étendue (BSA, PASI), qualité de vie (DLQI) et sites à fort impact. En France, un seul critère suffit pour proposer un traitement systémique : BSA > 10 %, PASI > 10, DLQI > 10, retentissement important, ou site difficile non contrôlé.
+
+La sévérité tient compte de l'étendue, du retentissement et des sites à fort impact. C'est elle qui fait passer au traitement systémique \[7, 24\].
 
 ### Les outils
 
@@ -264,7 +274,9 @@ misAJour: 2026-12-07
 ## Comorbidités
 
 > [!RESUME]
-> Environ un patient sur cinq a un rhumatisme psoriasique : le dépister à chaque consultation, par exemple avec le questionnaire PEST \[8, 9, 10\]. Les formes sévères s'accompagnent d'un sur-risque cardiométabolique, de MICI et de dépression \[10, 37, 41, 42\]. Ces comorbidités orientent le traitement : pas d'anti-IL-17 en cas de MICI, ni d'aprémilast ou de brodalumab en cas de dépression \[11\].
+> Environ un patient sur cinq a un rhumatisme psoriasique : le chercher à chaque consultation (questionnaire PEST). Les formes sévères s'accompagnent de risque cardiométabolique, de MICI et de dépression. Le choix du traitement en dépend : pas d'anti-IL-17 en cas de MICI, ni aprémilast ni brodalumab en cas de dépression.
+
+Le psoriasis, surtout sévère, s'accompagne de rhumatisme, de maladies cardiométaboliques, de MICI et de troubles de l'humeur. Le dermatologue les dépiste et en tient compte dans le choix du traitement \[10, 11\].
 
 ### Rhumatisme psoriasique
 
@@ -302,7 +314,9 @@ misAJour: 2026-12-07
 ## Évolution et pronostic
 
 > [!RESUME]
-> Maladie chronique dont on ne guérit pas, qui évolue en continu ou par poussées ; les biomédicaments ciblés la contrôlent chez 80 à 90 % des patients \[6, 43\]. L'érythrodermie et le psoriasis pustuleux généralisé sont les complications graves \[6, 12\]. Le pronostic tient aussi au rhumatisme, au risque cardiovasculaire et au retentissement psychique \[10, 38, 42\].
+> On n'en guérit pas, mais les biomédicaments contrôlent la maladie chez 80 à 90 % des patients. Complications graves : érythrodermie et psoriasis pustuleux généralisé. Le pronostic tient aussi au rhumatisme, au risque cardiovasculaire et au retentissement psychique.
+
+Le psoriasis est une maladie chronique dont on ne guérit pas, mais que les traitements ciblés contrôlent chez la plupart des patients \[6, 43\].
 
 ### Histoire naturelle
 
@@ -329,7 +343,9 @@ misAJour: 2026-12-07
 ## Mesures générales
 
 > [!RESUME]
-> Elles accompagnent tout traitement : perdre du poids, ce qui rend le PASI 75 plus fréquent, arrêter le tabac, réduire l'alcool et revoir les médicaments inducteurs \[10, 21, 22\]. Éviter la corticothérapie générale, dont l'arrêt peut déclencher une érythrodermie ou un psoriasis pustuleux généralisé \[6, 12\]. Émollients en complément des dermocorticoïdes \[16\].
+> Perdre du poids, arrêter le tabac, réduire l'alcool et revoir les médicaments inducteurs. Pas de corticothérapie générale : son arrêt peut déclencher une érythrodermie ou un psoriasis pustuleux généralisé. Émollients en complément.
+
+Elles accompagnent tout traitement : perdre du poids, arrêter le tabac, réduire l'alcool, revoir les médicaments inducteurs \[10, 21, 22\].
 
 ### Poids
 
@@ -362,7 +378,9 @@ misAJour: 2026-12-07
 ## Traitements locaux
 
 > [!RESUME]
-> Les topiques traitent seuls les formes limitées et complètent les traitements systémiques \[16\]. L'association calcipotriol et dermocorticoïde fait mieux que chacun seul ; sur le cuir chevelu, le dermocorticoïde fait mieux que la vitamine D \[16, 17\]. Adapter la puissance au site (faible sur le visage et les plis, très forte sur les paumes et les plantes) et diminuer progressivement pour éviter le rebond \[16\].
+> Seuls dans les formes limitées, en complément dans les autres. L'association calcipotriol et dermocorticoïde fait mieux que chacun seul ; sur le cuir chevelu, le dermocorticoïde fait mieux que la vitamine D. Puissance faible sur le visage et les plis, très forte sur les paumes et les plantes. Diminuer peu à peu pour éviter le rebond.
+
+Les topiques traitent seuls les formes limitées et complètent les traitements systémiques. L'association d'un analogue de la vitamine D et d'un dermocorticoïde fait mieux que chacun seul \[16, 17\].
 
 ### Ce que disent les preuves
 
@@ -420,7 +438,9 @@ misAJour: 2026-12-07
 ## Photothérapie
 
 > [!RESUME]
-> Traitement systémique à part entière : UVB à spectre étroit (TL01) en premier choix, PUVA pour les plaques épaisses et les peaux foncées \[48, 49\]. Trois séances par semaine ; réponse chez 60 à 90 % des patients après 20 à 40 séances de TL01 \[48\]. Le risque de cancer cutané limite le nombre de séances, surtout en PUVA (200 au plus) \[48, 49\].
+> UVB à spectre étroit (TL01) en premier ; PUVA pour les plaques épaisses et les peaux foncées. Trois séances par semaine ; réponse chez 60 à 90 % des patients après 20 à 40 séances de TL01. Le risque de cancer cutané limite le nombre de séances : 200 au plus en PUVA.
+
+La photothérapie est un traitement systémique à part entière ; les UVB à spectre étroit (TL01) sont le premier choix, la PUVA est réservée aux plaques épaisses et aux peaux foncées \[48, 49\].
 
 ### Choisir la technique
 
@@ -460,14 +480,14 @@ misAJour: 2026-12-07
 ## Traitements systémiques non biologiques
 
 > [!RESUME]
-> Le méthotrexate reste le traitement systémique non ciblé de référence ; la ciclosporine sert aux contrôles rapides et courts ; l'acitrétine a des indications ciblées \[11, 19\]. L'aprémilast vient en 2e intention ; le deucravacitinib n'est remboursé qu'après un biomédicament \[55, 56, 57\].
+> Méthotrexate en référence ; ciclosporine pour un contrôle rapide et court ; acitrétine dans quelques indications. L'aprémilast vient en 2e intention ; le deucravacitinib n'est remboursé qu'après un biomédicament.
 
-En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premier dans près de la moitié des cas, malgré une efficacité modeste \[3\].
+Le méthotrexate reste le traitement systémique non ciblé de référence ; la ciclosporine sert aux contrôles rapides et courts ; l'acitrétine a des indications ciblées \[11, 19\]. En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premier dans près de la moitié des cas, malgré une efficacité modeste \[3\].
 
 ### Méthotrexate
 
 > [!RESUME]
-> Traitement de référence, avec AMM chez l'adulte \[11, 50\]. En général 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, de préférence par voie sous-cutanée, avec 5 mg d'acide folique une fois par semaine ; évaluation à 12-16 semaines \[7, 24\]. Contre-indiqué en cas de grossesse ou d'allaitement, de DFG < 30 mL/min, de fibrose hépatique F2 ou plus, d'alcoolisme, d'infection sévère ou d'insuffisance médullaire \[11, 24\]. Cotrimoxazole : contre-indiqué à toute dose selon les RCP ; l'ANSM le déconseillait en 2023 jusqu'à 20 mg par semaine et le contre-indiquait au-delà \[77\]. Détail : [Méthotrexate](/pathologies/methotrexate#detaillee). Surveillance : hémogramme, transaminases, créatinine \[24\].
+> 15 mg une fois par semaine, 20 mg si la réponse est insuffisante, plutôt en sous-cutané, avec 5 mg d'acide folique par semaine ; juger à 12-16 semaines. Contre-indiqué en cas de grossesse, d'allaitement, de DFG < 30 mL/min, de fibrose hépatique ou d'alcoolisme. Pas de cotrimoxazole. Surveiller hémogramme, transaminases et créatinine.
 
 > [!FICHE] [Méthotrexate](/pathologies/methotrexate)
 
@@ -480,12 +500,14 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 - **Évaluation** : à 12-16 semaines \[7\].
 - **Tolérance** : dans la méta-analyse Cochrane, le risque d'événements indésirables graves est plus faible qu'avec la plupart des autres traitements \[18\].
 - **Terrains où il est préféré** (recommandations françaises 2025) : 1re ligne sans comorbidité symptomatique, rhumatisme psoriasique périphérique, risque cardiovasculaire élevé, insuffisance cardiaque NYHA III-IV ; possible dans le psoriasis unguéal. À éviter après une greffe hépatique \[11\].
+- **Contre-indications principales** : grossesse et allaitement, DFG < 30 mL/min, fibrose hépatique F2 ou plus, alcoolisme, infection sévère, insuffisance médullaire \[11, 24\].
+- **Cotrimoxazole** : contre-indiqué à toute dose selon les RCP ; l'ANSM le déconseillait en 2023 jusqu'à 20 mg par semaine et le contre-indiquait au-delà \[77\].
 - **Contre-indications, bilan, surveillance, interactions, vaccins, grossesse et paternité** : communs à toutes les indications, ils sont détaillés dans la fiche [Méthotrexate](/pathologies/methotrexate#detaillee).
 
 ### Ciclosporine
 
 > [!RESUME]
-> Pour un contrôle rapide et court : 2,5 à 3 mg/kg/j, jusqu'à 5 mg/kg/j au plus \[7, 11, 24\]. Au-delà de 2 ans, l'atteinte rénale peut devenir irréversible : surveiller pression artérielle et créatinine \[24\].
+> Pour un contrôle rapide et court : 2,5 à 3 mg/kg/j, 5 au plus. Surveiller la pression artérielle et la créatinine ; au-delà de 2 ans, l'atteinte rénale peut devenir irréversible.
 
 - **Âge** : le RCP ne la recommande pas avant 16 ans en dehors de la greffe et du syndrome néphrotique ; l’expérience dans le psoriasis de l’enfant est limitée \[51\].
 - **Place** : contrôle rapide et court \[11\]. Au-delà de 2 ans, l'atteinte rénale peut devenir irréversible \[24\].
@@ -497,7 +519,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Acitrétine
 
 > [!RESUME]
-> Indications ciblées : association à la PUVA, patient transplanté, cancer récent \[11, 48, 52\]. Contre-indiquée pendant la grossesse ; les recommandations françaises l'écartent chez la femme en âge de procréer, et sinon une contraception s'impose jusqu'à 3 ans après l'arrêt \[11, 52\].
+> Avec la PUVA, chez le patient transplanté ou après un cancer récent. Contre-indiquée pendant la grossesse ; à écarter chez la femme en âge de procréer, sinon contraception jusqu'à 3 ans après l'arrêt.
 
 - **Âge** : pas d’âge minimal dans le RCP ; chez l’enfant, seulement après échec des autres traitements, avec surveillance étroite de la croissance osseuse \[52\].
 - **Posologie** : 25 à 30 mg/j pendant 2 à 4 semaines, puis paliers de 10 mg par semaine si besoin ; en général 25 à 50 mg/j pendant 6 à 8 semaines, parfois jusqu'à 75 mg/j. Entretien 25 à 35 mg/j \[52\].
@@ -510,7 +532,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Aprémilast (inhibiteur de PDE4)
 
 > [!RESUME]
-> Petite molécule orale, 30 mg deux fois par jour après une semaine de titration ; le moins efficace des traitements systémiques ciblés \[11, 54\]. Remboursé en 2e intention, après un traitement systémique non biologique ; à éviter en cas de dépression, de psoriasis unguéal ou de grossesse \[11, 55, 56\].
+> Par voie orale, 30 mg deux fois par jour après une semaine de titration. Le moins efficace des traitements ciblés, remboursé en 2e intention. À éviter en cas de dépression, de psoriasis unguéal ou de grossesse.
 
 - **AMM** : adulte ; enfant dès 6 ans et 20 kg \[53\].
 - **Posologie** : 10 mg à J1, augmentés de 10 mg par jour sur une semaine, jusqu'à 30 mg 2 fois par jour \[11\].
@@ -522,7 +544,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Deucravacitinib (inhibiteur de TYK2)
 
 > [!RESUME]
-> Inhibiteur de TYK2, 6 mg une fois par jour, plus efficace que l'aprémilast dans l'essai POETYK PSO-1 \[11, 54\]. En France, remboursé seulement après échec, intolérance ou contre-indication d'un biomédicament \[57\].
+> 6 mg une fois par jour, plus efficace que l'aprémilast. En France, remboursé seulement après échec, intolérance ou contre-indication d'un biomédicament.
 
 - **AMM** : adulte seulement \[53\].
 - **Posologie** : 6 mg une fois par jour \[11\].
@@ -534,12 +556,14 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ### Fumarates
 
 > [!RESUME]
-> Diméthylfumarate : SMR jugé insuffisant par la HAS en 2019 ; non pris en charge en France \[19\].
+> Diméthylfumarate : non pris en charge en France.
+
+- **Diméthylfumarate** : SMR jugé insuffisant par la HAS en 2019 ; non pris en charge en France \[19\].
 
 ### Nouveaux traitements oraux
 
 > [!RESUME]
-> Icotrokinra, peptide oral antagoniste du récepteur de l'IL-23, autorisé dans l'Union européenne en septembre 2026 chez l'adulte et l'adolescent ; prise en charge en France à préciser \[59\]. Zasocitinib : décision attendue aux États-Unis en 2027 \[60\].
+> Icotrokinra, antagoniste du récepteur de l'IL-23 : autorisé en Europe en septembre 2026 chez l'adulte et l'adolescent ; prise en charge en France à préciser.
 
 - **Icotrokinra** (peptide oral antagoniste du récepteur de l'IL-23) :
   - autorisé aux États-Unis le 18 mars 2026, chez l'adulte et l'adolescent de 12 ans et 40 kg au moins \[58\] ;
@@ -551,7 +575,9 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ## Biomédicaments
 
 > [!RESUME]
-> Les traitements les plus efficaces, remboursés en France en 2e ligne, après échec, contre-indication ou intolérance d'un traitement systémique non biologique \[11, 19\]. Les anti-IL-17 et anti-IL-23 donnent les meilleurs taux de blanchiment \[18\]. Les recommandations françaises 2025 proposent adalimumab ou ustékinumab dès la 1re ligne chez le patient sans comorbidité, et font choisir la molécule selon le terrain : MICI, rhumatisme, risque cardiovasculaire, grossesse \[11\]. Le spésolimab traite et prévient les poussées de psoriasis pustuleux généralisé \[11, 14, 15\].
+> Les plus efficaces, remboursés en 2e ligne, après échec, contre-indication ou intolérance d'un traitement systémique non biologique. Les anti-IL-17 et les anti-IL-23 blanchissent le mieux. Choisir selon le terrain : MICI, rhumatisme, risque cardiovasculaire, grossesse. Le spésolimab traite et prévient les poussées de psoriasis pustuleux généralisé.
+
+Ce sont les traitements les plus efficaces. En France, ils sont remboursés en 2e ligne, après échec, contre-indication ou intolérance d'un premier traitement systémique non biologique \[11, 19\].
 
 ### Les molécules
 
@@ -643,7 +669,9 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ## Stratégie thérapeutique
 
 > [!RESUME]
-> Le traitement monte par paliers : topiques pour les formes légères, puis traitement systémique non biologique (méthotrexate en référence, photothérapie), puis biomédicament \[11, 19\]. Une forme très sévère, une érythrodermie, un psoriasis pustuleux généralisé ou une grossesse font sauter des étapes \[11\].
+> Topiques dans les formes légères ; puis méthotrexate ou photothérapie ; puis biomédicament. Une forme très sévère, une érythrodermie, un psoriasis pustuleux généralisé ou une grossesse font sauter des étapes.
+
+Le traitement monte par paliers : topiques, traitement systémique non biologique, puis biomédicament. Une forme très sévère ou un terrain particulier font sauter des étapes \[11, 19\].
 
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 696" role="img" aria-label="Le traitement monte par paliers ; le terrain peut faire sauter des étapes" font-size="13"><defs><marker id="psoriasis-pso-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--aod-case-bordure)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--aod-texte)">Le traitement monte par paliers ; le terrain peut faire sauter des étapes</text><text x="24" y="50" font-size="11.5" fill="var(--aod-texte-2)">Psoriasis en plaques de l&#x27;adulte, d&#x27;après les recommandations françaises 2025 et la HAS</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"><path d="M320 136V168H184V200" marker-end="url(#psoriasis-pso-arrow)"></path><path d="M440 136V168H576V200" marker-end="url(#psoriasis-pso-arrow)"></path><path d="M344 236H416" marker-end="url(#psoriasis-pso-arrow)"></path><path d="M576 288V352" marker-end="url(#psoriasis-pso-arrow)"></path><path d="M576 424V480" marker-end="url(#psoriasis-pso-arrow)"></path><path d="M344 388H416" stroke-dasharray="4 4" marker-end="url(#psoriasis-pso-arrow)"></path></g><g><rect x="200" y="64" width="360" height="72" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="380" y="88" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Évaluer la sévérité et le terrain</text><text x="380" y="104" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">BSA, PASI, DLQI, sites à fort impact</text><text x="380" y="120" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">rhumatisme, comorbidités, projet de grossesse</text></g><g><rect x="24" y="200" width="320" height="72" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="184" y="224" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Forme légère : topiques</text><text x="184" y="240" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">dermocorticoïde, calcipotriol, ou leur association</text><text x="184" y="256" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">cures de 2 à 4 semaines</text></g><g><rect x="416" y="200" width="320" height="88" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="576" y="224" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">1re ligne systémique</text><text x="576" y="240" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">méthotrexate (référence), photothérapie</text><text x="576" y="256" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">ciclosporine pour un contrôle rapide et court</text><text x="576" y="272" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">acitrétine dans des cas ciblés</text></g><g><rect x="416" y="352" width="320" height="72" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="576" y="376" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">2e ligne : biomédicament</text><text x="576" y="392" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">choisir selon le terrain (voir tableau)</text><text x="576" y="408" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">aprémilast : autre option de 2e intention</text></g><g><rect x="416" y="480" width="320" height="88" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="576" y="504" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Selon la réponse</text><text x="576" y="520" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">réponse partielle : optimiser la dose</text><text x="576" y="536" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">échec : changer de biomédicament</text><text x="576" y="552" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">deucravacitinib : remboursé en 3e ligne</text></g><g><rect x="24" y="312" width="320" height="296" rx="8" fill="var(--aod-surface-beige)" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="40" y="336" font-weight="600" fill="var(--aod-texte)">Ce qui change la route</text><text x="40" y="364" font-size="12.5" font-weight="600" fill="var(--aod-texte)">Forme très sévère (BSA &gt; 50 %)</text><text x="40" y="380" font-size="11.5" fill="var(--aod-texte-2)">anti-IL-17, anti-IL-23 ou infliximab d&#x27;emblée</text><text x="40" y="412" font-size="12.5" font-weight="600" fill="var(--aod-texte)">Érythrodermie</text><text x="40" y="428" font-size="11.5" fill="var(--aod-texte-2)">centre spécialisé ; anti-IL-17 ou anti-IL-23</text><text x="40" y="460" font-size="12.5" font-weight="600" fill="var(--aod-texte)">Psoriasis pustuleux généralisé</text><text x="40" y="476" font-size="11.5" fill="var(--aod-texte-2)">spésolimab</text><text x="40" y="508" font-size="12.5" font-weight="600" fill="var(--aod-texte)">Grossesse ou projet de grossesse</text><text x="40" y="524" font-size="11.5" fill="var(--aod-texte-2)">certolizumab ou UVB TL01</text><text x="40" y="556" font-size="12.5" font-weight="600" fill="var(--aod-texte)">Sans comorbidité (SFD 2025)</text><text x="40" y="572" font-size="11.5" fill="var(--aod-texte-2)">adalimumab ou ustékinumab dès la 1re ligne</text><text x="40" y="588" font-size="11.5" fill="var(--aod-texte-2)">remboursés seulement en 2e ligne (HAS)</text></g><g><text x="252" y="160" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">forme légère</text><text x="452" y="160" font-size="11.5" fill="var(--aod-texte-2)">forme modérée à sévère</text><text x="380" y="228" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">échec</text><text x="566" y="314" text-anchor="end" font-size="11.5" fill="var(--aod-texte-2)">échec, contre-indication</text><text x="566" y="330" text-anchor="end" font-size="11.5" fill="var(--aod-texte-2)">ou intolérance</text><text x="566" y="456" text-anchor="end" font-size="11.5" fill="var(--aod-texte-2)">réévaluer au délai de la molécule</text></g><g><rect x="24" y="632" width="712" height="40" rx="8" fill="var(--aod-surface-beige)" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="380" y="657" text-anchor="middle" fill="var(--aod-texte)">Pour tous : poids, tabac, alcool, revue des médicaments, dépistage des comorbidités</text></g></svg></div></figure>
 
@@ -652,7 +680,9 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 ## Suivi
 
 > [!RESUME]
-> Évaluer l'efficacité au délai propre à chaque traitement, puis toutes les 8 à 12 semaines et au moins deux fois par an \[7, 24\]. Avant un biomédicament : bilan infectieux (tuberculose latente, VHB, VHC, VIH) et mise à jour des vaccins \[11, 72\]. Une fois par an dans les formes modérées à sévères : dépistage cardiométabolique, avec le médecin traitant \[10\].
+> Juger chaque traitement au délai qui lui est propre, puis toutes les 8 à 12 semaines et au moins deux fois par an. Avant un biomédicament : tuberculose latente, hépatites B et C, VIH, vaccins à jour. Une fois par an dans les formes modérées à sévères : dépistage cardiométabolique avec le médecin traitant.
+
+Le suivi vérifie l'efficacité, surveille le traitement et dépiste les comorbidités, en lien avec le médecin traitant \[10, 11, 24\].
 
 ### Calendrier
 
@@ -725,7 +755,7 @@ Compléments des recommandations françaises 2025 \[11\] :
 ## Situations particulières
 
 > [!RESUME]
-> Grossesse ou projet de grossesse : certolizumab ou UVB TL01 en 1er choix ; méthotrexate, acitrétine, PUVA, aprémilast et deucravacitinib sont contre-indiqués pendant la grossesse \[11\]. Chez l'enfant : UVB TL01 en premier, et plusieurs biomédicaments autorisés dès 4 à 6 ans \[48, 53\]. L'érythrodermie et le psoriasis pustuleux généralisé relèvent d'un centre spécialisé \[11\].
+> Grossesse ou projet de grossesse : certolizumab ou UVB TL01 ; méthotrexate, acitrétine, PUVA, aprémilast et deucravacitinib sont contre-indiqués pendant la grossesse. Enfant : UVB TL01 en premier, plusieurs biomédicaments dès 4 à 6 ans. Érythrodermie et psoriasis pustuleux généralisé : centre spécialisé.
 
 Les recommandations françaises 2025 couvrent le projet de grossesse, la grossesse, l'allaitement et la paternité ; les autres situations s'appuient sur des revues et des avis de la HAS \[11\].
 
@@ -821,7 +851,9 @@ Les recommandations françaises 2025 couvrent le projet de grossesse, la grosses
 ## Éducation du patient et associations
 
 > [!RESUME]
-> Dire au patient que la maladie est chronique, non contagieuse et contrôlable, et qu'il agit sur elle en perdant du poids, en arrêtant le tabac et en réduisant l'alcool \[6, 21, 22, 26, 74\]. Lui apprendre les signes à signaler : douleurs ou gonflements articulaires, fièvre ou infection sous traitement, baisse de moral sous aprémilast ou brodalumab \[9, 11, 72\]. Association de patients : France Psoriasis \[75, 76\].
+> Maladie chronique, non contagieuse et contrôlable. Le patient agit en perdant du poids, en arrêtant le tabac et en réduisant l'alcool. À signaler : douleur ou gonflement articulaire, fièvre ou infection sous traitement, baisse de moral sous aprémilast ou brodalumab. Association : France Psoriasis.
+
+Le patient doit savoir que la maladie est chronique, non contagieuse et contrôlable, et connaître les signes qui doivent le faire consulter \[1, 6, 74\].
 
 ### Messages au patient
 

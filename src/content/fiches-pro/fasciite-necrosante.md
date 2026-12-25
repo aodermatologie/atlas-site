@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Conduite d'urgence | Les six premières heures, étape par étape
 
+> [!RESUME]
+> **Douleur intense discordante, ou dermohypodermite avec sepsis : appeler en même temps le chirurgien, le réanimateur et l'infectiologue** (en ville, le 15), sans attendre un score, un dosage ou une imagerie. Tracer les contours, prélever des hémocultures, antibiotiques intraveineux dans l'heure, bloc avant 6 heures.
+
 Devant une suspicion, la réanimation, l'antibiothérapie et la préparation du bloc sont menées en même temps et non l'une après l'autre [5, 13].
 
 > [!ALERTE] Une douleur qui impose un antalgique de palier 3 au cours d'une dermohypodermite, ou une dermohypodermite avec sepsis, doit faire suspecter une fasciite nécrosante [14]. Aucun score, dosage ou examen d'imagerie ne doit retarder l'avis du chirurgien [5].
@@ -97,6 +100,9 @@ Ces schémas sont ceux du réseau francilien SURFAST (AP-HP, 2025). Les doses va
 
 ## Définition et classification | DHBN-FN, INTM, types I à IV
 
+> [!RESUME]
+> Infection aiguë avec nécrose du derme et de l'hypoderme, qui peut atteindre le fascia, voire le muscle. Type I, polymicrobien : sujet âgé, diabétique, artériopathe. Type II, à streptocoque A le plus souvent : tout âge, y compris sans comorbidité. C'est le siège, et non le type, qui guide le premier antibiotique.
+
 Les dermohypodermites bactériennes nécrosantes et fasciites nécrosantes (DHBN-FN) sont des infections aiguës avec nécrose du derme et de l'hypoderme, pouvant atteindre le fascia, voire le muscle [1]. Toutes ont le même traitement d'urgence : l'étiquette exacte importe moins que la reconnaissance de la nécrose [5].
 
 ### Terminologie
@@ -133,6 +139,9 @@ Le réseau SURFAST choisit le siège, et non le type, pour guider l'antibiothér
 Sources du tableau : [9, 19].
 
 ## Épidémiologie et facteurs de risque | 2 à 4 cas pour 100 000 habitants par an
+
+> [!RESUME]
+> Rare : 2 à 4 cas pour 100 000 habitants par an en France. Terrain : diabète, obésité, immunodépression ; mais 30 % des patients n'ont aucune comorbidité. Les AINS y sont associés, sans preuve qu'ils causent la nécrose : paracétamol en première intention devant une fièvre ou une douleur.
 
 Les DHBN-FN sont rares [1]. La plupart des hôpitaux français en voient moins de 3 par an [17], ce qui contribue sans doute à la fréquence des erreurs initiales (avis d'expert).
 
@@ -172,6 +181,9 @@ L'infection s'étend le long des fascias au-delà de la peau visible [3, 10]. Le
 
 ## Physiopathologie | Thrombose des vaisseaux, toxines et choc
 
+> [!RESUME]
+> L'infection est profonde avant d'être visible : les bactéries progressent dans l'hypoderme et le long des fascias, et les petits vaisseaux se thrombosent. La douleur précède donc les signes cutanés. L'antibiotique pénètre mal un tissu nécrosé : la chirurgie enlève le réservoir de bactéries et de toxines.
+
 La nécrose cutanée est la conséquence d'une thrombose des petits vaisseaux de l'hypoderme : l'infection est profonde avant d'être visible [13].
 
 - **Entrée** : le plus souvent par une brèche cutanée ou muqueuse, rarement par voie sanguine [5].
@@ -183,6 +195,9 @@ La nécrose cutanée est la conséquence d'une thrombose des petits vaisseaux de
 - **Biofilm** : présent dans 32 % des biopsies d'une étude multicentrique ; la place de la rifampicine n'est pas établie [10].
 
 ## Clinique | La douleur précède les signes cutanés
+
+> [!RESUME]
+> Au début, rien ne la distingue d'un érysipèle : l'erreur initiale touche près de trois patients sur quatre. Se fier à une douleur intense et discordante et à une induration qui dépasse l'érythème. Bulles, nécrose et crépitation sont tardives, et la fièvre manque souvent. Autres sièges : périnée (gangrène de Fournier), face et cou. Enfant : y penser au cours d'une varicelle.
 
 Au début, rien ne distingue une DHBN-FN d'un érysipèle : œdème, douleur et érythème dominent. Une erreur initiale est commise chez près de trois patients sur quatre [2].
 
@@ -248,6 +263,9 @@ Dans une série du golfe de Gascogne (67 infections à *Vibrio*, 2001-2019), tou
 - **Première exploration négative** : environ 20 % des explorations ne trouvent pas de nécrose [3]. Si l'état se dégrade ensuite, il faut réopérer (avis d'expert).
 
 ## Diagnostic | Clinique, puis chirurgical
+
+> [!RESUME]
+> Suspecté cliniquement, confirmé au bloc : fascia gris et terne, plans qui se décollent au doigt, absence de saignement. Ni la biologie, ni un LRINEC bas, ni l'imagerie ne l'écartent. En cas de doute, préférer une exploration chirurgicale à l'attente. Prélever des tissus profonds, pas un écouvillon de surface.
 
 Le diagnostic est suspecté cliniquement et confirmé au bloc opératoire. Aucun examen de laboratoire ou d'imagerie ne permet de l'écarter [4, 5].
 
@@ -318,6 +336,9 @@ En cas de doute, la conférence de consensus française, la WSES et l'IDSA préf
 
 ## Diagnostic différentiel | Sept diagnostics à écarter sans retarder le chirurgien
 
+> [!RESUME]
+> Le piège principal est l'érysipèle : placard bien limité, sans douleur discordante. Autres diagnostics : thrombose veineuse profonde, syndrome de loges, purpura fulminans. Piège inverse : pyoderma gangrenosum et syndrome de Sweet nécrosants, que la chirurgie aggrave ; y penser si des débridements bien conduits échouent avec des prélèvements stériles.
+
 Le piège principal est l'érysipèle. Le piège inverse, plus rare, est la dermatose neutrophilique nécrosante, que la chirurgie aggrave.
 
 | Diagnostic | En faveur de ce diagnostic | En faveur d'une DHBN-FN |
@@ -336,6 +357,9 @@ Le piège principal est l'érysipèle. Le piège inverse, plus rare, est la derm
 > [!RETENIR] Le doute entre infection nécrosante et dermatose neutrophilique ne dispense pas de l'exploration initiale. C'est l'échec de débridements bien conduits, avec des prélèvements stériles, qui doit faire changer de diagnostic (avis d'expert).
 
 ## Gravité et pronostic | Mortalité de 18 à 24 % dans les grandes cohortes
+
+> [!RESUME]
+> Mortalité de 18 à 24 % dans les grandes cohortes. Elle augmente avec l'âge de plus de 75 ans, le choc, une forme multifocale et le retard de la chirurgie, seul facteur modifiable.
 
 L'âge, le choc, le lactate et le retard chirurgical sont les principaux déterminants du décès ; seul le dernier est modifiable [6, 19, 36].
 
@@ -359,6 +383,9 @@ L'avis du HCSP de 2023 cite une létalité de 70 à 80 % pour les infections né
 - **Gangrène de Fournier** : un *Fournier's Gangrene Severity Index* supérieur à 9 prédit la mortalité. Il repose sur 9 paramètres : température, fréquences cardiaque et respiratoire, natrémie, kaliémie, créatinine, leucocytes, hématocrite et bicarbonates [5].
 
 ## Traitement chirurgical | Exciser toute la nécrose, puis réexplorer
+
+> [!RESUME]
+> Le traitement principal : aucun antibiotique ne le remplace. Exciser tous les tissus nécrosés, au mieux dans les 6 heures (mortalité de 19 % contre 32 % au-delà), et laisser la plaie ouverte. Première reprise programmée à 12-24 heures, puis tous les jours jusqu'à absence de nécrose ; trois à quatre interventions en général.
 
 La chirurgie est le traitement principal ; aucun antibiotique ne la remplace. Elle doit être large, précoce et répétée [5, 8, 13].
 
@@ -397,6 +424,9 @@ Toutes ces études sont observationnelles. La chirurgie précoce ne réduit pas 
 - Le contrôle de la source est acquis lors du dernier débridement majeur. Cette date sert de jour 1 pour compter la durée des antibiotiques [40].
 
 ## Antibiothérapie | Large spectre et antitoxinique, dans l'heure
+
+> [!RESUME]
+> Intraveineuse, à forte dose et à large spectre. Membres : pipéracilline-tazobactam et clindamycine 600 mg/6 h, qui réduit la production de toxines. Abdomen et périnée : pipéracilline-tazobactam. En cas de sepsis ou de choc, ajouter l'amikacine. Adapter dès les premiers résultats. Arrêter quand aucun débridement n'est plus nécessaire, après 48 à 72 heures d'apyrexie.
 
 L'antibiothérapie probabiliste est intraveineuse, à forte dose, à large spectre, et associe un inhibiteur de la synthèse des toxines quand un streptocoque A est possible. Elle repose sur des avis d'experts et des études observationnelles : la revue Cochrane n'a trouvé que trois essais randomisés (197 patients), sans conclusion possible [9, 41].
 
@@ -494,6 +524,9 @@ Source : tableau 1 de [9]. Ces doses valent quelle que soit la fonction rénale 
 
 ## Traitements adjuvants | Au cas par cas, jamais avant la chirurgie
 
+> [!RESUME]
+> Aucun n'a réduit la mortalité dans un essai randomisé, et aucun ne passe avant la chirurgie. Immunoglobulines intraveineuses : au cas par cas dans le choc toxique streptococcique. Oxygène hyperbare : bénéfice non démontré. Vérifier la vaccination contre le tétanos ; anticoagulation précoce.
+
 Aucun traitement adjuvant n'a démontré de réduction de la mortalité dans un essai randomisé [41, 49].
 
 ### Immunoglobulines intraveineuses
@@ -521,6 +554,9 @@ Aucun traitement adjuvant n'a démontré de réduction de la mortalité dans un 
 
 ## Soins de plaie et reconstruction | Après la disparition de toute nécrose
 
+> [!RESUME]
+> Couvrir quand la plaie est propre et stable, en général plusieurs jours après le dernier débridement, le plus souvent par greffe de peau mince. D'ici là, pansements quotidiens sous analgésie. Pression négative seulement après excision complète de la nécrose : posée trop tôt, elle gêne la surveillance.
+
 La couverture commence quand la plaie est propre et stable, en général plusieurs jours après le dernier débridement [3, 5].
 
 - **Pansements** : quotidiens au début, d'abord au bloc ou sous analgésie, avec détersion mécanique douce et alginates, jusqu'au bourgeonnement [16].
@@ -530,6 +566,9 @@ La couverture commence quand la plaie est propre et stable, en général plusieu
 - **Fournier** : greffe et lambeaux locaux ; les testicules peuvent être enfouis temporairement [13].
 
 ## Séquelles, réhabilitation et suivi | Amputation, douleur, retentissement psychique
+
+> [!RESUME]
+> Amputation chez 15 à 22 % des patients atteints à un membre, douleur, qualité de vie durablement réduite. Kinésithérapie dès la réanimation. Le suivi commence avant la sortie et associe chirurgien, rééducateur, psychologue et dermatologue.
 
 Les survivants gardent souvent un handicap physique et psychique. Le suivi commence avant la sortie et associe chirurgien, rééducateur, psychologue et dermatologue [5, 58].
 
@@ -548,6 +587,9 @@ Les survivants gardent souvent un handicap physique et psychique. Le suivi comme
 | 6 à 12 mois | Reprise du travail, chirurgie secondaire, prévention des récidives |
 
 ## Contacts, hygiène et signalement | Infection invasive à streptocoque A
+
+> [!RESUME]
+> Seulement pour le streptocoque A. Chambre individuelle, précautions « contact », et « gouttelettes » pendant 24 heures en cas de choc toxique ou de pneumonie. Informer tous les contacts : consulter vite en cas de fièvre, d'angine ou de plaie douloureuse. Antibioprophylaxie aux seuls contacts à risque, au mieux dans les 24 heures. Signaler les cas groupés.
 
 Une DHBN-FN à streptocoque A est une infection invasive : les règles du HCSP (avis du 7 juillet 2023) s'appliquent. Elles ne concernent pas les formes dues à d'autres germes [10].
 
@@ -592,6 +634,9 @@ Source : [10]. L'ordre n'indique pas une priorité.
 
 ## Situations particulières | Neutropénie, grossesse, cirrhose, grand âge
 
+> [!RESUME]
+> Le principe ne change pas : chirurgie précoce et antibiotiques à large spectre. Neutropénie : mortalité de 58 à 76 %, bacilles à Gram négatif fréquents. Autre immunodépression : signes atténués, penser aux champignons. Cirrhose : *Vibrio vulnificus* après une plaie en mer ou des huîtres crues.
+
 Le principe ne change pas : chirurgie précoce et antibiotiques à large spectre. Le terrain modifie les germes attendus et le choix des molécules [9].
 
 - **Neutropénie** : mortalité hospitalière de 58 à 76 % ; bacilles à Gram négatif fréquents, streptocoque A rare. Pipéracilline-tazobactam (ou carbapénème si risque de BLSE), + aminoside en cas de sepsis, couverture large du SARM, **sans clindamycine**. Un antifongique se discute si la fièvre persiste [9].
@@ -603,6 +648,9 @@ Le principe ne change pas : chirurgie précoce et antibiotiques à large spectre
 - **Sujet âgé ou très fragile** : l'étendue de l'excision et le projet de soins sont discutés collégialement, avec le patient ou ses proches ; une limitation des traitements est parfois légitime [16].
 
 ## Prévention et information | Portes d'entrée, AINS, contacts
+
+> [!RESUME]
+> Traiter les portes d'entrée (intertrigo, ulcère, plaie, foyer dentaire), équilibrer le diabète, pas d'AINS devant une infection cutanée ou une varicelle. Toute dermohypodermite traitée en ville se réévalue à 24-48 heures, avec la consigne écrite d'appeler le 15 si la douleur devient intense ou si la peau devient violette ou noire.
 
 La prévention repose sur le traitement des portes d'entrée, l'éviction des AINS dans les infections cutanées et la varicelle, et l'information des contacts [1, 10, 11].
 

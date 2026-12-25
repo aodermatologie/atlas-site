@@ -29,6 +29,9 @@ misAJour: 2026-12-04
 
 ## Définition et épidémiologie
 
+> [!RESUME]
+> Tumeurs bénignes de l'épiderme dues à des papillomavirus (HPV) cutanés. Un tiers des écoliers en a ; elles sont rares avant 4 ans et moins fréquentes chez l'adulte. La contagion se fait par contact, surtout dans la famille et la classe, bien plus que dans les lieux publics ; le grattage et le rasage les disséminent.
+
 Les verrues sont des tumeurs épidermiques bénignes dues à l'infection des kératinocytes par des papillomavirus humains (HPV) cutanés. Elles guérissent souvent seules, mais peuvent durer des années et résister aux traitements \[3, 9, 11\].
 
 ### Terminologie
@@ -66,6 +69,9 @@ Les verrues sont des tumeurs épidermiques bénignes dues à l'infection des ké
 - **Le virus est partout** : les HPV des verrues sont retrouvés sur la peau saine de 80 % des écoliers, et sur les serviettes et tapis de bain des foyers atteints \[19, 20\]. Développer une verrue dépend donc surtout de la réponse immunitaire.
 
 ## Physiopathologie
+
+> [!RESUME]
+> Le virus entre par une petite brèche et vit dans l'épiderme ; sa disparition dépend de l'immunité cellulaire T. Aucun antiviral ne le tue : les traitements détruisent le tissu infecté ou stimulent l'immunité. Le portage est la règle : 80 % des écoliers ont ces virus sur une peau saine.
 
 Une verrue est une infection productive des kératinocytes par un HPV cutané. Le virus vit dans l'épiderme ; sa disparition dépend de l'immunité cellulaire T \[15, 16\].
 
@@ -109,6 +115,9 @@ Une verrue est une infection productive des kératinocytes par un HPV cutané. L
 
 ## Clinique
 
+> [!RESUME]
+> Verrue vulgaire en dôme kératosique (doigts, mains), filiforme (visage), plane, plantaire profonde (myrmécie) ou en mosaïque, autour ou sous l'ongle. Elles sont souvent indolores, sauf aux points d'appui plantaires. Sur peau foncée, la cryothérapie laisse plus souvent des troubles pigmentaires : le dire avant le geste.
+
 L'aspect dépend du site et du type d'HPV. Les formes se mélangent souvent chez un même patient \[3, 17\].
 
 ### Les formes cliniques
@@ -140,6 +149,9 @@ L'aspect dépend du site et du type d'HPV. Les formes se mélangent souvent chez
 [[photos]]
 
 ## Diagnostic
+
+> [!RESUME]
+> Clinique : points noirs (capillaires thrombosés) et dermatoglyphes interrompus, alors que le durillon les respecte. La dermoscopie aide aux pieds et au visage. Biopsier une lésion unique et atypique de l'adulte, ou une « verrue » de l'ongle ou de la plante qui résiste : elle peut cacher un carcinome épidermoïde, un carcinome verruqueux ou un mélanome achromique.
 
 Le diagnostic est clinique. La dermoscopie aide aux pieds et sur le visage ; la biopsie est réservée au doute et aux lésions qui résistent anormalement \[3, 5, 7\].
 
@@ -189,6 +201,9 @@ Le diagnostic est clinique. La dermoscopie aide aux pieds et sur le visage ; la 
 
 ## Évolution et pronostic
 
+> [!RESUME]
+> Chez l'enfant, la moitié des verrues disparaît seule en un an et les deux tiers en deux ans ; chez l'adulte, elles peuvent durer des années. Les récidives sont fréquentes, surtout autour des ongles et chez l'immunodéprimé. La transformation maligne est très rare chez l'immunocompétent.
+
 Chez l'enfant, la moitié des verrues disparaît seule en un an. Chez l'adulte, elles peuvent durer des années. Tout résultat de traitement se juge contre cette guérison spontanée \[3, 4\].
 
 ### Histoire naturelle
@@ -224,6 +239,9 @@ Chez l'enfant, la moitié des verrues disparaît seule en un an. Chez l'adulte, 
 
 ## Terrains et formes syndromiques
 
+> [!RESUME]
+> Des verrues profuses ou rebelles font chercher un déficit immunitaire, le plus souvent acquis (greffe, VIH, lymphopénie CD4), parfois héréditaire (GATA2, DOCK8, WHIM). Premier bilan : NFS, sérologie VIH, dosage des immunoglobulines. Chez le greffé, surveiller la peau : certaines lésions évoluent vers un carcinome épidermoïde.
+
 Des verrues profuses, étendues ou qui résistent à tout doivent faire chercher un déficit de l'immunité T. Il est le plus souvent acquis, parfois héréditaire \[3, 15, 16\].
 
 ### Immunodépression acquise
@@ -252,6 +270,9 @@ Des verrues profuses, étendues ou qui résistent à tout doivent faire chercher
 - **Ensuite** : avis d'un immunologiste ; panel de gènes, puis exome ou génome si le panel ne conclut pas \[15\].
 
 ## Mesures générales
+
+> [!RESUME]
+> Ne pas traiter est une option valable, surtout chez l'enfant, si les verrues sont peu nombreuses et indolores. Traiter en cas de douleur, de gêne ou de verrues nombreuses. Couvrir la verrue, ne pas la gratter, ne pas partager serviettes ni chaussures. Pas d'éviction de l'école.
 
 Ne pas traiter est une option valable, surtout chez l'enfant et devant des verrues peu nombreuses et indolores. La décision se prend avec le patient, après lui avoir expliqué l'évolution naturelle \[3, 9, 10\].
 
@@ -283,6 +304,9 @@ Ne pas traiter est une option valable, surtout chez l'enfant et devant des verru
 - **Antalgiques** si besoin \[29\].
 
 ## Traitements de première ligne
+
+> [!RESUME]
+> Acide salicylique chaque jour, après avoir fait tremper et décapé la verrue, ou azote liquide toutes les 2 à 3 semaines. Aux mains, la cryothérapie l'emporte nettement (49 % contre 15 %) ; à la plante, aucun des deux ne se détache. L'efficacité globale reste modeste. Les kits vendus sans ordonnance sont probablement moins efficaces.
 
 L'acide salicylique et la cryothérapie à l'azote liquide sont les deux traitements de référence. Leur efficacité globale est modeste et proche, mais elle dépend du site : la cryothérapie fait nettement mieux sur les verrues vulgaires des mains, les deux se valent à la plante \[3, 11, 12\].
 
@@ -344,6 +368,9 @@ Ils ne se contredisent pas : le résultat dépend du site, et en partie du type 
 
 ## Traitements de deuxième ligne
 
+> [!RESUME]
+> À réserver aux verrues qui résistent à 3 à 4 mois de première ligne bien conduite, ou qui gênent beaucoup : immunothérapie de contact ou intralésionnelle, bléomycine ou 5-fluoro-uracile intralésionnels, laser. Aucun n'a montré de supériorité nette et presque tous sont hors AMM. Éviter les gestes destructeurs profonds sur les appuis plantaires.
+
 Aucun n'a montré de supériorité nette ; presque tous sont hors AMM et reposent sur de petits essais. On les réserve aux verrues qui résistent à 3 à 4 mois de première ligne bien conduite, ou qui gênent beaucoup \[3, 11, 14\].
 
 ### Destruction chimique et cytotoxiques
@@ -386,6 +413,9 @@ Aucun n'a montré de supériorité nette ; presque tous sont hors AMM et reposen
 
 ## Traitements systémiques et vaccination HPV
 
+> [!RESUME]
+> Aucun traitement général n'a fait ses preuves dans les verrues banales ; la cimétidine et le zinc n'ont pas d'intérêt démontré. Ils se discutent surtout chez l'immunodéprimé, en milieu spécialisé. Le vaccin HPV est prometteur, mais pas encore démontré.
+
 Aucun traitement général n'a fait ses preuves dans les verrues banales. Ils se discutent surtout devant des verrues profuses de l'immunodéprimé, en milieu spécialisé \[3, 26\].
 
 ### Traitements oraux
@@ -408,6 +438,9 @@ Aucun traitement général n'a fait ses preuves dans les verrues banales. Ils se
 - **En pratique** : hors AMM dans cette indication. Préférer l'inclusion dans un essai, ou en discuter au cas par cas devant des verrues rebelles.
 
 ## Stratégie thérapeutique
+
+> [!RESUME]
+> Confirmer le diagnostic, décider s'il faut traiter, choisir selon le site, puis réévaluer. Acide salicylique : juger après 3 à 4 mois. Cryothérapie : arrêter après 4 à 6 séances sans amélioration nette. En cas d'échec, vérifier la technique et le diagnostic, puis changer de méthode plutôt qu'insister.
 
 Le traitement se construit par étapes : confirmer le diagnostic, décider s'il faut traiter, choisir une première ligne adaptée au site, puis réévaluer avant d'escalader. Devant un échec, vérifier l'observance et le diagnostic avant de changer de traitement \[3, 9, 26\].
 
@@ -432,6 +465,9 @@ Exemple type : une verrue vulgaire gênante qui n'a pas régressé après 3 mois
 4. **L'abstention reste possible** à chaque étape \[9, 26\].
 
 ## Situations particulières
+
+> [!RESUME]
+> Enfant : abstention d'abord, puis acide salicylique ; les recommandations françaises jugent la cryothérapie injustifiée, car très douloureuse. Grossesse : cryothérapie possible ; bléomycine et rétinoïdes oraux contre-indiqués. Immunodéprimé : viser moins de verrues et moins de gêne plutôt que la guérison. Pied diabétique ou artéritique : pas d'automédication.
 
 Les recommandations reposent ici surtout sur des avis d'experts ; elles diffèrent parfois d'un pays à l'autre \[3, 26, 27, 29\].
 
@@ -469,6 +505,9 @@ Les recommandations reposent ici surtout sur des avis d'experts ; elles diffère
 | Pied diabétique, artéritique ou neuropathique | Pas d'automédication par kératolytique sans avis médical ; pas d'acide salicylique sur un pied neuropathique ; prudence avec la cryothérapie en cas de mauvaise circulation \[3, 30\] |
 
 ## Éducation du patient
+
+> [!RESUME]
+> C'est bénin, peu contagieux, et cela part souvent seul, surtout chez l'enfant. L'acide salicylique demande de la régularité et la cryothérapie fait mal. Ne pas gratter, couper ni arracher. Consulter si la lésion saigne, grossit ou change d'aspect.
 
 Bien expliquée, l'évolution naturelle rend l'abstention acceptable et évite les traitements douloureux inutiles. Le patient doit aussi savoir que tout traitement demande de la patience \[3, 9, 26\].
 

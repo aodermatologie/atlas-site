@@ -60,6 +60,37 @@ function marquerPhotos(section) {
 //    ou le bloc). Une section sans résumé s'affiche en entier dans les deux cas.
 const RESUME = /^\s*\[!RESUME\]\s*/;
 
+// 6. La version concise n'affiche aucun numéro de référence (« [1, 2] », « [5-7] »), avec l'espace qui le précède :
+//    ils sont retirés des résumés ; dans le reste du texte visible en concis (« L'essentiel », une section sans
+//    résumé), ils sont placés dans « .aod-ref », que la page masque en concis. Le texte complet les garde.
+const RENVOI = /\s*\[\d+(?:\s*[,–-]\s*\d+)*\]/g;
+
+function retirerRenvois(node) {
+  if (node.type === 'text') node.value = node.value.replace(RENVOI, '');
+  else (node.children ?? []).forEach(retirerRenvois);
+}
+
+function marquerRenvois(node) {
+  // Le détail d'une section ou d'un bloc n'est jamais affiché en concis : rien à y masquer.
+  if (!node.children || node.tagName === 'svg' || node.properties?.className?.includes('aod-detail')) return;
+  node.children = node.children.flatMap((enfant) => {
+    if (enfant.type !== 'text') {
+      marquerRenvois(enfant);
+      return [enfant];
+    }
+    const morceaux = [];
+    let fin = 0;
+    for (const m of enfant.value.matchAll(RENVOI)) {
+      if (m.index > fin) morceaux.push(txt(enfant.value.slice(fin, m.index)));
+      morceaux.push(el('span', { className: ['aod-ref'] }, [txt(m[0])]));
+      fin = m.index + m[0].length;
+    }
+    if (!fin) return [enfant];
+    if (fin < enfant.value.length) morceaux.push(txt(enfant.value.slice(fin)));
+    return morceaux;
+  });
+}
+
 function estElement(node, tagName) {
   return node?.type === 'element' && (!tagName || node.tagName === tagName);
 }
@@ -81,6 +112,7 @@ function lireResume(node) {
   if (!(debut?.type === 'text' && RESUME.test(debut.value))) return null;
   debut.value = debut.value.replace(RESUME, '');
   if (!texte(premier).trim()) enfants.shift();
+  enfants.forEach(retirerRenvois);
   return el('div', { className: ['aod-resume'] }, [
     el('span', { className: ['aod-resume__etiquette'] }, [txt('En bref')]),
     ...enfants,
@@ -225,6 +257,7 @@ export default function rehypeFiche() {
       else sortie.push(node);
     }
     for (const n of sortie) if (estElement(n, 'details')) structurerResumes(n);
+    if (sortie.some((n) => n.properties?.className?.includes('aod-section--resumee'))) marquerRenvois({ children: sortie });
     arbre.children = sortie;
   };
 }

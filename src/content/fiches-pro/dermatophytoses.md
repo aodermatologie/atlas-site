@@ -41,6 +41,9 @@ misAJour: 2026-12-22
 
 ## Définition, épidémiologie, histoire naturelle | Mycoses de la kératine, fréquentes et contagieuses
 
+> [!RESUME]
+> Infections superficielles de la peau par des champignons qui se nourrissent de kératine ; elles touchent 20 à 25 % de la population mondiale. En France, *Trichophyton rubrum* domine. Sans traitement, elles persistent et s'étendent du pied vers l'aine, la main ou les ongles.
+
 Les dermatophytoses (ou dermatophyties) sont des infections cutanées superficielles dues à des champignons filamenteux kératinophiles, les dermatophytes. Ces champignons sont toujours pathogènes et respectent les muqueuses [3]. Cette fiche traite la peau glabre, les plis, les pieds et les mains. Le cuir chevelu et les ongles ont leurs fiches : voir **Teignes** et **Onychomycoses**.
 
 La terminologie internationale accole au mot *tinea* le nom du site [1]. Correspondances :
@@ -83,6 +86,9 @@ La terminologie internationale accole au mot *tinea* le nom du site [1]. Corresp
 - Avec *T. indotineae*, les rechutes après traitement sont fréquentes et exigent un suivi prolongé [13, 16].
 
 ## Agents, transmission et physiopathologie | Homme, animal ou sol
+
+> [!RESUME]
+> L'espèce explique l'aspect : une espèce humaine donne des lésions chroniques peu inflammatoires, une espèce animale une forte inflammation. Contagion par contact direct, sols humides, linge, animaux ou rapports sexuels. *T. indotineae* est résistant à la terbinafine dans 70 à 80 % des cas publiés.
 
 Le réservoir de l'espèce explique la clinique et guide l'enquête : une espèce anthropophile donne des lésions chroniques peu inflammatoires, une espèce animale ou tellurique une réaction inflammatoire marquée [3, 29].
 
@@ -132,6 +138,9 @@ Les arthrospores adhèrent aux kératinocytes en 2 heures. Le champignon sécrè
 - **Facteurs de sélection** : associations en vente libre d'un corticoïde fort, d'un antifongique et d'un antibiotique en Asie du Sud ; traitements répétés [1, 17, 24].
 
 ## Clinique | La bordure active, quel que soit le site
+
+> [!RESUME]
+> Plaque arrondie à bordure active, squameuse et prurigineuse, qui s'étend en guérissant au centre. Les corticoïdes effacent cet aspect. Examiner pieds, mains, ongles, plis, fesses, visage et cuir chevelu. Plaques étendues très prurigineuses, échec de la terbinafine, séjour en Asie du Sud ou lésions des fesses : penser à *T. indotineae*. Sur peau foncée, se fier à la bordure.
 
 Le diagnostic repose sur une bordure active d'extension centrifuge ; il faut ensuite examiner tous les sites : pieds et espaces interorteils, mains, ongles, plis, fesses, visage, cuir chevelu [1, 3].
 
@@ -202,6 +211,9 @@ Le diagnostic repose sur une bordure active d'extension centrifuge ; il faut ens
 - L'aspect annulaire typique manque souvent, car les lésions sont vues tôt ou abrasées [41].
 
 ## Diagnostic | Examen direct et culture avant tout traitement
+
+> [!RESUME]
+> Prélever avant de traiter, en grattant la bordure active : examen direct et culture avec identification de l'espèce. Seul l'intertrigo interorteils typique peut s'en passer. Un résultat négatif n'exclut rien : environ un prélèvement sur trois est faussement négatif. **Nodules ou plaques infiltrées chez un immunodéprimé : biopsie avec culture.**
 
 La clinique oriente, le laboratoire confirme : un prélèvement avant tout antifongique donne le diagnostic, l'espèce et, si besoin, la sensibilité [3, 17].
 
@@ -288,6 +300,9 @@ La qualité du geste compte : à Saint-Étienne, l'examen direct était positif 
 
 ## Évaluer l'étendue | Le critère qui décide du traitement oral
 
+> [!RESUME]
+> Traitement local si les lésions sont peu nombreuses ou limitées aux plis. Traitement oral si elles touchent au moins 2 sites ou plus de 10 % de la peau, les paumes ou les plantes, les poils, les ongles ou le derme.
+
 Il n'existe pas de score de sévérité validé ; l'étendue, la profondeur et l'atteinte des poils décident de la voie d'administration [1, 3].
 
 | Niveau | Critères | Voie |
@@ -302,6 +317,9 @@ Il n'existe pas de score de sévérité validé ; l'étendue, la profondeur et l
 
 ## Complications | Surtout l'érysipèle et la diffusion
 
+> [!RESUME]
+> L'intertrigo interorteils est la première porte d'entrée de l'érysipèle de jambe : le traiter, aussi pour éviter les récidives. Autres complications : diffusion aux ongles, aux mains et à l'aine, éruption à distance (dermatophytides), surinfection bactérienne, taches pigmentées.
+
 | Complication | Données | Conduite |
 | --- | --- | --- |
 | **Érysipèle de jambe** | Risque attribuable à l'intertrigo interorteils : 61 % (167 cas, 294 témoins, France) [22] | Traiter l'intertrigo, y compris en prévention des récidives ; voir **Érysipèle** |
@@ -313,6 +331,9 @@ Il n'existe pas de score de sévérité validé ; l'étendue, la profondeur et l
 | **Dissémination** | Ganglions surtout ; os, poumon, cerveau [40] | Milieu hospitalier |
 
 ## Traitements locaux | Première intention des formes limitées
+
+> [!RESUME]
+> Terbinafine crème une fois par jour, 1 semaine pour les plis, la peau glabre et l'intertrigo interorteils ; ou imidazolé ou ciclopirox, 2 à 6 semaines selon le site. Appliquer sur peau sèche, 1 à 2 cm au-delà de la bordure, jusqu'au terme prévu. Pas d'association antifongique-corticoïde.
 
 Le traitement local suffit pour une atteinte isolée des plis ou des lésions peu nombreuses et peu étendues de la peau glabre [1, 3].
 
@@ -344,6 +365,9 @@ Statuts et taux relevés sur la Base de données publique des médicaments le 22
 > [!PRECAUTION] Pas d'association antifongique-corticoïde. Elle améliore un peu la guérison clinique en fin de traitement, pas la guérison mycologique, et aucune recommandation ne la soutenait en 2014 [53]. Elle entretient la *tinea incognita* et favorise la sélection de résistances [1, 13].
 
 ## Traitements systémiques | Terbinafine d'abord, itraconazole si résistance
+
+> [!RESUME]
+> Terbinafine 250 mg/j : 2 à 4 semaines sur la peau et à l'aine, 2 à 6 semaines aux pieds. Bilan hépatique avant, puis à 4-6 semaines ; contre-indiquée en cas de maladie du foie ou de clairance < 30 ml/min. Itraconazole : contre-indiqué pendant la grossesse et, sauf infection grave, en cas d'insuffisance cardiaque ; nombreuses interactions. Enfant : avis spécialisé.
 
 Un traitement oral est indiqué si les lésions sont multiples ou étendues, palmoplantaires, pilaires, unguéales ou profondes, si le traitement local échoue, chez l'immunodéprimé et dans la *tinea incognita* étendue [1, 3, 38].
 
@@ -387,6 +411,9 @@ Ces doses sont en partie extrapolées de la teigne [38]. Un avis spécialisé es
 - Gélules et solution buvable ne sont pas interchangeables [18].
 
 ## Formes résistantes et sexuellement transmises | T. indotineae : itraconazole ; TMVII : terbinafine
+
+> [!RESUME]
+> *T. indotineae* : itraconazole 200 à 400 mg/j, au moins 4 à 8 semaines et jusqu'à la guérison clinique et mycologique ; sa prescription initiale est hospitalière, donc adresser tôt. *T. mentagrophytes* génotype VII, transmis par voie sexuelle : terbinafine orale 4 à 8 semaines, bilan d'IST, examen des partenaires. Arrêter tout corticoïde local.
 
 *T. indotineae* se traite par itraconazole jusqu'à la guérison clinique et mycologique ; TMVII, sensible à la terbinafine, demande une terbinafine orale prolongée [15, 20].
 
@@ -440,6 +467,9 @@ En mars 2026, il n'existait ni recommandation française détaillée ni recomman
 
 ## Stratégie thérapeutique et suivi | Site, étendue, espèce
 
+> [!RESUME]
+> Forme limitée : crème, contrôle seulement en cas d'échec. Forme étendue, palmoplantaire, pilaire ou profonde : traitement oral, revu à 3 ou 4 semaines. Traiter tous les sites en même temps. Devant un échec, refaire un prélèvement et chercher une résistance ou une recontamination.
+
 | Situation | Première intention | Alternative ou étape suivante |
 | --- | --- | --- |
 | **Peau glabre, lésions limitées** | Terbinafine crème 1 semaine [7], ou imidazolé 2 à 4 semaines [9, 52], ou ciclopirox 3 semaines [8] | Prélever si échec ; terbinafine orale |
@@ -460,6 +490,9 @@ En mars 2026, il n'existait ni recommandation française détaillée ni recomman
 - **Devant un échec** : diagnostic faux, observance, durée trop courte, foyer oublié (ongles, pieds), corticoïde, animal ou proche non traité, résistance [1, 13, 20].
 
 ## Situations particulières | Enfant, grossesse, immunodéprimé, sportif
+
+> [!RESUME]
+> Enfant : crème d'abord ; chercher l'animal, le proche atteint et une teigne. Grossesse : kétoconazole en crème utilisable ; pas d'itraconazole, éviter le fluconazole. Greffé ou immunodéprimé : prélever et traiter tôt toute lésion, même banale, et vérifier les interactions. Sport de contact : examiner toute l'équipe.
 
 ### Enfant
 
@@ -501,6 +534,9 @@ Une forme étendue ou à *T. indotineae* pendant la grossesse relève de l'hôpi
 - Examiner toute l'équipe, cuir chevelu compris, avec le médecin de la fédération [31, 41].
 
 ## Éducation et prévention | Sécher, ne pas partager, laver à 60 °C
+
+> [!RESUME]
+> Bien sécher les plis et les espaces interorteils, ne pas partager serviettes ni vêtements, laver le linge à 60 °C, traiter les chaussures, terminer le traitement. Ne pas appliquer de corticoïde. Examiner les proches ; faire voir l'animal si l'espèce est animale.
 
 La prévention repose sur le séchage de la peau, le linge non partagé et le traitement simultané de tous les foyers [6, 17].
 

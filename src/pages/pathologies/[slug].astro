@@ -223,6 +223,8 @@ const dateLongue = (x: Date) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'l
     montrer('detaillee');
     cible = chercher();
   }
+  // Même chose dans une fiche avec résumés : un passage du texte complet est masqué en concis.
+  if (cible?.closest('.aod-detail')) montrer('detaillee');
   cible?.closest('details')?.setAttribute('open', '');
   cible?.scrollIntoView();
   majTout();

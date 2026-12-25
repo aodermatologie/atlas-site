@@ -115,6 +115,26 @@ test('une section sans aucun résumé ne change pas', () => {
   assert.ok(!classes(arbre.children[0]).includes('aod-section--resumee'));
 });
 
+test('aucun numéro de référence en concis : retiré des résumés, marqué ailleurs, laissé dans le détail', () => {
+  const arbre = { type: 'root', children: [
+    el('h2', [t('L’essentiel')]), el('ul', [el('li', [t('Une prise par semaine [1, 2] ; jamais avec le cotrimoxazole [5-7].')])]),
+    el('h2', [t('Posologie')]), resume('15 mg par semaine\u00a0[1, 3], 20 mg si besoin [4].'), el('p', [t('Texte complet [1, 3].')]),
+  ] };
+  rehypeFiche()(arbre);
+  const [essentiel, posologie] = arbre.children.map((s) => s.children[1].children);
+  const morceaux = essentiel[0].children[0].children;
+  assert.deepEqual(morceaux.map((n) => n.value ?? n.children[0].value), ['Une prise par semaine', ' [1, 2]', ' ; jamais avec le cotrimoxazole', ' [5-7]', '.']);
+  assert.deepEqual(morceaux.map((n) => classes(n)[0]), [undefined, 'aod-ref', undefined, 'aod-ref', undefined]);
+  assert.equal(posologie[0].children[1].children[0].value, '15 mg par semaine, 20 mg si besoin.');
+  assert.equal(posologie[1].children[0].children[0].value, 'Texte complet [1, 3].');
+});
+
+test('une fiche sans résumé garde ses numéros de référence tels quels', () => {
+  const arbre = { type: 'root', children: [el('h2', [t('Clinique')]), el('p', [t('Plaques [1].')])] };
+  rehypeFiche()(arbre);
+  assert.equal(arbre.children[0].children[1].children[0].children[0].value, 'Plaques [1].');
+});
+
 test('« > [!FICHE] » et « > [!ORDONNANCE] » : boutons sur une même ligne, visibles sous le résumé du bloc', () => {
   const lien = (type, nom, href) => el('blockquote', [t('\n'), el('p', [t(`[!${type}] `), { type: 'element', tagName: 'a', properties: { href }, children: [t(nom)] }]), t('\n')]);
   const arbre = { type: 'root', children: [

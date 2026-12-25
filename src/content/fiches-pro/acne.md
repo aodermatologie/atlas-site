@@ -51,6 +51,9 @@ misAJour: 2026-12-25
 
 ## Définition, fréquence et évolution | Très fréquente, souvent prolongée à l'âge adulte
 
+> [!RESUME]
+> Maladie inflammatoire chronique du follicule pilosébacé, et non une étape obligée de l'adolescence. Elle touche 72 % des 11 à 18 ans en France et 41 % des femmes de 25 à 40 ans. L'hérédité est le premier facteur de risque. Elle évolue par poussées pendant plusieurs années, puis décline ; chez l'adulte, elle persiste ou débute tardivement.
+
 L'acné est une maladie inflammatoire chronique du follicule pilosébacé, et non une étape obligée de l'adolescence [18]. Quatre jeunes Français sur cinq pensent pourtant qu'elle est normale à leur âge, et 39 % des acnéiques n'ont jamais consulté [19].
 
 | Population | Fréquence |
@@ -67,6 +70,9 @@ L'acné est une maladie inflammatoire chronique du follicule pilosébacé, et no
 
 ## Physiopathologie | Quatre mécanismes, quatre cibles
 
+> [!RESUME]
+> Quatre mécanismes : sébum abondant sous l'effet des androgènes, dont le taux sanguin est le plus souvent normal ; bouchon de kératine ; déséquilibre entre souches de *Cutibacterium acnes* ; inflammation. Chaque traitement vise un ou plusieurs de ces mécanismes, et seule l'isotrétinoïne agit sur tous.
+
 L'acné naît d'un follicule bouché, gras et enflammé. L'inflammation précède même le comédon visible [8].
 
 | Mécanisme | Ce que l'on sait | Traitements qui agissent |
@@ -77,6 +83,9 @@ L'acné naît d'un follicule bouché, gras et enflammé. L'inflammation précèd
 | **Inflammation** | Immunité innée (récepteur TLR2), interleukines 1 et 17 [8] | Rétinoïdes, cyclines, corticoïde dans la forme fulminans |
 
 ## Facteurs aggravants | Ce qui est prouvé, ce qui ne l'est pas
+
+> [!RESUME]
+> Chercher surtout deux causes modifiables : un médicament et un cosmétique gras. Aucun régime ne se prescrit pour l'acné ; le lait et le chocolat ne sont pas interdits. Devant une poussée du tronc, demander la prise de whey ou de « compléments pour le muscle », qui cachent parfois des stéroïdes anabolisants.
 
 La consultation sert surtout à repérer deux causes modifiables : un médicament et un cosmétique gras.
 
@@ -95,6 +104,9 @@ La consultation sert surtout à repérer deux causes modifiables : un médicamen
 > [!PRECAUTION] Un adolescent qui supprime des aliments « pour sa peau » peut glisser vers une restriction. Les experts de 2026 déconseillent tout régime restrictif [26].
 
 ## Clinique | Des comédons et des boutons d'âges différents
+
+> [!RESUME]
+> Sur une peau grasse, comédons, papules, pustules et nodules d'âges différents, au visage et en haut du tronc. Le comédon signe le diagnostic. Toujours regarder le dos, souvent oublié et qui cicatrise mal. Sur peau foncée, la rougeur se voit mal et la tache brune gêne souvent plus que le bouton. Formes graves : conglobata et fulminans.
 
 L'acné associe, sur une peau grasse, des lésions rétentionnelles et inflammatoires d'âges différents. Elle touche le visage et le haut du tronc [5].
 
@@ -143,6 +155,9 @@ Les lésions sont triturées, puis remplacées par des érosions, des croûtes l
 
 ## Acnés induites | Lésions toutes semblables, chronologie nette
 
+> [!RESUME]
+> Y penser devant des lésions toutes semblables, sans comédon, hors des zones habituelles, peu après un nouveau produit. Causes principales : corticoïdes, anabolisants et testostérone, inhibiteurs de JAK, lithium, antiépileptiques, progestatif seul, cosmétiques et huiles. L'éruption des anti-EGFR n'est pas une acné. L'arrêt du médicament est rarement indispensable ; ne jamais modifier un lithium sans le psychiatre.
+
 Y penser devant une éruption monomorphe, sans comédon, hors des zones habituelles, à un âge inhabituel, peu après l'introduction d'un produit [36].
 
 | Cause | Particularités | Conduite |
@@ -159,6 +174,9 @@ Y penser devant une éruption monomorphe, sans comédon, hors des zones habituel
 | **Masque de protection** | Éruption acnéiforme par occlusion, surtout avec un port prolongé [42] | Pauses, masque changé, soins non gras. Éliminer une **Dermatite périorale** |
 
 ## Acné fulminans | Une urgence, avec un corticoïde d'abord
+
+> [!RESUME]
+> **Urgence : avis dermatologique le jour même.** Nodules douloureux qui s'ulcèrent et se couvrent de croûtes, surtout chez le garçon adolescent, avec ou sans fièvre et douleurs osseuses. Prednisone 0,5 à 1 mg/kg par jour d'abord, puis isotrétinoïne à petite dose, augmentée très lentement ; pas de cycline. Pour la prévenir, commencer l'isotrétinoïne à faible dose quand les comédons dominent.
 
 L'acné fulminans est une aggravation explosive d'une acné, avec nodules hémorragiques, ulcérations et croûtes [43]. Elle touche surtout le garçon adolescent [44].
 
@@ -215,6 +233,9 @@ Avant l'isotrétinoïne, chercher les facteurs de risque : garçon, nodules, nom
 
 ## Syndromes associés | Quand l'acné n'est qu'un signe
 
+> [!RESUME]
+> Devant une acné nodulaire ou conglobata, trois questions : une douleur du sternum, du dos ou du bassin (SAPHO) ? des nodules des aisselles ou des aines (maladie de Verneuil) ? des produits pour se muscler ? Des règles irrégulières avec une pilosité orientent vers une hyperandrogénie.
+
 | Syndrome | Ce qui doit y faire penser | Fiche |
 | --- | --- | --- |
 | **SAPHO, ostéite chronique** | Douleur du sternum, de la clavicule, du rachis ou du bassin | **SAPHO (syndrome)** |
@@ -225,6 +246,9 @@ Avant l'isotrétinoïne, chercher les facteurs de risque : garçon, nodules, nom
 > [!RETENIR] Devant une acné nodulaire ou conglobata, trois questions : « Avez-vous mal au sternum, au dos ou au bassin ? », « Avez-vous des boules sous les bras ou à l'aine ? », « Prenez-vous quelque chose pour vous muscler ? »
 
 ## Diagnostic | Chercher le comédon, puis les pièges
+
+> [!RESUME]
+> Clinique, sans aucun examen dans la forme typique. Sans comédon, reprendre le diagnostic : rosacée, dermatite périorale, folliculite à *Malassezia* (lésions toutes semblables, qui grattent), folliculite à Gram négatif (aggravation sous cycline), éruption des anti-EGFR. Prélever devant des pustules monomorphes, un prurit ou une aggravation sous cycline.
 
 Aucun examen n'est utile dans une acné typique de l'adolescent [5]. L'absence de comédon doit faire reprendre le diagnostic [6].
 
@@ -268,6 +292,9 @@ La liste suit une revue des éruptions acnéiformes [6] ; le détail et les sour
 
 ## Femme adulte et hormones | Qui explorer, avec quoi
 
+> [!RESUME]
+> Acné légère à modérée, mais tenace, avec un bilan hormonal le plus souvent normal. Le demander seulement si les règles sont irrégulières, en cas d'hirsutisme ou d'acné précoce ; première cause, le syndrome des ovaires polykystiques. Une acné brutale avec voix grave, pilosité rapide ou clitoris augmenté de volume fait chercher sans attendre une tumeur de l'ovaire ou de la surrénale.
+
 L'acné de la femme adulte est le plus souvent légère à modérée, mais tenace [24]. La plupart des patientes ont un bilan hormonal normal : il ne se demande pas à toutes.
 
 - **Explorer si** : règles irrégulières ou absentes, hirsutisme, acné d'apparition précoce (SFD) [4]. Ajouter : alopécie du vertex, hypofertilité, acanthosis nigricans, acné sévère qui résiste (avis de rédaction).
@@ -280,6 +307,9 @@ L'acné de la femme adulte est le plus souvent légère à modérée, mais tenac
 **Traiter** : mêmes topiques que chez l'adolescent, introduits plus lentement car la peau est plus irritable [24]. L'acide azélaïque est bien toléré. Les hormones et la spironolactone ont leur section.
 
 ## Enfant | L'âge change le sens de l'acné
+
+> [!RESUME]
+> L'âge change le sens de l'acné. Avant 8 semaines, elle est bénigne et guérit seule. De 8 semaines à 1 an, elle est rare et peut laisser des cicatrices. **De 1 à 7 ans, elle est anormale : bilan endocrinien systématique.** De 7 à 12 ans, c'est souvent le premier signe de la puberté. Pas de cycline avant 8 ans, pas d'isotrétinoïne avant 12 ans selon le RCP.
 
 La question n'est pas « quel traitement ? », mais « est-ce normal à cet âge ? ».
 
@@ -319,6 +349,9 @@ Cette liste d'examens est un avis de rédaction : le résumé du consensus deman
 
 ## Sévérité et retentissement | Coter la peau, demander le reste
 
+> [!RESUME]
+> Coter le visage de 0 à 5 avec l'échelle GEA ; noter à part le tronc et les cicatrices. La gêne ne suit pas le nombre de boutons : demander seul à seul la gêne, les moqueries, le moral et les idées de mort. À grade égal, traiter plus tôt et plus fort si le retentissement est grand. Idées suicidaires : 3114, ou 15 si le danger est immédiat.
+
 La gêne ne suit pas le nombre de boutons. Une acné légère peut être vécue comme un drame.
 
 ### Échelle GEA
@@ -356,6 +389,9 @@ Source : [4, 7]. Elle ne cote pas le tronc : le noter à part. Des photographies
 - **Préoccupation fixe pour un défaut que vous ne voyez pas** : penser au trouble dysmorphique et demander un avis psychiatrique avant tout geste.
 
 ## Traitements locaux | Associer un rétinoïde et le peroxyde de benzoyle
+
+> [!RESUME]
+> Associer un rétinoïde (adapalène, le mieux toléré, le soir) et le peroxyde de benzoyle ; un antibiotique local ne se donne jamais seul. Commencer un soir sur deux ou sur trois pendant 2 semaines, avec une crème hydratante. Premiers effets à 4 à 8 semaines, jugement à 3 mois. L'acide azélaïque, mieux toléré, convient à la grossesse et aux peaux foncées ou sensibles.
 
 Deux produits d'action complémentaire font mieux que chacun seul [4]. C'est aussi la première option topique d'une méta-analyse de 179 essais dans l'acné légère à modérée [59].
 
@@ -419,6 +455,9 @@ C'est le premier antiandrogène local, vendu en France depuis le 1er octobre 202
 
 ## Antibiotiques oraux et zinc | Trois mois, jamais seuls
 
+> [!RESUME]
+> Acné moyenne à sévère, ou légère après échec des topiques : doxycycline 100 mg ou lymécycline 300 mg par jour, toujours avec un topique, 3 mois en principe, date d'arrêt écrite dès la première ordonnance. Jamais avec l'isotrétinoïne, ni avant 8 ans. La minocycline et l'azithromycine n'ont plus d'indication. Le zinc, moins efficace, sert quand la cycline est contre-indiquée.
+
 Une cycline se discute dans l'acné moyenne à sévère, ou dans l'acné légère après échec des topiques [4]. Elle prépare le relais ; elle ne traite pas au long cours.
 
 | Médicament | Dose | À savoir | Remboursement [60] |
@@ -455,6 +494,9 @@ Une cycline se discute dans l'acné moyenne à sévère, ou dans l'acné légèr
 - **Remboursement** : 30 % (Rubozinc, Effizinc) [60].
 
 ## Traitements hormonaux | Chez la femme, selon le besoin de contraception
+
+> [!RESUME]
+> Chez la femme seulement. Pas de pilule pour la peau seule : elle se réserve à celle qui veut une contraception, au lévonorgestrel en première intention. La spironolactone, 50 puis 100 mg par jour, agit en 3 à 6 mois ; elle est hors AMM dans l'acné et se prend sous contraception. L'acétate de cyprotérone est contre-indiqué en cas de méningiome, actuel ou ancien.
 
 Une pilule ne se prescrit pas pour la peau seule en France : la SFD la réserve à une femme qui veut une contraception (grade A) [4]. La spironolactone est l'autre voie, hors AMM.
 
@@ -495,6 +537,9 @@ Deux essais randomisés l'ont validée chez la femme adulte. **Elle reste hors A
 - **Ordonnance** : écrire « Prescription hors autorisation de mise sur le marché », informer la patiente, qui paiera le médicament [70].
 
 ## Isotrétinoïne orale | Le plus efficace, le plus encadré
+
+> [!RESUME]
+> Le traitement le plus efficace. AMM : acné sévère résistante à un antibiotique oral associé à un topique. Première ordonnance par un dermatologue, puis suivi chaque mois. Commencer à 0,5 mg/kg par jour, moins si les comédons dominent. Femme en âge de procréer : contraception 1 mois avant, pendant et 1 mois après, hCG chaque mois. Surveiller l'humeur, les transaminases et les lipides. Jamais avec une cycline.
 
 Seul médicament qui agit sur toutes les causes de l'acné [71], elle guérit environ la moitié des formes sévères [4]. Une méta-analyse de 221 essais la place devant toutes les associations [9]. La revue Cochrane est plus réservée : à 6 mois, 3 essais (400 patients) ne la distinguent pas d'une cycline avec topiques, avec des preuves de très faible qualité [71].
 
@@ -622,6 +667,9 @@ Les données de population rassurent ; les cas individuels existent. Les deux so
 
 ## Lumières, lasers et gestes | Un complément, pas un premier choix
 
+> [!RESUME]
+> Un complément, pas un premier choix : la SFD ne retient aucune indication hors étude pour les lasers, la lumière bleue et la photothérapie dynamique. Extraire les comédons avant l'isotrétinoïne s'ils dominent. L'injection de corticoïde dans un nodule du visage expose à un risque visuel rare mais réel : ne pas la proposer en routine.
+
 La SFD ne retient aucune indication hors étude pour les lasers, la lumière bleue et la photothérapie dynamique [4]. Dix ans plus tard, les preuves ont peu progressé.
 
 | Technique | Ce que l'on sait | Place |
@@ -645,6 +693,9 @@ L'Académie américaine la cite comme bonne pratique pour les grosses lésions [
 **À la place** : compresses tièdes, avancer l'isotrétinoïne, ou courte corticothérapie orale dans une poussée sévère sous isotrétinoïne [1]. Ne pas inciser un nodule.
 
 ## Séquelles | Taches d'abord, cicatrices ensuite
+
+> [!RESUME]
+> Une tache est plate et s'efface en quelques mois, parfois en plusieurs années ; une cicatrice reste. La meilleure prévention est un traitement efficace et précoce. Taches : rétinoïde et peroxyde de benzoyle, écran solaire teinté, acide azélaïque. Cicatrices : les traiter seulement quand l'acné est contrôlée depuis plusieurs mois ; l'amélioration est toujours partielle.
 
 Une tache s'efface, une cicatrice reste. La confusion est fréquente : passer le doigt. Ce qui est plat est une tache.
 
@@ -686,6 +737,9 @@ Elles s'effacent seules, en quelques mois, parfois en plusieurs années : voir *
 - **Coût** : à la charge du patient. Devis écrit.
 
 ## Stratégie | Du grade à l'ordonnance
+
+> [!RESUME]
+> Selon le grade GEA : rétinoïde ou peroxyde de benzoyle (1), les deux (2), avec ou sans cycline (3), avec cycline (4), isotrétinoïne (5). Juger à 3 mois. Après échec aux grades 3 et 4, passer à l'isotrétinoïne, plus tôt au grade 4 si des cicatrices apparaissent. Dès que la peau est nette, entretien par adapalène, avec ou sans peroxyde de benzoyle, jamais par antibiotique.
 
 Aucune recommandation française n'a remplacé celle de 2015 : l'algorithme en ligne du Centre de preuves en dermatologie est toujours daté de juin 2015 [4]. Le tableau suivant la reprend.
 
@@ -770,6 +824,9 @@ La fin de l'attaque est le moment de la rechute. Remettre l'ordonnance d'entreti
 
 ## Grossesse et allaitement | Peroxyde de benzoyle et acide azélaïque
 
+> [!RESUME]
+> Deux topiques restent possibles à tout terme : le peroxyde de benzoyle seul et l'acide azélaïque. Si un traitement général s'impose, érythromycine orale en cure courte. L'isotrétinoïne, les rétinoïdes locaux et la clascotérone sont contre-indiqués ; ne pas commencer de cycline. Après l'isotrétinoïne, attendre 1 mois et un test négatif avant une grossesse.
+
 Un tiers environ des femmes voient leur acné apparaître ou s'aggraver, surtout aux 2e et 3e trimestres [40]. Beaucoup sont laissées sans traitement ; deux topiques sont pourtant utilisables.
 
 | Traitement | Grossesse | Allaitement |
@@ -806,6 +863,9 @@ Les RCP français se contredisent, mais la conduite est la même : **ne pas déb
 **Après l'isotrétinoïne** : attendre 1 mois et un test négatif avant une grossesse [2].
 
 ## Information et erreurs à éviter | Ce que le patient doit entendre
+
+> [!RESUME]
+> À dire : l'acné n'est ni un manque d'hygiène ni une maladie contagieuse ; on juge à 3 mois ; ne pas percer ; appeler si le moral baisse. À éviter : un antibiotique seul, une cycline renouvelée tous les 3 mois, une cycline avec l'isotrétinoïne, l'oubli du test de grossesse 1 mois après l'arrêt, un examen limité au visage.
 
 ### Dire au patient
 

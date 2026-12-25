@@ -45,6 +45,9 @@ misAJour: 2026-12-22
 
 ## Reconnaître une toxidermie grave | Neuf signes d'alerte, quatre syndromes
 
+> [!RESUME]
+> Signes d'alerte : fièvre ≥ 39 °C, malaise, adénopathies, œdème du visage, douleur cutanée, macules purpuriques, bulles, atteinte muqueuse, pustules, érythrodermie. **Douleur cutanée, macules purpuriques et érosion d'une muqueuse : nécrolyse épidermique jusqu'à preuve du contraire.** Arrêter les suspects, examiner toute la peau et les muqueuses, faire NFS, bilan hépatique et créatinine, appeler un centre expert.
+
 La première question n'est pas « quel médicament ? » mais « est-ce grave ? ». La réponse vient de l'examen de toute la peau et de toutes les muqueuses, puis de trois examens simples : NFS, bilan hépatique, créatinine.
 
 ### Signes à chercher devant toute éruption sous médicament
@@ -117,6 +120,9 @@ L'expérience du centre pèse sur la survie. En France, de 2012 à 2016, la mort
 
 ## Définition, fréquence et mécanismes | Fréquentes, bénignes dans la grande majorité des cas
 
+> [!RESUME]
+> Effet indésirable d'un médicament sur la peau, les muqueuses ou les phanères, quelle que soit la voie. Bénin dans la grande majorité des cas ; environ 1 % de formes graves. Le risque se concentre dans les premières semaines et augmente avec une dose initiale élevée d'allopurinol ou de lamotrigine, l'insuffisance rénale et certains gènes HLA.
+
 Une toxidermie est un effet indésirable cutané, muqueux ou phanérien d'un médicament, quelle que soit la voie d'administration. Les formes graves représentent environ 1 % de l'ensemble [1].
 
 ### Fréquence
@@ -145,6 +151,9 @@ Une toxidermie est un effet indésirable cutané, muqueux ou phanérien d'un mé
 - **Mécanismes non allergiques** : accumulation (pigmentations), phototoxicité, effet pharmacologique (angiœdème bradykinique, folliculites des anti-EGFR), auto-immunité induite (lupus, pemphigoïde).
 
 ## Nécrolyse épidermique | Stevens-Johnson et Lyell, une seule maladie
+
+> [!RESUME]
+> Stevens-Johnson et Lyell : une seule maladie, séparée par l'étendue du décollement (moins de 10 %, 30 % et plus). Allopurinol, sulfamides, antiépileptiques et névirapine en tête. Fièvre, macules purpuriques douloureuses, décollement en linge mouillé, muqueuses érosives. SCORTEN à l'admission. **Ce qui sauve : arrêt précoce, centre expert, soins de support**, soins des yeux dès le premier jour.
 
 Le syndrome de Stevens-Johnson et le syndrome de Lyell (nécrolyse épidermique toxique) sont une même maladie, séparée par l'étendue du décollement : moins de 10 %, de 10 à 29 % (chevauchement), 30 % et plus [2]. L'érythème polymorphe n'en fait pas partie.
 
@@ -276,6 +285,9 @@ Dans la cohorte de Créteil (129 survivants, 2015-2022), 94 % avaient au moins u
 
 ## DRESS | Une maladie systémique qui passe par la peau
 
+> [!RESUME]
+> Fièvre, exanthème infiltré, œdème du visage, ganglions, éosinophilie (absente dans 20 % des cas), après un antiépileptique, l'allopurinol ou un sulfamide. La gravité vient des viscères : foie surtout, rein, poumon, et cœur, parfois des semaines plus tard. Clobétasol si la forme est mineure, prednisone 1 mg/kg/j si elle est sévère, décroissance sur 3 à 6 mois, pas de bolus.
+
 Le DRESS (*drug reaction with eosinophilia and systemic symptoms*, ou syndrome d'hypersensibilité médicamenteuse) associe une éruption étendue, de la fièvre, des anomalies du sang et au moins une atteinte viscérale. Il évolue sur des semaines ou des mois, avec des poussées possibles sans nouvelle prise du médicament [3].
 
 ### Médicaments en cause
@@ -371,6 +383,9 @@ Une rechute impose de chercher une reprise cachée du médicament ou d'un appare
 
 ## Pustulose exanthématique aiguë généralisée (PEAG) | Brutale, spectaculaire, vite guérie
 
+> [!RESUME]
+> Début en quelques heures : érythème des grands plis, puis dizaines à centaines de petites pustules non folliculaires, avec fièvre, souvent le lendemain d'un antibiotique. Guérison en 8 à 10 jours après l'arrêt. Clobétasol 20 à 40 g/j pendant 5 à 7 jours, sans décroissance. Le psoriasis pustuleux généralisé est le diagnostic différentiel le plus difficile.
+
 La PEAG débute en quelques heures et guérit en 8 à 10 jours après l'arrêt du médicament [4]. Un médicament est en cause dans 90 % des cas. Sa forme localisée est décrite dans la fiche « Pustulose exanthématique aiguë localisée (PEAL) ».
 
 ### Médicaments et délais
@@ -428,6 +443,9 @@ Score rétrospectif [4].
 
 ## Érythème pigmenté fixe | Toujours au même endroit
 
+> [!RESUME]
+> Une ou quelques plaques rondes, rouges à violacées, qui récidivent au même endroit à chaque prise, en quelques heures. Paracétamol et AINS en tête. Contre-indiquer le médicament même après une lésion unique : une nouvelle prise peut donner une forme bulleuse généralisée, réputée bénigne à tort (mortalité de 22 % dans une étude européenne).
+
 L'érythème pigmenté fixe récidive sur les mêmes sites à chaque prise du médicament, parce que des lymphocytes T CD8+ mémoires y sont restés [41]. La récidive au même endroit fait le diagnostic.
 
 ### Forme localisée
@@ -455,6 +473,9 @@ Elle associe des plaques violacées et des bulles touchant au moins 10 % de la s
 
 ## SDRIFE | L'érythème symétrique des plis
 
+> [!RESUME]
+> Érythème symétrique et bien limité des fesses, ou en V des plis inguinaux, avec au moins un autre pli, après un médicament pris par voie générale. Forme bénigne, sans signe général : fièvre, pustules ou atteinte viscérale excluent le diagnostic.
+
 Le SDRIFE (*symmetrical drug-related intertriginous and flexural exanthema*, ancien « baboon syndrome ») est une toxidermie bénigne limitée aux plis. Cinq critères le définissent [43] :
 
 1. prise d'un médicament par voie générale, première prise ou reprise, en excluant les allergènes de contact ;
@@ -473,6 +494,9 @@ Le SDRIFE (*symmetrical drug-related intertriginous and flexural exanthema*, anc
 La présence de fièvre, de pustules ou d'une atteinte viscérale exclut le diagnostic.
 
 ## Exanthème maculopapuleux | La plus fréquente des toxidermies
+
+> [!RESUME]
+> La plus fréquente des toxidermies : macules et papules rouges du tronc, puis des membres, 4 à 14 jours après le début du médicament. Arrêt, émollient, dermocorticoïde fort. Extension après l'arrêt, durée de plus de 15 jours ou œdème du visage : refaire NFS, bilan hépatique, créatinine et troponine, car c'est peut-être un DRESS débutant.
 
 C'est plus de la moitié des toxidermies vues à l'hôpital [18]. Il guérit en quelques jours, mais une nécrolyse, un DRESS ou une PEAG peuvent débuter sous le même aspect [45].
 
@@ -500,11 +524,17 @@ Ce tableau est une aide clinique usuelle ; aucun de ces arguments n'a une valeur
 
 ## Urticaire et angiœdème médicamenteux | Immédiats ou retardés, histaminiques ou bradykiniques
 
+> [!RESUME]
+> Urticaire immédiate, en règle dans l'heure : risque d'anaphylaxie. Urticaire retardée : de quelques heures à quelques jours après la prise. Angiœdème sans papule ni prurit, de plus de 24 heures : mécanisme bradykinique ; chercher un inhibiteur de l'enzyme de conversion, le sacubitril ou une gliptine.
+
 - **Urticaire immédiate** : papules mobiles et prurigineuses dans l'heure qui suit la prise en règle générale, avec un risque d'anaphylaxie. Voir les fiches « Urticaire aiguë » et « Anaphylaxie », qui détaillent les médicaments en cause, dont les AINS.
 - **Urticaire retardée** : de quelques heures à quelques jours après la prise, labile ou fixe, sans atteinte muqueuse [1].
 - **Angiœdème bradykinique** : ni papule ni prurit, durée de plus de 24 heures. Inhibiteurs de l'enzyme de conversion, inhibiteurs de la néprilysine (sacubitril), gliptines ; aussi sartans et thrombolytiques [48]. Traitement et contre-indications : voir la fiche « Angiœdèmes non histaminiques ».
 
 ## Photosensibilité médicamenteuse | Zones découvertes, limites nettes
+
+> [!RESUME]
+> Éruption limitée aux zones exposées, à limites nettes, presque toujours phototoxique : un coup de soleil excessif. Penser à la doxycycline, aux fluoroquinolones, au voriconazole, à l'hydrochlorothiazide, à l'amiodarone et aux AINS. Arrêt, éviction solaire, écran actif dans l'UVA, dermocorticoïde quelques jours.
 
 Une éruption limitée aux zones exposées au soleil (visage, nuque, décolleté, dos des mains) fait chercher un médicament. Une revue de 2021 en recense 393, avec un niveau de preuve très inégal [49].
 
@@ -526,6 +556,9 @@ Données du tableau : [49].
 - **À distinguer** : lupus subaigu induit, lucite polymorphe, porphyrie cutanée tardive, eczéma de contact aéroporté.
 
 ## Autres toxidermies | Des délais longs, un diagnostic souvent manqué
+
+> [!RESUME]
+> Elles débutent des semaines à des années après le début du traitement : vascularite, lichénoïde, psoriasiforme, pemphigoïde, lupus subaigu, pigmentation, pseudo-lymphome. Y penser malgré ce délai. L'érythème polymorphe, lui, est rarement médicamenteux : il vient surtout de l'herpès ou de *Mycoplasma pneumoniae*.
 
 La plupart de ces formes débutent des semaines à des années après le début du traitement : le médicament est alors rarement soupçonné. Une dermatose « idiopathique » qui apparaît ou change de comportement chez un patient polymédiqué justifie une relecture de l'ordonnance sur 12 mois.
 
@@ -625,6 +658,9 @@ Exanthèmes, folliculites, syndrome main-pied, érythème toxique et toxicités 
 
 ## Trouver le médicament responsable | La frise d'abord, les scores ensuite
 
+> [!RESUME]
+> La frise d'abord : dater le premier signe, même non cutané, puis remonter 4 semaines pour une nécrolyse, 8 semaines pour un DRESS, 2 semaines pour une PEAG. Croiser patient, entourage, médecin et pharmacien. La méthode française d'imputabilité vaut pour toutes les formes, l'ALDEN pour la seule nécrolyse. Aucun test sanguin ne les remplace en routine.
+
 L'imputabilité repose sur la chronologie, la sémiologie et la notoriété du médicament. Aucun test sanguin ne la remplace en routine.
 
 ### Construire la frise chronologique
@@ -691,6 +727,9 @@ Sur 100 cas, l'ALDEN a désigné un médicament « probable » ou « très proba
 
 ## Tests allergologiques | À distance, en centre expert, pour trancher et rouvrir des options
 
+> [!RESUME]
+> Utiles si plusieurs médicaments sont suspects ou si une alternative de la même famille est nécessaire ; inutiles si un seul médicament, non indispensable, est en cause. À distance, en centre expert, en commençant par les patch-tests : positifs dans 20 à 24 % des nécrolyses, environ 60 % des DRESS. Négatifs, ils n'innocentent ni l'allopurinol ni la sulfasalazine.
+
 Les tests servent quand plusieurs médicaments sont suspects ou quand une alternative de la même famille est nécessaire. Ils sont inutiles si un seul médicament, non indispensable, est en cause : la contre-indication suffit [3]. Un test négatif n'innocente pas un médicament.
 
 | | Nécrolyse épidermique | DRESS | PEAG | Érythème pigmenté fixe |
@@ -710,6 +749,9 @@ Les tests servent quand plusieurs médicaments sont suspects ou quand une altern
 
 ## Pharmacogénétique | Un test obligatoire, deux tests ciblés
 
+> [!RESUME]
+> HLA-B\*57:01 avant l'abacavir, chez tous les patients. HLA-B\*15:02 avant la carbamazépine et HLA-B\*58:01 avant l'allopurinol, dans les populations à risque, surtout d'Asie ; ces deux tests ne sont pas remboursés en ville. Un allèle favorise la réaction sans suffire à la provoquer.
+
 Certains allèles HLA de classe I multiplient le risque de toxidermie grave. Un allèle favorise la réaction sans suffire à la provoquer [74].
 
 | Allèle | Médicament et réaction | Population | Exigence en France (RCP et PNDS, décembre 2026) | Preuve |
@@ -726,6 +768,9 @@ Certains allèles HLA de classe I multiplient le risque de toxidermie grave. Un 
 - **Prévention par la dose** : allopurinol, début à 100 mg/j (50 mg/j si le débit de filtration est de 30 à 60 mL/min, à éviter en dessous de 30 [86]), augmentation tous les 1 à 2 mois [10] ; lamotrigine chez l'adulte, 25 mg/j pendant 2 semaines puis 50 mg/j pendant 2 semaines, à réduire de moitié avec le valproate (12,5 puis 25 mg/j) [22].
 
 ## Prévenir la récidive | Contre-indication, carte, déclaration
+
+> [!RESUME]
+> Contre-indiquer à vie le médicament responsable et ses apparentés chimiques, par toutes les voies, topiques compris, mais pas tous les médicaments « à risque ». Remettre une carte, remplir Mon espace santé, prévenir médecin traitant et pharmacien. La déclaration de pharmacovigilance est obligatoire, dès la suspicion.
 
 ### Contre-indication à vie
 
@@ -748,6 +793,9 @@ Le patient reçoit à la sortie une carte provisoire, puis une carte définitive
 La déclaration est **obligatoire** et se fait dès la suspicion, sans attendre la preuve [3, 81]. Deux voies : le portail signalement.social-sante.gouv.fr ou le centre régional de pharmacovigilance [81], qui aide aussi à l'imputabilité. Les résultats des tests lui sont transmis ensuite [4].
 
 ## Situations particulières | Peau foncée, enfant, grossesse, sujet âgé, VIH
+
+> [!RESUME]
+> Peau foncée : l'érythème se voit mal ; palper, chercher douleur, œdème du visage et érosions muqueuses. Enfant : devant un exanthème, une virose est plus probable qu'un médicament. Sujet âgé : débuter l'allopurinol à 100 mg/j, ou 50 mg/j si le débit de filtration est de 30 à 60 mL/min. VIH : toxidermies plus fréquentes, cotrimoxazole surtout.
 
 ### Peaux foncées
 
@@ -796,6 +844,9 @@ L'érythème est moins visible sur une peau de phototype V ou VI. Il paraît vio
 
 ## Synthèse et suivi | De la suspicion à la carte d'allergie
 
+> [!RESUME]
+> Toujours : arrêt, déclaration, courrier au médecin traitant. Exanthème et érythème pigmenté fixe localisé : dermocorticoïde. PEAG et DRESS mineur : clobétasol. DRESS sévère : prednisone. Nécrolyse et forme bulleuse généralisée : soins de support en centre expert.
+
 | Forme | Traitement de première intention | Alternatives ou ajouts | Suivi |
 |---|---|---|---|
 | Exanthème maculopapuleux | Arrêt, dermocorticoïde d'activité forte (classe III), émollient | Poursuite sous surveillance si médicament indispensable [47] | Consigne écrite ; contrôle si signe d'alerte ou durée > 15 jours |
@@ -811,6 +862,9 @@ L'érythème est moins visible sur une peau de phototype V ou VI. Il paraît vio
 Tous les cas : déclaration, courrier au médecin traitant, carte d'allergie si le médicament est contre-indiqué.
 
 ## Information du patient | Ce qu'il doit savoir avant de partir
+
+> [!RESUME]
+> Avec l'allopurinol, un antiépileptique, le cotrimoxazole ou la névirapine : une éruption dans les deux premiers mois impose d'appeler le jour même. Aux urgences : fièvre avec éruption, peau douloureuse, cloques, plaies de la bouche, des yeux ou des organes génitaux. Après une toxidermie, montrer sa carte à chaque soignant, dentiste et pharmacien compris.
 
 - **Avant un médicament à risque** (allopurinol, antiépileptique, cotrimoxazole, névirapine) : dire qu'une éruption dans les deux premiers mois impose d'appeler le jour même. L'allopurinol s'arrête aussitôt [10] ; un antiépileptique s'arrête ou se remplace sur avis médical immédiat, jamais seul [3]. Ce conseil a sa place sur l'ordonnance.
 - **Signes qui imposent les urgences** : fièvre avec éruption, peau douloureuse, cloques, plaies de la bouche, des yeux ou des organes génitaux, visage gonflé.

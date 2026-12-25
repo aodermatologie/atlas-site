@@ -40,6 +40,9 @@ misAJour: 2026-12-22
 
 ## Définition, fréquence et évolution | Peau : guérison habituelle ; muqueuses : maladie longue
 
+> [!RESUME]
+> Dermatose inflammatoire chronique de la peau, des muqueuses, des cheveux et des ongles, entre 30 et 60 ans dans deux tiers des cas. Sur la peau, la guérison est la règle, dans plus de la moitié des cas en 6 mois, avec des rechutes possibles et une pigmentation qui dure. Dans la bouche et sur les organes génitaux, la maladie dure des années.
+
 Le lichen plan est une dermatose inflammatoire chronique, due aux lymphocytes T, qui touche la peau, les muqueuses, les cheveux et les ongles. Erasmus Wilson l'a décrit en 1869 [1].
 
 Cette fiche traite de la peau et des muqueuses. Le cuir chevelu et les ongles sont traités dans **Lichen plan pilaire et unguéal**.
@@ -72,6 +75,9 @@ Conséquence pour lire les essais : une maladie qui guérit seule donne de bons 
 
 ## Physiopathologie | Lymphocytes T, interféron gamma, voie JAK-STAT
 
+> [!RESUME]
+> Des lymphocytes T CD8+ attaquent la couche basale de l'épiderme, sous l'effet de l'interféron gamma. L'antigène de départ reste inconnu. Facteurs associés : terrain HLA, traumatisme (phénomène de Koebner), hépatite C, médicaments, greffe.
+
 Le lichen plan est une attaque de la couche basale par des lymphocytes T CD8+, préparée par l'interféron gamma.
 
 1. **Lymphocytes** : les CD4+ et CD8+ s'accumulent en bande dans le derme ; les CD8+ entrent dans l'épiderme et provoquent la mort des kératinocytes [1].
@@ -90,6 +96,9 @@ L'antigène de départ reste inconnu. Les facteurs déclenchants ou associés :
 - **Stress** : facteur de poussée rapporté par les malades ; le lien reste discuté [1].
 
 ## Clinique : la peau | Papules violines, polygonales et brillantes
+
+> [!RESUME]
+> Papules violines, plates, polygonales et brillantes, parcourues d'un fin réseau blanc (stries de Wickham), qui grattent, aux poignets, aux chevilles et au bas du dos. Formes à connaître : hypertrophique des jambes, actinique, pigmentogène, bulleuse. Sur peau foncée, les papules sont brunes, grises ou violet sombre, et la tache résiduelle est souvent la première plainte.
 
 [[photos]]
 
@@ -137,6 +146,9 @@ Trois autres situations à connaître :
 - **Kératose lichénoïde** : lésion **unique**, rose à brune, du tronc ou des membres après 50 ans. Ce n'est pas un lichen plan, malgré une histologie voisine.
 
 ## Clinique : les muqueuses | Bouche, sexe, œsophage, œil, oreille
+
+> [!RESUME]
+> L'atteinte muqueuse décide du pronostic : elle fait mal, cicatrise et expose au carcinome. Le réseau blanc symétrique des joues suffit au diagnostic. Devant une gencive rouge et décapée, demander une dyspareunie et examiner la vulve ; devant une vulve érosive, regarder la bouche et demander si les aliments passent bien.
 
 L'atteinte muqueuse peut être isolée. Elle décide du pronostic : c'est elle qui fait mal, qui cicatrise et qui expose au carcinome.
 
@@ -202,6 +214,9 @@ Dans une série française de 89 hommes, l'âge médian était de 51 ans et la p
 
 ## Diagnostic | Clinique d'abord, biopsie dès que l'aspect sort du cadre
 
+> [!RESUME]
+> Clinique si les papules sont typiques. Biopsie si l'aspect est atypique, hypertrophique, érosif ou résistant, et devant toute induration, tout ulcère ou tout bourgeon persistant ; immunofluorescence directe en cas de bulles, d'érosions muqueuses ou de gingivite rouge diffuse. Lipides et glycémie une fois ; sérologie de l'hépatite C selon le risque.
+
 Une éruption typique avec réseau blanc buccal n'a pas besoin d'histologie.
 
 ### Dermoscopie
@@ -264,6 +279,9 @@ L'imagerie n'a aucune place dans le diagnostic [1].
 
 ## Diagnostics différentiels | Par aspect et par siège
 
+> [!RESUME]
+> Peau : éruption lichénoïde médicamenteuse, psoriasis, syphilis secondaire, lupus. Bouche : leucoplasie et candidose devant une lésion blanche, pemphigus et pemphigoïde devant des érosions. Vulve : lichen scléreux, qui respecte le vagin. Plaque hypertrophique de jambe : carcinome épidermoïde.
+
 ### Peau
 
 | Diagnostic | Ce qui le distingue |
@@ -306,6 +324,9 @@ Voir **Lésions buccales**, **Lésions génitales de la femme**, **Lésions gén
 
 ## Maladies associées | Que chercher, chez qui
 
+> [!RESUME]
+> Trois recherches utiles : l'hépatite C, les facteurs de risque cardiovasculaire et le retentissement psychique. En France, pas de sérologie pour tous : la proposer devant un facteur de risque, un séjour prolongé en zone d'endémie, une forme érosive, étendue ou résistante. Un lichen plan n'est pas une raison de refuser un vaccin.
+
 Trois recherches ont un intérêt pratique : l'hépatite C selon le risque, les facteurs de risque cardiovasculaire, le retentissement psychique.
 
 ### Hépatite C : les recommandations divergent
@@ -344,6 +365,9 @@ L'association existe, mais elle dépend du pays. Une méta-analyse de 143 étude
 Ces chiffres viennent d'études d'observation. Ils ne prouvent pas que traiter le lichen protège le cœur ou la thyroïde.
 
 ## Éruptions lichénoïdes induites | Médicament, contact dentaire, greffe
+
+> [!RESUME]
+> Relever tous les médicaments pris depuis deux ans : anti-PD-1, anti-TNF, bêtabloquants, inhibiteurs de l'enzyme de conversion, thiazidiques. Discuter l'arrêt avec le prescripteur, sans jamais arrêter seul un anticancéreux ou un antiépileptique. Lésion buccale au contact exact d'une obturation : penser au matériau dentaire. Après une greffe de moelle : maladie du greffon.
 
 ### Médicaments
 
@@ -395,6 +419,9 @@ Voir **Toxidermies**.
 
 ## Évaluer la gravité | Pas de score unique : surface, siège, retentissement
 
+> [!RESUME]
+> Aucun score ne s'est imposé : le siège et les séquelles comptent plus que la surface. Forme sévère : éruption rapidement extensive, ou érosions muqueuses qui gênent l'alimentation ou la sexualité. Mesurer aussi la douleur, le prurit et la qualité de vie.
+
 Aucun score ne s'est imposé. Le siège et les séquelles comptent plus que la surface.
 
 | Outil | Ce qu'il mesure | Usage |
@@ -415,6 +442,9 @@ Aucun score n'est validé pour les muqueuses autres que la bouche [51].
 - **Sévère** : éruption rapidement extensive ; érosions muqueuses qui gênent l'alimentation ou la sexualité ; atteinte de l'œsophage, de l'œil, du cuir chevelu ou des ongles ; ulcérations plantaires.
 
 ## Risque de carcinome | Faible en valeur absolue, à surveiller toute la vie
+
+> [!RESUME]
+> Faible mais réel : 1,43 % des lichens buccaux au cours du suivi ; aussi la vulve, le pénis, l'œsophage et les plaques hypertrophiques de jambe. Contrôler la bouche au moins une fois par an, tous les 2 à 6 mois si la forme est rouge ou érosive. **Ulcération de plus de 2 semaines malgré le traitement, induration ou bourgeon : biopsier sans attendre.** Arrêt du tabac.
 
 Le risque concerne les muqueuses et les plaques hypertrophiques anciennes. Pour la peau dans son ensemble, il est à peine augmenté : 1,4 fois la population pour le carcinome épidermoïde chez les femmes danoises [52].
 
@@ -451,6 +481,9 @@ La cohorte nationale danoise a suivi 35 845 malades entre 1978 et 2023 [52]. Les
 Voir **Carcinome épidermoïde**.
 
 ## Traitements locaux et gestes | Dermocorticoïde fort d'abord, surveillé
+
+> [!RESUME]
+> Dermocorticoïde très fort ou fort, une fois par jour pendant 4 à 6 semaines, puis arrêt progressif ; sous occlusion sur les plaques épaisses. Arrêter quand il ne reste que des taches brunes : elles n'y répondent pas. Tacrolimus (hors AMM) sur le visage, les plis et le sexe. **L'injection de corticoïde à la tête, lèvres et bouche comprises, expose à un risque rare de cécité.**
 
 Le dermocorticoïde est le premier traitement de toutes les formes limitées. Son efficacité vient de l'usage plus que d'essais solides [1, 59].
 
@@ -523,6 +556,9 @@ Indiqué dans les plaques hypertrophiques qui résistent, après biopsie si la p
 
 ## Photothérapie | UVB TL01 pour les formes étendues
 
+> [!RESUME]
+> UVB à spectre étroit en premier dès que plus de 10 à 20 % de la peau est atteinte, 3 séances par semaine ; ne pas conclure à l'échec avant 25 à 30 séances. Pas de photothérapie en cas de lichen actinique ou pigmentogène, de lupus, d'antécédent de cancer cutané ou de traitement par ciclosporine.
+
 L'UVB à spectre étroit est à proposer en premier quand plus de 10 à 20 % de la peau est atteinte (avis de rédaction, d'après les études ci-dessous).
 
 ### UVB TL01
@@ -547,6 +583,9 @@ L'UVB à spectre étroit est à proposer en premier quand plus de 10 à 20 % de 
 > [!PRECAUTION] **Pas de photothérapie** en cas de lichen actinique ou pigmentogène [20], de lupus, d'antécédent de cancer cutané, de traitement par ciclosporine (interdit par le RCP [6]) ou de tacrolimus sur les mêmes zones [67]. Protéger les organes génitaux et les yeux. La photothérapie n'agit pas sur les muqueuses.
 
 ## Traitements généraux | Doses, preuves et statut en France
+
+> [!RESUME]
+> Réservés aux formes étendues, érosives ou menaçantes : prednisone en cure courte, acitrétine, puis méthotrexate ou hydroxychloroquine, tous deux hors AMM. **Acitrétine : tératogène majeur, contraception jusqu'à 3 ans après l'arrêt ; jamais avec le méthotrexate.** L'aprémilast et le sécukinumab ont échoué contre placebo.
 
 Ils se réservent aux formes étendues, érosives ou menaçantes. Les essais sont petits et presque tous conduits sur la peau **ou** sur la bouche : un résultat ne se transpose pas d'un siège à l'autre.
 
@@ -637,6 +676,9 @@ C'est le seul traitement général de la peau à disposer d'un essai positif con
 
 ## Stratégie | Quelle forme, quel traitement
 
+> [!RESUME]
+> Peau : dermocorticoïde si la forme est limitée, UVB si elle est étendue, prednisone courte si elle explose. Bouche : brossage doux, détartrage, puis clobétasol à 0,05 % si c'est douloureux ; chercher une candidose en cas d'échec. Vulve : clobétasol une fois par jour, entretien presque toujours nécessaire, sans oublier le vagin.
+
 ### Lichen de la peau
 
 | Situation | 1re intention | Si échec |
@@ -721,6 +763,9 @@ Quand la peau guérit et que la bouche persiste, traiter la bouche pour elle-mê
 
 ## Situations particulières | Enfant, grossesse, âge, peau foncée
 
+> [!RESUME]
+> Enfant : rare, biopsier plus volontiers. Grossesse : dermocorticoïdes et UVB possibles ; acitrétine, méthotrexate et mycophénolate contre-indiqués. Sujet âgé : relire toute l'ordonnance. Peau foncée : traiter tôt, arrêter tôt et annoncer la tache. Sous immunothérapie : décider avec l'oncologue.
+
 ### Enfant
 
 - **Rare et trompeur.** Dans une série indienne de 316 enfants, âge moyen 10 ans : forme classique 54 %, éruptive 17 %, hypertrophique 8 %, linéaire 7 % ; bouche 18 %, ongles 14 % [102]. Une revue de 985 cas trouve une atteinte buccale dans 22 % [103].
@@ -766,6 +811,9 @@ En cas de sténose vaginale, préparer l'accouchement avec l'obstétricien.
 
 ## Suivi | À quel rythme, pour chercher quoi
 
+> [!RESUME]
+> Contrôle à 4 à 6 semaines : efficacité, façon d'appliquer, quantité utilisée. Échec à 3 mois : revoir le diagnostic et les médicaments. Pas de suivi systématique d'un lichen cutané guéri ; suivi prolongé des formes buccales, génitales, œsophagiennes et hypertrophiques. Centre expert si la forme est érosive, touche plusieurs muqueuses ou résiste à deux traitements.
+
 | Moment | Contenu |
 |---|---|
 | **4 à 6 semaines** | Efficacité, façon d'appliquer, quantité utilisée, atrophie, candidose |
@@ -778,6 +826,9 @@ En cas de sténose vaginale, préparer l'accouchement avec l'obstétricien.
 **Adresser à un centre expert** : forme érosive, plusieurs muqueuses, bulles, plante ulcérée, échec de deux traitements, dysplasie.
 
 ## Informer le malade | Ce qu'il faut dire et répéter
+
+> [!RESUME]
+> Ni infection, ni allergie, ni cancer ; il ne se transmet pas. Sur la peau, il guérit le plus souvent en un à deux ans. La tache brune n'est plus la maladie : ne pas y poursuivre la crème. Regarder sa bouche et son sexe une fois par mois, et consulter pour une boule, un ulcère qui dure ou un saignement.
 
 - **Ce n'est ni une infection, ni une allergie, ni un cancer.** Le lichen ne se transmet pas, y compris par la bouche ou les rapports sexuels.
 - **Sur la peau, il guérit** le plus souvent en un à deux ans, avec des rechutes possibles. Dans la bouche et au sexe, le traitement contrôle la maladie sans la faire disparaître.

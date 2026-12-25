@@ -33,6 +33,9 @@ misAJour: 2026-12-25
 
 ## Définition et épidémiologie
 
+> [!RESUME]
+> Maladie inflammatoire chronique et douloureuse du follicule pileux des grands plis ; ce n'est pas une infection. Elle touche environ 1 % de la population en France, surtout des femmes jeunes ; tabac et surpoids y sont associés. Le diagnostic est posé avec environ 8 ans de retard.
+
 La maladie de Verneuil est une maladie inflammatoire chronique et douloureuse du follicule pileux des grands plis. Elle évolue par poussées vers la suppuration, les tunnels et les cicatrices \[1\].
 
 ### Terminologie
@@ -72,6 +75,9 @@ La maladie de Verneuil est une maladie inflammatoire chronique et douloureuse du
 
 ## Physiopathologie
 
+> [!RESUME]
+> Le follicule se bouche, se rompt et déclenche une inflammation qui s'entretient, portée par le TNF et l'IL-17, cibles des biomédicaments. Tunnels et cicatrices ne régressent pas sous médicament : ils relèvent de la chirurgie, d'où l'intérêt de traiter tôt.
+
 Tout part du follicule pileux : il se bouche, se rompt, puis déclenche une inflammation qui s'auto-entretient et détruit la peau de façon irréversible \[2, 15\].
 
 ### La cascade
@@ -100,6 +106,9 @@ Tout part du follicule pileux : il se bouche, se rompt, puis déclenche une infl
 - **L'inflammation systémique** contribuerait aux comorbidités : syndrome métabolique, maladies cardiovasculaires, spondyloarthrite, MICI \[2\].
 
 ## Clinique
+
+> [!RESUME]
+> Nodules profonds et douloureux qui récidivent aux aisselles, aux aines, au périnée, aux fesses ou sous les seins, s'abcèdent, puis laissent des tunnels et des cicatrices. La douleur est souvent forte, le retentissement social lourd. Ni fièvre ni adénopathie, sauf complication. Sur peau foncée, un nodule actif paraît violacé ou brun.
 
 Le tableau typique associe des nodules douloureux récidivants des grands plis, qui s'abcèdent puis laissent des tunnels et des cicatrices \[1, 16\].
 
@@ -152,6 +161,9 @@ Le phénotype oriente le traitement : les rétinoïdes se discutent dans la form
 
 ## Diagnostic
 
+> [!RESUME]
+> Clinique : lésions typiques, dans un site typique, avec au moins 2 poussées en 6 mois. Aucun examen n'est nécessaire, pas même un prélèvement bactériologique, sauf fièvre. À distinguer du furoncle, isolé et sans récidive, et de la maladie de Crohn périnéale. Toute ulcération chronique sur une forme ancienne se biopsie.
+
 Le diagnostic est clinique et ne demande aucun examen complémentaire \[1, 16\].
 
 ### Critères
@@ -188,6 +200,9 @@ La tétrade d'occlusion folliculaire (sinus pilonidal, cellulite disséquante du
 
 ## Évaluation
 
+> [!RESUME]
+> Deux questions. La maladie est-elle inflammée ? Le score IHS4 guide les médicaments. A-t-elle déjà détruit la peau ? Le stade de Hurley (I à III) guide la chirurgie. Noter aussi la douleur et la qualité de vie. Réévaluer à 12 semaines de tout traitement.
+
 Deux questions guident le traitement : la maladie est-elle inflammée (score IHS4), et a-t-elle déjà détruit la peau (stade de Hurley) \[7\] ?
 
 ### Les outils
@@ -220,6 +235,9 @@ Deux questions guident le traitement : la maladie est-elle inflammée (score IHS
 - **À 12 et 24 semaines** sous antibiothérapie prolongée : à 12 semaines si la maladie s'aggrave ou stagne, à 24 semaines dans tous les cas \[1\].
 
 ## Comorbidités et formes syndromiques
+
+> [!RESUME]
+> Interroger chaque patient sur l'humeur (dépression chez 21 %), le tube digestif, les articulations, les yeux et le risque cardiovasculaire. Maladie inflammatoire de l'intestin ou spondyloarthrite associée : anti-TNF en priorité, anti-IL-17 à éviter en cas d'atteinte intestinale.
 
 La maladie de Verneuil est une maladie systémique : chaque patient doit être interrogé sur l'humeur, le tube digestif, les articulations et le risque cardiovasculaire \[1, 8\].
 
@@ -267,6 +285,9 @@ Le consensus nord-américain de dépistage des comorbidités ne les retient pas 
 
 ## Évolution et complications
 
+> [!RESUME]
+> La maladie dure des années ; environ 4 patients sur 10 sont en rémission après 20 ans, plus souvent sans tabac ni obésité. Complications : brides, lymphœdème génital, anémie, amylose. **Carcinome épidermoïde, rare mais grave, sur les formes anciennes des fesses et du périnée : biopsier toute plaie qui ne guérit pas.**
+
 La maladie dure des années ; environ 4 patients sur 10 sont en rémission après 20 ans, et l'arrêt du tabac et l'absence d'obésité sont associés à un meilleur pronostic \[42\].
 
 ### Histoire naturelle
@@ -294,6 +315,9 @@ La maladie dure des années ; environ 4 patients sur 10 sont en rémission aprè
 - **Infections** : cellulite et sepsis sont possibles mais rares ; la fièvre n'est pas habituelle en poussée \[1, 16\].
 
 ## Mesures générales
+
+> [!RESUME]
+> Pour tous, à tout stade : arrêt du tabac, perte de poids, traitement de la douleur, soutien psychologique. Toilette à l'eau et au savon, sans antiseptique ; pansements absorbants si les lésions coulent.
 
 Elles concernent tous les patients, quel que soit le stade : arrêt du tabac, perte de poids, traitement de la douleur et soutien psychologique \[1\].
 
@@ -337,6 +361,9 @@ Elles concernent tous les patients, quel que soit le stade : arrêt du tabac, pe
 
 ## Traitements locaux
 
+> [!RESUME]
+> Place limitée aux formes légères sans tunnel : résorcinol à 15 % ou clindamycine à 1 %, avec un niveau de preuve faible. L'incision soulage un abcès fluctuant très douloureux, mais la récidive au même endroit est presque constante.
+
 Les traitements locaux ont une place limitée, réservée aux formes légères sans tunnel ; les recommandations françaises et internationales ne sont pas d'accord sur leur intérêt \[1, 7, 18\].
 
 ### Topiques
@@ -367,6 +394,9 @@ Les traitements locaux ont une place limitée, réservée aux formes légères s
 - **Toxine botulique** : preuves insuffisantes en France \[1\] ; recommandation conditionnelle aux États-Unis \[18\].
 
 ## Traitements systémiques
+
+> [!RESUME]
+> Antibiotiques d'abord : amoxicilline-acide clavulanique 7 jours en poussée, cycline au long cours au-delà de 4 poussées par an. Forme modérée à sévère, après leur échec : adalimumab, sécukinumab ou bimékizumab. Povorcitinib oral après échec d'un anti-TNF (AMM européenne de novembre 2026), contre-indiqué pendant la grossesse.
 
 Les antibiotiques sont la première ligne. Dans les formes modérées à sévères, trois biomédicaments ont l'AMM : adalimumab, sécukinumab, bimékizumab. Depuis novembre 2026, un anti-JAK oral, le povorcitinib, a aussi l'AMM européenne après échec des anti-TNF \[1, 7, 9, 53\].
 
@@ -460,6 +490,9 @@ Les antibiotiques sont la première ligne. Dans les formes modérées à sévèr
 
 ## Chirurgie et lasers
 
+> [!RESUME]
+> Seul traitement des tunnels et des cicatrices, à présenter dès la première consultation. Tunnel isolé : mise à plat (deroofing). Lésions étendues : exérèse large, qui récidive le moins (0 à 15 %). Inutile d'arrêter le biomédicament pour opérer. L'épilation au laser Nd:YAG peut prévenir les poussées dès le stade I.
+
 La chirurgie est le seul traitement des lésions irréversibles (tunnels, cicatrices) ; elle doit être présentée au patient dès la première consultation, car les médicaments ne sont que suspensifs \[1, 7\].
 
 ### Choisir le geste
@@ -508,6 +541,9 @@ La chirurgie est le seul traitement des lésions irréversibles (tunnels, cicatr
 
 ## Stratégie thérapeutique
 
+> [!RESUME]
+> Deux axes menés en même temps : les médicaments suivent l'inflammation, la chirurgie traite les lésions fixées.
+
 Le traitement avance sur deux axes en même temps : le traitement médical suit l'inflammation, la chirurgie suit les lésions fixées \[1, 7\].
 
 <figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 656" role="img" aria-label="Les médicaments traitent l&#x27;inflammation, la chirurgie les lésions fixées" font-size="13"><defs><marker id="verneuil-strat-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--aod-case-bordure)"></path></marker></defs><text x="24" y="34" font-size="15" font-weight="600" fill="var(--aod-texte)">Les médicaments traitent l&#x27;inflammation, la chirurgie les lésions fixées</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"><path d="M198 128V146" marker-end="url(#verneuil-strat-arrow)"></path><path d="M562 128V146" marker-end="url(#verneuil-strat-arrow)"></path><path d="M198 272V302" marker-end="url(#verneuil-strat-arrow)"></path><path d="M198 408V438" marker-end="url(#verneuil-strat-arrow)"></path><path d="M198 528V558" marker-end="url(#verneuil-strat-arrow)"></path><path d="M562 464V558" marker-end="url(#verneuil-strat-arrow)"></path></g><g><rect x="24" y="56" width="712" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="40" y="80" font-weight="600" fill="var(--aod-texte)">Pour tous les patients</text><text x="40" y="96" font-size="11.5" fill="var(--aod-texte)">Arrêt du tabac, perte de poids, antalgie, toilette et pansements adaptés</text><text x="40" y="112" font-size="11.5" fill="var(--aod-texte)">Soutien psychologique, dépistage des comorbidités (humeur, métabolisme, Crohn, spondyloarthrite)</text></g><text x="198" y="166" text-anchor="middle" font-weight="600" fill="var(--aod-texte-2)">Inflammation : traitement médical (IHS4)</text><text x="562" y="166" text-anchor="middle" font-weight="600" fill="var(--aod-texte-2)">Lésions fixées : chirurgie (Hurley)</text><g><rect x="24" y="184" width="348" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="40" y="208" font-weight="600" fill="var(--aod-texte)">Légère (IHS4 ≤ 3)</text><text x="40" y="224" font-size="11.5" fill="var(--aod-texte)">Poussée : amoxicilline-acide clavulanique</text><text x="40" y="240" font-size="11.5" fill="var(--aod-texte)">ou pristinamycine, 7 jours</text><text x="40" y="256" font-size="11.5" fill="var(--aod-texte)">Plus de 4 poussées par an : cycline au long cours</text></g><text x="210" y="292" font-size="11.5" fill="var(--aod-texte-2)">échec ou aggravation</text><g><rect x="24" y="304" width="348" height="104" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="40" y="328" font-weight="600" fill="var(--aod-texte)">Modérée à sévère (IHS4 ≥ 4)</text><text x="40" y="344" font-size="11.5" fill="var(--aod-texte)">Cure d&#x27;antibiotiques de 15 à 21 jours (France)</text><text x="40" y="360" font-size="11.5" fill="var(--aod-texte)">ou clindamycine-rifampicine 10 à 12 semaines</text><text x="40" y="376" font-size="11.5" fill="var(--aod-texte)">Puis biomédicament : adalimumab,</text><text x="40" y="392" font-size="11.5" fill="var(--aod-texte)">sécukinumab ou bimékizumab</text></g><text x="210" y="428" font-size="11.5" fill="var(--aod-texte-2)">réévaluer à 12 semaines</text><g><rect x="24" y="440" width="348" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="40" y="464" font-weight="600" fill="var(--aod-texte)">Échec du biomédicament</text><text x="40" y="480" font-size="11.5" fill="var(--aod-texte)">Changer de biomédicament</text><text x="40" y="496" font-size="11.5" fill="var(--aod-texte)">Povorcitinib après échec des anti-TNF</text><text x="40" y="512" font-size="11.5" fill="var(--aod-texte)">Infliximab en centre expert</text></g><g><rect x="388" y="184" width="348" height="56" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="404" y="208" font-weight="600" fill="var(--aod-texte)">Abcès fluctuant et douloureux</text><text x="404" y="224" font-size="11.5" fill="var(--aod-texte)">Incision-drainage ou deroofing au punch</text></g><g><rect x="388" y="272" width="348" height="72" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="404" y="296" font-weight="600" fill="var(--aod-texte)">Nodule ou tunnel récidivant (I–II)</text><text x="404" y="312" font-size="11.5" fill="var(--aod-texte)">Deroofing ou exérèse limitée,</text><text x="404" y="328" font-size="11.5" fill="var(--aod-texte)">sous anesthésie locale</text></g><g><rect x="388" y="376" width="348" height="88" rx="8" fill="none" fill-opacity="1" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="404" y="400" font-weight="600" fill="var(--aod-texte)">Plastron, tunnels interconnectés (II–III)</text><text x="404" y="416" font-size="11.5" fill="var(--aod-texte)">Exérèse large sous anesthésie générale</text><text x="404" y="432" font-size="11.5" fill="var(--aod-texte)">Cicatrisation dirigée, greffe ou lambeau</text><text x="404" y="448" font-size="11.5" fill="var(--aod-texte)">Traitement médical poursuivi autour du geste</text></g><g><rect x="24" y="560" width="712" height="72" rx="8" fill="var(--aod-action)" fill-opacity="0.12" stroke="var(--aod-action)" stroke-width="2"></rect><text x="40" y="584" font-weight="600" fill="var(--aod-texte)">Combiner et réévaluer</text><text x="40" y="600" font-size="11.5" fill="var(--aod-texte)">Le traitement médical contrôle l&#x27;inflammation ; la chirurgie enlève les lésions fixées</text><text x="40" y="616" font-size="11.5" fill="var(--aod-texte)">Réévaluer toutes les 12 semaines : IHS4, douleur, qualité de vie (DLQI)</text></g></svg></div></figure>
@@ -515,6 +551,9 @@ Le traitement avance sur deux axes en même temps : le traitement médical suit 
 *D'après \[1, 7, 9, 18\]. La colonne de gauche suit l'activité inflammatoire ; celle de droite dépend du type de lésion, et les deux se combinent chez le même patient. Les schémas antibiotiques diffèrent entre la France et l'international (voir Traitements systémiques).*
 
 ## Suivi
+
+> [!RESUME]
+> Mesurer l'inflammation, la douleur et la qualité de vie à chaque consultation ; changer de traitement à 12 semaines si l'amélioration n'est pas nette. Chercher les comorbidités une fois par an, avec le médecin traitant. Avant un biomédicament ou un anti-JAK : infections, tuberculose latente, hépatites, VIH, vaccins.
 
 Le suivi est surtout clinique : en dehors du povorcitinib et de certains antibiotiques, aucun traitement ne demande de bilan biologique répété \[1, 81\]. Il se partage avec le médecin traitant et, selon les atteintes, avec d'autres spécialistes \[1, 24\].
 
@@ -597,6 +636,9 @@ Le consensus nord-américain de 2022 répartit ce dépistage entre dermatologue 
 
 ## Situations particulières
 
+> [!RESUME]
+> Grossesse : l'évolution est imprévisible ; éviter les tétracyclines ; si un biomédicament est nécessaire, préférer l'adalimumab. Adolescent : adalimumab et sécukinumab ont une AMM dès 12 ans. Anti-JAK : tenir compte de l'âge, du tabac et du risque cardiovasculaire.
+
 Les recommandations françaises ne traitent ni la grossesse ni l'enfant \[1\] ; les données ci-dessous viennent surtout du consensus nord-américain de 2025, qui couvre sept populations particulières \[89, 90\].
 
 ### Grossesse et projet de grossesse
@@ -616,7 +658,8 @@ Les recommandations françaises ne traitent ni la grossesse ni l'enfant \[1\] ; 
 
 ### Enfant et adolescent
 
-- **Adalimumab** : seul traitement avec une AMM dès 12 ans, à partir de 30 kg \[7, 90\]. En France, le laboratoire n'a pas demandé le remboursement chez l'adolescent \[93\].
+- **Adalimumab** : AMM dès 12 ans, à partir de 30 kg \[7, 90\]. En France, le laboratoire n'a pas demandé le remboursement chez l'adolescent \[93\].
+- **Sécukinumab** : AMM dès 12 ans et 30 kg depuis décembre 2026 (doses : [Biothérapies](/pathologies/biotherapies#detaillee)).
 - **Tétracyclines** : à éviter avant 8 ans selon les notices françaises (9 ans dans la recommandation européenne \[7\]).
 - **Adolescente** : spironolactone ou contraception orale à discuter \[90\].
 - **Radiothérapie** : à proscrire \[18\].
@@ -638,6 +681,9 @@ Les recommandations françaises ne traitent ni la grossesse ni l'enfant \[1\] ; 
 - **Chirurgie bariatrique** : après une perte de plus de 15 % du poids, la maladie est nettement moins sévère \[49\]. Une perte de plus de 15 % s'accompagnait d'une rémission complète chez 48,6 % des 35 patients d'une série \[8\].
 
 ## Éducation du patient et associations
+
+> [!RESUME]
+> Ni infection, ni défaut d'hygiène, ni contagion. Arrêter de fumer et perdre du poids améliorent le pronostic. Consulter vite pour un abcès très douloureux, de la fièvre, une plaie qui ne guérit pas, un œil rouge et douloureux. Associations : Solidarité Verneuil, AFRH ; réseau de soins : ResoVerneuil.
 
 Sans traitement curatif, l'objectif est de réduire la douleur, la suppuration et le nombre de poussées, et d'éviter les lésions irréversibles \[1, 2\].
 

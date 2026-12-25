@@ -41,6 +41,9 @@ misAJour: 2026-12-22
 
 ## Terminologie, épidémiologie et évolution | Une seule maladie, plusieurs noms
 
+> [!RESUME]
+> Forme commune, streptococcique, de la dermohypodermite bactérienne non nécrosante, terme officiel depuis 2019. L'âge moyen est de 60 à 65 ans. Sous traitement, elle guérit dans environ 90 % des cas ; elle récidive dans 20 à 30 %.
+
 L'érysipèle est la forme commune, streptococcique, de la dermohypodermite bactérienne non nécrosante de l'adulte [1].
 
 ### Les mots
@@ -74,6 +77,9 @@ La distinction entre *erysipelas* et *cellulitis* n'a pas d'intérêt pratique p
 
 ## Agents pathogènes et physiopathologie | Des streptocoques, peu nombreux et très inflammatoires
 
+> [!RESUME]
+> Streptocoques bêta-hémolytiques, surtout du groupe A, toujours sensibles aux bêta-lactamines ; la clindamycine est moins sûre à la jambe. La bactérie entre par une brèche souvent minime. L'œdème chronique favorise l'infection et chaque épisode peut l'aggraver : c'est le cercle vicieux de la récidive.
+
 Le streptocoque bêta-hémolytique est en cause dans la grande majorité des cas, même quand le prélèvement cutané ramène *Staphylococcus aureus* [13].
 
 ### Les bactéries
@@ -104,6 +110,9 @@ Dans une étude prospective norvégienne (216 malades hospitalisés), l'origine 
 - L'œdème chronique et la stase lymphatique favorisent l'infection. Chaque épisode peut à son tour créer ou aggraver un lymphœdème [5]. C'est le cercle vicieux de la récidive.
 
 ## Facteurs de risque et porte d'entrée | Le terrain local compte plus que le diabète
+
+> [!RESUME]
+> Les facteurs locaux pèsent beaucoup plus que les généraux : antécédent d'érysipèle, plaie, ulcère, lymphœdème, intertrigo interorteils. Le diabète n'est pas associé à la survenue, mais aux formes compliquées. La porte d'entrée est trouvée dans 75 % des cas ; son absence n'écarte pas le diagnostic. Toujours regarder entre les orteils.
 
 Les facteurs locaux (œdème, brèche cutanée, antécédent) pèsent beaucoup plus que les facteurs généraux [6, 16].
 
@@ -138,6 +147,9 @@ Elle est trouvée dans 75 % des cas [9]. Son absence n'écarte pas le diagnostic
 - **Ailleurs** : intertrigo interfessier pour la fesse et le périnée [1] ; fissures du nez, de l'oreille ou des commissures pour le visage (avis d'expert).
 
 ## Clinique | Placard fébrile, unilatéral, bien limité
+
+> [!RESUME]
+> Début brutal, avec fièvre et frissons, puis placard rouge, chaud, douloureux, bien limité, d'un seul côté, le plus souvent à la jambe. Bulles et purpura sont possibles. La fièvre peut manquer chez le sujet âgé ou sur un lymphœdème. Sur peau foncée, la rougeur est moins visible : comparer la chaleur à l'autre jambe.
 
 Le tableau typique associe un début brutal, des frissons et un placard inflammatoire unilatéral de jambe [1].
 
@@ -188,6 +200,9 @@ Le tableau typique associe un début brutal, des frissons et un placard inflamma
 
 ## Signes de gravité | Ce qui doit faire suspecter une fasciite nécrosante
 
+> [!RESUME]
+> **Un seul suffit : appeler le 15, sans attendre une imagerie ni un dosage.** Douleur intense sans rapport avec l'aspect de la peau, trouble de conscience ou hypotension, taches cyaniques, nécrose, crépitation, hypoesthésie, induration dépassant l'érythème, extension en quelques heures : penser à la fasciite nécrosante. Demander toujours une prise d'AINS.
+
 Une douleur sans rapport avec l'aspect de la peau, un sepsis ou un signe local de nécrose font suspecter une forme nécrosante jusqu'à preuve du contraire [1].
 
 > [!ALERTE] Un seul des signes ci-dessous suffit : appel du 15 et orientation en urgence vers un service adapté [1]. Ne pas attendre une imagerie ni un dosage. Voir **Fasciite nécrosante**.
@@ -205,6 +220,9 @@ Une douleur sans rapport avec l'aspect de la peau, un sepsis ou un signe local d
 - **Visage** : un placard centrofacial mal limité, après manipulation d'un furoncle, avec signes généraux marqués, évoque une staphylococcie maligne. Hospitaliser et chercher une thrombophlébite du sinus caverneux : céphalées, cordon veineux, exophtalmie, ophtalmoplégie, baisse visuelle [1].
 
 ## Diagnostic | Clinique ; les examens servent aux formes compliquées
+
+> [!RESUME]
+> Clinique ; aucun examen dans la forme simple. Prélever la porte d'entrée, avec hémocultures au besoin, seulement en cas de morsure, d'exposition aquatique, de retour de zone tropicale, d'échec, d'immunodépression ou de gravité. Marquer le contour au feutre. *S. aureus* sur un écouvillon peut n'être qu'un colonisant.
 
 Une forme non compliquée ne justifie aucun examen complémentaire, ni pour le diagnostic ni pour le traitement en ville [1].
 
@@ -264,6 +282,9 @@ Elle n'est pas nécessaire. L'aspect attendu est un œdème du derme avec un inf
 
 ## Diagnostic différentiel | La jambe rouge n'est pas toujours infectée
 
+> [!RESUME]
+> La jambe rouge n'est pas toujours infectée : dans une étude, 30,5 % des malades hospitalisés n'avaient pas d'érysipèle. Penser d'abord à la dermite de stase, souvent bilatérale et sans fièvre, puis à la thrombose veineuse, à l'eczéma de contact, à la goutte et au zona. Quatre questions : un seul côté ? des frissons ? un début en un ou deux jours ? plus de douleur que de démangeaison ?
+
 Le premier diagnostic à discuter chez l'adulte est la poussée inflammatoire d'insuffisance veineuse [1]. Dans une étude américaine de 259 malades hospitalisés, 30,5 % n'avaient pas d'érysipèle ; parmi ceux admis pour ce seul motif, 92 % avaient reçu des antibiotiques inutiles et 85 % n'avaient pas besoin d'être hospitalisés [2].
 
 | Diagnostic | Éléments distinctifs |
@@ -294,6 +315,9 @@ Les lignes sans appel de référence relèvent de l'avis d'expert. Voir **Eczém
 
 ## Complications | La récidive d'abord, la décompensation du terrain ensuite
 
+> [!RESUME]
+> Peu fréquentes et souvent liées au terrain. La première est la récidive (20 à 30 %) : traiter les facteurs de risque dès le premier épisode. Viennent ensuite la décompensation d'un diabète, l'abcès (1 à 8 %), à drainer, et le lymphœdème résiduel. Bactériémie et sepsis sont rares.
+
 Les complications aiguës sont peu fréquentes et tiennent souvent au terrain [9].
 
 | Complication | Fréquence | Conduite |
@@ -313,6 +337,9 @@ Les complications aiguës sont peu fréquentes et tiennent souvent au terrain [9
 Le pied diabétique infecté et l'infection d'un ulcère suivent des règles propres. Voir **Ulcères de jambe**.
 
 ## Où traiter ? | Critères d'hospitalisation
+
+> [!RESUME]
+> En ville le plus souvent. Hospitaliser d'emblée devant un signe de gravité, une immunodépression, un diabète déséquilibré, une insuffisance cardiaque, rénale ou hépatique sévère, un IMC > 40, un âge de plus de 75 ans avec polypathologie ou de moins de 1 an. Hospitaliser ensuite si la fièvre ou l'extension persiste 24 à 48 heures après le début de l'antibiotique.
 
 La grande majorité des malades se traitent en ville : en France, 10 à 20 % sont hospitalisés d'emblée par leur généraliste et moins de 5 % secondairement [9].
 
@@ -340,6 +367,9 @@ Deux situations l'imposent [1].
 - Prothèse articulaire du même membre : avis orthopédique ou infectiologique si la douleur articulaire change.
 
 ## Antibiothérapie | Amoxicilline seule, 7 jours
+
+> [!RESUME]
+> Adulte : amoxicilline 50 mg/kg/j en 3 prises, 7 jours ; « 1 g trois fois par jour » ne convient que jusqu'à 60 kg. Allergie documentée à la pénicilline : clindamycine 600 mg × 3/j ou pristinamycine 1 g × 3/j. Enfant : amoxicilline-acide clavulanique 80 mg/kg/j. Morsure : amoxicilline-acide clavulanique. Pas d'antibiotique local.
 
 L'antibiotique vise le streptocoque. En France, élargir le spectre n'apporte rien dans la forme non compliquée de l'adulte [1].
 
@@ -460,6 +490,9 @@ L'antibiotique doit couvrir le streptocoque A et *S. aureus* sensible à la mét
 
 ## Mesures associées | Surélever, comprimer, soulager, protéger
 
+> [!RESUME]
+> Repos et jambe surélevée, puis compression au moins 3 semaines, dès que la douleur le permet et après avoir palpé les pouls (contre-indiquée si IPS < 0,6). Paracétamol ; ni AINS ni corticoïde. Vérifier la vaccination contre le tétanos. Anticoagulation préventive au cas par cas.
+
 Le repos, la surélévation puis la compression accompagnent toujours l'antibiotique [1].
 
 | Mesure | Que faire | Base |
@@ -495,6 +528,9 @@ La HAS renvoie aux règles des affections médicales aiguës : malade de plus de
 - **Personne non à jour, plaie majeure ou souillée par la terre** : vaccin dans un bras, immunoglobuline tétanique humaine 250 UI dans l'autre [47].
 
 ## Stratégie et suivi | Ce qu'il faut voir à 48 heures, à 7 jours, à 3 semaines
+
+> [!RESUME]
+> Juger à 48 heures sur la fièvre, la douleur et l'arrêt de l'extension, pas sur la couleur, qui met 2 à 3 semaines à s'effacer. Sans amélioration : fasciite, erreur de diagnostic, abcès, dose insuffisante, autre bactérie. Arrêter l'antibiotique à 7 jours, même si la peau reste rouge.
 
 La réponse se juge sur la fièvre, la douleur et l'arrêt de l'extension, pas sur la couleur de la peau.
 
@@ -539,6 +575,9 @@ Dans la cohorte norvégienne, l'antibiotique initial était inadapté dans seule
 | **3 à 6 mois** | Récidive, port de la compression, poids, indication d'une antibioprophylaxie |
 
 ## Prévention des récidives | Porte d'entrée, œdème, poids, puis antibiotique
+
+> [!RESUME]
+> Dès le premier épisode : traiter l'intertrigo et les plaies, réduire l'œdème par la compression, agir sur le poids. À partir de 2 épisodes dans l'année, si ces facteurs ne sont pas contrôlables : benzathine benzylpénicilline 2,4 MUI IM toutes les 2 à 4 semaines, ou pénicilline V 1 à 2 MUI/j. La protection cesse à l'arrêt.
 
 La prévention commence dès le premier épisode par les facteurs de risque. L'antibiotique au long cours vient ensuite, si ces facteurs ne sont pas contrôlables [1].
 
@@ -616,6 +655,9 @@ La dose de l'AMM (1,2 MUI toutes les 3 à 4 semaines) laisse donc probablement u
 
 ## Situations particulières | Grossesse, grand âge, obésité, immunodépression
 
+> [!RESUME]
+> Grossesse : amoxicilline utilisable. Sujet âgé : peser, adapter la dose au rein. Obésité : respecter 50 mg/kg/j, sans dépasser 6 g/j. Immunodépression : hospitaliser, prélever, élargir le spectre. Lymphœdème : traiter vite et garder la compression dès qu'elle est supportable.
+
 ### Grossesse et allaitement
 
 La HAS ne donne pas de schéma propre à la grossesse. Les données ci-dessous viennent des RCP.
@@ -659,6 +701,9 @@ Hospitaliser, prélever, élargir vers les bacilles à Gram négatif et les oppo
 
 ## Contagion et santé publique | Pas d'isolement, pas de signalement
 
+> [!RESUME]
+> Pas d'isolement, pas de signalement obligatoire, pas d'antibiotique pour les contacts dans la forme simple. La conduite change si l'infection devient invasive : hémoculture positive, choc toxique ou nécrose.
+
 Le HCSP classe la dermohypodermite non nécrosante parmi les infections non invasives à streptocoque A : l'antibioprophylaxie des contacts, prévue autour des infections invasives, ne s'y applique pas [58].
 
 - **Phlyctène** : un streptocoque A isolé d'une phlyctène d'érysipèle simple, sans nécrose, ne définit pas une infection invasive [58].
@@ -669,6 +714,9 @@ Le HCSP classe la dermohypodermite non nécrosante parmi les infections non inva
 - **Maladie professionnelle** : le rouget du porc peut être reconnu chez les professions exposées [9].
 
 ## Éducation et prévention | Ce que le malade doit savoir
+
+> [!RESUME]
+> Trois messages : quand rappeler (douleur qui augmente, taches violettes ou noires, malaise, fièvre après 48 heures), comment soigner ses pieds (sécher entre les orteils, traiter toute mycose), pourquoi porter sa compression. Prendre l'antibiotique 7 jours, sans le prolonger parce que la peau reste rose. Pas d'anti-inflammatoire sans avis.
 
 Le malade doit repartir avec trois messages : quand rappeler, comment soigner ses pieds, pourquoi porter sa compression.
 
