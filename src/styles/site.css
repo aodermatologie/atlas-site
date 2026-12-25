@@ -130,6 +130,8 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-accueil { display: flex; flex-direction: column; align-items: center; gap: 64px; }
 .aod-accueil__haut { width: 100%; max-width: 760px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
 .aod-accueil__explorer { width: 100%; max-width: var(--aod-largeur-max); display: flex; flex-direction: column; gap: 20px; }
+/* Téléphone : plus d'air entre la barre du haut et le logo, le titre, la légende et la recherche. */
+@media (max-width: 760px) { .aod-accueil { padding-top: 32px; } }
 .aod-recherche-accueil { position: relative; width: 100%; max-width: 640px; text-align: left; }
 .aod-recherche-accueil .aod-suggestions { position: absolute; left: 0; right: 0; top: calc(100% + 8px); z-index: 5; }
 
