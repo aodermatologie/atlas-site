@@ -68,7 +68,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 *Dates d'AMM et dosages commercialisés : base publique des médicaments, consultée le 25 décembre 2026 [28]. Une suspension buvable de baricitinib figure au RCP européen, sans présentation dans la base française à cette date [15, 28].*
 
 - **Deuruxolitinib** : son évaluation européenne est en cours, avec la France comme rapporteur (compte rendu de l'ANSM d'avril 2026) [29]. Le RCP britannique exige de connaître le génotype du CYP2C9 avant la première prise [25].
-- **Deucravacitinib (Sotyktu)** : il bloque TYK2 par un autre site. Il sert dans le psoriasis et sera traité dans la fiche « Aprémilast, deucravacitinib et diméthylfumarate » (à venir). Voir aussi [Psoriasis](/pathologies/psoriasis#detaillee).
+- **Deucravacitinib (Sotyktu)** : il bloque TYK2 par un autre site. Il sert dans le psoriasis et le rhumatisme psoriasique : voir [Aprémilast, deucravacitinib et diméthylfumarate](/pathologies/petites-molecules-orales#detaillee) et [Psoriasis](/pathologies/psoriasis#detaillee).
 - **Brépocitinib** (JAK1 et TYK2) : efficace dans la dermatomyosite en phase 3 [30]. Voir [Dermatomyosite](/pathologies/dermatomyosite#detaillee).
 - **Crèmes** : ruxolitinib et delgocitinib ont leur propre partie, plus bas.
 

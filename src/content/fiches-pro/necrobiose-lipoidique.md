@@ -660,7 +660,7 @@ Situation en décembre 2026, d'après la base publique des médicaments [50].
 | **Méthoxsalène (Meladinine)** | Hors AMM | 65 % |
 | **Aminolévulinate de méthyle (Metvixia)** | Hors AMM | 65 % |
 | **Anti-TNF, ustékinumab, sécukinumab, anti-JAK** | Hors AMM | Sans objet ici |
-| **Pentoxifylline, fumarate de diméthyle, tapinarof, bécaplermine** | Non commercialisés en France | — |
+| **Pentoxifylline, fumarate de diméthyle du psoriasis, tapinarof, bécaplermine** | Non commercialisés en France ; les gélules de fumarate de diméthyle de la sclérose en plaques sont réservées aux neurologues | — |
 
 - **Hors AMM** : l'Assurance maladie ne rembourse pas de droit. Informer le malade, noter la justification dans le dossier et la mention « non remboursable » sur l'ordonnance s'il y a lieu.
 - **Compression et pansements** : règles et prise en charge dans « Ulcères de jambe ».

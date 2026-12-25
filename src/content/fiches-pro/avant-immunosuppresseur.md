@@ -120,7 +120,7 @@ misAJour: 2026-12-25
 | **Anti-IL-4 et IL-13** | Hémogramme, foie, rein, sérologies : bilan minimal facultatif [3] ; biopsie si eczéma tardif | IGRA, radiographie |
 | **Rituximab** | Échographie cardiaque si cardiopathie | IGRA sans facteur de risque |
 | **Inhibiteur de JAK** | CPK chez le sportif ou sous statine ; bilan de thrombophilie si antécédent personnel | CPK chez tous |
-| **Aprémilast** | IMC bas : courbe de poids | IGRA, hépatites [4] |
+| **Aprémilast** | Humeur, test de grossesse ; IMC bas : courbe de poids | IGRA [4] ; hépatites et VIH facultatifs, utiles si une biothérapie risque de suivre |
 
 *Cases sans référence : avis de rédaction, concordants avec la fiche du médicament.*
 

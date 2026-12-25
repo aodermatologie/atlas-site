@@ -282,7 +282,7 @@ Si l'UCS reste mal contrôlée sous anti-H1 à dose quadruple, la reco internati
   - La dose de l'AMM dans l'UCS est de 300 mg toutes les 4 semaines \[60\]. La majoration (600 mg et/ou toutes les 2 semaines) est hors AMM et relève donc des mêmes règles que ci-dessus \[56, 57\].
   - Un biosimilaire, Omlyclo, a une AMM dans l'UCS (dosages de 150 et 300 mg) \[60\].
 - **Dupilumab** (AMM européenne) dans l'UCS depuis novembre 2025 dès 12 ans, étendue en 2026 à l'enfant dès 2 ans, chez les patients jamais traités par anti-IgE \[30, 31, 32\].
-- **Remibrutinib** : AMM européenne le 23 avril 2026, chez l'adulte \[36\]. Avis de la HAS, prix et date de commercialisation en France à vérifier.
+- **Remibrutinib** : AMM européenne le 23 avril 2026, chez l'adulte \[36\]. Absent de la base publique française au 25 décembre 2026, sans avis de la HAS trouvé. Voir [Aprémilast, deucravacitinib et diméthylfumarate](/pathologies/petites-molecules-orales#detaillee).
 - **Ciclosporine** : hors AMM dans l'UCS. Elle relève des mêmes règles (mention sur l'ordonnance, pas de remboursement par principe) \[56, 57\], et la prescription doit être motivée dans le dossier.
 
 ### Perspectives

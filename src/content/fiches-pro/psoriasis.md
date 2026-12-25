@@ -513,7 +513,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 > Petite molécule orale, 30 mg deux fois par jour après une semaine de titration ; le moins efficace des traitements systémiques ciblés \[11, 54\]. Remboursé en 2e intention, après un traitement systémique non biologique ; à éviter en cas de dépression, de psoriasis unguéal ou de grossesse \[11, 55, 56\].
 
 - **AMM** : adulte ; enfant dès 6 ans et 20 kg \[53\].
-- **Posologie** : 10 mg à J1, augmentés de 10 mg par jour sur une semaine, jusqu'à 30 mg 2 fois par jour \[11\].
+- **Posologie** : 10 mg à J1, augmentés de 10 mg par jour sur 5 jours, jusqu'à 30 mg 2 fois par jour \[11\] ; 30 mg une fois par jour si la clairance est inférieure à 30 mL/min. Enfant de 20 à moins de 50 kg : 20 mg 2 fois par jour. Schéma jour par jour : [Aprémilast, deucravacitinib et diméthylfumarate](/pathologies/petites-molecules-orales#detaillee).
 - **Efficacité** : PASI 75 à 16 semaines chez 35,1 % des patients dans le bras aprémilast de l'essai POETYK PSO-1 \[54\]. Le moins efficace des traitements systémiques ciblés \[11\].
 - **À éviter** : psoriasis unguéal, dépression ou idées suicidaires, grossesse et allaitement \[11\].
 - **Possible** : insuffisance rénale chronique, insuffisance cardiaque avancée, cirrhose, rectocolite hémorragique \[11\].
@@ -527,6 +527,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 - **AMM** : adulte seulement \[53\].
 - **Posologie** : 6 mg une fois par jour \[11\].
 - **Efficacité** : PASI 75 à 16 semaines chez 58,4 % contre 35,1 % sous aprémilast et 12,7 % sous placebo (POETYK PSO-1) \[54\].
+- **AMM** : aussi dans le rhumatisme psoriasique de l'adulte depuis 2026 (voir [Aprémilast, deucravacitinib et diméthylfumarate](/pathologies/petites-molecules-orales#detaillee)).
 - **Place en France** : SMR modéré et remboursement seulement après échec, intolérance ou contre-indication à un biomédicament ; SMR insuffisant chez le patient naïf de biomédicament \[57\]. Les recommandations françaises suivent ce positionnement \[11\].
 - **Précautions** : la HAS rappelle les risques cardiovasculaires et carcinologiques de la classe des anti-JAK, que les données ne permettent pas d'écarter pour cette molécule \[57\]. Vaccin contre le zona recommandé \[11\].
 - **À éviter** : grossesse et allaitement, cirrhose Child-Pugh C, entretien après un cancer \[11\].
@@ -546,7 +547,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
   - autorisé dans l'Union européenne le 18 septembre 2026, chez l’adulte et l’adolescent de 12 ans et 40 kg au moins ; un comprimé de 200 mg le matin à jeun \[59\] ;
   - PASI 90 à 16 semaines chez 50 à 57 % des patients contre 1 à 4 % sous placebo dans trois essais \[59\] ;
   - prise en charge en France : *à préciser*.
-- **Zasocitinib** (inhibiteur de TYK2) : dossier déposé aux États-Unis, décision attendue au premier trimestre 2027 \[60\].
+- **Zasocitinib** (inhibiteur de TYK2) : dossier déposé aux États-Unis, décision attendue au premier trimestre 2027 \[60\] ; en évaluation en Europe depuis août 2026.
 
 ## Biomédicaments
 
@@ -691,6 +692,7 @@ Compléments des recommandations françaises 2025 \[11\] :
 | Ciclosporine | Pression artérielle ; hémogramme, transaminases, ionogramme, créatinine, uricémie à S4, S8, S12, S16, puis toutes les 4 à 8 semaines (recommandation française \[11\] : créatinine à S2 et S4, puis chaque mois) ; lipides ; clairance si créatinine nettement élevée ou traitement de plus d'un an \[24\] | Hypertension, hausse de la créatinine. Surveiller la peau (carcinomes) après l'arrêt \[24\] |
 | Acitrétine | Transaminases : avant, toutes les 2 semaines pendant 2 mois, puis tous les 3 mois. Cholestérol et triglycérides : avant, à 1 mois, puis tous les 3 mois. Test de grossesse mensuel, puis tous les 1 à 3 mois pendant 3 ans après l'arrêt \[52\] | Transaminases qui ne se normalisent pas, hypertriglycéridémie persistante, signes de pancréatite : arrêt \[52\] |
 | Aprémilast | Poids, humeur \[10, 11\] | Dépression, idées suicidaires : arrêt \[11\] |
+| Deucravacitinib | Hémogramme, foie, créatinine, lipides à 4 semaines, puis tous les 3 mois \[11\] | Infection importante : suspendre. Voir [Aprémilast, deucravacitinib et diméthylfumarate](/pathologies/petites-molecules-orales#detaillee) |
 | Anti-TNF | Infections, poids, dépistage des cancers \[11\] | Insuffisance cardiaque, signes de démyélinisation \[11\] |
 | Anti-IL-17 | Candidoses, diarrhée et symptômes digestifs \[11\] | MICI : arrêt \[11\] |
 | Brodalumab | Humeur, suivi psychiatrique renforcé \[11\] | Idées suicidaires \[11\] |
