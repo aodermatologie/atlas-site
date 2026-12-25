@@ -824,7 +824,7 @@ Le rituximab est classé à haut risque de réactivation, même quand seul l'ant
 | **Rituximab** | Pendant et 12 mois après [6] | Non précisé |
 | **Mycophénolate** | Pendant et **6 mois** après ; test de grossesse négatif avant ; deux méthodes de préférence [70] | Pendant et 90 jours après [70] |
 | **Méthotrexate** | Pendant et 6 mois après [74] | Pendant et 3 mois après [74] |
-| **Azathioprine** | Pendant et 3 mois après [71] | Pendant et 3 mois après [71] |
+| **Azathioprine** | Pendant et 6 mois après, durée la plus longue des RCP ; avec un projet d'enfant, poursuite possible (voir [Azathioprine, mycophénolate, colchicine et thalidomide](/pathologies/azathioprine-mycophenolate-colchicine-thalidomide#detaillee)) | Poursuite possible selon le CRAT ; RCP : pendant et 3 mois après [71] |
 
 ### Grossesse
 

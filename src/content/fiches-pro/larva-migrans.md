@@ -242,6 +242,8 @@ Les complications ont touché 11,8 % des malades de la série allemande ; sept f
 
 ## Traitement antiparasitaire | Ivermectine d'abord, albendazole ensuite
 
+Doses selon le poids, interactions, grossesse, disponibilité : voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee).
+
 La maladie guérit seule, mais le prurit, la durée et le risque de surinfection justifient de traiter tout malade gêné [1, 21]. Aucune recommandation de la HAS, de la SFD ou de l'OMS propre à cette maladie n'a été trouvée. Les références sont l'ePILLY et une recommandation allemande de 2014, dont la validité s'arrêtait en 2017 et dont aucune mise à jour n'a été trouvée [1, 3].
 
 ### Ivermectine orale (Stromectol et génériques, comprimé à 3 mg)

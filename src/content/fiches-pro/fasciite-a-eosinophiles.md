@@ -386,7 +386,7 @@ Aucun essai randomisé n'existe. Les preuves viennent de séries rétrospectives
 - **Décroissance** : progressive, sur 3 à 6 mois après le premier mois [2]. D'autres équipes prolongent 1 à 2 ans [17].
 - **Réponse attendue** : éosinophiles et marqueurs d'inflammation se normalisent vite. La peau met des semaines à des mois à s'assouplir [14] : ne pas augmenter la dose sur la seule persistance de l'induration.
 - **Résultats** : 69 % de rémissions complètes, 19 % de rémissions avec handicap et 12 % d'échecs, avec un immunosuppresseur chez près de la moitié des patients [8].
-- **Mesures associées** : le PNDS recommande une prise présomptive d'ivermectine (200 µg/kg) avant corticothérapie en cas d'hyperéosinophilie, pour prévenir une anguillulose maligne [7]. Ajouter la prévention de l'ostéoporose et discuter celle de la pneumocystose au cas par cas [2, 7].
+- **Mesures associées** : le PNDS recommande une prise présomptive d'ivermectine (200 µg/kg) avant corticothérapie en cas d'hyperéosinophilie, pour prévenir une anguillulose maligne [7]. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)). Ajouter la prévention de l'ostéoporose et discuter celle de la pneumocystose au cas par cas [2, 7].
 - **Statut en France** : le RCP de la prednisone (Cortancyl) vise les « poussées évolutives de maladies systémiques », sans nommer la fasciite [49].
 
 ### Méthotrexate

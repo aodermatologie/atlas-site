@@ -267,8 +267,8 @@ Le choix de 3 bains de 5 minutes est un compromis de rédaction entre ces textes
 | Produit | Mode d'emploi du RCP [50] | Statut au 30 novembre 2026 |
 | --- | --- | --- |
 | **Hexamidine** (Hexomédine transcutanée) | Infection autour de l'ongle : bain de **1 à 3 minutes** ou pansement humide de 30 à 45 minutes, **2 fois par jour**. Jamais sur une plaie ouverte | AMM, traitement d'appoint. Aucun taux de remboursement affiché |
-| **Dakin** | Bain local, sans dilution, laisser sécher à l'air | AMM, antisepsie. 30 % |
-| **Chlorhexidine-benzalkonium** (Biseptine) | Une application 2 fois par jour ; le RCP ne prévoit pas de bain | AMM, traitement d'appoint. 30 % |
+| **Dakin** | Bain local, sans dilution, laisser sécher à l'air | AMM, antisepsie. 15 % au 1er janvier 2027 |
+| **Chlorhexidine-benzalkonium** (Biseptine) | Une application 2 fois par jour ; le RCP ne prévoit pas de bain | AMM, traitement d'appoint. 15 % au 1er janvier 2027 |
 
 - **Ne pas mélanger ni alterner les antiseptiques.** Éviter les solutions alcoolisées [1] et colorées, qui masquent la rougeur.
 - **Antibiotique local** : non [1, 3].

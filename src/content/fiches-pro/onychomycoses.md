@@ -323,7 +323,7 @@ Le vernis seul guérit peu : il s'emploie après avoir coupé, limé ou ramolli 
 
 | Produit | Emploi | Ensuite | Statut |
 | --- | --- | --- | --- |
-| **Amycor Onychoset** (bifonazole 1 %, urée 40 %) | Bain d'eau chaude de 10 minutes, pommade sur l'ongle, pansement de 24 heures ; gratter et renouveler chaque jour [63] | Amycor 1 % crème, 1 fois/j, 4 à 8 semaines [63] | **AMM** « mycoses unguéales » ; liste I ; 30 % [63] |
+| **Amycor Onychoset** (bifonazole 1 %, urée 40 %) | Bain d'eau chaude de 10 minutes, pommade sur l'ongle, pansement de 24 heures ; gratter et renouveler chaque jour [63] | Amycor 1 % crème, 1 fois/j, 4 à 8 semaines [63] | **AMM** « mycoses unguéales » ; liste I ; 15 % au 1er janvier 2027 [63] |
 | **Onyster** (urée 40 %) | Même principe ; débridement par un professionnel [64] | Antifongique local, 4 à 8 semaines [64] | Dispositif médical. Avis HAS favorable au remboursement en 2021, pour 5 ans [64] |
 
 Un essai européen (105 malades) a comparé les deux : l'ongle malade était entièrement retiré à 3 semaines chez 61 % avec l'urée seule contre 39 % avec l'association. La guérison à 3 mois et demi ne différait pas (28 % et 21 %) [65].
@@ -333,8 +333,8 @@ Un essai européen (105 malades) a comparé les deux : l'ongle malade était ent
 | Vernis | Application | Durée | Statut |
 | --- | --- | --- | --- |
 | **Amorolfine 5 %** (Locéryl et génériques) | 1 à 2 fois par semaine, après limage et dissolvant [8] | 6 mois aux mains, 9 mois aux pieds [8] | **AMM**, adulte, sans atteinte de la matrice ; sans ordonnance. 15 % au 1er janvier 2027 si prescrit ; versions « Conseil » et Locérylpro non remboursées [8, 60, 66] |
-| **Ciclopirox 8 %, vernis filmogène** (Mycoster 8 % et génériques) | 1 fois/j, le soir ; dissolvant une fois par semaine [59] | 3 mois aux mains, 6 mois aux pieds, **sans dépasser 6 mois** [59] | **AMM**, adulte, sans atteinte de la matrice ; 30 % [59] |
-| **Ciclopirox 8 %, solution hydro-alcoolique au chitosane** (Onytec) | 1 fois/j, au coucher, sur l'ongle et 5 mm de peau ; ne pas mouiller pendant 6 heures ; ni lime ni dissolvant [9] | 6 mois aux mains, 9 à 12 mois aux pieds [9] | **AMM**, formes légères à modérées, sans matrice ; contre-indiqué avant 18 ans ; 30 % [9] |
+| **Ciclopirox 8 %, vernis filmogène** (Mycoster 8 % et génériques) | 1 fois/j, le soir ; dissolvant une fois par semaine [59] | 3 mois aux mains, 6 mois aux pieds, **sans dépasser 6 mois** [59] | **AMM**, adulte, sans atteinte de la matrice ; 15 % au 1er janvier 2027 [59] |
+| **Ciclopirox 8 %, solution hydro-alcoolique au chitosane** (Onytec) | 1 fois/j, au coucher, sur l'ongle et 5 mm de peau ; ne pas mouiller pendant 6 heures ; ni lime ni dissolvant [9] | 6 mois aux mains, 9 à 12 mois aux pieds [9] | **AMM**, formes légères à modérées, sans matrice ; contre-indiqué avant 18 ans ; 15 % au 1er janvier 2027 [9] |
 
 - **Contrôle mycologique** : 4 semaines après la fin du ciclopirox, pas avant [9, 59].
 - **Pas d'amélioration à 3 mois** : revoir le diagnostic et la voie d'administration [7, 60].
@@ -602,10 +602,10 @@ Une onychomycose peut attendre : limer, couper, traiter les pieds, et reporter l
 | Produit | Taux | Prix public, honoraire compris |
 | --- | --- | --- |
 | **Terbinafine 250 mg**, 28 comprimés | 65 % | 17,73 € [10] |
-| **Amorolfine 5 %**, 2,5 mL (Locéryl) | 30 % | 11,30 € [8] |
-| **Ciclopirox 8 %**, 3 mL (Mycoster) | 30 % | 7,66 € [59] |
-| **Onytec**, 6,6 mL | 30 % | 15,91 € [66] |
-| **Amycor Onychoset**, 10 g | 30 % | 18,90 € [66] |
+| **Amorolfine 5 %**, 2,5 mL (Locéryl) | 15 % au 1er janvier 2027 | 11,30 € [8] |
+| **Ciclopirox 8 %**, 3 mL (Mycoster) | 15 % au 1er janvier 2027 | 7,66 € [59] |
+| **Onytec**, 6,6 mL | 15 % au 1er janvier 2027 | 15,91 € [66] |
+| **Amycor Onychoset**, 10 g | 15 % au 1er janvier 2027 | 18,90 € [66] |
 | **Locérylpro, Myconail, amorolfine « Conseil »** | Non remboursés | Prix libre [66] |
 
 Un médicament prescrit hors AMM (itraconazole pour l'ongle, terbinafine chez l'enfant) n'est en principe pas remboursable : porter la mention « NR » et en informer le malade. Le remboursement de la PCR et du laser n'a pas été vérifié.

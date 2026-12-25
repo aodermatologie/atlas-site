@@ -82,7 +82,7 @@ Les rétinoïdes activent des récepteurs du noyau, les RAR et les RXR, qui règ
 | Molécule | Spécialités | Âge minimal (RCP) | Particularité | Remboursement |
 | --- | --- | --- | --- | --- |
 | **Adapalène 0,1 %** | Differine gel et crème, génériques | 12 ans | Le mieux toléré [17] | 15 % au 1er janvier 2027 |
-| **Trétinoïne 0,05 %** | Effederm, Ketrel | Non précisé | Effederm : **huile d'arachide** ; seul à avoir une AMM hors acné | Effederm 30 %, dans l'acné ; Ketrel non |
+| **Trétinoïne 0,05 %** | Effederm, Ketrel | Non précisé | Effederm : **huile d'arachide** ; seul à avoir une AMM hors acné | Effederm 15 % au 1er janvier 2027, dans l'acné ; Ketrel non |
 | **Isotrétinoïne 0,05 %** | Roaccutane gel | Non précisé | 1 à 2 fois par jour | Non |
 | **Trifarotène 0,005 %** | Aklief | 12 ans | Visage **et tronc** | Non |
 | **Adapalène 0,1 % et peroxyde de benzoyle** | Epiduo, Desarena, génériques Zentiva et Bailleul | 9 ans | Décolore tissus et cheveux | Non |

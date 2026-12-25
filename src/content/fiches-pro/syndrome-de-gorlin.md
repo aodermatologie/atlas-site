@@ -451,7 +451,7 @@ Aucun traitement n'empêche durablement l'apparition de nouveaux CBC. L'objectif
 | Lésion | Premier choix | Autres options |
 | --- | --- | --- |
 | **Visage, récidive, forme infiltrante, plus de 2 cm** | Chirurgie, micrographique si possible [9] | Réunion de concertation ; inhibiteur de Hedgehog, sauf variant de *SUFU* |
-| **Nodule du tronc ou des membres** | Exérèse simple ou curetage-électrocoagulation | Photothérapie dynamique après curetage si moins de 2 mm d'épaisseur, hors AMM [65] |
+| **Nodule du tronc ou des membres** | Exérèse simple ou curetage-électrocoagulation | Si la chirurgie est impossible : photothérapie dynamique après curetage, 2 mm d'épaisseur au plus [65]. Le RCP français la **contre-indique** dans la forme nodulaire : décision en réunion de concertation (voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee)) |
 | **Superficiel, tronc, cou, membres** | Imiquimod ou photothérapie dynamique | 5-fluorouracile (hors AMM), curetage |
 | **Nombreuses lésions superficielles d'une région** | Photothérapie dynamique en plusieurs séances | Imiquimod par zones successives |
 | **Petite lésion stable, peu gênante, hors du visage** | Surveillance photographique [13] | Traitement si elle change |

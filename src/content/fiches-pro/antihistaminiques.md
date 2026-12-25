@@ -94,10 +94,10 @@ L'histamine active le récepteur H1 des nerfs et des petits vaisseaux de la peau
 | **Dexchlorphéniramine** [32] | Comprimé 2 mg (Polaramine) | 6 ans | 2 mg, 3 à 4 fois | Urticaire, rhinite, conjonctivite | Vente libre ; non remboursé |
 | **Dexchlorphéniramine injectable** [32] | Ampoule 5 mg/1 mL | 30 mois | 1 ampoule IV, IM ou SC, 1 fois renouvelable | Urticaire aiguë | Liste I ; non remboursé en ville |
 | **Cyproheptadine** [33] | Comprimé 4 mg (Périactine) | 6 ans | 12 mg en général, 20 mg au plus | Urticaire, rhinite, conjonctivite | Liste I ; non remboursé |
-| **Méquitazine** [33] | Comprimés 5 et 10 mg, sirop (Primalan) | 2 ans (sirop) | 10 mg | Urticaire, rhinite, conjonctivite | Liste I ; 30 % |
+| **Méquitazine** [33] | Comprimés 5 et 10 mg, sirop (Primalan) | 2 ans (sirop) | 10 mg | Urticaire, rhinite, conjonctivite | Liste I ; 15 % au 1er janvier 2027 |
 | **Prométhazine** [14] | Comprimé 25 mg (Phénergan) | **15 ans** | 25 à 50 mg le soir, 2 à 5 jours | **Insomnie seulement** | Liste I ; non remboursé |
 | **Prométhazine injectable** [14] | Ampoule 50 mg/2 mL | **15 ans** | 1 ampoule, IM profonde de préférence, 1 fois renouvelable | Urticaire aiguë | Liste I ; non remboursé en ville |
-| **Alimémazine** [13] | Comprimé 5 mg, solution 4 % (Théralène) | 6 ans et 20 kg | 5 à 10 mg le soir, 20 mg au plus, 2 à 5 jours | **Insomnie seulement** | Liste I ; 15 % |
+| **Alimémazine** [13] | Comprimé 5 mg, solution 4 % (Théralène) | 6 ans et 20 kg | 5 à 10 mg le soir, 20 mg au plus, 2 à 5 jours | **Insomnie seulement** | Liste I ; 5 % au 1er janvier 2027 |
 | **Doxépine** [33] | Comprimés 10 et 50 mg (Quitaxon) | Adulte | 10 à 300 mg | **Dépression seulement** | Liste I ; 65 % dans l'AMM |
 
 *Base publique, 25 décembre 2026 [22]. L'hydroxyzine injectable n'a aucune indication de peau [11].*

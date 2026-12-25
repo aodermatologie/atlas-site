@@ -421,7 +421,7 @@ Aucun traitement n'a été évalué par un essai randomisé [8]. Les réponses p
 
 | Traitement | Dose de l'adulte | Preuves | Place en France (PNDS 2016 [1]) |
 | --- | --- | --- | --- |
-| Colchicine | 0,5 à 2 mg/jour selon la tolérance digestive [1] | 4 malades réfractaires améliorés avec 0,6 à 1,5 mg/jour [40] | Formes non sévères localisées |
+| Colchicine | 0,5 à 1 mg/jour, jusqu'à 2 sur avis spécialisé, selon la tolérance digestive [1] | 4 malades réfractaires améliorés avec 0,6 à 1,5 mg/jour [40] | Formes non sévères localisées |
 | Dapsone | 25 à 50 mg/jour au départ, puis paliers ; en général jusqu'à 2 mg/kg/jour [1] | Séries et avis d'experts [8] | Formes non sévères étendues |
 | Sulfasalazine | 1 à 4 g/jour en 2 à 4 prises [1] | Cas | Remplace la dapsone ou s'y ajoute |
 | Ciclosporine | 2,5 à 5 mg/kg/jour ; ne pas dépasser 5 [9] | 11 malades améliorés sur 11, à 4-9 mg/kg/jour [16] | Formes sévères, première intention |
@@ -520,7 +520,7 @@ Avant de prescrire : le collagène VII est-il en cause, une muqueuse à risque e
 | Situation | Première intention | Si échec ou impossibilité |
 | --- | --- | --- |
 | Forme cutanée localisée, dont Brunsting-Perry | Dermocorticoïde très fort ou fort (classe IV ou III) [1] | Colchicine [1] |
-| Forme non sévère limitée | Colchicine 0,5 à 2 mg/jour [1] | Dapsone |
+| Forme non sévère limitée | Colchicine 0,5 à 1 mg/jour, jusqu'à 2 sur avis spécialisé [1] | Dapsone |
 | Forme non sévère plus étendue ou avec atteinte de la bouche | Dapsone, G6PD connue [1] | Ajouter ou substituer la sulfasalazine ; puis ciclosporine ou mycophénolate [1] |
 | Déficit sévère en G6PD | Colchicine | Mycophénolate ou ciclosporine, après avis d'un centre (avis d'expert) |
 | Forme sévère : œil à partir de IIC, larynx, œsophage, peau diffuse | Centre de référence ; ciclosporine [1] | Rituximab ; immunoglobulines en cas d'impasse [1, 41] ; photochimiothérapie extracorporelle [1, 43] |

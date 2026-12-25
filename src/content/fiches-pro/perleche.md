@@ -273,15 +273,15 @@ La preuve est mince : deux petits essais contrôlés, de 1975 et 1988 [15]. Aucu
 
 | Produit | Dose | Durée | Statut en France |
 |---|---|---|---|
-| **Oxiconazole 1 %** (Fonx) [9] | 1 fois par jour | 2 semaines | **AMM perlèche** ; 30 % |
-| **Sertaconazole 2 %** (Monazol) [9] | 1 fois par jour | 21 jours | **AMM perlèche** ; tube de 15 g, 30 % |
-| **Fenticonazole 2 %** (Lomexin) [9] | 1 fois par jour, 2 si sévère | Non précisée pour la perlèche ; 2 à 3 semaines dans les intertrigos | **AMM perlèche** ; tube de 15 g, 30 % |
-| **Isoconazole 2 %** (Fazol) [9] | 2 fois par jour | Jusqu'à disparition ; 2 à 4 semaines en moyenne | **AMM perlèche** ; 30 % |
+| **Oxiconazole 1 %** (Fonx) [9] | 1 fois par jour | 2 semaines | **AMM perlèche** ; 15 % au 1er janvier 2027 |
+| **Sertaconazole 2 %** (Monazol) [9] | 1 fois par jour | 21 jours | **AMM perlèche** ; tube de 15 g, 15 % au 1er janvier 2027 |
+| **Fenticonazole 2 %** (Lomexin) [9] | 1 fois par jour, 2 si sévère | Non précisée pour la perlèche ; 2 à 3 semaines dans les intertrigos | **AMM perlèche** ; tube de 15 g, 15 % au 1er janvier 2027 |
+| **Isoconazole 2 %** (Fazol) [9] | 2 fois par jour | Jusqu'à disparition ; 2 à 4 semaines en moyenne | **AMM perlèche** ; 15 % au 1er janvier 2027 |
 | **Miconazole 2 %, gel buccal** (Daktarin) [10] | Bouche : 2,5 mL 4 fois par jour après les repas dès 2 ans ; 1,25 mL 4 fois par jour de 4 à 24 mois. Commissure : masser une petite quantité, volume non précisé | 7 à 15 jours, **et au moins 1 semaine après la guérison** | **AMM perlèche, dès 4 mois** ; 65 % |
-| **Bifonazole 1 %** (Amycor) [54] | 1 fois par jour | 3 semaines | AMM candidoses cutanéomuqueuses, perlèche non citée ; 30 % |
-| **Kétoconazole 2 %** (Kétoderm) [54] | 1 à 2 fois par jour | 2 à 3 semaines | AMM candidoses cutanées, **adulte seulement** ; 30 % |
-| **Ciclopirox olamine 1 %** (Mycoster) [54] | 2 fois par jour | 21 jours en moyenne | AMM candidoses cutanées ; pas un imidazolé ; 30 % |
-| **Éconazole 1 %** (Pevaryl et génériques) [54] | 2 à 3 fois par jour | 2 à 4 semaines | AMM limitée aux plis **non macérés** et aux ongles ; ne pas appliquer sur une muqueuse : **hors AMM ici** ; 30 % |
+| **Bifonazole 1 %** (Amycor) [54] | 1 fois par jour | 3 semaines | AMM candidoses cutanéomuqueuses, perlèche non citée ; 15 % au 1er janvier 2027 |
+| **Kétoconazole 2 %** (Kétoderm) [54] | 1 à 2 fois par jour | 2 à 3 semaines | AMM candidoses cutanées, **adulte seulement** ; 15 % au 1er janvier 2027 |
+| **Ciclopirox olamine 1 %** (Mycoster) [54] | 2 fois par jour | 21 jours en moyenne | AMM candidoses cutanées ; pas un imidazolé ; 15 % au 1er janvier 2027 |
+| **Éconazole 1 %** (Pevaryl et génériques) [54] | 2 à 3 fois par jour | 2 à 4 semaines | AMM limitée aux plis **non macérés** et aux ongles ; ne pas appliquer sur une muqueuse : **hors AMM ici** ; 15 % au 1er janvier 2027 |
 
 Taux de remboursement : base publique, décembre 2026 [53]. Choisir une seule crème, en couche fine, sur un pli sec. Une application par jour simplifie le traitement.
 

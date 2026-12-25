@@ -375,7 +375,7 @@ L'idée est d'épuiser les récepteurs de la brûlure. Le début du traitement b
 | Produit | Dose du RCP | Statut |
 | --- | --- | --- |
 | **Lidocaïne 2 %, gel oral** (Xylocaïne visqueuse) | **Adulte** : 10 ou 15 mL au moment de la douleur, **3 prises par jour au plus** [61] | AMM : douleur buccale. 65 % |
-| **Lidocaïne 2 %, crème buccale** (Dynexan) | 0,5 g sur la zone, 4 fois par jour au plus ; réévaluer après 5 jours [61] | AMM : lésions douloureuses de la bouche. Sans lésion : **hors AMM**. 30 % |
+| **Lidocaïne 2 %, crème buccale** (Dynexan) | 0,5 g sur la zone, 4 fois par jour au plus ; réévaluer après 5 jours [61] | AMM : lésions douloureuses de la bouche. Sans lésion : **hors AMM**. 15 % au 1er janvier 2027 |
 
 - **Usage ponctuel** : un rendez-vous, une soirée difficile. Pas de traitement de fond : aucun essai solide.
 - **Aide au diagnostic** : un anesthésique posé sur la zone soulage mieux les brûlures dues à une cause locale que la vraie stomatodynie [62]. Une seule étude, 44 dossiers : c'est un indice, pas un test.

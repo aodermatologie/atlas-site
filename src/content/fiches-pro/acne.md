@@ -362,7 +362,7 @@ Deux produits d'action complémentaire font mieux que chacun seul [4]. C'est aus
 | Molécule (exemples) | Mode d'emploi selon le RCP [53] | Preuve et place | Remboursement [60] |
 | --- | --- | --- | --- |
 | **Adapalène 0,1 %** (Differine, génériques) | Un petit pois, 1 fois par jour, le soir | Rétinoïde préféré en Europe : le mieux toléré [8] | 15 % au 1er janvier 2027 |
-| **Trétinoïne 0,05 %** (Effederm, Ketrel) | Le soir ; 1 jour sur 2 si irritation. Effederm : contre-indiqué si allergie à l'arachide ou au soja | Alternative (SFD) [4]. La forme à 0,025 % seule n'est plus vendue [60] | Effederm 30 % ; Ketrel non |
+| **Trétinoïne 0,05 %** (Effederm, Ketrel) | Le soir ; 1 jour sur 2 si irritation. Effederm : contre-indiqué si allergie à l'arachide ou au soja | Alternative (SFD) [4]. La forme à 0,025 % seule n'est plus vendue [60] | Effederm 15 % au 1er janvier 2027 ; Ketrel non |
 | **Isotrétinoïne 0,05 %** (Roaccutane gel) | 1 à 2 fois par jour | Même classe | Non |
 | **Trifarotène** (Aklief) | Le soir : 1 pression pour le visage, 2 pour le haut du tronc, 1 de plus pour le bas du dos | Étudié sur le visage **et le tronc**. Aucune comparaison directe avec les autres rétinoïdes [8] | Non |
 | **Peroxyde de benzoyle** 2,5, 5 ou 10 % (Cutacnyl) | 1 à 2 fois par jour ; tous les 2 à 3 jours en entretien | Aucune concentration n'a fait mieux qu'une autre [4] : commencer bas. Pas de résistance [61] | 15 % au 1er janvier 2027, **radiation demandée par le laboratoire** [62] |

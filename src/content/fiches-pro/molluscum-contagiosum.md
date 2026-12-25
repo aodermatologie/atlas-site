@@ -491,7 +491,7 @@ L'**auto-inoculation** à partir d'autres lésions du corps est le plus souvent 
 
 - **Abstention** le plus souvent. **Azote liquide et gestes physiques** possibles [15].
 - **Contre-indiqués** : podophyllotoxine, trétinoïne [74]. **Imiquimod** : déconseillé [15].
-- **EMLA** : précaution pendant la grossesse ; possible pendant l'allaitement si nécessaire [8].
+- **EMLA** : utilisable pendant la grossesse aux doses prévues, selon le CRAT (voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee)) ; possible pendant l'allaitement si nécessaire [8].
 - **Hydroxyde de potassium** : les notices ne se prononcent pas sur la grossesse. Ne pas l'utiliser sur une zone au contact du nourrisson [10].
 - **Transmission à l'accouchement** : rare et bénigne [22]. Elle ne justifie pas une césarienne (avis rédactionnel).
 

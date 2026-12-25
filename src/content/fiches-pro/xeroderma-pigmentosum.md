@@ -421,7 +421,7 @@ Les tumeurs se traitent comme chez les autres patients, avec deux contraintes : 
 | Carcinome basocellulaire superficiel | Photothérapie dynamique, imiquimod, laser CO2 ou exérèse à marges minimales ; imiquimod 5 % réservé aux formes planes superficielles du tronc de moins de 1 cm² [1] |
 
 - Le 5-fluorouracile topique convient aussi aux zones étendues et aux kératoses en bordure d'un carcinome opéré [1].
-- La photothérapie dynamique, en lumière artificielle ou naturelle, n'a été rapportée que chez quelques adolescents et adultes [1].
+- La photothérapie dynamique, en lumière artificielle ou naturelle, n'a été rapportée que chez quelques adolescents et adultes [1]. Les RCP européens d'Ameluz et d'Effala la contre-indiquent dans le xeroderma pigmentosum ; celui de Metvixia, seul produit vendu en France, n'en parle pas. Décision du centre de référence seulement. Voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee).
 - GeneReviews propose la cryothérapie pour les lésions isolées et le 5-fluorouracile ou l'imiquimod pour les champs, plus rarement la dermabrasion ou le rasage au dermatome [10].
 - Le resurfaçage au laser CO2 de la peau très photo-endommagée a un bénéfice clinique apparent mais un suivi limité ; il est limité par l'atrophie cutanée et ne corrige pas le défaut de réparation. Le PNDS le préfère à la dermabrasion et aux peelings [1].
 
@@ -495,8 +495,8 @@ Aucun traitement préventif n'existe. La prise en charge est symptomatique : kin
 | Suspicion clinique (nourrisson, enfant) | Photoprotection absolue immédiate ; consultation en centre de référence ou de compétence ; examen ophtalmologique et neurologique [1, 12] | Recherche ciblée de la mutation fondatrice selon l'origine, puis panel de gènes [1] |
 | Diagnostic confirmé, sans lésion | Photoprotection des lieux de vie, vestimentaire, topique et horaire ; vitamine D ; éducation thérapeutique ; assistante sociale, psychologue ; conseil génétique [1] | Dosimètre, masque anti-UV, programme d'aide à l'observance [52, 53] |
 | Kératose actinique isolée | Cryothérapie [1] | – |
-| Kératoses multiples, champ de cancérisation | 5-fluorouracile topique ou imiquimod [1] | Photothérapie dynamique, laser CO2 fractionné [1] |
-| Carcinome basocellulaire superficiel | Photothérapie dynamique, imiquimod ou exérèse à marges minimales [1] | Laser CO2 [1] |
+| Kératoses multiples, champ de cancérisation | 5-fluorouracile topique ou imiquimod [1] | Laser CO2 fractionné ; photothérapie dynamique sur avis du centre de référence [1] |
+| Carcinome basocellulaire superficiel | Exérèse à marges minimales ou imiquimod [1] | Laser CO2 ; photothérapie dynamique sur avis du centre de référence [1] |
 | Carcinome basocellulaire nodulaire ou infiltrant ; carcinome épidermoïde invasif | Exérèse (2 à 4 mm pour le basocellulaire, 3 à 5 mm pour l'épidermoïde), RCP [1] | Chirurgie de Mohs pour épargner la peau [1, 10] |
 | Carcinome basocellulaire évolué non opérable | Inhibiteur de Hedgehog après RCP (vérifier l'absence de contingent épidermoïde) [1] | Anti-PD-1 si échec ou intolérance [1, 65] |
 | Carcinome épidermoïde évolué ou métastatique | Anti-PD-1 après RCP [1, 14, 15] | Chimiothérapie associée à un anti-EGFR ; radiothérapie conservatrice en dernier recours [1] |

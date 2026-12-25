@@ -536,7 +536,7 @@ Les cinq antibiotiques cités sont remboursés à 65 % dans les indications de l
 | Traitement en cours | Antibiotique à éviter ou à surveiller |
 |---|---|
 | Isotrétinoïne, acitrétine, alitrétinoïne | Doxycycline et minocycline contre-indiquées [47, 54] |
-| Colchicine | Pristinamycine contre-indiquée ; azithromycine sous surveillance [55, 56] |
+| Colchicine | **Pristinamycine et azithromycine contre-indiquées** (RCP de la colchicine) [55, 56] : arrêter d'abord la colchicine, avec l'avis du pharmacien ou du centre antipoison. Voir [Azathioprine, mycophénolate, colchicine et thalidomide](/pathologies/azathioprine-mycophenolate-colchicine-thalidomide#detaillee) |
 | Hydroxychloroquine | Azithromycine : prudence, QT [55] ; moxifloxacine contre-indiquée avec tout médicament qui allonge le QT [8] |
 | Corticoïde oral | Moxifloxacine : risque tendineux et aortique, association à éviter [8] |
 | Ciclosporine | Azithromycine et pristinamycine : dosages sanguins [55, 56] |

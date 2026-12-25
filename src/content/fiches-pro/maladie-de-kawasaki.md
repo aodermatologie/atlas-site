@@ -43,7 +43,7 @@ misAJour: 2026-12-22
 - **Corticoïdes d'emblée** : pour les formes à haut risque selon le PNDS [2]. Deux essais de 2026 n'ont montré aucun gain coronaire quand on les donne à tous [9, 10].
 - **Fièvre plus de 36 heures après la fin de la perfusion** : forme résistante, 10 à 20 % des enfants. Avis du centre expert le jour même [2].
 - **Anévrisme géant** (z-score d'au moins 10, ou 8 mm) : aspirine et anticoagulant, suivi à vie [2].
-- Vaccins vivants (ROR, varicelle) : attendre **11 mois** après 2 g/kg d'immunoglobulines [2]. Le calendrier 2026 admet 12 mois chez le nourrisson [11].
+- Vaccins vivants (ROR, varicelle) : attendre **12 mois** après 2 g/kg d'immunoglobulines [11].
 
 ## Définition, épidémiologie, histoire naturelle | Première cardiopathie acquise de l'enfant dans les pays riches
 
@@ -412,7 +412,7 @@ Le but est d'éteindre l'inflammation et de protéger les coronaires [2]. Tout s
 - **Effet du retard** : chez les enfants traités dans les 10 jours, chaque jour de fièvre avant la perfusion augmente le risque d'anévrisme (rapport de cotes de 1,2 par jour) [4].
 - **Obésité** : l'ANSM ramène la dose à 1,6 g/kg si l'indice de masse corporelle atteint 30 kg/m² [68]. Le texte américain cite un maximum de 100 à 140 g [5].
 
-**Statut.** L'indication « maladie de Kawasaki, avec l'acide acétylsalicylique » figure dans l'AMM de Clairyg, Octagam, Gamunex, Panzyga, Intratect, Tegeline et Privigen [69]. L'ANSM la classe **prioritaire** en cas de tension d'approvisionnement (tableau du 20 mai 2025) [68]. Ce tableau demande un avis favorable en réunion de concertation : il se régularise après, il ne doit pas retarder la perfusion (avis de rédaction).
+**Statut.** L'indication « maladie de Kawasaki, avec l'acide acétylsalicylique » figure dans l'AMM de toutes les spécialités intraveineuses ; Flebogamma seulement à partir de 2 ans, Gammagard seulement si anticorps anti-IgA (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)) [69]. L'ANSM la classe **prioritaire** en cas de tension d'approvisionnement (tableau du 20 mai 2025) [68]. Ce tableau demande un avis favorable en réunion de concertation : il se régularise après, il ne doit pas retarder la perfusion (avis de rédaction).
 
 **Surveillance.**
 
@@ -574,17 +574,14 @@ Source : [2]. La consultation comprend un ECG, une échographie et une épreuve 
 
 ### Vaccins après immunoglobulines
 
-Les anticorps du donneur neutralisent les vaccins vivants contre la **rougeole, les oreillons, la rubéole et la varicelle**. Les textes ne donnent pas tous le même délai.
+Les anticorps du donneur neutralisent les vaccins vivants contre la **rougeole, les oreillons, la rubéole et la varicelle**. Attendre 12 mois après 2 g/kg.
 
 | Texte | Délai après 2 g/kg |
 | --- | --- |
-| **PNDS 2022** [2] | **11 mois** (ROR et varicelle) |
 | **Calendrier vaccinal 2026** [11] | ROR : 9 mois au moins après immunoglobulines ; **peut être porté à 12 mois** chez le nourrisson qui a reçu 2 g/kg |
 | **RCP des immunoglobulines** [69] | 3 mois ; jusqu'à 1 an pour la rougeole |
-| **SHARE** [3] | 6 mois au moins ; 11 mois pour ROR et varicelle |
-| **Japon** [6] | 6 mois, plus tôt en cas d'épidémie |
 
-- **En pratique** : 11 mois, ou 12 mois chez le nourrisson (avis de rédaction).
+- **En pratique** : 12 mois pour tous (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)).
 - **Pourquoi pas 6 mois ?** Dans une étude japonaise (32 enfants), un vaccin fait à 6 mois donnait des anticorps contre la rougeole dans 88 % des cas, mais contre la varicelle dans 16 % et les oreillons dans 6 %. Une 2e dose à 12 mois corrigeait l'essentiel [92].
 - **Rougeole à proximité** : vacciner plus tôt, puis donner une nouvelle dose [3].
 - **Vaccins inactivés** : aux dates habituelles [2].

@@ -326,7 +326,7 @@ Le bloc digital proximal est la technique de base : 1,5 à 2 mL de chaque côté
 | **Lidocaïne 10 mg/mL sans adrénaline** | 3 à 4 mL, soit 30 à 40 mg (calcul) | Adulte : **200 mg** en infiltration (20 mL) [58, 59], sans dépasser **4,5 mg/kg** [59]. Le RCP de Xylocaïne admet 400 mg pour un bloc tronculaire [58] |
 | **Lidocaïne 20 mg/mL sans adrénaline** | 3 à 4 mL, soit 60 à 80 mg (calcul) | Mêmes plafonds en mg, donc deux fois moins de volume [58] |
 | **Enfant** | La plus petite dose efficace | **3 mg/kg** en infiltration avant 12 ans [59]. Le RCP de Xylocaïne donne 2 à 7 mg/kg de 1 à 12 ans, selon la technique [58] |
-| **Ropivacaïne 7,5 mg/mL** (adulte et enfant de plus de 12 ans) | Quelques mL ; effet en 1 à 15 minutes, pendant 2 à 6 heures [60] | 225 mg en infiltration (30 mL) [60] |
+| **Ropivacaïne 7,5 mg/mL** (adulte et enfant de plus de 12 ans) | Quelques mL ; effet en 1 à 15 minutes, pendant 2 à 6 heures [60] | 3 mg/kg et 200 mg au plus (repère de la SFAR, 2026, plus bas que les 225 mg du RCP [60]) ; voir [Anesthésie locale](/pathologies/anesthesie-locale#detaillee) |
 
 - **Quel plafond retenir ?** Le plus bas : 200 mg et 4,5 mg/kg chez l'adulte. Au-dessous de 45 kg, c'est le poids qui limite (calcul).
 - **Plusieurs doigts** : additionner toutes les doses, y compris celles d'une crème anesthésiante et d'un complément (règle de prudence).

@@ -604,7 +604,7 @@ Aucune série n'existe. Les choix viennent du psoriasis (recommandations frança
 | --- | --- |
 | Émollients, dermocorticoïdes | Possibles ; limiter la quantité de classe IV |
 | Acide salicylique, urée forte sur de grandes surfaces | À éviter |
-| **Acitrétine, isotrétinoïne, alitrétinoïne, méthotrexate, PUVA, aprémilast, deucravacitinib, inhibiteurs de JAK** | **Contre-indiqués** [79, 80, 94] |
+| **Acitrétine, isotrétinoïne, alitrétinoïne, méthotrexate, PUVA, aprémilast, inhibiteurs de JAK** | **Contre-indiqués** [79, 80, 94] ; deucravacitinib : à éviter |
 | Ciclosporine, certains anti-TNF, ustékinumab, sécukinumab | Options du psoriasis, à décider avec l'obstétricien. Certolizumab : premier choix dans le psoriasis, mais aucune donnée ici [22] |
 | UVB à spectre étroit | Seulement après un phototest |
 

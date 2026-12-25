@@ -386,7 +386,7 @@ Utile si le prurit empêche de dormir. **Hors AMM** : les indications sont la rh
 ### Surinfection
 
 - **Toilette** à l'eau et au savon. **Pas d'antiseptique d'office** : en France, il est prescrit chez 40 % des malades [8], alors que la HAS ne le recommande pas, même dans l'impétigo [54].
-- **Impétigo limité** (moins de 6 lésions, moins de 2 % de la surface) : mupirocine pommade, 2 à 3 fois par jour, **5 jours** [54]. AMM : « dermatoses impétiginisées », 5 à 10 jours, 30 % [6].
+- **Impétigo limité** (moins de 6 lésions, moins de 2 % de la surface) : mupirocine pommade, 2 à 3 fois par jour, **5 jours** [54]. AMM : « dermatoses impétiginisées », 5 à 10 jours, 15 % au 1er janvier 2027 [6].
 - **Forme étendue, ecthyma, dermohypodermite** : antibiotique par voie générale. Voir « Impétigo » et « Érysipèle ».
 
 ### Ce qui ne sert pas

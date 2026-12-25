@@ -413,7 +413,7 @@ Aucune étude ne porte sur la démodécie de la femme enceinte. Les données vie
 | Perméthrine à 5 % | Possible si nécessaire [9] ; première intention dans la gale [50] | Tirer et jeter le lait pendant le contact du produit avec la peau, puis reprendre (SFD) [50] ; le RCP conseille l'arrêt [9] |
 | Benzoate de benzyle à 10 % | Possible si nécessaire ; 300 à 1 000 grossesses sans malformation signalée [9] | Même conduite que pour la perméthrine [50] |
 | Ivermectine crème | Non recommandée par le RCP, malgré un passage systémique faible [8] | Choisir entre l'allaitement et le traitement [8] |
-| Ivermectine orale | Seulement si nécessaire [43] ; dans la gale, à partir du deuxième trimestre, et en seconde intention au premier [50] | Compatible selon la SFD [50] ; prudence selon le RCP [43] |
+| Ivermectine orale | Admise par le CRAT (mars 2026) à tout terme dans la gale, si le traitement local ne convient pas (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)). Dans la démodécie : seulement si nécessaire [43] | Compatible selon la SFD [50] ; prudence selon le RCP [43] |
 | Métronidazole oral | Possible si besoin [9] | À éviter [9] |
 | Isotrétinoïne | Contre-indiquée (tératogène) | Contre-indiquée |
 | Huile d'arbre à thé | À éviter, au vu du possible classement reprotoxique [17] | À éviter |

@@ -129,7 +129,7 @@ L'excimère fait exception : c'est une photothérapie UVB ciblée, sans destruct
 | **Radiofréquence**, seule ou avec micro-aiguilles | Courant électrique qui chauffe le derme, sans cible colorée | Cicatrices d'acné, vergetures, relâchement | Utile sur peau foncée (voir [Acné](/pathologies/acne#detaillee)). Dans 114 signalements reçus par l'agence américaine : relief anormal, pigmentation, **fonte de graisse** (12 % des événements) [31] |
 | **LED** | Lumière faible, sans chaleur | Appoint : cicatrisation, suites de laser | Aucune suite visible [32] ; ne remplace pas un laser |
 | **Ultrasons focalisés** | Points de chaleur profonds | Relâchement | Hors du champ de la fiche |
-| **Photothérapie dynamique** | Photosensibilisant puis lumière | [Kératoses actiniques](/pathologies/keratoses-actiniques#detaillee) | N'est pas un laser, même si la source en est parfois un |
+| **Photothérapie dynamique** | Photosensibilisant puis lumière | [Photothérapie dynamique](/pathologies/photodynamique#detaillee) | N'est pas un laser, même si la source en est parfois un |
 
 ## Indications | Quelle machine, combien de séances, quel résultat
 

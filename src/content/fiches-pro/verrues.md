@@ -259,7 +259,7 @@ Ne pas traiter est une option valable, surtout chez l'enfant et devant des verru
 
 - **S'abstenir** est légitime chez le patient immunocompétent si les lésions sont peu nombreuses et ne gênent pas \[9\].
 - **Traiter** se discute devant une douleur, une gêne fonctionnelle, des verrues nombreuses ou très visibles, ou le souhait de limiter la contagion \[10\].
-- **Chez le jeune enfant**, ne pas surtraiter : les traitements font mal et les verrues partent souvent seules \[9, 10\]. Les recommandations françaises jugent la cryothérapie injustifiée chez l'enfant \[29, 30\].
+- **Chez le jeune enfant**, ne pas surtraiter : les traitements font mal et les verrues partent souvent seules \[9, 10\]. VIDAL juge la cryothérapie injustifiée chez l'enfant \[29, 30\].
 - **Annoncer des résultats modestes** : environ un patient sur deux guérit après traitement, contre 20 à 30 % sous placebo \[3, 25\]. Plusieurs mois sont souvent nécessaires.
 
 ### « Traiter par le mépris » : vrai ou faux ?
@@ -299,6 +299,7 @@ L'acide salicylique et la cryothérapie à l'azote liquide sont les deux traitem
 | Verrues vulgaires, médecine générale, 13 semaines | Guérison : cryothérapie 49 %, acide salicylique 15 %, abstention 8 % | Bruggink 2010 \[12\] |
 | Verrues plantaires, médecine générale, 13 semaines | Pas de différence : cryothérapie 30 %, acide salicylique 33 %, abstention 23 % | Bruggink 2010 \[3, 12\] |
 | Verrues plantaires, essai EVerT, 12 semaines | Pas de différence : 14 % dans les deux bras | Cockayne 2011 \[31\] |
+| Verrues plantaires déjà traitées, essai VRAIE, 90 jours | Acide salicylique à 50 % : 20 % ; azote liquide : 11 % ; imiquimod : 6,6 % ; 5-fluorouracile : 3,5 % | Chanal 2025 \[43\] |
 
 *Les essais sont petits, souvent à risque de biais ; la revue Cochrane date de 2012 \[11\]. Grade A pour l'acide salicylique, grade B pour la cryothérapie dans les recommandations britanniques \[3\].*
 
@@ -350,7 +351,7 @@ Aucun n'a montré de supériorité nette ; presque tous sont hors AMM et reposen
 
 | Traitement | Protocole | Résultats | Effets et limites |
 | --- | --- | --- | --- |
-| 5-fluoro-uracile crème 5 % | 1 fois par jour sous occlusion, 4 à 12 semaines | 60 % contre 17 % sous placebo ; verrues plantaires de l'adulte 95 % contre 10 % | Hyperpigmentation si usage prolongé \[3\] ; pas supérieur à la cryothérapie \[9\] |
+| 5-fluoro-uracile crème 5 % | 1 fois par jour sous occlusion, 4 à 12 semaines | Résultats discordants. Anciens essais : 60 % contre 17 % sous placebo ; verrues plantaires de l'adulte, 95 % contre 10 %. Essai français VRAIE, verrues plantaires déjà traitées : **3,5 % de guérison à 90 jours**, contre 20 % sous acide salicylique, 11 % sous azote, 6,6 % sous imiquimod \[43\] | Hyperpigmentation si usage prolongé \[3\] ; pas supérieur à la cryothérapie \[9\] |
 | 5-fluoro-uracile intralésionnel | Dilué avec lidocaïne et adrénaline, chaque semaine, jusqu'à 4 séances | 65 % contre 35 % ; supérieur au sérum physiologique | Douleur à l'injection \[3, 14\] |
 | Bléomycine intralésionnelle | 0,1 à 1 UI/ml après anesthésie locale, 1 à 3 séances | Réponse supérieure à 80 % dans 4 essais sur 6 ; données Cochrane discordantes | Douleur jusqu'à 48 h, escarre noire, pigmentation \[3, 11, 14\] |
 | Acide trichloracétique 40 % | 1 fois par semaine, 4 séances | Verrues plantaires : bonne réponse 33 % contre 7 % sous cryothérapie (60 patients) | Petit essai, à confirmer \[9, 33\] |
@@ -439,7 +440,8 @@ Les recommandations reposent ici surtout sur des avis d'experts ; elles diffère
 
 - **Abstention d'abord** : la moitié des verrues de l'écolier disparaît en un an ; ne pas surtraiter \[4, 9, 10\].
 - **Acide salicylique** en première intention s'il faut traiter \[3, 18\].
-- **Cryothérapie** : les recommandations françaises la jugent injustifiée chez l'enfant, car très douloureuse \[29, 30\] ; les britanniques admettent une cryothérapie douce, toutes les deux semaines \[3\]. Certains services n'en font pas au jeune enfant \[26\].
+- **Cryothérapie** : VIDAL la juge injustifiée chez l'enfant, car très douloureuse \[29, 30\] ; les britanniques admettent une cryothérapie douce, toutes les deux semaines \[3\]. Certains services n'en font pas au jeune enfant \[26\]. Technique et durées de gel : [Cryothérapie](/pathologies/cryotherapie#detaillee).
+- **Qui peut geler ?** Le médecin, et depuis juillet 2026 le pédicure-podologue formé, pour les verrues du pied seulement \[44\].
 - **Verrues rebelles et multiples** : le laser à colorant pulsé est bien toléré \[3\] ; l'antigène de Candida intralésionnel est proposé par les recommandations chinoises (grade faible) \[27\].
 - **Diphencyprone** : relativement contre-indiqué chez le très jeune enfant ; débuter à 0,05 % chez l'enfant \[26\].
 - **L'enfant répond-il mieux que l'adulte ?** Peu d'essais séparent les âges, et la revue Cochrane ne présente pas d'analyse par âge \[11\]. L'enfant guérit plus vite spontanément (HR 1,1 par année d'âge en moins) \[4\]. Il a plus souvent des verrues plantaires à HPV 1, qui régressent bien seules et guérissent à 92 % sous acide salicylique en 13 semaines \[21, 23\]. Chez l'adulte, les verrues persistent davantage \[3\]. Une partie de l'effet de l'âge passe donc probablement par le type d'HPV.
@@ -531,3 +533,5 @@ Bien expliquée, l'évolution naturelle rend l'abstention acceptable et évite l
 40. Haute Autorité de Santé. Papillomavirus (HPV) : le rattrapage vaccinal recommandé chez les femmes et les hommes jusqu'à 26 ans révolus. Communiqué de presse, 13 mai 2025. [Lien](https://www.has-sante.fr/jcms/p_3605077)
 41. VIDAL. Le vaccin GARDASIL 9 est désormais remboursé jusqu'à l'âge de 26 ans. Actualité, décembre 2025. [Lien](https://www.vidal.fr/actualites/37280-le-vaccin-gardasil-9-est-desormais-rembourse-jusqu-a-l-age-de-26-ans.html)
 42. European Medicines Agency. Gardasil 9 : résumé des caractéristiques du produit. [PDF](https://www.ema.europa.eu/en/documents/product-information/gardasil-9-epar-product-information_en.pdf)
+43. Chanal J, Aubin F, Penso-Assathiany D, Buffière I, Makhlouf W, Perrière C, et al. A multicentre pragmatic randomized controlled trial comparing 50% salicylic acid, liquid nitrogen, 5% 5-fluorouracil cream, and 5% imiquimod cream in previously treated plantar warts. The VRAIE (VeRrues plAntaIres en villE) study. Ann Dermatol Venereol. 2025;152(3):103406. doi:10.1016/j.annder.2025.103406. PMID: 40743833. Lu sur résumé. [Lien](https://pubmed.ncbi.nlm.nih.gov/40743833/)
+44. L'Officiel des métiers (Jurismétiers). Pédicures-podologues : 3 heures de formation obligatoire pour la cryothérapie des verrues (décret n° 2026-601 du 6 juillet 2026, arrêté du 12 octobre 2026). Consulté le 25 décembre 2026. [Lien](https://jurismetiers.fr/pedicures-podologues-nouveau-pour-le-traitement-des-verrues/)

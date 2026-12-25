@@ -498,7 +498,7 @@ Aucune étude ne guide ces soins ; la recommandation néerlandaise s'inspire de 
 
 | Situation | Proposition | Statut en France |
 | --- | --- | --- |
-| **Folliculite simple** | Chlorhexidine moussante à 4 %, 3 fois par semaine : 1 minute sur peau mouillée, puis rincer [6] | AMM : affections de la peau infectées ou à risque. Éviter chez le nourrisson et sur de grandes surfaces ; **jamais près des yeux** [69] |
+| **Folliculite simple** | Chlorhexidine moussante à 4 %, 3 fois par semaine : 1 minute sur peau mouillée, puis rincer [6] | AMM : affections de la peau infectées ou à risque. Éviter chez le nourrisson et sur de grandes surfaces ; **jamais près des yeux ni dans l'oreille** [69]. Hibiscrub n'est plus vendu ; équivalent : Chlorhexidine digluconate Hibi 40 mg/mL (voir [Antiseptiques](/pathologies/antiseptiques#detaillee)) |
 | **Forme étendue, à partir de 8 ans** | Doxycycline 100 mg par jour pendant 3 mois [6], sans dépasser 4 mg/kg par jour, soit au moins 25 kg (calcul) [69] | **Hors AMM** dans cette indication [69]. Protection solaire |
 | **Kyste qui s'infecte souvent** | Exérèse [6] | — |
 

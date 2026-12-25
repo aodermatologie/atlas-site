@@ -120,7 +120,7 @@ misAJour: 2026-12-25
 | **Anti-IL-4 et IL-13** | Hémogramme, foie, rein, sérologies : bilan minimal facultatif [3] ; biopsie si eczéma tardif | IGRA, radiographie |
 | **Rituximab** | Échographie cardiaque si cardiopathie | IGRA sans facteur de risque |
 | **Inhibiteur de JAK** | CPK chez le sportif ou sous statine ; bilan de thrombophilie si antécédent personnel | CPK chez tous |
-| **Aprémilast** | IMC bas : courbe de poids | IGRA, hépatites [4] |
+| **Aprémilast** | Humeur, test de grossesse ; IMC bas : courbe de poids | IGRA [4] ; hépatites et VIH facultatifs, utiles si une biothérapie risque de suivre |
 
 *Cases sans référence : avis de rédaction, concordants avec la fiche du médicament.*
 
@@ -345,7 +345,7 @@ Règle identique à celle de la fiche [Corticoïdes systémiques](/pathologies/c
 | **Diphtérie, tétanos, polio, coqueluche** | Tous | Rappel **tous les 10 ans** sous immunosuppresseur [13] | Oui | 65 % |
 | **Hépatite B** | Sérologie négative [1] | 3 doses. Immunodéprimé exposé au virus : double dose (40 µg) à 0, 1, 2 et 6 mois [12] | Oui, réponse réduite | 65 % |
 | **Papillomavirus** (Gardasil 9) | 11 à 26 ans révolus, filles et garçons [12] | 2 doses avant 15 ans ; 3 doses ensuite (0, 2, 6 mois) [12] | Oui | 65 % |
-| **Virus respiratoire syncytial** | Dès 75 ans ; dès 65 ans si maladie chronique du cœur ou des poumons [12] | 1 dose | Oui | **Non remboursé** chez l'adulte âgé. Avis favorable de la HAS en 2026, au taux de 30 % [48] |
+| **Virus respiratoire syncytial** | Dès 75 ans ; dès 65 ans si maladie chronique du cœur ou des poumons [12] | 1 dose | Oui | **Non remboursé** chez l'adulte âgé. Avis favorable de la HAS en 2026, au taux de 15 % au 1er janvier 2027 [48] |
 
 - **L'immunodépression seule ne donne pas droit** au vaccin contre le virus respiratoire syncytial avant 75 ans, bien que l'AMM d'Arexvy couvre tous les adultes depuis février 2026 [48].
 - **Enfant de 2 à 17 ans** : la HAS a changé le schéma du pneumocoque en 2026. Une dose de VPC20 chez l'enfant à risque ; chez l'immunodéprimé déjà complètement vacciné, une dose de VPC21 au moins 8 semaines après [47]. Le calendrier de juillet décrit encore l'ancien schéma, VPC13 ou 15 puis VPP23 [12] : suivre la HAS.
@@ -487,7 +487,7 @@ Règle identique à celle de la fiche [Corticoïdes systémiques](/pathologies/c
 | **Prednisone** | Possible à tout terme [56] | Aucune | Non abordé par les sources lues | Possible jusqu'à 60 mg/j (voir la fiche) |
 | **Méthotrexate** | **Contre-indiqué** | RCP : 6 mois [23]. SFD et CRAT : fin du cycle en cours [57] | Poursuivre, 25 mg par semaine au plus [57] ; RCP : 3 mois d'arrêt | À éviter |
 | **Ciclosporine** | Possible [4] | Aucune | Poursuivre [4] | Possible en France ; non selon le RCP |
-| **Azathioprine** | Possible à tout terme si nécessaire [45] ; RCP plus réservé [15] | CRAT : aucune raison d'arrêter [45] ; RCP : 3 mois [15] | RCP : 3 mois [15] | Possible [45] |
+| **Azathioprine** | Possible à tout terme si nécessaire [45] ; RCP plus réservé [15] | CRAT : aucune raison d'arrêter [45] ; sans projet, contraception 6 mois, durée la plus longue des RCP | CRAT : poursuite possible ; RCP : 3 mois [15] | Possible [45] |
 | **Mycophénolate** | **Contre-indiqué** : fausses couches chez 45 à 49 % des femmes exposées [18] | **6 mois** [18] | 90 jours [18] | Contre-indiqué |
 | **Cyclophosphamide** | **Contre-indiqué** [16] | 6 mois au moins, davantage si possible [16] | 6 mois [16] | Contre-indiqué |
 | **Anti-TNF** | Certolizumab en premier ; les autres possibles, arrêt au 3e trimestre si possible [4, 55] | Selon la molécule : 3 semaines à 6 mois (RCP) | Poursuivre [4] | Possible [55] |

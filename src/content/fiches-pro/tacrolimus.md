@@ -55,7 +55,7 @@ misAJour: 2026-12-25
 | **Protopic 0,03 %** [1, 3] | 0,3 mg/g | Dès 2 ans | 30 g ; 27,19 € | 5 % au 1er janvier 2027 | Pas de générique commercialisé |
 | **Protopic 0,1 %** [1, 3] | 1 mg/g | Dès 16 ans | 30 g ; 20,87 € | 5 % au 1er janvier 2027 | Contient du butylhydroxytoluène (E321), irritant ou allergisant possible |
 | **Takrozem 0,1 %** [11] | 1 mg/g | Dès 16 ans | 30 g ; 12,16 € | 5 % au 1er janvier 2027 | Générique, sans butylhydroxytoluène |
-| **Tacrolimus Biogaran** [12] | 0,3 et 1 mg/g | Dès 2 ans et dès 16 ans | 30 g ; prix non publié | Avis favorable, 15 % | AMM du 29 juin 2026 ; absent de la base publique au 30 novembre 2026 [1] |
+| **Tacrolimus Biogaran** [12] | 0,3 et 1 mg/g | Dès 2 ans et dès 16 ans | 30 g ; prix non publié | Avis favorable, 5 % au 1er janvier 2027 | AMM du 29 juin 2026 ; absent de la base publique au 30 novembre 2026 [1] |
 | **Elidel** (pimécrolimus) [2] | 10 mg/g, crème | Sans objet | Non commercialisé | Non | AMM de 2003, archivée le 7 mai 2011 |
 
 *Prix avec honoraire de dispensation, base publique du 30 novembre 2026.*

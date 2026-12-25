@@ -376,7 +376,7 @@ Avant de changer de traitement, vérifier la prise de la dapsone, refaire l'IFD 
 | **Mycophénolate mofétil** | 1,5 à 3 g/jour dans les autres pemphigus [9] | Un succès [60], un succès avec l'adalimumab [57], un échec ou une intolérance à 2 g/jour [16] | Hors AMM [50] |
 | **Azathioprine** | — | Jugée peu efficace [1] ; abandonnée chez trois malades, par échec ou intolérance [16] | L'AMM cite le pemphigus sévère, sans préciser la forme à IgA (fiche « Pemphigus herpétiforme ») |
 | **Photothérapie UVB à spectre étroit** | 2 séances par semaine | Une adolescente : guérison en 36 séances et 4 mois, dapsone poursuivie [33] | — |
-| **Immunoglobulines intraveineuses** | 2 à 3 g/kg sur 3 jours toutes les 2 à 6 semaines dans les autres pemphigus [9] | Un cas favorable [61] | Statut à vérifier avant prescription |
+| **Immunoglobulines intraveineuses** | 2 à 3 g/kg sur 3 jours toutes les 2 à 6 semaines dans les autres pemphigus [9] | Un cas favorable [61] | Hors AMM ; la forme à IgA n'est pas citée par l'ANSM, qui admet 2 g/kg par mois dans les autres pemphigus (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)) |
 | **Aprémilast** | Non précisée dans la notice | Un cas [62] | Hors AMM [59] |
 | **Xéligékimab** (anti-IL-17A) | Non précisée dans la notice | Un cas, 2026 [63] | Statut à vérifier avant prescription |
 | **Rituximab** | — | Aucun des 26 malades italiens traité [3] ; échec chez deux malades [30, 46] | Hors AMM ; AMM limitée au pemphigus vulgaire [59] |

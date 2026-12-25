@@ -435,7 +435,7 @@ Aucun médicament n'a d'AMM pour la maladie de Kimura. Certains en ont une pour 
 - **Dose publiée** : prednisone 0,5 à 1 mg/kg/j pendant un mois, puis décroissance sur 3 à 6 mois au total [19].
 - **Effet** : visible en deux semaines, et la vraie résistance est rare [19]. Sans réponse, refaire une biopsie (avis de rédaction).
 - **Rechute** : la moitié des patients au moins, souvent pendant la décroissance [13, 19]. Ne pas laisser s'installer une corticothérapie longue sans traitement d'épargne.
-- **Avant de commencer** : ivermectine 200 µg/kg à jeun pour prévenir une anguillulose maligne, comme le recommande le PNDS des hyperéosinophilies [34]. Chercher aussi hépatite B, VIH, tuberculose et diabète. Voir *Anguillulose (strongyloïdose)*.
+- **Avant de commencer** : ivermectine 200 µg/kg à jeun pour prévenir une anguillulose maligne, comme le recommande le PNDS des hyperéosinophilies [34]. Séjour en Afrique centrale forestière : écarter d'abord une loase (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)). Chercher aussi hépatite B, VIH, tuberculose et diabète. Voir *Anguillulose (strongyloïdose)*.
 - **Statut** : hors AMM pour la masse. Le RCP couvre le syndrome néphrotique à lésions glomérulaires minimes et les exacerbations d'asthme [17].
 
 ### Ciclosporine

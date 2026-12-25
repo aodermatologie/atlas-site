@@ -476,7 +476,7 @@ Le tatouage est une plaie qui doit cicatriser sans infection. Les soins locaux r
 ### Déroulement
 
 - Protection oculaire obligatoire [28].
-- Anesthésie topique sous occlusion 45 à 60 minutes (lidocaïne, ou lidocaïne-prilocaïne), parfois anesthésie locale [27, 28].
+- Crème lidocaïne-prilocaïne sous occlusion, au moins 60 minutes selon le RCP, parfois anesthésie locale [27, 28]. Surfaces et doses : [Anesthésie locale](/pathologies/anesthesie-locale#detaillee).
 - Le critère d'efficacité immédiat est le blanchiment de la zone traitée, à la plus faible fluence qui le produit [27].
 - Sur peau foncée et sur maquillage permanent, faire un test sur une petite surface et l'évaluer à 4-6 semaines [27].
 - Soins : pansements gras ou hydrocolloïdes puis crème cicatrisante ; cicatrisation en 1 à 2 semaines ; protection solaire stricte [27, 28].

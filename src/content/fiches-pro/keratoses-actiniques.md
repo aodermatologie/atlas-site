@@ -267,11 +267,12 @@ La preuve la plus directe vient d'un essai chez 932 vétérans ayant eu au moins
 | **Zyclara** (imiquimod 3,75 %) | Lésions non hypertrophiques, visibles ou palpables, du visage ou du cuir chevelu dégarni, adulte immunocompétent, si les autres crèmes sont contre-indiquées ou moins adaptées | Chaque soir pendant 2 semaines, pause de 2 semaines, puis 2 semaines ; 8 heures de contact [47] | 2 sachets au plus par application | 8 semaines après la fin | 5 % au 1er janvier 2027. SMR faible (2015). 52,90 € les 28 sachets [10] |
 | **Metvixia** (aminolévulinate de méthyle) | Lésions fines, non pigmentées, du visage et du cuir chevelu | Une séance de photothérapie dynamique, seconde séance si réponse incomplète [48] | Environ 20 cm² par champ en lumière rouge | 3 mois | Crème : 65 %. SMR modéré (2014, 2017). 180,67 € les 2 g [48]. Acte : voir plus bas |
 | **Solaraze** (diclofénac 3 %) | Kératoses actiniques de l'adulte | 2 fois par jour, 60 à 90 jours [49] | 0,5 g pour 25 cm² ; 8 g par jour au plus (200 cm²) | Jusqu'à 30 jours après la fin | Non remboursé. SMR insuffisant (2009) [49] |
-| **Klisyri** (tirbanibuline 1 %) | Olsen I, visage ou cuir chevelu | 1 fois par jour, 5 jours de suite [50] | 100 cm² au plus dans l'AMM ; 25 cm² dans l'avis de la HAS | 8 semaines après le début | Avis favorable du 18/11/2026 : SMR modéré, taux proposé de 30 % [6]. Absent de la base publique des médicaments au 22/12/2026 : remboursement non constaté [10] |
+| **Klisyri** (tirbanibuline 1 %) | Olsen I, visage ou cuir chevelu | 1 fois par jour, 5 jours de suite [50] | 100 cm² au plus dans l'AMM ; 25 cm² dans l'avis de la HAS | 8 semaines après le début | Avis favorable du 18/11/2026 : SMR modéré, soit 15 % au 1er janvier 2027 une fois inscrit [6]. Absent de la base publique des médicaments au 22/12/2026 : remboursement non constaté [10] |
 
 **AMM** : autorisation de mise sur le marché. **SMR** : service médical rendu. Les prix comprennent l'honoraire de dispensation.
 
-- **Médicaments à 15 % et ALD.** Depuis le 1er octobre 2026, une affection de longue durée (ALD) ne donne plus droit au 100 % pour les médicaments à SMR faible [51]. Tolak et Zyclara sont donc concernés.
+- **Service médical rendu faible et ALD.** Depuis le 1er octobre 2026, une affection de longue durée (ALD) ne donne plus droit au 100 % pour les médicaments à SMR faible [51]. Tolak et Zyclara sont donc concernés.
+- **5-FU et animaux.** La crème peut tuer un chien qui mord le tube ou lèche la peau : le dire à chaque prescription. Voir [Imiquimod, 5-fluorouracile et autres topiques](/pathologies/topiques-anticancereux#detaillee).
 - **Non commercialisés en France** : Ameluz (gel d'acide 5-aminolévulinique, avis favorable de 2024 sans suite) et Effala (emplâtre) [6]. L'association 5-FU 0,5 % et acide salicylique 10 % (Actikerall), utilisée en Allemagne, est absente de la base française [10, 38].
 - **Hors AMM** : toute crème appliquée en dehors des sites du tableau. Seuls Efudix et Solaraze n'ont pas de limite de site. La HAS note que ces traitements sont utilisés en pratique quel que soit le siège [52].
 
@@ -346,6 +347,8 @@ Son atout est la durée : cinq jours. Sa limite est la récidive.
 Bien toléré, mais le moins efficace des traitements du champ [2]. La HAS ne le retient pas [52]. Contre-indications : allergie à l'aspirine ou aux anti-inflammatoires, troisième trimestre de grossesse [49].
 
 ### Photothérapie dynamique
+
+Déroulé complet des séances : voir [Photothérapie dynamique](/pathologies/photodynamique#detaillee).
 
 Une crème rend les cellules atypiques sensibles à la lumière. En France, une seule crème est disponible : Metvixia [6].
 

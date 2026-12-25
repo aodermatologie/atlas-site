@@ -543,10 +543,10 @@ Sources : tableaux des RCP [6, 7]. Les essais donnent des chiffres un peu diffé
 | Médicament | AMM européenne (conditionnelle) | Avis de la HAS | Accès constaté |
 | --- | --- | --- | --- |
 | **Koselugo gélules, enfant dès 3 ans** | 17 juin 2021 | Service médical rendu important, ASMR IV (2022) | Remboursé depuis août 2023, 65 % [73, 84] |
-| **Koselugo gélules, adulte** | Octobre 2025 | Service médical rendu modéré, ASMR V, taux proposé 30 % (20 mai 2026) | Accès précoce depuis septembre 2025, renouvelé le 17 septembre 2026 [8, 85]. Inscription au remboursement chez l'adulte non retrouvée |
+| **Koselugo gélules, adulte** | Octobre 2025 | Service médical rendu modéré, ASMR V, soit 15 % au 1er janvier 2027 (20 mai 2026) | Accès précoce depuis septembre 2025, renouvelé le 17 septembre 2026 [8, 85]. Inscription au remboursement chez l'adulte non retrouvée |
 | **Koselugo granulés, 1 an à moins de 7 ans** | 9 janvier 2026 | Service médical rendu important, ASMR V | Accès précoce seulement si le traitement débute entre 1 et 2 ans [73]. Ni prix ni taux affichés au 30 novembre 2026 [86] |
 | **Ezmekly, enfant dès 2 ans** | 17 juillet 2025 | Service médical rendu important, ASMR IV, taux proposé 65 % (10 décembre 2025) | Remboursable, 65 % ; fin de l'accès précoce au Journal officiel du 12 octobre 2026 [9, 87, 88] |
-| **Ezmekly, adulte** | 17 juillet 2025 | Service médical rendu faible, ASMR V, taux proposé 15 % | La base publique affiche 65 % sans distinguer l'âge [9, 88] : **taux adulte à vérifier** |
+| **Ezmekly, adulte** | 17 juillet 2025 | Service médical rendu faible, ASMR V, soit 5 % au 1er janvier 2027 | La base publique affiche 65 % sans distinguer l'âge [9, 88] : **taux adulte à vérifier** |
 
 - **Prescription hospitalière** réservée aux spécialistes en dermatologie, neurologie, pédiatrie, oncologie, ou compétents en cancérologie [8, 9].
 - Gomekli est le nom du mirdamétinib aux États-Unis ; Ezmekly est son nom européen [9].

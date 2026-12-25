@@ -347,6 +347,8 @@ Une méta-analyse de 16 essais donne un léger avantage aux agents qui étouffen
 
 ## Traiter une pédiculose de la tête | J0, J7 à J10, contrôle au peigne
 
+Doses selon le poids, interactions, grossesse, disponibilité : voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee).
+
 Seules les personnes porteuses de poux **vivants** sont traitées, toutes le même jour [11].
 
 ### Schéma proposé

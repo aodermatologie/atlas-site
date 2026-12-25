@@ -243,6 +243,8 @@ Le diagnostic de certitude repose sur la mise en évidence des larves (ou de leu
 
 ## Traitement anti-infectieux | Ivermectine en prise unique, sauf terrain à risque
 
+Doses selon le poids, interactions, grossesse, disponibilité : voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee).
+
 Il n'y a pas de traitement local : la larva currens et l'urticaire disparaissent avec l'éradication du parasite [8].
 
 ### Ivermectine (Stromectol)
@@ -256,7 +258,7 @@ Il n'y a pas de traitement local : la larva currens et l'urticaire disparaissent
 - **Statut en France (décembre 2026).** AMM dans la strongyloïdose gastro-intestinale ; commercialisé depuis 2000 ; boîte de 4 comprimés remboursée à 65 % (12,99 €), agréée aux collectivités ; service médical rendu important [18]. L'utilisation chez l'immunodéprimé à doses répétées, avant 15 kg ou par voie non orale est hors AMM [18, 54].
 - L'ivermectine n'est pas une chimioprophylaxie : elle ne prévient pas une nouvelle infestation [18].
 
-> [!PRECAUTION] Loase : chez une personne originaire d'Afrique centrale forestière (Cameroun, Gabon, Angola, Guinée équatoriale, République centrafricaine, Congo, République démocratique du Congo, Soudan du Sud, Tchad), rechercher une microfilarémie diurne (entre 10 h et 16 h) et faire une sérologie filariose avant l'ivermectine ; si l'une est positive, ne pas traiter en soins primaires et adresser en infectiologie [5]. Le risque de réaction grave augmente au-delà de 8 000 microfilaires/mL de *Loa loa* et devient très élevé au-delà de 50 000/mL (encéphalopathie, coma) [18, 21].
+> [!PRECAUTION] Loase : chez une personne originaire d'Afrique centrale forestière (Cameroun, Gabon, Angola, Guinée équatoriale, République centrafricaine, Congo, République démocratique du Congo, Soudan du Sud, Tchad), rechercher une microfilarémie diurne (entre 10 h et 16 h) et faire une sérologie filariose avant l'ivermectine ; si l'une est positive, ne pas traiter en soins primaires et adresser en infectiologie [5]. Le risque d'accident grave (encéphalopathie, coma) monte avec la charge en *Loa loa* : 0,1 % à 8 000 microfilaires/mL, 1 % à 20 000, plus de 2,5 % au-delà de 30 000 [63].
 
 ### Albendazole (Zentel)
 
@@ -462,3 +464,4 @@ L'anguillulose maligne est évitable : le dépistage, puis le traitement des por
 60. Buonfrate D, Sequi M, Mejia R, Cimino RO, Krolewiecki AJ, Albonico M, et al. Accuracy of five serologic tests for the follow up of Strongyloides stercoralis infection. PLoS Negl Trop Dis. 2015;9(2):e0003491. doi:10.1371/journal.pntd.0003491. PMID: 25668740. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4323101/)
 61. Nicolas P, Maia MF, Bassat Q, Kobylinski KC, Monteiro W, Rabinovich NR, et al. Safety of oral ivermectin during pregnancy: a systematic review and meta-analysis. Lancet Glob Health. 2020;8(1):e92-e100. doi:10.1016/S2214-109X(19)30453-X. PMID: 31839144. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613514/)
 62. Santé publique France. Liste des maladies à déclaration obligatoire. Mise à jour le 22 avril 2026. Disponible sur : [santepubliquefrance.fr](https://www.santepubliquefrance.fr/maladies-a-declaration-obligatoire/liste-des-maladies-a-declaration-obligatoire)
+63. Boullé C, Pion SD, Gardon J, Gardon-Wendel N, Fokom Domgue J, Kamgno J, et al. Revisiting the Loa loa microfilaremia thresholds above which serious adverse events may occur with ivermectin treatment. PLoS Negl Trop Dis. 2025;19(3):e0012957. doi:10.1371/journal.pntd.0012957. PMID: 40153701. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11981195/)

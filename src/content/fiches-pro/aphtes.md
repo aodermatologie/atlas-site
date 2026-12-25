@@ -39,7 +39,7 @@ misAJour: 2026-12-18
 - Les médicaments en cause sont surtout les AINS et les bêtabloquants (étude cas-témoins française), le nicorandil (ulcérations géantes et creusantes imposant l'arrêt définitif), les inhibiteurs de mTOR et le méthotrexate [9-12].
 - L'arrêt du tabac déclenche des aphtes chez 40 % des personnes sevrées, surtout pendant les 2 premières semaines ; il faut les en prévenir pour éviter la reprise [13].
 - Le traitement local est la première ligne : antalgiques et anesthésiques locaux, sucralfate, corticoïdes locaux (clobétasol, bétaméthasone, prednisolone en bain de bouche). Une méta-analyse en réseau de 43 essais ne montre la supériorité d'aucun topique sur la douleur [5, 14].
-- Dans les formes fréquentes ou invalidantes, la colchicine (1 à 2 mg/j) est le traitement de fond de première intention. L'aprémilast (30 mg deux fois par jour) a l'AMM européenne depuis le 8 avril 2020 pour les ulcères buccaux de la maladie de Behçet ; il est remboursé en France après échec, intolérance ou contre-indication de la colchicine. Le thalidomide (50 à 100 mg/j) relève du cadre de prescription compassionnelle de l'ANSM [5, 15, 16].
+- Dans les formes fréquentes ou invalidantes, la colchicine (1 mg/j, jusqu'à 2 mg/j sur avis spécialisé) est le traitement de fond de première intention. L'aprémilast (30 mg deux fois par jour) a l'AMM européenne depuis le 8 avril 2020 pour les ulcères buccaux de la maladie de Behçet ; il est remboursé en France après échec, intolérance ou contre-indication de la colchicine. Le thalidomide (50 à 100 mg/j) relève du cadre de prescription compassionnelle de l'ANSM [5, 15, 16].
 - Le niveau de preuve reste faible pour l'ABR idiopathique : la revue Cochrane de 25 essais ne permet de recommander aucun traitement systémique, et l'essai français PREMS (aprémilast contre placebo dans l'ABR sévère) est en cours [17, 18].
 - Chez l'enfant, des aphtes au cours d'accès fébriles réguliers évoquent un syndrome PFAPA ; les aphtes buccaux sont le premier signe de la maladie de Behçet pédiatrique dans 81 % des cas [19, 20].
 
@@ -358,7 +358,7 @@ Les traitements locaux sont la première ligne de toute aphtose : ils soulagent 
 
 - **Corticoïdes intralésionnels** : utiles pour un aphte majeur lent à cicatriser, quand les corticoïdes topiques sont insuffisants [2].
 - **Doxycycline locale** : une application unique raccourcit la cicatrisation de 1,8 jour (3 essais) sans effet démontré sur la douleur [56] ; seul topique à accélérer significativement la cicatrisation dans la méta-analyse en réseau [14]. Les bains de bouche de tétracycline exposent à la candidose buccale et aux réactions allergiques [2]. Aucune forme buccale de doxycycline n'est commercialisée en France (préparation magistrale ; à vérifier localement).
-- **Nitrate d'argent** : une application unique soulage la douleur dès le lendemain (70 % contre 11 % sous placebo) sans modifier la cicatrisation (essai de 97 patients) [57].
+- **Nitrate d'argent** : une application unique soulage la douleur dès le lendemain (70 % contre 11 % sous placebo) sans modifier la cicatrisation (essai de 97 patients) [57]. **Hors AMM** : le RCP du crayon contre-indique les muqueuses (voir [Antiseptiques](/pathologies/antiseptiques#detaillee)).
 - **Laser de basse énergie (photobiomodulation)** : diminution de la douleur dans 13 des 14 essais d'une méta-analyse (664 patients), cicatrisation accélérée avec le laser CO₂ [58].
 - **Amlexanox 5 %** : accélère la cicatrisation et la disparition de la douleur (4 essais, 1 335 sujets) [59] ; non commercialisé en France (à vérifier).
 
@@ -424,10 +424,10 @@ Le traitement s'adapte à la fréquence, à la taille et au nombre des aphtes et
 
 | Situation | Première intention | Alternatives |
 | --- | --- | --- |
-| Aphte isolé, ABR mineure peu fréquente | Mesures générales ; antalgique ou protecteur local ; sucralfate en bain de bouche [5] | Corticoïde local dès le prodrome ; nitrate d'argent pour un aphte isolé très douloureux [2, 57] |
+| Aphte isolé, ABR mineure peu fréquente | Mesures générales ; antalgique ou protecteur local ; sucralfate en bain de bouche [5] | Corticoïde local dès le prodrome ; nitrate d'argent, hors AMM, pour un aphte isolé très douloureux [2, 57] |
 | ABR fréquente, aphtes multiples ou herpétiformes | Corticoïdes locaux (clobétasol, bétaméthasone ou prednisolone en bain de bouche) ; dentifrice sans laurylsulfate ; bilan carentiel et correction [5, 8, 29] | Vitamine B12 sublinguale ; doxycycline locale ; laser de basse énergie [56, 58, 81] |
 | Poussée sévère, aphte majeur | Corticoïdes intralésionnels ou cure courte de corticoïdes généraux [2, 4] | Bains de bouche corticoïdes prolongés [5] |
-| ABR sévère ou aphtose complexe récidivant malgré le traitement local ; maladie de Behçet cutanéomuqueuse | Colchicine 1 à 2 mg/j, au moins 3 à 6 mois [5, 55] | Dapsone (seule ou avec la colchicine), pentoxifylline, montélukast [7, 61, 78, 80] |
+| ABR sévère ou aphtose complexe récidivant malgré le traitement local ; maladie de Behçet cutanéomuqueuse | Colchicine 1 mg/j, jusqu'à 2 mg/j sur avis spécialisé, au moins 3 à 6 mois [5, 55] | Dapsone (seule ou avec la colchicine), pentoxifylline, montélukast [7, 61, 78, 80] |
 | Maladie de Behçet : échec, intolérance ou contre-indication de la colchicine | Aprémilast 30 mg deux fois par jour (remboursé dans cette situation) [5, 15] | Azathioprine, anti-TNF, thalidomide (CPC), ustékinumab, interféron α [5, 55] |
 | ABR idiopathique sévère : échec ou intolérance de la colchicine | Thalidomide dans le cadre du CPC [16] ; aprémilast hors AMM, idéalement dans l'essai PREMS [18, 72] | Dapsone ; anti-TNF dans les cas exceptionnels (avis d'un centre expert) [7, 82] |
 | Aphtose secondaire | Traitement de la cause : correction d'une carence, régime sans gluten après confirmation, traitement de la MICI, arrêt du médicament inducteur [2, 10, 39, 41] | Traitement symptomatique associé |

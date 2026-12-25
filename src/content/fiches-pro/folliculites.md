@@ -362,7 +362,7 @@ Le traitement suit la cause. Pour la forme bactérienne, les preuves sont minces
 ### Folliculite staphylococcique superficielle
 
 1. **Toilette quotidienne**, vêtements propres chaque jour, pas de sous-vêtement synthétique serré [1].
-2. **Antiseptique plusieurs fois par jour** [1]. Son intérêt n'est pas démontré ; dans l'impétigo, la HAS ne le recommande pas en plus du savon [2]. Une solution moussante de chlorhexidine, 1 douche par jour pendant 7 jours, est le schéma de la HAS dans la furonculose [58] ; l'employer ici est une extrapolation.
+2. **Antiseptique plusieurs fois par jour** [1]. Son intérêt n'est pas démontré ; dans l'impétigo, la HAS ne le recommande pas en plus du savon [2]. Une solution moussante de chlorhexidine, 1 douche par jour pendant 7 jours, est le schéma de la HAS dans la furonculose [58] ; l'employer ici est une extrapolation. Produits et précautions : [Antiseptiques](/pathologies/antiseptiques#detaillee).
 3. **Sycosis** : mousse à raser antiseptique, rasoir jetable, rasage espacé [1].
 4. **Antibiotique local** : non prévu par le référentiel français. Le Manuel MSD propose mupirocine ou clindamycine locales, ou une toilette au peroxyde de benzoyle à 5 % pendant 5 à 7 jours [11]. En France, la mupirocine n'a d'AMM que dans l'impétigo et les dermatoses impétiginisées [54]. L'usage dans la folliculite est donc hors AMM ; le réserver à quelques lésions, 5 jours (avis d'expert).
 5. **Antibiotique oral, seulement si la forme est profuse** : amoxicilline-acide clavulanique, ou pristinamycine en cas d'allergie [1]. Prélever avant.
@@ -398,7 +398,7 @@ La nommer « furonculose » exige des furoncles répétés. Devant de simples fo
 | ***Candida*, héroïne** | Hospitalisation ; fluconazole 400 mg/j dans un cas publié [28] | Selon l'infectiologue | Cas | AMM : candidose invasive (800 mg le 1er jour, puis 400 mg/j) [53] |
 | **Herpès** | Valaciclovir 500 mg 2 fois par jour : 3 à 5 jours si récurrence, jusqu'à 10 jours si premier épisode [56] | Immunodéprimé : 1 000 mg 2 fois par jour, au moins 5 jours [56] | RCP | AMM ; adapter à la fonction rénale |
 | **Zona** | Valaciclovir 1 000 mg 3 fois par jour, 7 jours [56] | Voir Zona | RCP | AMM ; adapter à la fonction rénale |
-| ***Demodex*, forme profuse** | Ivermectine orale 200 µg/kg par semaine, jusqu'à 8 semaines [63] | Voir Démodécie | Étude sans témoin | Hors AMM |
+| ***Demodex*, forme profuse** | Ivermectine orale 200 µg/kg par semaine, jusqu'à 8 semaines [63] ; loase écartée (voir [Antiparasitaires](/pathologies/antiparasitaires#detaillee)) | Voir Démodécie | Étude sans témoin | Hors AMM |
 | **Boutons d'huile** | Éviction, savon doux 2 fois par jour, tenue propre [12] | Traitement d'une acné moyenne [12] | Avis d'expert | — |
 
 > [!PRECAUTION] **Itraconazole** : contre-indiqué en cas d'insuffisance cardiaque et avec la simvastatine ou la lovastatine [53]. Vérifier toutes les associations. **Terbinafine** : bilan hépatique avant le traitement, puis régulièrement [53]. Elle est inefficace par voie orale dans le pityriasis versicolor [53] ; ne pas l'employer contre *Malassezia*.

@@ -339,7 +339,7 @@ L'arrêt de l'exposition est le seul traitement constamment recommandé [1-3]. I
 
 **Avant tout laser** : au moins 6 mois sans chaleur, puis biopsie des zones kératosiques. Prudence sur phototype IV à VI, avec séance test (avis d'expert).
 
-> [!PRECAUTION] **Fluorouracile à 5 % (Efudix) en France.** L'AMM vise les kératoses préépithéliomateuses, la maladie de Bowen quand la chirurgie est impossible et les condylomes génitaux. Ni la dermite sans atypie ni la kératose thermique n'y sont citées. Contre-indications : grossesse, allaitement, déficit connu en dihydropyrimidine déshydrogénase. Une à deux applications par jour ; pas plus de 500 cm² à la fois. Remboursement à 65 % ; seul le tube de 20 g reste commercialisé (page du 30 novembre 2026) [34].
+> [!PRECAUTION] **Fluorouracile à 5 % (Efudix) en France.** L'AMM vise les kératoses préépithéliomateuses, la maladie de Bowen quand la chirurgie est impossible et les condylomes génitaux. Ni la dermite sans atypie ni la kératose thermique n'y sont citées. Contre-indications : grossesse, allaitement, brivudine, vaccin contre la fièvre jaune, déficit connu en dihydropyrimidine déshydrogénase (voir [Imiquimod, 5-fluorouracile et autres topiques](/pathologies/topiques-anticancereux#detaillee)). Une à deux applications par jour ; pas plus de 500 cm² à la fois. Remboursement à 65 % ; seul le tube de 20 g reste commercialisé (page du 30 novembre 2026) [34].
 
 **Imiquimod à 5 % (Aldara)** : l'AMM se limite aux condylomes externes, aux petits carcinomes basocellulaires superficiels et aux kératoses actiniques du visage ou du cuir chevelu [34]. Une kératose thermique de jambe ou de dos est donc hors AMM.
 
