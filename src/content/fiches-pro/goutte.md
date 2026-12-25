@@ -386,7 +386,7 @@ La dose de la goutte a été **abaissée** à la demande de l'ANSM en 2023, à c
 | --- | --- | --- | --- |
 | **Macrolide**, azithromycine comprise (sauf spiramycine) | Colchicine | Surdosage, parfois fatal | **Contre-indiqué** [9] |
 | **Pristinamycine** | Colchicine | Idem | **Contre-indiquée** [9] |
-| Itraconazole, kétoconazole, voriconazole, posaconazole | Colchicine | Surdosage | Déconseillé [9] : choisir un autre antifongique |
+| Itraconazole, kétoconazole, voriconazole, posaconazole | Colchicine | Surdosage | Déconseillé [9], **contre-indiqué si le rein ou le foie est altéré** : choisir un autre antifongique |
 | **Ciclosporine** | Colchicine | Atteinte des muscles et des nerfs, surdosage | Déconseillée [9] |
 | | Allopurinol | Ciclosporine plus haute dans le sang | Dosage et créatinine [19] |
 | **Azathioprine** | Allopurinol | Aplasie médullaire | **Contre-indiquée** [19] |

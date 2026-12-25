@@ -338,7 +338,7 @@ Le traitement antifongique systémique est indiqué dans les formes modérées e
 | Itraconazole + terbinafine | Itraconazole 200 mg/j + terbinafine 500 mg/j, ou alternance hebdomadaire [6, 14] | Séries de cas [4, 14] | Hors AMM pour la terbinafine |
 | Posaconazole | Suspension buvable 800 mg/j en 2 prises au cours des repas ; comprimés gastro-résistants 300 mg 2 fois à J1 puis 300 mg/j [58] | Série de 6 patients réfractaires [24] ; revue de cas [59] | AMM européenne depuis le 25 octobre 2005 dans la chromoblastomycose réfractaire à l'itraconazole ou en cas d'intolérance [15] ; prescription hospitalière [60] |
 | Voriconazole | 400 mg/j en 2 prises [6] | Cas isolés [61] | Hors AMM |
-| Flucytosine (en association à l'itraconazole) | 100 à 150 mg/kg/j [58] | Petites séries [1] | Hors AMM dans cette indication |
+| Flucytosine (en association à l'itraconazole) | 100 à 150 mg/kg/j [58] | Petites séries [1] | Chromomycoses citées dans l'AMM du comprimé, en association |
 
 ### Itraconazole : le traitement de référence
 

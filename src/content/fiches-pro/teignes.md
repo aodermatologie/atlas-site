@@ -247,7 +247,7 @@ Le traitement systémique est indispensable ; le choix repose sur le genre (*Tri
 - **Terbinafine** : AMM chez l'adulte (onychomycoses ; dermatophyties et candidoses cutanées lorsque le traitement local n'est pas possible), sans mention du cuir chevelu ; voie orale « non recommandée » chez l'enfant faute d'études ; remboursée à 65 % [41]. Le princeps Lamisil 250 mg a été arrêté le 01/06/2025 ; les génériques restent disponibles [41, 42]. L'usage pédiatrique est donc hors AMM [9, 41].
 - **Itraconazole gélule 100 mg** : cadre de prescription compassionnelle (CPC) établi le 12/01/2024 pour la teigne à *Microsporum* de l'enfant ; depuis la décision du 06/06/2025, l'indication est limitée à l'enfant à partir de 20 kg [43, 44]. Le CPC permet la prescription par tout médecin, en ville comme à l'hôpital, avec la mention « Prescription au titre d'un accès compassionnel en dehors du cadre d'une autorisation de mise sur le marché » ; il est valable 3 ans [43, 45].
 - **Itraconazole solution buvable 10 mg/mL** : Sporanox solution buvable n'est plus commercialisé (retrait du CPC le 06/06/2025) [44]. Une autre spécialité (itraconazole 10 mg/mL sans sucre, solution buvable) est disponible en autorisation d'accès compassionnel (AAC) pour la teigne à *Microsporum* de l'enfant : protocole du 03/06/2026, demande nominative via e-Saturne, autorisation d'un an au plus, délivrance par une pharmacie à usage intérieur ou un pharmacien conventionné avec un établissement de santé [46].
-- **Fluconazole** : solution buvable adaptée au nourrisson, mais hors indication habituelle dans la teigne [40].
+- **Fluconazole** : solution buvable adaptée au nourrisson. Son RCP l'écarte dans la teigne (moins de 20 % de succès) ; recours seulement avant 10 kg, si *Microsporum*, sur avis hospitalier [40]. Voir [Antifongiques](/pathologies/antifongiques#detaillee).
 - **Kétoconazole oral** : retiré en Europe en 2013 pour hépatotoxicité [5].
 
 ### Terbinafine
@@ -304,12 +304,12 @@ En France, la stratégie suit l'algorithme du Centre de preuves de la SFD (conse
 | Situation | 1re intention | Alternatives |
 | --- | --- | --- |
 | Suspicion de teigne, enfant de 10 kg ou plus, espèce inconnue | Prélèvement puis terbinafine 4 semaines selon le poids + traitement local 4 semaines + mesures associées [10] | Itraconazole si l'aspect oriente vers *Microsporum* [32] |
-| *Trichophyton* (*T. tonsurans*, *T. violaceum/soudanense*) | Terbinafine 4 semaines [7, 10] | Itraconazole ou fluconazole [7] |
+| *Trichophyton* (*T. tonsurans*, *T. violaceum/soudanense*) | Terbinafine 4 semaines [7, 10] | Itraconazole [7] |
 | *Microsporum*, 10-20 kg | Terbinafine 6 semaines (62,5 mg/j) [10] | Itraconazole solution buvable 50 mg/j, 6 semaines (AAC) [46] |
 | *Microsporum*, 20 kg ou plus | Itraconazole gélule 100 mg/j, 6 semaines (CPC) [10, 43] | Terbinafine 6 semaines si la gélule ne peut être avalée [10] |
 | Enfant de moins de 10 kg | Prise en charge hospitalière ; forme limitée : traitement local seul 4 semaines [40] | Forme diffuse : terbinafine 5 mg/kg/j (préparation magistrale) 4 semaines ; suspicion de *Microsporum* : terbinafine 6 semaines, itraconazole buvable ou fluconazole 6-8 mg/kg/j [40] |
 | Kérion | Antifongique selon l'espèce, sans incision [4, 25] | Corticoïde oral discuté : non recommandé par la BAD (grade C), proposé par d'autres [5, 7, 26] |
-| Adulte | Terbinafine 250 mg/j, 4-6 semaines, quelle que soit l'espèce [7] | Itraconazole 100-200 mg/j ; fluconazole [7] |
+| Adulte | Terbinafine 250 mg/j, 4-6 semaines, quelle que soit l'espèce [7] | Itraconazole 100-200 mg/j [7] |
 | Porteur asymptomatique (contact) | Shampooing antifongique 2 fois par semaine, 4 semaines [7] | Traitement oral si charge sporale élevée [5] ; fratrie de *T. tonsurans* traitée per os dans certains centres [16] |
 | Échec à 4-6 semaines | Vérifier observance et diagnostic ; nouveau prélèvement ; avis hospitalier [34] | Voir ci-dessous |
 
