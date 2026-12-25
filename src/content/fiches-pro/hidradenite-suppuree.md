@@ -431,11 +431,11 @@ Les antibiotiques sont la première ligne. Dans les formes modérées à sévèr
 ### Anti-JAK
 
 - **Povorcitinib (Povofortay)**, inhibiteur oral de JAK1 :
-  - AMM européenne le 16 novembre 2026 : adulte avec HS active modérée à sévère, en échec, intolérance ou contre-indication aux anti-TNF. Comprimés de 45 et 75 mg, une prise par jour \[9, 53\].
+  - AMM européenne le 12 novembre 2026 (publiée le 16) : adulte avec HS active modérée à sévère, en échec, intolérance ou contre-indication aux anti-TNF. Comprimés de 45 et 75 mg, une prise par jour \[9, 53\].
   - Essais STOP-HS1 et STOP-HS2 (1 227 patients) : HiSCR50 à 12 semaines chez 40 à 42 % des patients contre 29 à 30 % sous placebo ; réponses maintenues jusqu'à 54 semaines \[23\].
   - Tolérance jusqu'à 54 semaines : acné (17 à 20 %), zona (23 cas), hausse des CPK (5 à 6 %), un événement cardiovasculaire majeur et trois thromboses veineuses \[23\].
   - Prise en charge en France : *à préciser*.
-- **Upadacitinib** : hors AMM dans cette indication. Phase 2 : HiSCR50 à 12 semaines chez 38,3 % contre 23,8 % \[68\]. Recommandation conditionnelle aux États-Unis \[18\] ; un essai de phase 3 est en cours.
+- **Upadacitinib** : hors AMM dans cette indication. Phase 2 : HiSCR50 à 12 semaines chez 38,3 % contre 23,8 % \[68\]. Recommandation conditionnelle aux États-Unis \[18\] ; phase 3 annoncée le 14 décembre 2026 par communiqué, après échec d'une biothérapie : HiSCR50 à 16 semaines chez 49 % contre 28 % (voir [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee)).
 - **Précautions de classe** : depuis 2023, l'EMA réserve les anti-JAK, faute d'alternative, aux patients de 65 ans ou plus, aux fumeurs actuels ou anciens fumeurs de longue date, et aux patients à risque cardiovasculaire ou de cancer \[69\]. Beaucoup de patients atteints de la maladie de Verneuil fument.
 
 ### En développement (fin 2026)

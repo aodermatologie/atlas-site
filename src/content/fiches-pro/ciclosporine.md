@@ -468,7 +468,7 @@ Les recommandations françaises de 2025 demandent un accès direct aux traitemen
 | **Prednisolone** | — | À prendre en compte | Effets du corticoïde majorés |
 
 - **Un cas à retenir** : une femme de 73 ans sous simvastatine commence la ciclosporine pour un psoriasis. Trois semaines plus tard, destruction musculaire, créatinine à 528 µmol/L et hémofiltration [56].
-- **Inhibiteur de JAK** : association non recommandée, non étudiée [57]. Voir la fiche « Inhibiteurs de JAK ».
+- **Inhibiteur de JAK** : association non recommandée, non étudiée [57]. Voir la fiche [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee).
 - **Tacrolimus en pommade** : la recommandation française l'accepte avec la ciclosporine dans la dermatite atopique [7]. Le RCP de Protopic, lui, écrit de ne pas l'utiliser sous immunosuppresseur [58]. **En pratique** (avis de rédaction) : s'en passer, ou le limiter à de petites surfaces comme le visage.
 - **Contraception** : la pilule peut augmenter la ciclosporine [2]. EuroGuiDerm signale une perte d'efficacité possible des progestatifs seuls [43].
 

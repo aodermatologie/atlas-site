@@ -286,7 +286,7 @@ En cas de récidives fréquentes, l'application est poursuivie 2 jours par semai
 
 ### Nouveaux topiques non stéroïdiens
 
-- **Anti-JAK** : ruxolitinib crème 1,5 % (Opzelura) ayant obtenu l'AMM dans la DA modérée de l'adulte, en cas d'échec, d'intolérance ou de contre-indication aux dermocorticoïdes et aux inhibiteurs de la calcineurine ; deux applications par jour, sur 20 % de la surface corporelle au maximum \[83\]. Tolérance rassurante jusqu'à 2 à 3 ans d'utilisation dans les essais et après commercialisation, sans nouveau signal \[91, 92\] mais le risque de cancer cutané reste à surveiller sur le long cours \[84\].
+- **Anti-JAK** : ruxolitinib crème 1,5 % (Opzelura) ayant obtenu l'AMM dans la DA modérée de l'adulte, en cas d'échec, d'intolérance ou de contre-indication aux dermocorticoïdes et aux inhibiteurs de la calcineurine ; deux applications par jour, sur 20 % de la surface corporelle au maximum \[83\]. Tolérance rassurante jusqu'à 2 à 3 ans d'utilisation dans les essais et après commercialisation, sans nouveau signal \[91, 92\] mais le risque de cancer cutané reste à surveiller sur le long cours \[84\]. Avis favorable de la HAS le 18 novembre 2026, mais pas encore de remboursement au 11 décembre 2026 (voir [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee)).
 - **Inhibiteurs de la PDE4** (crisaborole, roflumilast) en empêchant la dégradation de l'AMP cyclique, ils diminuent la production de cytokines pro-inflammatoires \[85, 86\]. Non commercialisés en France \[1\].
 - **Modulateur du récepteur AhR** (tapinarof) qui freinerait notamment la signalisation de l'IL-4 et 13 par STAT6 \[87\]. Pas d'AMM.
 
@@ -325,7 +325,7 @@ Les recommandations françaises ne hiérarchisent pas biothérapies et anti-JAK 
 | Dupilumab | Récepteur IL-4Rα (bloque IL-4 et IL-13) | ≥ 6 mois | 600 mg puis 300 mg toutes les 2 semaines | Conjonctivite, dermatite tête et cou, arthralgies, hyperéosinophilie transitoire \[[31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\] |
 | Tralokinumab | IL-13 | ≥ 12 ans | 600 mg puis 300 mg toutes les 2 semaines<br>Toutes les 4 semaines possible après 16 semaines si quasi-rémission [[1](<https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf>)] | Conjonctivite, infections ORL hautes, hyperéosinophilie transitoire \[[31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\] |
 | Lébrikizumab | IL-13 | ≥ 12 ans et ≥ 40 kg | 500 mg à S0, S2, puis 250 mg toutes les 2 semaines<br>Toutes les 4 semaines après S16 si réponse [[1](<https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf>), [31](<https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf>)] | Conjonctivite, HSV, éosinophilie \[[30](https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf)\] |
-| Abrocitinib | JAK1 | ≥ 12 ans | 200 mg/j<br>100 mg (adolescent, ≥ 65 ans, risque) [[1](<https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf>), [30](<https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf>)] | Nausées (14,6 % à 200 mg), céphalées, acné, herpès \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\] |
+| Abrocitinib | JAK1 | ≥ 12 ans | 200 mg/j<br>100 mg (≥ 65 ans, risque ; dès 25 kg et moins de 59 kg avant 18 ans) [[1](<https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf>), [30](<https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf>)] | Nausées (14,6 % à 200 mg), céphalées, acné, herpès \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\] |
 | Baricitinib | JAK1 et JAK2 | ≥ 2 ans | 4 mg/j<br>2 mg (risque ou après 65 ans) [[30](<https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf>)] | Hausse du LDL, infections ORL, herpès (6,1 % à 4 mg), hausse des CPK \[[30](https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf)\] |
 | Upadacitinib | JAK1 | ≥ 12 ans et ≥ 30 kg | 15 ou 30 mg/j<br>15 mg ( adolescent, après 65 ans) [[30](<https://ddd.uab.cat/pub/artpub/2025/328752/328752.pdf>), [31](<https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf>)] | Infections (zona, herpès), acné, hausse des CPK, cytopénies, dyslipidémie \[[31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\] |
 
@@ -363,9 +363,9 @@ Les anti-JAK donnent plus d'effets indésirables, les biothérapies plus de conj
 - **Restrictions :**
   - Seulement en l'absence d'alternative
   - Dose réduite après 65 ans, chez le fumeur actuel ou de longue durée ou en cas de risque cardiovasculaire, thromboembolique ou de cancer \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf), [31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\].
-- **Grossesse et allaitement** : contre-indiqués. Contraception jusqu'à 1 semaine après l'arrêt du baricitinib et 4 semaines après l'abrocitinib ou l'upadacitinib \[[31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\].
+- **Grossesse et allaitement** : contre-indiqués. Contraception jusqu'à 1 semaine après l'arrêt du baricitinib et 4 semaines après l'upadacitinib ou l'abrocitinib (1 mois pour ce dernier dans le RCP) \[[31](https://cdp.sfdermato.org/upload/reco/CDP-reco-modalite-trait-syst.pdf)\].
 - **Bilan initial** :
-  - Dépistage de tuberculose active ou latente et des hépatites virales, exigé par le RCP ; ne pas débuter si lymphocytes < 0,5 G/L, neutrophiles < 1 G/L ou Hb < 8 g/dL \[93\]
+  - Dépistage de tuberculose active ou latente et des hépatites virales, exigé par le RCP ; ne pas débuter si lymphocytes < 0,5 G/L, neutrophiles < 1 G/L ou Hb < 8 g/dL \[93\]. **Abrocitinib : seuils plus stricts** (plaquettes < 150 G/L, neutrophiles < 1,2 G/L, Hb < 10 g/dL) : voir [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee)
   - NFS
   - EAL
   - Fonction rénale

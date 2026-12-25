@@ -104,7 +104,7 @@ Les tableaux donnent les spécialités commercialisées en France dans la base p
 | **Dupilumab, nouvelle indication** | Pemphigoïde bulleuse | Demande européenne retirée par le laboratoire en juin 2026 [41] |
 | **Anti-CD20** | Obinutuzumab (Gazyvaro) | AMM dans la glomérulonéphrite lupique, pas dans une maladie de peau [42] |
 
-L'icotrokinra (peptide oral) et les inhibiteurs de JAK ne sont pas des biothérapies : voir [Psoriasis](/pathologies/psoriasis#detaillee) et la fiche « Inhibiteurs de JAK » (à venir).
+L'icotrokinra (peptide oral) et les inhibiteurs de JAK ne sont pas des biothérapies : voir [Psoriasis](/pathologies/psoriasis#detaillee) et [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee).
 
 ## Indications | L'AMM, l'âge et le remboursement
 

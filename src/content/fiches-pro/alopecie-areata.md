@@ -40,7 +40,7 @@ misAJour: 2026-12-22
 - L'anxiété, la dépression et le risque suicidaire se recherchent à chaque consultation : plus d'un tiers des patients ont des symptômes anxieux ou dépressifs [9, 10].
 - Formes limitées : abstention surveillée, dermocorticoïde très fort ou fort (classe IV ou III), ou injections intralésionnelles d'acétonide de triamcinolone (2,5 à 10 mg/ml au cuir chevelu) [8, 11].
 - Poussée récente et étendue : bolus de corticoïdes, d'autant plus efficaces qu'ils sont précoces (moins de 3 mois). Les rechutes sont fréquentes [11, 12].
-- Formes sévères : le baricitinib (4 mg/j, remboursé chez l'adulte) et le ritlécitinib (50 mg/j, remboursé dès 12 ans) sont des traitements de première intention pour la HAS [6, 13-15]. L'upadacitinib a l'AMM européenne depuis juillet 2026, dès 12 ans ; sa prise en charge en France dans la pelade n'était pas documentée en décembre 2026 [16, 17].
+- Formes sévères : le baricitinib (4 mg/j, remboursé chez l'adulte) et le ritlécitinib (50 mg/j, remboursé dès 12 ans) sont des traitements de première intention pour la HAS [6, 13-15]. L'upadacitinib a l'AMM européenne depuis juillet 2026, dès 12 ans ; il n'était pas remboursé en France dans la pelade en novembre 2026 [16, 17] (voir [Inhibiteurs de JAK](/pathologies/inhibiteurs-de-jak#detaillee)).
 - Un anti-JAK est suspensif : après arrêt du baricitinib, 80 % des répondeurs perdent le bénéfice, contre 7 % de ceux qui continuent [18]. Il est contre-indiqué pendant la grossesse [16, 19, 20].
 
 ## Définition, épidémiologie, histoire naturelle | Fréquente, imprévisible, réversible
@@ -432,7 +432,7 @@ Ces chiffres ne permettent pas de classer les molécules : aucun essai ne les a 
 | --- | --- | --- | --- |
 | Avis HAS dans la pelade | Octobre 2023, adulte : SMR important, ASMR IV [13] | Mars 2024, dès 12 ans : SMR modéré, ASMR IV [6] | Aucun avis dans la pelade retrouvé |
 | Place selon la HAS | 1re intention, forme sévère de l'adulte [13] | 1re intention, forme sévère dès 12 ans ; démonstration jugée moins solide que celle du baricitinib chez l'adulte [6] | Non évaluée |
-| Remboursement | 65 % [14] ; documenté chez l'adulte seulement, aucun avis retrouvé pour l'adolescent | 30 % [15] | Non documenté dans la pelade |
+| Remboursement | 65 % [14] ; chez l'adulte seulement, non remboursé chez l'adolescent | 30 % [15] | Non remboursé dans la pelade en novembre 2026 |
 | Prix public | 578,41 € les 28 comprimés de 4 mg [14] | 972,76 € les 30 gélules [15] | Sans objet |
 | Prescripteurs | Dermatologue, interniste, rhumatologue, allergologue [14] | Dermatologue, interniste, pédiatre [15] | Spécialistes concernés, dont le dermatologue [56] |
 
@@ -484,7 +484,7 @@ Il n'existe pas de recommandation thérapeutique française publiée pour la pel
 | SALT 20 à 49 | Injections ou dermocorticoïde très fort ou fort [8, 11] | Échec à 6 mois ou retentissement important : bolus ou mini-bolus, méthotrexate avec corticoïde à faible dose, immunothérapie de contact [8, 11]. Anti-JAK hors AMM si le SALT est inférieur à 50 [8] |
 | Poussée rapidement extensive, moins de 3 à 6 mois | Bolus de corticoïdes [11, 12] | Ciclosporine en cure courte [11] ; anti-JAK si la forme devient sévère |
 | Adulte, SALT ≥ 50 depuis plus de 6 mois | Baricitinib ou ritlécitinib [6, 11, 13] | Autre anti-JAK [8] ; méthotrexate et prednisone à faible dose [11, 45] ; immunothérapie de contact [8] |
-| 12 à 17 ans, SALT ≥ 50 | Ritlécitinib, remboursé dans cette tranche d'âge [6, 15] | Baricitinib (AMM européenne, prise en charge à vérifier) [19] ; bolus ou méthotrexate [11] |
+| 12 à 17 ans, SALT ≥ 50 | Ritlécitinib, remboursé dans cette tranche d'âge [6, 15] | Baricitinib (AMM européenne, non remboursé à cet âge) [19] ; bolus ou méthotrexate [11] |
 | Contre-indication ou refus des anti-JAK | Méthotrexate et corticoïdes, ou immunothérapie de contact [8, 11] | Prothèse capillaire et accompagnement sans traitement : un choix légitime à tout stade [1, 11] |
 
 ### Quel anti-JAK choisir ?
