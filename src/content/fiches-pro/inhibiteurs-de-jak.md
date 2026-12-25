@@ -397,7 +397,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 
 - **Méthotrexate** : l'association vient de la rhumatologie. Dans la dermatite atopique, elle n'a pas été étudiée ; EuroGuiDerm la juge connue par l'expérience de la polyarthrite [12]. Dans le rhumatisme psoriasique, le tofacitinib se prescrit avec lui [26]. Voir la fiche [Méthotrexate](/pathologies/methotrexate#detaillee).
 - **Corticoïdes oraux** : une cure courte reste possible en relais ; au long cours, ils ajoutent un risque de perforation digestive [14, 15].
-- **Photothérapie** : pas d'interdiction ; compter les séances et examiner la peau. Le RCP du ruxolitinib crème ne se prononce pas sur les UVB [2].
+- **Photothérapie** : pas d'interdiction dans les RCP. S'abstenir dans la dermatite atopique ; à l'étude dans le vitiligo (avis de rédaction). Compter les séances et examiner la peau. Voir [Photothérapies](/pathologies/phototherapie#detaillee). Le RCP du ruxolitinib crème ne se prononce pas sur les UVB [2].
 
 ## Grossesse, allaitement, paternité, enfant | Contraception oui, interruption systématique non
 
