@@ -332,7 +332,7 @@ Le principe : identifier pourquoi le patient frotte, traiter cette cause et, en 
 
 - Cas rapportés : adolescente de 15 ans en bonne santé, alopécie de friction avec trichorrhexie noueuse proximale [20] ; jeune femme de 20 ans anxieuse [8].
 - Chez l'enfant, chercher une pédiculose (cause fréquente de prurit du cuir chevelu) [18] et une teigne (mycologie) [30].
-- Antihistaminiques : l'hydroxyzine se donne jusqu'à 50 mg/j en plusieurs prises avant 6 ans et à 50–100 mg/j entre 6 et 12 ans ; l'usage prolongé des antihistaminiques de 1re génération n'est pas recommandé chez l'enfant (sédation, troubles psychomoteurs) [12].
+- Antihistaminiques : l'hydroxyzine se donne à 1 à 2 mg/kg/j en plusieurs prises, **2 mg/kg/j au plus jusqu'à 40 kg**, dès 30 mois en sirop et 6 ans en comprimé (RCP, voir [Antihistaminiques](/pathologies/antihistaminiques#detaillee)) ; l'usage prolongé des antihistaminiques de 1re génération n'est pas recommandé chez l'enfant (sédation, troubles psychomoteurs) [12].
 - L'inversion d'habitude s'est montrée efficace chez l'enfant comme chez l'adulte, sur de petits effectifs [12].
 
 ### Grossesse et allaitement

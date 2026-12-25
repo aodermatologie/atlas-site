@@ -339,7 +339,7 @@ Les preuves sont faibles : cas isolés, séries de cas et études rétrospective
 
 ### Prurit
 
-- **Hydroxyzine** : 25 mg au coucher, puis jusqu'à 25 mg 3 ou 4 fois par jour ; 100 mg par jour au plus chez l'adulte. **Sujet âgé : demi-dose, 50 mg par jour au plus.** AMM dans le prurit, remboursée à 65 %. Contre-indiquée en cas de QT long **ou de facteur de risque de QT long** (maladie cardiovasculaire, hypokaliémie, bradycardie, autre médicament qui allonge le QT), de risque de glaucome à angle fermé ou de rétention urinaire, et d'insuffisance rénale terminale (DFG sous 15 mL/min) : fréquent chez l'homme âgé [11].
+- **Hydroxyzine** : 25 mg au coucher, puis jusqu'à 25 mg 3 ou 4 fois par jour ; 100 mg par jour au plus chez l'adulte. **Sujet âgé : non recommandée ; si elle est inévitable, demi-dose, 50 mg par jour au plus** (voir [Antihistaminiques](/pathologies/antihistaminiques#detaillee)). AMM dans le prurit, remboursée à 65 %. Contre-indiquée en cas de QT long **ou de facteur de risque de QT long** (maladie cardiovasculaire, hypokaliémie, bradycardie, autre médicament qui allonge le QT), de risque de glaucome à angle fermé ou de rétention urinaire, et d'insuffisance rénale terminale (DFG sous 15 mL/min) : fréquent chez l'homme âgé [11].
 - **Antihistaminique peu sédatif** : lévocétirizine 5 mg par jour. L'AMM se limite à la rhinite et à l'urticaire ; à espacer en cas d'insuffisance rénale, contre-indiquée en dialyse [11]. Son effet propre dans la maladie de Grover n'est pas démontré.
 - **Prurit rebelle** : voir la fiche Prurit chronique et prurigo nodulaire.
 
@@ -420,7 +420,7 @@ Ce schéma réunit l'algorithme de la revue de 2020 [1], les conseils britanniqu
 | --- | --- | --- |
 | **Sans prurit** | Informer, émollient, éviter la chaleur | Revoir si des symptômes apparaissent |
 | **Forme limitée au tronc** | Mesures simples et dermocorticoïde fort ou modéré (classe III ou II), 1 fois par jour, 2 à 4 semaines | Vérifier l'observance et la gale ; clobétasol 2 semaines sur les lésions épaisses |
-| **Prurit qui empêche de dormir** | Ajouter hydroxyzine le soir, à demi-dose après 65 ans | Passer au palier suivant sans attendre |
+| **Prurit qui empêche de dormir** | Ajouter hydroxyzine quelques nuits si l'âge, le cœur et la prostate le permettent ; après 65 ans, l'éviter | Passer au palier suivant sans attendre |
 | **Échec à 4 semaines, ou forme étendue** | **Biopsie avec immunofluorescence**, revue des médicaments. Puis rétinoïde oral à petite dose | UVB à spectre étroit, ou corticoïde oral bref pour passer un cap |
 | **Échec du rétinoïde ou contre-indication** | **Dupilumab**, hors AMM, après avis d'un centre hospitalier et recherche d'un lymphome cutané | Méthotrexate ; autres options au cas par cas en réunion d'experts |
 | **Forme médicamenteuse** | Voir la section précédente | Avis conjoint avec le prescripteur |

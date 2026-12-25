@@ -401,7 +401,7 @@ Les études contrôlées ne portent que sur le ruxolitinib. Les autres traitemen
 | Étape | Traitement | Preuves et position des recommandations |
 | --- | --- | --- |
 | 1. Mesures simples | Eau tiède, bain de 20 minutes au plus, savon doux non parfumé, séchage en tamponnant, émollient tous les jours | Avis d'experts, pour tout prurit chronique [6] |
-| 2. Antihistaminiques | Anti-H1, éventuellement associés entre eux ; hydroxyzine | Premier choix britannique (grade 1C) [11]. Amélioration chez environ la moitié des patients traités dans l'enquête allemande [3] |
+| 2. Antihistaminiques | Anti-H1 de 2e génération, un seul à la fois ; hydroxyzine seulement si le cœur, l'âge et les autres médicaments le permettent | Premier choix britannique (grade 1C) [11]. Amélioration chez environ la moitié des patients traités dans l'enquête allemande [3] |
 | 3. Photothérapie | UVB à spectre étroit, 3 séances par semaine | 10 patients : rémission complète chez 8, en 2 à 10 semaines [49]. PUVA proposée par les Britanniques en cas d'échec (grade 2C) [11] |
 | 4. Antidépresseurs et gabapentinoïdes | Paroxétine 20 mg/j ou fluoxétine 10 mg/j ; gabapentine ou prégabaline | Cas et petites séries [6] ; grade 2C [11]. La paroxétine figure dans le référentiel régional français [10] |
 | 5. Traitement de l'hémopathie | Hydroxyurée ou ruxolitinib, décidés par l'hématologue | Cohorte brestoise : intensité réduite de 60,7 % et 52,9 % ; prurit nul au moins une fois chez 41,7 % et 52,9 % des patients [4] |
