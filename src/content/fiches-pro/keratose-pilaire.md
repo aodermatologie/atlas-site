@@ -320,7 +320,7 @@ L'émollient est la base ; un kératolytique s'ajoute si le relief gêne. Les pr
 
 | Produit | Ce qui a été étudié | Résultat | Statut en France (décembre 2026) |
 | --- | --- | --- | --- |
-| **Glycérol 15 %, vaseline 8 %, paraffine 2 %**, crème | Pas d'essai dans la kératose pilaire | Base du traitement | AMM : « états de sécheresse cutanée de certaines dermatoses », dès le nourrisson ; 1 à 2 fois par jour ou plus. Remboursé à 15 % [42] |
+| **Glycérol 15 %, vaseline 8 %, paraffine 2 %**, crème | Pas d'essai dans la kératose pilaire | Base du traitement | AMM : « états de sécheresse cutanée de certaines dermatoses », dès le nourrisson ; 1 à 2 fois par jour ou plus. Remboursé à 5 % au 1er janvier 2027 [42] |
 | **Acide lactique 10 %**, crème | Essai randomisé, un bras contre l'autre, 50 patients : 2 fois par jour, 12 semaines | **Lésions : − 66 %** ; − 41 % dès 4 semaines. Odeur, brûlure légère [6] | Pas d'AMM dans cette indication [43] ; préparation magistrale ou cosmétique |
 | **Acide salicylique 5 %**, crème | L'autre bras du même essai | **Lésions : − 52 %** ; − 34 % à 4 semaines [6] | Pas d'AMM dans cette indication [43] ; préparation magistrale |
 | **Urée 20 %**, crème | Étude ouverte, **sans témoin**, 30 patients de 18 à 65 ans : 1 fois par jour, 4 semaines | Peau plus lisse dès une semaine ; pas d'effet indésirable notable [7] | Pas d'AMM dans cette indication [43] ; cosmétique ou préparation magistrale |
@@ -351,7 +351,7 @@ En France, hors homéopathie, l'acide lactique et l'acide salicylique cutanés n
 - **Comment** : un soir sur deux ou trois au début, sur peau sèche, puis selon la tolérance. Le RCP donne une à deux applications par jour en moyenne [9].
 - **Contre-indications** : **grossesse, projet de grossesse, allergie à l'arachide ou au soja** (huile d'arachide). Ne pas utiliser pendant l'allaitement [9].
 - **Soleil** : limiter l'exposition, protéger la peau [9].
-- **Remboursement** : la commission de la transparence juge le service médical rendu **insuffisant** dans cette indication (avis du 19 octobre 2016). Le taux de 30 % affiché ne vaut donc que pour l'acné [9]. Le tube de 30 g coûte 3,39 €, honoraire compris [9].
+- **Remboursement** : la commission de la transparence juge le service médical rendu **insuffisant** dans cette indication (avis du 19 octobre 2016). Le taux affiché (15 % au 1er janvier 2027) ne vaut donc que pour l'acné [9]. Le tube de 30 g coûte 3,39 €, honoraire compris [9].
 
 ### Ce qui n'a pas sa place en routine
 

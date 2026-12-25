@@ -477,7 +477,7 @@ Faire une IFD devant toute éruption bulleuse ou pustuleuse. Dans le cas publié
 - **Avant tout nouveau médicament** : prévenir le médecin et le pharmacien, surtout sous colchicine.
 - **Vaccins** : grippe et pneumocoque avant un immunosuppresseur (avis d'expert). Les vaccins vivants sont contre-indiqués sous corticothérapie générale et 3 mois après [50].
 - **ALD** : le pemphigus ne figure pas sur la liste des 30 affections. Le PNDS prévoit une demande au titre d'une affection hors liste, par un protocole de soins [9]. Il ne nomme pas le pemphigus à IgA ; la demande se défend de la même façon quand un traitement général prolongé est nécessaire (avis d'expert).
-- **Limite de l'ALD** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % à ce titre [69].
+- **Limite de l'ALD** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % à ce titre [69].
 - **Association** : Pemphigus Pemphigoïde France [9].
 
 ## Références | 69 références

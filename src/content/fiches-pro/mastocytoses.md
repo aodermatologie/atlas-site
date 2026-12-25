@@ -680,7 +680,7 @@ La fragilité cutanée diminue après 2 à 3 ans [8]. Autres causes de bulles : 
 ### Prise en charge administrative
 
 - **Formes systémiques avec handicap** : affection de longue durée hors liste possible, à demander avec le médecin traitant [4]. **Formes avancées** : affection de longue durée au titre des hémopathies malignes [9].
-- Depuis le 1er octobre 2026, un médicament remboursé à 15 % n'est plus pris en charge à 100 % au titre d'une affection de longue durée [100].
+- Depuis le 1er octobre 2026, un médicament à service médical rendu faible (5 % au 1er janvier 2027) n'est plus pris en charge à 100 % au titre d'une affection de longue durée [100].
 - **Handicap durable** : dossier auprès de la maison départementale des personnes handicapées [4].
 
 ### Quand adresser

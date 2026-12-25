@@ -334,7 +334,7 @@ Voir « Photoprotection, prévention et dépistage cutané ».
 
 - **Données** : 1 réponse chez 4 malades sous inhibiteur de la calcineurine dans la revue systématique [1]. Avec le tacrolimus, deux cas de réponse partielle [17].
 - **Dose** : pommade à 0,1 %, deux fois par jour. C'est la dose de l'essai randomisé mené dans le lupus cutané, où le lupus tumidus répondait le mieux [52]. L'effet y était perdu à 12 semaines.
-- **Statut** : hors AMM. L'indication se limite à la dermatite atopique [53]. Prescription réservée aux dermatologues, allergologues et pédiatres ; remboursement à 15 % dans la seule dermatite atopique sévère [51].
+- **Statut** : hors AMM. L'indication se limite à la dermatite atopique [53]. Prescription réservée aux dermatologues, allergologues et pédiatres ; remboursement à 5 % au 1er janvier 2027 dans la seule dermatite atopique sévère [51].
 - **Soleil** : le RCP demande de réduire l'exposition et d'éviter les UV artificiels pendant le traitement [53]. Ne pas l'associer à une photothérapie.
 - **Pimécrolimus à 1 %** : guérison en 5 mois, deux applications par jour, chez une malade [54] ; amélioration partielle chez une autre [36]. Il n'est plus disponible en France : autorisation archivée le 7 mai 2011 [53].
 

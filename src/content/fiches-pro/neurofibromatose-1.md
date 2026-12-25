@@ -550,7 +550,7 @@ Sources : tableaux des RCP [6, 7]. Les essais donnent des chiffres un peu diffé
 
 - **Prescription hospitalière** réservée aux spécialistes en dermatologie, neurologie, pédiatrie, oncologie, ou compétents en cancérologie [8, 9].
 - Gomekli est le nom du mirdamétinib aux États-Unis ; Ezmekly est son nom européen [9].
-- **Un médicament remboursé à 15 % n'est plus pris en charge à 100 % en ALD** depuis le 1er octobre 2026 [89].
+- **Un médicament à service médical rendu faible (5 % au 1er janvier 2027) n'est plus pris en charge à 100 % en ALD** depuis le 1er octobre 2026 [89].
 
 ### Autres traitements systémiques (hors AMM)
 

@@ -532,7 +532,7 @@ La première décision dépend de deux faits : le cancer est-il connu, et la mas
 ### Affection de longue durée
 
 - **ALD 30** : un cancer prouvé par l'histologie ouvre droit à la prise en charge à 100 % pour 5 ans, renouvelable. La demande est faite par le médecin traitant [63].
-- **Ce que l'ALD ne couvre pas** : les dépassements d'honoraires, la participation forfaitaire et les franchises [63] ; depuis le 1er octobre 2026, les médicaments remboursés à 15 % [64].
+- **Ce que l'ALD ne couvre pas** : les dépassements d'honoraires, la participation forfaitaire et les franchises [63] ; depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) [64].
 - **Médicament prescrit hors AMM** : en règle générale il n'est pas remboursé, même en ALD. C'est le cas du gel de métronidazole contre l'odeur. En prévenir le malade et le signaler sur l'ordonnance.
 
 ### Dans la famille

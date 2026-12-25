@@ -525,7 +525,7 @@ Aucun de ces schémas n'a démontré sa supériorité [2]. Le soulagement vient 
 - **Moins efficace que le clobétasol** : dans un essai de 58 femmes, plus de la moitié des femmes sous clobétasol n'avaient plus ni signe ni symptôme à 3 mois, nettement plus que sous tacrolimus [71].
 - **Relais possible** : tacrolimus les autres jours, corticoïde 1 fois par semaine [3].
 - **Précautions** : brûlure les premiers jours ; pas sur une lésion suspecte ; pas pendant la grossesse ; pas en même temps qu'une photothérapie [70]. La crainte d'un sur-risque de cancer n'est ni confirmée ni levée dans cette maladie [33].
-- **Coût** : remboursement à 15 % dans ses indications. Depuis le 1er octobre 2026, ce taux ne donne plus droit à une prise en charge à 100 % en ALD [70, 72].
+- **Coût** : remboursement à 5 % au 1er janvier 2027 dans ses indications. Depuis le 1er octobre 2026, ce taux ne donne plus droit à une prise en charge à 100 % en ALD [70, 72].
 
 ### Corticoïde intralésionnel
 

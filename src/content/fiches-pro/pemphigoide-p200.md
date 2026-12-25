@@ -528,7 +528,7 @@ Aucun cas de cette maladie pendant une grossesse n'a été trouvé dans PubMed (
 
 - **Affection de longue durée** : la maladie ne figure pas sur la liste des 30 affections. Le PNDS de la pemphigoïde bulleuse prévoit une prise en charge à 100 % comme affection hors liste [4]. La même demande (**ALD 31**) se fait ici par le médecin traitant, en citant une maladie bulleuse auto-immune.
 - **Conditions** : durée prévisible de plus de 6 mois et traitement particulièrement coûteux. Il faut aussi deux critères parmi quatre : hospitalisation à venir, actes techniques répétés, actes biologiques répétés, soins paramédicaux fréquents [74]. Les soins infirmiers quotidiens et les bilans répétés en font partie.
-- **Exception** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [74]. Clobétasol, prednisone, dapsone, doxycycline et méthotrexate injectable (Imeth), remboursés à 65 % [49, 51], ne sont pas concernés.
+- **Exception** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [74]. Clobétasol, prednisone, dapsone, doxycycline et méthotrexate injectable (Imeth), remboursés à 65 % [49, 51], ne sont pas concernés.
 
 ## Références | 74 références
 

@@ -267,7 +267,7 @@ Les topiques sont le traitement de première ligne. La preuve la plus solide con
 | **Méquinol 8 %** (Any, pommade) | **AMM** : hyperpigmentations acquises, dont le mélasma [8] | Sans ordonnance obligatoire ; non remboursé [7] |
 | **Hydroquinone, trio de Kligman** | **Aucune spécialité** [7]. Préparation magistrale, **hors AMM** [23]. Interdits dans les cosmétiques [52] | Ordonnance ; à la charge du patient en règle générale (voir plus bas) |
 | **Acide azélaïque** 20 % (Skinoren), 15 % (Finacea) | **Hors AMM** : l'AMM porte sur l'acné, et la rosacée pour le gel à 15 % [8] | Non remboursé [7] |
-| **Trétinoïne** 0,05 % (Ketrel, Effederm) | **Hors AMM** : l'AMM porte sur l'acné et, pour Effederm, sur les verrues planes et certains troubles de la kératinisation [8] | Ordonnance. Ketrel non remboursé ; Effederm remboursé à 30 % dans son AMM seulement [7] |
+| **Trétinoïne** 0,05 % (Ketrel, Effederm) | **Hors AMM** : l'AMM porte sur l'acné et, pour Effederm, sur les verrues planes et certains troubles de la kératinisation [8] | Ordonnance. Ketrel non remboursé ; Effederm remboursé à 15 % au 1er janvier 2027 dans son AMM seulement [7] |
 | **Thiamidol, cystéamine, acide kojique, niacinamide, vitamine C, acide tranexamique topique** | **Cosmétiques** : pas d'AMM, donc pas d'évaluation de l'efficacité par une agence du médicament | Vente libre ; non remboursés |
 
 ### Trio de Kligman et hydroquinone

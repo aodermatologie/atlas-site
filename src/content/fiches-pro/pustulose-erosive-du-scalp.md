@@ -430,8 +430,8 @@ Cette stratégie est une synthèse des séries publiées ; elle a valeur d'avis 
 - **Laver** : l'eau et un shampooing doux ne sont pas dangereux. Ne pas laisser une carapace se former.
 - **Protéger** : chapeau à large bord, écran solaire sur peau fermée, attention aux chocs, au rasage et aux colorants.
 - **Consulter vite** : bouton qui grossit, saignement, douleur en un point, fièvre ; trouble de la vue ou douleur de la mâchoire, le jour même.
-- **Remboursement** : le clobétasol en gel est remboursé à 65 % [43]. Le tacrolimus en pommade l'est à 15 %, dans la dermatite atopique sévère seulement [8]. Hors indication, il peut rester à la charge du malade.
-- **ALD** : aucune ALD propre à cette maladie n'est connue des auteurs. Depuis le 1er octobre 2026, une ALD ne donne plus droit au 100 % pour les médicaments remboursés à 15 % [62].
+- **Remboursement** : le clobétasol en gel est remboursé à 65 % [43]. Le tacrolimus en pommade l'est à 5 % au 1er janvier 2027, dans la dermatite atopique sévère seulement [8]. Hors indication, il peut rester à la charge du malade.
+- **ALD** : aucune ALD propre à cette maladie n'est connue des auteurs. Depuis le 1er octobre 2026, une ALD ne donne plus droit au 100 % pour les médicaments à service médical rendu faible (5 % au 1er janvier 2027) [62].
 
 ## Références | 62 références
 

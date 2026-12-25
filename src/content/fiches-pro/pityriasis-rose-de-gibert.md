@@ -360,7 +360,7 @@ L'abstention est la règle [5, 8]. Aucune recommandation française n'a été tr
 
 - **Preuve** : la cétirizine était le traitement de base des deux groupes dans un essai ; elle n'a pas été comparée à un placebo [69].
 - **Hydroxyzine, contre-indications** : allongement du QT ou facteur de risque connu, glaucome par fermeture de l'angle, rétention urinaire, insuffisance rénale terminale. Somnolence. Allaitement déconseillé [68].
-- **Remboursement affiché le 23 décembre 2026** : désonide, bétaméthasone, hydroxyzine, aciclovir et valaciclovir 65 %, cétirizine 30 % [67, 68, 70]. Il concerne les indications de l'AMM ; hors AMM, la prise en charge n'est en principe pas prévue.
+- **Remboursement affiché le 23 décembre 2026** : désonide, bétaméthasone, hydroxyzine, aciclovir et valaciclovir 65 %, cétirizine 15 % au 1er janvier 2027 [67, 68, 70]. Il concerne les indications de l'AMM ; hors AMM, la prise en charge n'est en principe pas prévue.
 
 ## Traitements actifs | Aciclovir à discuter, le reste à éviter
 

@@ -580,7 +580,7 @@ Ce tableau est une synthèse de rédaction : aucune recommandation ne hiérarchi
 
 - **Affection de longue durée** : ni la maladie de Basedow ni le myxœdème prétibial ne figurent dans la liste des ALD 30 [73].
 - **ALD hors liste (ALD 31)** : possible pour une forme sévère. Conditions : traitement de plus de 6 mois et coûteux, avec médicament ou appareillage, et deux critères parmi hospitalisation, actes techniques répétés, biologie répétée, soins paramédicaux réguliers [73].
-- **À ne pas promettre** : les médicaments à service médical rendu faible, remboursés à 15 %, ne sont plus pris en charge à 100 % en ALD depuis le 1er octobre 2026 ([Ordre national des pharmaciens](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)). C'est le cas de la crème glycérol, vaseline et paraffine.
+- **À ne pas promettre** : les médicaments à service médical rendu faible, remboursés à 5 % au 1er janvier 2027, ne sont plus pris en charge à 100 % en ALD depuis le 1er octobre 2026 ([Ordre national des pharmaciens](https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur)). C'est le cas de la crème glycérol, vaseline et paraffine.
 - **Compression et kinésithérapie** : règles et ordonnances dans « Lymphœdème ».
 
 ## Éducation et prévention | Ce que le malade doit savoir

@@ -367,7 +367,7 @@ Sur chaque papule, dès son apparition, 3 à 7 jours (durée : avis de rédactio
 
 ### Antihistaminique oral
 
-Utile si le prurit empêche de dormir. **Hors AMM** : les indications sont la rhinite allergique et l'urticaire. Remboursement à 30 % dans ces indications [6].
+Utile si le prurit empêche de dormir. **Hors AMM** : les indications sont la rhinite allergique et l'urticaire. Remboursement à 15 % au 1er janvier 2027 dans ces indications [6].
 
 | Âge | Cétirizine | Desloratadine |
 | --- | --- | --- |

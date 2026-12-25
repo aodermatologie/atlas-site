@@ -410,9 +410,9 @@ Traiter une candidose reconnue à l'œil, et non un prélèvement positif isolé
 
 | Produit | Posologie | Autorisation et précautions [10] |
 | --- | --- | --- |
-| **Éconazole 1 %, émulsion** (Pevaryl, génériques Arrow et EG) | 2 à 3 applications par jour, **2 à 4 semaines** | **AMM citant la candidose du siège et l'anite à Candida**, et les peaux fragiles de l'enfant. Remboursé à 30 %. Parfum et acide benzoïque : prudence avant 4 semaines de vie |
-| **Ciclopirox olamine 1 %, crème** (Mycoster) | 2 applications par jour, 21 jours en moyenne | AMM : candidoses cutanées, sans mention du siège. Ne pas mettre sur une plaie ouverte. Remboursé à 30 % |
-| **Bifonazole 1 %, crème** (Amycor) | 1 application par jour, environ 3 semaines | AMM : mycoses à Candida. Prudence chez le nourrisson sous couche. Remboursé à 30 % |
+| **Éconazole 1 %, émulsion** (Pevaryl, génériques Arrow et EG) | 2 à 3 applications par jour, **2 à 4 semaines** | **AMM citant la candidose du siège et l'anite à Candida**, et les peaux fragiles de l'enfant. Remboursé à 15 % au 1er janvier 2027. Parfum et acide benzoïque : prudence avant 4 semaines de vie |
+| **Ciclopirox olamine 1 %, crème** (Mycoster) | 2 applications par jour, 21 jours en moyenne | AMM : candidoses cutanées, sans mention du siège. Ne pas mettre sur une plaie ouverte. Remboursé à 15 % au 1er janvier 2027 |
+| **Bifonazole 1 %, crème** (Amycor) | 1 application par jour, environ 3 semaines | AMM : mycoses à Candida. Prudence chez le nourrisson sous couche. Remboursé à 15 % au 1er janvier 2027 |
 | **Kétoconazole 2 %, crème** (Kétoderm) et **clotrimazole 1 %, crème** | Ne pas utiliser | **Réservés à l'adulte** |
 | **Miconazole 2 %, poudre** (Daktarin) | À éviter | Contient du talc, à ne pas inhaler |
 | **Amphotéricine B orale** (Fungizone nourrissons et enfants) | 50 mg/kg/j, soit 1 mL pour 2 kg et par jour, en 2 ou 3 prises, 15 à 21 jours | Complément du traitement local si une candidose digestive est associée. Remboursé à 65 %. Alcool benzylique : avis médical avant 4 semaines de vie, et au-delà d'une semaine avant 3 ans |

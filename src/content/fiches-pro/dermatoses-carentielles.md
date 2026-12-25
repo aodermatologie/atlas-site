@@ -281,7 +281,7 @@ Une dermatose péri-orificielle et acrale à bords nets, avec phosphatases alcal
 - Carence acquise : **0,5 à 1 mg/kg/j de zinc élément par voie orale, 3 à 4 mois** (ESPEN, bonne pratique) [9]. Le guide japonais propose 50 à 100 mg/j chez l'adulte et 1 à 3 mg/kg/j chez l'enfant [44].
 - Après chirurgie bariatrique : 30 mg/j avec 3 mg/j de cuivre selon Quilliot (2022), qui précise qu'aucune recommandation ne fixe de dose curative [23].
 - Pertes digestives sous nutrition parentérale : jusqu'à 12 mg/j IV. Brûlure de plus de 20 % de la surface : 30 à 35 mg/j IV, 2 à 3 semaines [9]. Zinc injectable, dose de base : 2,5 à 5 mg/j chez l'adulte, 0,05 mg/kg/j après 12 mois (5 mg/j au plus) [56].
-- **AMM** : Rubozinc (15 mg de zinc par gélule) est indiqué dans l'acné et l'acrodermatite entéropathique, pas dans la carence acquise ; il est remboursé à 30 % [57].
+- **AMM** : Rubozinc (15 mg de zinc par gélule) est indiqué dans l'acné et l'acrodermatite entéropathique, pas dans la carence acquise ; il est remboursé à 15 % au 1er janvier 2027 [57].
 - À prendre à distance des repas ; espacer de 2 heures le fer, le calcium, les cyclines et les fluoroquinolones [57].
 - **Réponse** : quelques jours pour la peau, guérison en quelques semaines [2, 45]. Des troubles pigmentaires peuvent persister [2].
 
@@ -536,7 +536,7 @@ Le nutriment manquant se donne à dose curative, par voie orale si le tube diges
 | Ascorbate de calcium Richard adultes | Scorbut (adulte) | Aucun taux | 19/10/2011 | [50] |
 | Nicobion 500 mg | Pellagre (adulte) | Aucun taux | 02/11/2017 | [53] |
 | Nicotinamide Renaudin injectable | Carence, voie orale impossible (adulte) | Aucun taux | 07/12/2018 | [55] |
-| Rubozinc 15 mg | Acrodermatite entéropathique ; acné | 30 % | 01/08/2023 | [57] |
+| Rubozinc 15 mg | Acrodermatite entéropathique ; acné | 15 % au 1er janvier 2027 | 01/08/2023 | [57] |
 | Acide folique Arrow 5 mg | Anémie par carence, malabsorption, malnutrition | 65 % | 28/11/2024 | [62] |
 | Vitamine B12 Gerda 1 000 µg | Carence d'apport ou d'absorption, tout âge | 65 % | 15/06/2026 | [29] |
 | Bécilan 250 mg | Carence avérée en B6 (adulte) | Aucun taux | 28/11/2023 | [60] |

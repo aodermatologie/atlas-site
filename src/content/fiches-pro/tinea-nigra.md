@@ -227,7 +227,7 @@ Les données in vitro, sur 37 isolats de *H. werneckii*, situent les CMI géomé
 
 ### Statut réglementaire en France (décembre 2026)
 
-Aucune spécialité n'a d'AMM française dans la tinea nigra : les RCP de l'éconazole (Pevaryl 1 % crème), du kétoconazole (Ketoderm 2 % crème) et de la terbinafine (Lamisil 1 % crème) mentionnent les dermatophyties et les candidoses cutanées, avec en plus le pityriasis versicolor pour le kétoconazole et la terbinafine, et l'érythrasma pour l'éconazole, mais pas les phaeohyphomycoses superficielles [21-23]. La prescription est donc hors AMM, ce qui doit être expliqué au patient. Ces trois crèmes sont remboursées à 30 % [21-23]. Le kétoconazole crème est réservé à l'adulte : sa sécurité et son efficacité n'ont pas été établies avant 18 ans [22].
+Aucune spécialité n'a d'AMM française dans la tinea nigra : les RCP de l'éconazole (Pevaryl 1 % crème), du kétoconazole (Ketoderm 2 % crème) et de la terbinafine (Lamisil 1 % crème) mentionnent les dermatophyties et les candidoses cutanées, avec en plus le pityriasis versicolor pour le kétoconazole et la terbinafine, et l'érythrasma pour l'éconazole, mais pas les phaeohyphomycoses superficielles [21-23]. La prescription est donc hors AMM, ce qui doit être expliqué au patient. Ces trois crèmes sont remboursées à 15 % au 1er janvier 2027 [21-23]. Le kétoconazole crème est réservé à l'adulte : sa sécurité et son efficacité n'ont pas été établies avant 18 ans [22].
 
 ## Stratégie thérapeutique et suivi | Un topique, quatre semaines, pas de biopsie
 

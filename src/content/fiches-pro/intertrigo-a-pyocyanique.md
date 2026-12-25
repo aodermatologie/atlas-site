@@ -326,7 +326,7 @@ Un seul à la fois : les résumés des caractéristiques du produit (RCP) décon
 
 Dans la série française, l'antiseptique était une eau oxygénée (17 fois), l'acide borique (15), la chlorhexidine (8), l'hypochlorite (8), la povidone iodée (7) ou l'acide acétique (3) [1]. Aucune comparaison n'en a été tirée.
 
-**Remboursement** (base publique, 22/12/2026) : 30 % pour la Bétadine dermique et le Dakin [36], 65 % pour la ciprofloxacine [37]. Prise en charge des préparations à l'acide acétique : à voir avec le pharmacien.
+**Remboursement** (base publique, 22/12/2026) : 15 % au 1er janvier 2027 pour la Bétadine dermique et le Dakin [36], 65 % pour la ciprofloxacine [37]. Prise en charge des préparations à l'acide acétique : à voir avec le pharmacien.
 
 ### Acide acétique : que sait-on vraiment ?
 
@@ -372,7 +372,7 @@ L'antibiotique général traite l'infection des tissus mous, pas l'intertrigo [7
 |---|---|---|
 | **Gentamicine, tobramycine** | Aucune spécialité cutanée ; voies injectable, ophtalmique ou inhalée [10] | Déconseillée : résistances, sensibilisation [7] |
 | **Colistine, polymyxine B** | Colistine injectable ou inhalée ; polymyxine B ophtalmique, auriculaire ou vaginale [10] | Pas de place : aucune forme cutanée |
-| **Sulfadiazine argentique** (Flammazine) | AMM limitée aux brûlures à partir du 2e degré ; remboursée à 15 % [11]. **Hors AMM ici** | Employée 16 fois dans la série française [1] ; déconseillée en 2026 [7]. Risques : nécrolyse épidermique (très rare), cytopénie, hémolyse en cas de déficit en G6PD, eczéma [11] |
+| **Sulfadiazine argentique** (Flammazine) | AMM limitée aux brûlures à partir du 2e degré ; remboursée à 5 % au 1er janvier 2027 [11]. **Hors AMM ici** | Employée 16 fois dans la série française [1] ; déconseillée en 2026 [7]. Risques : nécrolyse épidermique (très rare), cytopénie, hémolyse en cas de déficit en G6PD, eczéma [11] |
 | **Acide fusidique, mupirocine** | Spécialités cutanées disponibles [10] | *Pseudomonas* résiste à l'acide fusidique, et la mupirocine peut le sélectionner [46] : à éviter |
 
 Chez le diabétique, la SPILF ne recommande aucun antibiotique local, ni préventif ni curatif [27].

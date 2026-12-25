@@ -307,7 +307,7 @@ L'occlusion augmente la pénétration du corticoïde, donc son effet et ses risq
 
 - **Place** : précoce si la réponse au dermocorticoïde est insuffisante, surtout sur les zones sensibles [1] ; relais et entretien 2 jours par semaine, par analogie avec la dermatite atopique [6].
 - **Preuve** : accord d'experts ; aucun essai propre à l'eczéma nummulaire n'a été trouvé.
-- **Statut en France** : AMM limitée à la dermatite atopique modérée à sévère après échec des dermocorticoïdes (Protopic 0,1 % dès 16 ans, 0,03 % dès 2 ans) ; remboursement à 15 %, dans les poussées des formes sévères [9, 30]. **Hors AMM** sans dermatite atopique. Le pimécrolimus n'est pas commercialisé en France [6].
+- **Statut en France** : AMM limitée à la dermatite atopique modérée à sévère après échec des dermocorticoïdes (Protopic 0,1 % dès 16 ans, 0,03 % dès 2 ans) ; remboursement à 5 % au 1er janvier 2027, dans les poussées des formes sévères [9, 30]. **Hors AMM** sans dermatite atopique. Le pimécrolimus n'est pas commercialisé en France [6].
 
 ### Delgocitinib en crème, pour les mains
 

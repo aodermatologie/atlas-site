@@ -292,7 +292,7 @@ Les spécialités françaises correspondant aux concentrations étudiées ont un
 | Produit | Posologie de l'AMM (acné) | Remboursement (base du 30/11/2026) |
 | --- | --- | --- |
 | Clindamycine 1 % + peroxyde de benzoyle 5 % (Encallik, gel) | 1 fois par jour, le soir, 12 semaines au maximum, dès 12 ans | Non |
-| Peroxyde de benzoyle 5 % à laisser en place (Cutacnyl 5 %, gel) | 1 à 2 fois par jour, selon la tolérance | 30 % dans l'AMM |
+| Peroxyde de benzoyle 5 % à laisser en place (Cutacnyl 5 %, gel) | 1 à 2 fois par jour, selon la tolérance | 15 % au 1er janvier 2027 dans l'AMM |
 | Peroxyde de benzoyle 5 % à rincer (Curaspot 5 %, gel) | 1 à 2 fois par jour sur visage, dos ou thorax, puis rinçage après 1 à 5 minutes | Non |
 | Clindamycine 1 % (Zindacline, gel) | 1 fois par jour, 12 semaines au maximum, dès 12 ans | Non |
 

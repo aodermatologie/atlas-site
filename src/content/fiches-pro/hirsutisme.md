@@ -366,7 +366,7 @@ Rasage, crème dépilatoire, décoloration, pince, cire : ces gestes retirent ou
 | Médicament | AMM dans l'hirsutisme | Prise en charge |
 |---|---|---|
 | Spironolactone 25, 50, 75 mg | **Oui**, adulte, depuis le 23 juillet 2024 [1, 46] | Remboursée dans cette indication (Journal officiel du 31 mars 2026). La base publique et Vidal affichent 65 % ; la HAS avait proposé 15 % [1, 12, 46] |
-| Acétate de cyprotérone 50 mg | **Oui**, hirsutisme majeur non tumoral, après échec des autres options [13] | 30 % [13]. Service médical rendu modéré avant la ménopause, insuffisant après [1] |
+| Acétate de cyprotérone 50 mg | **Oui**, hirsutisme majeur non tumoral, après échec des autres options [13] | 15 % au 1er janvier 2027 [13]. Service médical rendu modéré avant la ménopause, insuffisant après [1] |
 | Acétate de cyprotérone 2 mg et éthinylestradiol 35 µg (Diane 35 et génériques) | **Oui**, femme en âge de procréer [47] | Aucun taux de remboursement affiché [47] |
 | Éflornithine 11,5 % crème | **Oui**, visage de la femme [24] | Aucun taux de remboursement affiché [41] |
 | Autres œstroprogestatifs | Non (AMM : contraception) | Pilule : 65 %, et 100 % jusqu'à 26 ans [48] |

@@ -295,7 +295,7 @@ Il soulage surtout la composante urticarienne et le sommeil. Le bénéfice est m
 
 Doses des RCP [52] ; gouttes de cétirizine à 10 mg/ml, solution de desloratadine à 0,5 mg/ml.
 
-- **AMM** : rhinite allergique et urticaire chronique idiopathique pour la cétirizine, rhinite allergique et urticaire pour la desloratadine [52]. L'usage dans la papillonite est donc **hors AMM**, sauf à considérer une forme purement urticarienne sous desloratadine. Remboursement à 30 % dans les indications de l'AMM.
+- **AMM** : rhinite allergique et urticaire chronique idiopathique pour la cétirizine, rhinite allergique et urticaire pour la desloratadine [52]. L'usage dans la papillonite est donc **hors AMM**, sauf à considérer une forme purement urticarienne sous desloratadine. Remboursement à 15 % au 1er janvier 2027 dans les indications de l'AMM.
 - **Rein** : cétirizine à 5 mg par jour si le débit de filtration est de 30 à 59 ml/min, 5 mg tous les 2 jours entre 15 et 29 ; contre-indiquée au-dessous de 15 [52].
 - **Durée** : quelques jours, jusqu'à la fin du prurit. Augmenter la dose au-delà de l'AMM n'a pas été étudié dans cette indication.
 - **Gel d'isothipendyl** (Apaisylgel) : AMM dans le prurit des piqûres d'insectes chez l'adulte et l'enfant de plus de 2 ans, 2 à 3 applications par jour, 5 jours au plus [49]. Peu adapté ici : il s'applique sur la seule piqûre, sans déborder ; il est contre-indiqué sur l'eczéma et les lésions suintantes, et il expose à une sensibilisation et à une photosensibilisation [49].

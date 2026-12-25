@@ -335,7 +335,7 @@ Le tableau détaillé de la même revue contient pourtant un échec du tacrolimu
 - **Délai** : 2 mois au plus tôt, 4 à 6 mois dans d'autres cas [16]. Juger l'effet à 3 mois et poursuivre jusqu'à 6 mois si la lésion s'aplatit (avis de rédaction).
 - **Preuve** : 29 malades publiés jusqu'en 2016, sans groupe témoin [3].
 - **Limites** : l'effet est moins constant dans les formes extrafaciales [15] et nodulaires [24].
-- **Statut** : hors AMM. Protopic et Takrozem n'ont d'AMM que dans la dermatite atopique, remboursés à 15 % dans ce cadre [39]. Le dosage à 0,1 % est réservé aux 16 ans et plus.
+- **Statut** : hors AMM. Protopic et Takrozem n'ont d'AMM que dans la dermatite atopique, remboursés à 5 % au 1er janvier 2027 dans ce cadre [39]. Le dosage à 0,1 % est réservé aux 16 ans et plus.
 - **Tolérance** : brûlure et prurit sont très fréquents et cèdent en général en une semaine [38]. Prévenir le malade, sinon il arrête.
 - **Précautions** : pas d'ultraviolets ni de PUVA associés. Ne pas appliquer sur une lésion suspecte de cancer [38]. La biopsie doit donc précéder l'ordonnance.
 - **Pimécrolimus à 1 %** : succès dans deux cas, deux fois par jour pendant 2 à 3 mois [3]. Aucune spécialité n'est inscrite à la base publique [39].

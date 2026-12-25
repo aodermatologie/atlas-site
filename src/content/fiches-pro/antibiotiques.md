@@ -227,13 +227,13 @@ Dose de l'adulte, hors formes graves. Clairance de la créatinine en mL/min.
 
 | Molécule | Spécialités (décembre 2026) | Indication | Durée | À savoir | Remboursement [23] |
 | --- | --- | --- | --- | --- | --- |
-| **Mupirocine 2 %, pommade** | Mupiderm, génériques | Impétigo limité : 1er choix [7] | 5 jours [7] | Pas sur plus de 20 % de la peau, ni au long cours ; prudence sur une grande plaie si insuffisance rénale (polyéthylène glycol) [54] | 30 % |
+| **Mupirocine 2 %, pommade** | Mupiderm, génériques | Impétigo limité : 1er choix [7] | 5 jours [7] | Pas sur plus de 20 % de la peau, ni au long cours ; prudence sur une grande plaie si insuffisance rénale (polyéthylène glycol) [54] | 15 % au 1er janvier 2027 |
 | **Mupirocine nasale** | Bactroban | Portage nasal, furonculose [8, 54] | 7 jours (HAS) ; 10 au plus (RCP) [8, 54] | Jamais seule, sans les autres mesures [2] | 65 % |
-| **Acide fusidique 2 %** | Fucidine pommade, génériques en crème | Impétigo : 2e choix [6, 7] | 7 jours au plus [55] | Pommade : pas sur le suintant, les plis ni l'ulcère [55] | Génériques 30 % ; Fucidine non remboursée |
+| **Acide fusidique 2 %** | Fucidine pommade, génériques en crème | Impétigo : 2e choix [6, 7] | 7 jours au plus [55] | Pommade : pas sur le suintant, les plis ni l'ulcère [55] | Génériques 15 % au 1er janvier 2027 ; Fucidine non remboursée |
 | **Acide fusidique + bétaméthasone** | Dermafusone | AMM : eczéma infecté [55] | 2 semaines au plus [55] | À éviter : préférer un dermocorticoïde seul, plus la mupirocine si impétigo (avis de rédaction, d'après [3]) | Non |
 | **Clindamycine 1 %** | Zindacline ; + peroxyde de benzoyle : Encallik ; + trétinoïne : Zanéa | Acné légère à modérée [53] | 12 semaines [53] | Préférer l'association au peroxyde de benzoyle. Zanéa : contre-indiqué pendant la grossesse et en cas de rosacée [53] | Non |
 | **Érythromycine 4 %** | Érythrogel ; + trétinoïne : Érylik | Acné [53] | 3 mois [53] | Résistance fréquente de *C. acnes* [21]. Érylik : contre-indiqué pendant la grossesse [53] | Érythrogel 15 % ; Érylik non |
-| **Métronidazole 0,75 %** | Rozex, Rozacrème, Rozagel | Rosacée [56] | 3 à 4 mois [56] | Effet anti-inflammatoire. Voir [Rosacée](/pathologies/rosacee#detaillee) | 30 % |
+| **Métronidazole 0,75 %** | Rozex, Rozacrème, Rozagel | Rosacée [56] | 3 à 4 mois [56] | Effet anti-inflammatoire. Voir [Rosacée](/pathologies/rosacee#detaillee) | 15 % au 1er janvier 2027 |
 | **Chlortétracycline 3 %** | Auréomycine Evans | AMM : impétigo limité [56] | 8 jours au plus [56] | Non citée par la HAS [7] : à éviter | Non |
 
 - **Absents du marché français sur la peau** : nadifloxacine et gentamicine, aucune spécialité cutanée dans la base publique au 25 décembre 2026 [23]. La néomycine ne reste que dans des formes pour l'œil, l'oreille et le vagin [23] : penser à l'allergie de contact.

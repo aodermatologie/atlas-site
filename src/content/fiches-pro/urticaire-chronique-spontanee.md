@@ -274,7 +274,7 @@ Si l'UCS reste mal contrôlée sous anti-H1 à dose quadruple, la reco internati
 
 ### Remboursement et prescription en France
 
-- **Anti-H1 de 2e génération à dose standard** : remboursés à 30 % sur ordonnance, par exemple la desloratadine ou la bilastine \[58, 59\].
+- **Anti-H1 de 2e génération à dose standard** : remboursés à 15 % au 1er janvier 2027 sur ordonnance, par exemple la desloratadine ou la bilastine \[58, 59\].
 - **Anti-H1 à dose double à quadruple** : seule la dose conventionnelle a une AMM en France \[55\]. Au-delà, la prescription est hors AMM. Le prescripteur en informe le patient et porte sur l'ordonnance la mention « Prescription hors autorisation de mise sur le marché », qui remplace la mention « non remboursable » \[56\]. Par principe, une prescription hors AMM n'est pas remboursée, sauf procédure dérogatoire comme une recommandation temporaire d'utilisation (RTU) \[57\].
 - **Omalizumab** : remboursé à 65 % dans l'UCS, en 2e intention, chez l'adulte et l'adolescent dès 12 ans dont la réponse aux anti-H1 reste insuffisante malgré une prise en charge optimisée \[25, 53\]. Le service médical rendu est jugé important dans l'UCS (avis de 2024) \[54\], l'amélioration du service médical rendu mineure (ASMR IV) \[25\].
   - Médicament d'exception : il se prescrit sur une ordonnance de médicament d'exception, conforme à la fiche d'information thérapeutique \[53\].

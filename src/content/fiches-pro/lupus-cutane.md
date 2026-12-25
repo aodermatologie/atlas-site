@@ -576,7 +576,7 @@ Le traitement local suffit dans les formes limitées. Il accompagne le traitemen
 - **Preuve** : essai randomisé contre excipient chez 30 malades, 0,1 % deux fois par jour. Amélioration à 28 et 56 jours, perdue à 84 jours. Le tumidus répondait le mieux [64].
 - **Schéma** : 0,1 % une à deux fois par jour ; 0,03 à 0,1 % chez l'enfant [1].
 - **Place** : visage, paupières, relais du dermocorticoïde. Peu utile sur une plaque épaisse.
-- **Statut** : hors AMM [1]. Le remboursement à 15 % de Protopic ne couvre que ses indications [63].
+- **Statut** : hors AMM [1]. Le remboursement à 5 % au 1er janvier 2027 de Protopic ne couvre que ses indications [63].
 
 ### Injections intralésionnelles de corticoïdes
 

@@ -336,7 +336,7 @@ Toutes ces spécialités sont remboursées à 65 % dans leur indication [26]. La
 - **Indication** : la dermatite séborrhéique associée. Ils ne traitent pas une teigne à eux seuls.
 - **Kétoconazole à 2 %**, gel moussant : dès 12 ans, 2 fois par semaine pendant 1 mois, à laisser 5 minutes. Entretien : une fois par semaine ou tous les 15 jours [26].
 - **Ciclopirox olamine à 1,5 %**, shampooing : 2 à 3 fois par semaine pendant 4 semaines, de 3 à 5 minutes au total. Non évalué avant 12 ans [26].
-- **Remboursement** : 30 % pour les deux [26].
+- **Remboursement** : 15 % au 1er janvier 2027 pour les deux [26].
 - **Preuve** : sept enfants traités par kétoconazole quotidien et huile minérale, dont deux avec un corticoïde fort. Tous ont guéri, après 6,4 mois en moyenne, sans groupe témoin [11]. Ce rythme quotidien dépasse le RCP.
 
 ### Antibiotiques

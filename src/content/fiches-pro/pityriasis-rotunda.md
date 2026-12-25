@@ -220,7 +220,7 @@ Un cas favorable se publie plus volontiers qu'un échec : ces résultats sont sa
 
 | Étape | Prescription | Statut en France (décembre 2026) |
 | --- | --- | --- |
-| **1. Émollient** | Crème glycérol 15 %, vaseline 8 %, paraffine 2 %, 1 à 2 fois par jour | **AMM** en appoint des états ichtyosiques, nourrisson compris [38]. Remboursée à 15 % |
+| **1. Émollient** | Crème glycérol 15 %, vaseline 8 %, paraffine 2 %, 1 à 2 fois par jour | **AMM** en appoint des états ichtyosiques, nourrisson compris [38]. Remboursée à 5 % au 1er janvier 2027 |
 | **2. Trétinoïne 0,05 %**, crème (Effederm) | Le soir, un jour sur deux au début ; le RCP prévoit 1 à 2 applications par jour | **AMM** dans les « troubles de la kératinisation résistant aux émollients », sans nommer la maladie. Service médical rendu insuffisant dans cette indication [39] |
 | **3. Kératolytique** | Urée 10 à 20 % sur les plaques, en alternance | Produit cosmétique ou préparation magistrale ; aucun essai |
 | **À ne pas proposer** | Acitrétine, isotrétinoïne, vitamine A orale | Hors AMM. Tératogènes ou toxiques pour une maladie bénigne (avis de rédaction) |

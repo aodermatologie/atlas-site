@@ -204,7 +204,7 @@ Les preuves se résument à une étude comparative de 60 patients et à de petit
 
 | Produit | Schéma publié | Résultat | Statut en France (décembre 2026) |
 | --- | --- | --- | --- |
-| **Kétoconazole 2 %, gel moussant** | Chaque jour, 1 à 2 mois [1] | 11 guérisons sur 14 [1]. Insuffisant chez trois jeunes Colombiennes [36] | **Hors AMM.** AMM : dermatite séborrhéique dès 12 ans, 2 fois par semaine, 5 minutes de pose. Remboursé à 30 % dans l'indication [10] |
+| **Kétoconazole 2 %, gel moussant** | Chaque jour, 1 à 2 mois [1] | 11 guérisons sur 14 [1]. Insuffisant chez trois jeunes Colombiennes [36] | **Hors AMM.** AMM : dermatite séborrhéique dès 12 ans, 2 fois par semaine, 5 minutes de pose. Remboursé à 15 % au 1er janvier 2027 dans l'indication [10] |
 | **Ciclopirox olamine 1,5 %, shampooing** | Un jour sur deux, 30 jours, **avec** kétoconazole 2 % en gel 2 fois par jour et coupe partielle [21] | Guérison d'une enfant de 26 mois [21] | **Hors AMM.** AMM : dermatite séborrhéique dès 12 ans, 2 à 3 fois par semaine, 3 à 5 minutes de pose [48] |
 | **Clotrimazole local** | Jusqu'à négativation de l'examen mycologique ; dose non précisée dans le résumé [49] | 20 guérisons sur 20, mais plus lentes que sous traitement combiné [49] | **Hors AMM.** La crème à 1 % est réservée aux mycoses vulvaires de l'adulte [50] |
 | **Terbinafine 1 % locale** | 2 fois par jour, 3 mois, avec coupe régulière et un dérivé mercuriel [7] | Deux guérisons ; effet propre impossible à juger [7] | **Hors AMM** [51] |

@@ -389,7 +389,7 @@ L'idée est d'épuiser les récepteurs de la brûlure. Le début du traitement b
 
 ### Substituts salivaires
 
-- **Utiles si la bouche est sèche.** Artisial, spray : 6 à 8 pulvérisations par jour ; AMM dans le manque de salive ; remboursé à 15 % [61].
+- **Utiles si la bouche est sèche.** Artisial, spray : 6 à 8 pulvérisations par jour ; AMM dans le manque de salive ; remboursé à 5 % au 1er janvier 2027 [61].
 - **Contre la brûlure elle-même** : un gel à l'urée à 10 % n'a pas fait mieux qu'un placebo [64].
 
 ### Photobiomodulation (laser de basse énergie)

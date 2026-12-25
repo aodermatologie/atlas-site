@@ -835,7 +835,7 @@ Traiter même en phase sévère : pulpite, abcès, dent à extraire [3]. Sous da
 ### Affection de longue durée
 
 - La maladie ne figure pas dans la liste des ALD 30. Une demande d'**ALD « hors liste » (ALD 31)** est possible pour une forme qui impose plus de 6 mois de soins coûteux, avec un médicament et 2 critères parmi 4 : hospitalisation, actes techniques répétés, actes biologiques répétés, soins paramédicaux réguliers [98].
-- **Exception** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % restent à la charge du malade ou de sa complémentaire, même en ALD [98]. C'est le cas ici de la chlorhexidine en bain de bouche et du tacrolimus en pommade [72].
+- **Exception** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) restent à la charge du malade ou de sa complémentaire, même en ALD [98]. C'est le cas ici de la chlorhexidine en bain de bouche et du tacrolimus en pommade [72].
 - **Séquelles** : une cécité ou une trachéotomie justifie un dossier à la maison départementale des personnes handicapées (avis d'expert).
 
 ## Références | 98 références

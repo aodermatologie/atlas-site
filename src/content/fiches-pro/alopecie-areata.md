@@ -432,7 +432,7 @@ Ces chiffres ne permettent pas de classer les molécules : aucun essai ne les a 
 | --- | --- | --- | --- |
 | Avis HAS dans la pelade | Octobre 2023, adulte : SMR important, ASMR IV [13] | Mars 2024, dès 12 ans : SMR modéré, ASMR IV [6] | Aucun avis dans la pelade retrouvé |
 | Place selon la HAS | 1re intention, forme sévère de l'adulte [13] | 1re intention, forme sévère dès 12 ans ; démonstration jugée moins solide que celle du baricitinib chez l'adulte [6] | Non évaluée |
-| Remboursement | 65 % [14] ; chez l'adulte seulement, non remboursé chez l'adolescent | 30 % [15] | Non remboursé dans la pelade en novembre 2026 |
+| Remboursement | 65 % [14] ; chez l'adulte seulement, non remboursé chez l'adolescent | 15 % au 1er janvier 2027 [15] | Non remboursé dans la pelade en novembre 2026 |
 | Prix public | 578,41 € les 28 comprimés de 4 mg [14] | 972,76 € les 30 gélules [15] | Sans objet |
 | Prescripteurs | Dermatologue, interniste, rhumatologue, allergologue [14] | Dermatologue, interniste, pédiatre [15] | Spécialistes concernés, dont le dermatologue [56] |
 

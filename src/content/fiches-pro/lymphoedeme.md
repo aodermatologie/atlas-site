@@ -736,7 +736,7 @@ Dans la même étude, les vrais facteurs de risque étaient le curage, l'irradia
 
 ### Compression
 
-- **Taux** : 60 % du tarif de la liste des produits et prestations (LPP), comme pour le système Coban 2 [47]. Le reste dépend de la complémentaire et du prix de vente.
+- **Taux** : 50 % au 1er janvier 2027 du tarif de la liste des produits et prestations (LPP), comme pour le système Coban 2 [47]. Le reste dépend de la complémentaire et du prix de vente.
 - **Tarifs** : baisse de plusieurs bas et orthèses depuis le 15 juillet 2026 [83]. Le texte officiel n'a pas pu être ouvert : aucun montant n'est donné ici. Demander un devis, surtout pour le sur-mesure.
 - **Nombre** : en règle générale, une paire par semestre. L'Assurance maladie admet jusqu'à 8 paires par an en cas d'usage régulier, pour une même région du corps [84].
 - **Avis HAS de 2010** : 2 paires au plus à la première ordonnance (4 si superposition), renouvelable une fois pour 6 mois ; puis renouvellement pour un an au plus [52].

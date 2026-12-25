@@ -283,7 +283,7 @@ Le traitement restaure d'abord la barrière cutanée ; le dermocorticoïde trait
 
 **Prise en charge en France** (base publique des médicaments, mise à jour du 30/11/2026) [34]
 
-- La crème **glycérol 15 %, vaseline 8 %, paraffine liquide 2 %** est un médicament remboursé à 15 % : tube de 250 g à 3,53 €, honoraire compris.
+- La crème **glycérol 15 %, vaseline 8 %, paraffine liquide 2 %** est un médicament remboursé à 5 % au 1er janvier 2027 : tube de 250 g à 3,53 €, honoraire compris.
 - Son AMM vise la sécheresse cutanée de « certaines dermatoses telles que » la dermatite atopique, les états ichtyosiques et le psoriasis. L'eczéma craquelé n'est pas cité.
 - La Commission de la transparence (29 juin 2022) n'est favorable au remboursement que dans la dermatite atopique et les états ichtyosiques, où le service médical rendu est faible. Dans un eczéma craquelé isolé, la prise en charge n'est donc pas acquise.
 - Aucune crème à l'urée de 5 à 10 % ne figure parmi les médicaments de la base : ces produits sont vendus sans remboursement au titre du médicament.
@@ -307,7 +307,7 @@ Le traitement restaure d'abord la barrière cutanée ; le dermocorticoïde trait
 
 - **Place** : relais ou alternative au dermocorticoïde en cas d'atrophie cutanée, de rechutes rapprochées ou d'atteinte du visage.
 - **Pimécrolimus à 1 %** : seule molécule évaluée dans l'eczéma craquelé [14]. Il ne figure pas dans la base publique des médicaments au 30/11/2026.
-- **Tacrolimus à 0,1 %** (Protopic) : pas d'essai retrouvé dans l'eczéma craquelé. L'emploi est **hors AMM** ; le remboursement, à 15 %, est limité à la dermatite atopique sévère à partir de 16 ans [34].
+- **Tacrolimus à 0,1 %** (Protopic) : pas d'essai retrouvé dans l'eczéma craquelé. L'emploi est **hors AMM** ; le remboursement, à 5 % au 1er janvier 2027, est limité à la dermatite atopique sévère à partir de 16 ans [34].
 - **Tolérance** : brûlure transitoire, qui cède en 5 à 10 jours d'application régulière [26].
 
 ### Techniques pour les formes sévères

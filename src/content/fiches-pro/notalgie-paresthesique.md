@@ -324,7 +324,7 @@ Aucune recommandation ne porte sur la seule notalgie. Les conseils ci-dessous cr
 ### Dermocorticoïdes et tacrolimus : effet limité
 
 - **Dermocorticoïdes** : la recommandation européenne les déconseille dans un prurit sur peau non inflammatoire [2]. Ils gardent un rôle bref sur une lichénification ou un eczéma surajouté : activité forte ou modérée (classe III ou II), une à deux fois par jour, 1 à 3 semaines [2], puis arrêt.
-- **Tacrolimus à 0,1 %** : chez 7 malades, 2 applications par jour pendant 6 semaines ont fait passer le prurit de 6,6 à 4,6 sur 10, avec retour à l'arrêt [1]. La recommandation européenne l'admet dans les prurits localisés [2]. **Hors AMM** ici : l'AMM vise la dermatite atopique. Il n'est remboursé, à 15 %, que dans les formes sévères de cette maladie [53].
+- **Tacrolimus à 0,1 %** : chez 7 malades, 2 applications par jour pendant 6 semaines ont fait passer le prurit de 6,6 à 4,6 sur 10, avec retour à l'arrêt [1]. La recommandation européenne l'admet dans les prurits localisés [2]. **Hors AMM** ici : l'AMM vise la dermatite atopique. Il n'est remboursé, à 5 % au 1er janvier 2027, que dans les formes sévères de cette maladie [53].
 - **Crème amitriptyline et kétamine** : un malade sur deux partiellement soulagé [1]. Préparation non validée.
 
 ## Médicaments par voie générale | Hors AMM pour le prurit, doses à suivre de près

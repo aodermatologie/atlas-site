@@ -183,7 +183,7 @@ Avis d'un centre spécialisé dans tous les cas. Les durées sont longues et les
 | --- | --- | --- | --- | --- | --- |
 | **Terbinafine**, comprimé 250 mg [4] | 250 mg, 1 fois/j | Repas de préférence, même heure | Ongles ; peau et plis si le local est impossible | Liste II | 65 % |
 | **Itraconazole**, gélule 100 mg [5] | 100 à 400 mg/j | **Juste après un repas**, gélule entière ; cola sous antisécrétoire ; antiacide à 2 heures | Dermatophyties, pityriasis versicolor (si le local est impossible) ; sporotrichose, chromoblastomycose, histoplasmose. **Pas l'ongle** | Liste I, **prescription initiale hospitalière annuelle** | 65 % |
-| **Fluconazole**, gélules 50 à 200 mg, suspension 10 et 40 mg/mL [11] | 50 à 400 mg selon le cas | Sans contrainte | Candidoses, dermatophyties, pityriasis versicolor ; ongle en dernier choix | Liste I | 65 % ; boîtes de 150 mg : 30 % (15 % à partir du 1er janvier 2027) |
+| **Fluconazole**, gélules 50 à 200 mg, suspension 10 et 40 mg/mL [11] | 50 à 400 mg selon le cas | Sans contrainte | Candidoses, dermatophyties, pityriasis versicolor ; ongle en dernier choix | Liste I | 65 % ; boîtes de 150 mg : 15 % au 1er janvier 2027 |
 | **Voriconazole** [24] | 400 mg 2 fois/j à J1, puis 200 mg 2 fois/j (40 kg ou plus) | 1 heure avant ou après un repas | Aspergillose, *Fusarium*, *Scedosporium* | Hospitalière | 65 % |
 | **Posaconazole** [25] | Comprimé : 300 mg 2 fois à J1, puis 300 mg/j | Comprimé : sans contrainte. Suspension : au repas | Chromoblastomycose, mycétome, fusariose, après échec | Hospitalière | Aucun taux affiché |
 | **Isavuconazole** [26] | 200 mg 3 fois/j 2 jours, puis 200 mg/j | Sans contrainte | Aspergillose ; mucormycose si l'amphotéricine B ne convient pas | Hospitalière | Aucun taux affiché |
@@ -279,19 +279,19 @@ Avis d'un centre spécialisé dans tous les cas. Les durées sont longues et les
 
 | Produit | Où, et quelle forme | Rythme et durée | Âge | Grossesse | Remboursement |
 | --- | --- | --- | --- | --- | --- |
-| **Terbinafine 1 %**, crème (existe aussi en gel et en solution) [18] | Dermatophytes ; *Candida* et *Malassezia* aussi | Interorteils, aine, peau : 1 fois/j, 1 semaine. **Plante : 2 fois/j, 2 semaines** | Prudence chez le nourrisson | À éviter par précaution | 30 % |
-| **Ciclopirox 1 %**, crème, solution, poudre [18] | Toutes mycoses, plis surinfectés | 2 fois/j, 21 jours en moyenne | Non précisé | À éviter par précaution | 30 % |
-| **Ciclopirox 1 ou 1,5 %**, shampooing [18] | Dermatite séborrhéique du cuir chevelu | 1 % : 1 à 2 fois/semaine. 1,5 % : 2 à 3 fois/semaine. 4 semaines | 1 % : adulte ; 1,5 % : dès 12 ans | Voir RCP | 30 % |
-| **Kétoconazole 2 %**, crème [38] | Peau, plis | 1 à 2 fois/j ; 2 à 4 semaines, pied 4 à 6 | **Adulte seulement** | **Utilisable** | 30 % |
-| **Kétoconazole 2 %**, gel moussant [38] | Dermatite séborrhéique ; pityriasis versicolor | 5 minutes, puis rincer | Dès 12 ans | **Utilisable** | 30 % |
-| **Éconazole 1 %** : crème, émulsion, solution, poudre [43] | Crème : plis **non macérés**. Émulsion : siège, muqueuses externes, visage, poils | 2 à 3 fois/j, 2 à 4 semaines | Émulsion : enfant compris | Pas au 1er trimestre, sauf nécessité | 30 % |
-| **Bifonazole, oxiconazole, fenticonazole, sertaconazole** [45] | Peau, plis | **1 fois/j**, 2 à 4 semaines | Pas d'âge fixé ; prudence chez le nourrisson | Bifonazole, oxiconazole : pas au 1er trimestre | 30 % |
-| **Isoconazole, tioconazole** [45] | Peau, plis | 2 fois/j, 2 à 4 semaines | Idem | Voir RCP | 30 % |
+| **Terbinafine 1 %**, crème (existe aussi en gel et en solution) [18] | Dermatophytes ; *Candida* et *Malassezia* aussi | Interorteils, aine, peau : 1 fois/j, 1 semaine. **Plante : 2 fois/j, 2 semaines** | Prudence chez le nourrisson | À éviter par précaution | 15 % au 1er janvier 2027 |
+| **Ciclopirox 1 %**, crème, solution, poudre [18] | Toutes mycoses, plis surinfectés | 2 fois/j, 21 jours en moyenne | Non précisé | À éviter par précaution | 15 % au 1er janvier 2027 |
+| **Ciclopirox 1 ou 1,5 %**, shampooing [18] | Dermatite séborrhéique du cuir chevelu | 1 % : 1 à 2 fois/semaine. 1,5 % : 2 à 3 fois/semaine. 4 semaines | 1 % : adulte ; 1,5 % : dès 12 ans | Voir RCP | 15 % au 1er janvier 2027 |
+| **Kétoconazole 2 %**, crème [38] | Peau, plis | 1 à 2 fois/j ; 2 à 4 semaines, pied 4 à 6 | **Adulte seulement** | **Utilisable** | 15 % au 1er janvier 2027 |
+| **Kétoconazole 2 %**, gel moussant [38] | Dermatite séborrhéique ; pityriasis versicolor | 5 minutes, puis rincer | Dès 12 ans | **Utilisable** | 15 % au 1er janvier 2027 |
+| **Éconazole 1 %** : crème, émulsion, solution, poudre [43] | Crème : plis **non macérés**. Émulsion : siège, muqueuses externes, visage, poils | 2 à 3 fois/j, 2 à 4 semaines | Émulsion : enfant compris | Pas au 1er trimestre, sauf nécessité | 15 % au 1er janvier 2027 |
+| **Bifonazole, oxiconazole, fenticonazole, sertaconazole** [45] | Peau, plis | **1 fois/j**, 2 à 4 semaines | Pas d'âge fixé ; prudence chez le nourrisson | Bifonazole, oxiconazole : pas au 1er trimestre | 15 % au 1er janvier 2027 |
+| **Isoconazole, tioconazole** [45] | Peau, plis | 2 fois/j, 2 à 4 semaines | Idem | Voir RCP | 15 % au 1er janvier 2027 |
 | **Nystatine**, suspension [19] | Bouche | 4 fois/j, à garder en bouche | Dès la naissance | Si nécessaire | 65 % |
 | **Amphotéricine B 10 %**, suspension [19] | Bouche | Adulte : 15 à 20 mL/j ; enfant : 1 mL pour 2 kg/j (flacon « nourrissons et enfants »). 2 ou 3 prises, 15 à 21 jours | Pas chez le nouveau-né (alcool benzylique) | Si nécessaire | 65 % |
 | **Miconazole**, gel buccal, comprimé gingival [8] | Bouche, perlèche (gel) | Gel 4 fois/j, 7 à 15 jours ; comprimé 1 fois/j, 7 à 14 jours | Gel : **dès 4 mois**. Comprimé : adulte immunodéprimé | Si nécessaire | 65 % |
 
-*Les produits à 30 % passent à 15 % le 1er janvier 2027 [54]. Le service médical rendu de la terbinafine et du kétoconazole locaux est modéré [6].*
+*Taux de 2027 : [54]. Le service médical rendu de la terbinafine et du kétoconazole locaux est modéré [6].*
 
 - **Miconazole sur la peau** : ne reste que la poudre (Daktarin 2 %) [6].
 - **Sulfure de sélénium** : aucun médicament cutané dans la base française [6]. Les shampooings cosmétiques n'ont pas été évalués dans les mycoses (voir [Pityriasis versicolor](/pathologies/pityriasis-versicolor#detaillee)).
@@ -314,7 +314,7 @@ Avis d'un centre spécialisé dans tous les cas. Les durées sont longues et les
 | **Ciclopirox 8 %**, hydrosoluble (Onytec) | 1 fois/j ; ongle sec pendant 6 heures | Mains 6 mois, pieds 9 à 12 mois | **Contre-indiqué avant 18 ans** |
 | **Bifonazole et urée 40 %** (Amycor Onychoset) | Bain, pommade, pansement de 24 heures ; gratter | 1 à 3 semaines, puis crème 4 à 8 semaines | Pas au 1er trimestre |
 
-*Doses et limites des RCP [39]. Remboursement : 30 % (15 % à partir du 1er janvier 2027) [6, 54].*
+*Doses et limites des RCP [39]. Remboursement : 15 % au 1er janvier 2027 [6, 54].*
 
 - **Couper, limer, meuler** avant tout vernis. Une lime d'ongle malade ne sert pas à un ongle sain [39].
 - **Diabète avec neuropathie** : le malade ne décolle pas lui-même un ongle [39].

@@ -372,7 +372,7 @@ Deux revues systématiques ont conclu à l'absence de preuve solide : séries no
 
 - **Place** : visage, plis, lésions prurigineuses, en relais du corticoïde. Preuve : cas isolés [2]. À Belgrade, 40 % des malades ont reçu un inhibiteur de la calcineurine, sans résultat séparé [16].
 - **Dose** (RCP, dermatite atopique) : 0,1 % à partir de 16 ans, 2 fois par jour, à réévaluer à 2 semaines ; 0,03 % de 2 à 15 ans, 2 fois par jour pendant 3 semaines au plus, puis 1 fois par jour [67].
-- **Statut** : **hors AMM** dans le PL. Le remboursement (15 %) est limité à la dermatite atopique sévère [67]. Ne pas l'associer aux UV [67].
+- **Statut** : **hors AMM** dans le PL. Le remboursement (5 % au 1er janvier 2027) est limité à la dermatite atopique sévère [67]. Ne pas l'associer aux UV [67].
 
 ### Photothérapie UVB à spectre étroit (TL01)
 
@@ -614,7 +614,7 @@ Les cas publiés de PLEVA pendant une grossesse sont rares. Des lésions du vagi
 
 - **Principe** : aucune indication remboursable ne cite le PL. Une prescription hors AMM porte la mention « non remboursable » (avis de rédaction, règle générale).
 - **ALD** : ni le PL ni le parapsoriasis ne figurent sur la liste des 30 affections. Une demande « hors liste » suppose un traitement prévu plus de 6 mois et particulièrement coûteux [108] : rarement le cas. Un mycosis fongoïde confirmé relève, lui, de la liste.
-- **Taux de 15 %** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible, comme la pommade au tacrolimus, ne sont plus pris en charge à 100 % au titre d'une ALD [109].
+- **Limite de l'ALD** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027), comme la pommade au tacrolimus, ne sont plus pris en charge à 100 % au titre d'une ALD [109].
 - **Photothérapie** : une entente préalable est demandée selon les textes de 2007 et 2011 [72, 73].
 
 ### Ce que le malade doit savoir

@@ -708,7 +708,7 @@ Il bloque l'enzyme produite par *PIK3CA*.
 
 ### Droits
 
-- **ALD** : la MLK ne figure pas sur la liste. Une demande d'**ALD hors liste** est possible pour une forme qui impose des soins prolongés et coûteux [1, 94]. Depuis le 1er octobre 2026, l'exonération ne couvre plus les médicaments remboursés à 15 % [94].
+- **ALD** : la MLK ne figure pas sur la liste. Une demande d'**ALD hors liste** est possible pour une forme qui impose des soins prolongés et coûteux [1, 94]. Depuis le 1er octobre 2026, l'exonération ne couvre plus les médicaments à service médical rendu faible (5 % au 1er janvier 2027) [94].
 - **Handicap** : dossier à la MDPH pour les formes invalidantes ; allocation d'éducation de l'enfant handicapé, prestation de compensation [1].
 - **Médicaments hors AMM** : l'ordonnance doit le mentionner. Le remboursement du sirolimus dans cette indication n'a pas été vérifié pour cette fiche.
 

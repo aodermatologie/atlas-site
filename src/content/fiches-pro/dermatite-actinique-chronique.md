@@ -338,7 +338,7 @@ Les traitements locaux suffisent chez un peu plus d'un patient sur deux (55 % à
 | Traitement | Schéma | Niveau de preuve | Statut en France |
 | --- | --- | --- | --- |
 | Dermocorticoïde fort (classe III) | 1 fois par jour jusqu'à blanchiment, puis espacer. Sur le visage, cure courte | Avis d'experts [2, 7] | Usage courant |
-| Tacrolimus 0,1 % pommade | 2 fois par jour, visage et cou d'abord, puis entretien espacé | Étude ouverte, 40 patients : guérison ou excellent résultat chez 62,5 %, amélioration chez 35 %, un arrêt pour prurit [43] | Hors AMM ; AMM et remboursement (15 %) dans la dermatite atopique [40] |
+| Tacrolimus 0,1 % pommade | 2 fois par jour, visage et cou d'abord, puis entretien espacé | Étude ouverte, 40 patients : guérison ou excellent résultat chez 62,5 %, amélioration chez 35 %, un arrêt pour prurit [43] | Hors AMM ; AMM et remboursement (5 % au 1er janvier 2027) dans la dermatite atopique [40] |
 | Émollients et nettoyants sans parfum | Tous les jours | Avis d'experts [7] | Sans objet |
 
 - Le résumé des caractéristiques du tacrolimus topique demande de limiter le soleil et d'éviter UVB et PUVA pendant le traitement [40].

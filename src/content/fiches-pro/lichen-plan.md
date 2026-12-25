@@ -502,7 +502,7 @@ Indiqué dans les plaques hypertrophiques qui résistent, après biopsie si la p
 - **Place** : visage, plis, sexe, relais d'un corticoïde. Moins efficace que le clobétasol sur la peau [61].
 - **Dose** : tacrolimus à 0,1 %, **2 fois par jour, 1 à 2 mois** sur la peau, **4 à 6 semaines** en bouche [1].
 - **En bouche** : 21 essais (965 malades) le montrent équivalent aux corticoïdes à court terme, avec plus de brûlures [65]. La revue Cochrane juge les preuves très faibles [66].
-- **Hors AMM** : l'indication est la dermatite atopique. Le RCP exclut les muqueuses, l'occlusion et l'association aux UV [67]. Protopic 0,1 % est remboursé à 15 % dans son indication [60].
+- **Hors AMM** : l'indication est la dermatite atopique. Le RCP exclut les muqueuses, l'occlusion et l'association aux UV [67]. Protopic 0,1 % est remboursé à 5 % au 1er janvier 2027 dans son indication [60].
 - **Prudence** : quelques carcinomes ont été décrits sur des lichens traités ainsi, sans preuve de lien [1]. Pas de traitement continu au long cours sur une muqueuse non surveillée.
 
 ### Ruxolitinib en crème à 1,5 %
@@ -683,7 +683,7 @@ Quand la peau guérit et que la bouche persiste, traiter la bouche pour elle-mê
 
 **Candidose** : 14 % des malades en font une sous corticoïde buccal. La prévention systématique ne change rien dans une étude de 315 dossiers [95] ; un petit essai montre l'inverse avec le miconazole : aucun cas contre 5 sur 15 [96]. **Avis de rédaction** : pas de prévention pour tous. Prévenir le malade, traiter dès que la bouche brûle à nouveau ; prévention chez le porteur de prothèse, le diabétique ou l'immunodéprimé. Le miconazole en gel buccal est contre-indiqué avec les antivitamines K [60]. Doses : voir **Candidoses cutanéo-muqueuses**.
 
-**Douleur** : lidocaïne en crème buccale à 2 % (Dynexan), 0,5 g, 4 fois par jour au plus, à distance des repas ; AMM, remboursée à 30 % [60]. Risque de morsure et de fausse route. Voir **Lésions buccales**.
+**Douleur** : lidocaïne en crème buccale à 2 % (Dynexan), 0,5 g, 4 fois par jour au plus, à distance des repas ; AMM, remboursée à 15 % au 1er janvier 2027 [60]. Risque de morsure et de fausse route. Voir **Lésions buccales**.
 
 ### Lichen génital
 

@@ -293,8 +293,8 @@ Le nettoyage à l'eau et au savon est la base du traitement, quelle que soit la 
 
 | Produit | Rang | Schéma | AMM et remboursement (22/12/2026) |
 |---|---|---|---|
-| **Mupirocine 2 % pommade** (Mupiderm et génériques) | **1re intention** [2] | **2 à 3 fois par jour, 5 jours** [2]. GPIP : 3 fois par jour, 7 jours [8] | AMM dans l'impétigo, adulte et enfant : 2 à 3 fois par jour, 5 à 10 jours. Remboursée à 30 % [55] |
-| **Acide fusidique 2 %** (crème générique, Fucidine pommade) | 2e intention [2, 8] | GPIP : 3 fois par jour, 7 jours [8] | AMM dans l'impétigo : 1 à 2 fois par jour, une semaine. Génériques en crème remboursés à 30 % [56] ; Fucidine pommade non remboursée [56, 57] |
+| **Mupirocine 2 % pommade** (Mupiderm et génériques) | **1re intention** [2] | **2 à 3 fois par jour, 5 jours** [2]. GPIP : 3 fois par jour, 7 jours [8] | AMM dans l'impétigo, adulte et enfant : 2 à 3 fois par jour, 5 à 10 jours. Remboursée à 15 % au 1er janvier 2027 [55] |
+| **Acide fusidique 2 %** (crème générique, Fucidine pommade) | 2e intention [2, 8] | GPIP : 3 fois par jour, 7 jours [8] | AMM dans l'impétigo : 1 à 2 fois par jour, une semaine. Génériques en crème remboursés à 15 % au 1er janvier 2027 [56] ; Fucidine pommade non remboursée [56, 57] |
 | **Ozénoxacine 1 % crème** (Dubine, Ozanex) | Hors stratégie française | Essais : 2 fois par jour, 5 jours, dès 2 mois [58] | **Pas disponible en France** : absente de la base publique [53]. Autorisée dans 12 pays européens en 2020, dont la Belgique, l'Espagne, l'Italie et l'Allemagne [59] |
 | **Rétapamuline** (Altargo) | Aucun | | Retirée du marché européen le 25 février 2019, pour raison commerciale [60] |
 

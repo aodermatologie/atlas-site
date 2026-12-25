@@ -497,7 +497,7 @@ La transmission est dominante : un parent porteur transmet le variant à un enfa
 
 ### Remboursement et affection de longue durée (ALD)
 
-- **Efudix** : 65 % [69]. **Effederm** : 30 % sur la base publique, mais service médical rendu insuffisant dans les troubles de la kératinisation [74]. **Soriatane** : 65 % [83]. **Solaraze** : non remboursé [78].
+- **Efudix** : 65 % [69]. **Effederm** : 15 % au 1er janvier 2027, mais service médical rendu insuffisant dans les troubles de la kératinisation [74]. **Soriatane** : 65 % [83]. **Solaraze** : non remboursé [78].
 - **Un usage hors AMM n'est en principe pas pris en charge** : prévenir le patient avant la délivrance (avis de rédaction).
 - **ALD** : la porokératose ne figure pas sur la liste des ALD 30 [95]. L'ALD hors liste demande un traitement prolongé et coûteux, ainsi que des soins ou actes répétés [95] : une DSAP ne remplit pas ces conditions. Une forme étendue sous acitrétine peut se discuter (avis de rédaction).
 

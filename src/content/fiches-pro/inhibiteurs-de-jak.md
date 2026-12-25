@@ -86,7 +86,7 @@ Une cytokine se fixe sur son récepteur ; deux JAK accolées à ce récepteur ac
 | **Dermatite atopique** | Abrocitinib | Dès 12 ans (25 kg et plus), modérée à sévère [16] | 65 %, mêmes conditions que l'upadacitinib [28, 35] |
 | **Dermatite atopique** | Ruxolitinib crème | Adulte, forme modérée, si dermocorticoïdes et inhibiteurs de la calcineurine ne conviennent pas ; 20 % de la surface au plus [2] | Avis HAS favorable le 18 novembre 2026 [36] ; non remboursé au 11 décembre 2026 [37] |
 | **[Pelade](/pathologies/alopecie-areata#detaillee) sévère** | Baricitinib | Dès 12 ans et 30 kg [15] | 65 % chez l'adulte ; **non remboursé chez l'adolescent** [32] |
-| **Pelade sévère** | Ritlécitinib | Dès 12 ans [17] | 30 % [28] |
+| **Pelade sévère** | Ritlécitinib | Dès 12 ans [17] | 15 % au 1er janvier 2027 [28] |
 | **Pelade sévère** | Upadacitinib | Dès 12 ans et 30 kg [14] | Non remboursé au 5 novembre 2026 [31] |
 | **[Vitiligo](/pathologies/vitiligo#detaillee) non segmentaire** | Ruxolitinib crème | Dès 12 ans, avec atteinte du visage ; 10 % de la surface au plus [2] | 65 % [28] |
 | **Vitiligo non segmentaire** | Upadacitinib | Dès 12 ans, si un traitement général est nécessaire [14] | Non remboursé au 5 novembre 2026 [31] |

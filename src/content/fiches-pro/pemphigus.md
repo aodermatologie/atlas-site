@@ -892,7 +892,7 @@ Un pemphigus sous anti-PD-1 est rare et grave : la mortalité était plus élev�
 ### Droits
 
 - **ALD** : le pemphigus peut être reconnu comme affection **hors liste**, pour la maladie et ses complications [1].
-- **Exception depuis le 1er octobre 2026** : un médicament remboursé à 15 % n'est plus pris en charge à 100 % au titre d'une ALD [110]. Vérifier le taux des bains de bouche et des émollients prescrits.
+- **Exception depuis le 1er octobre 2026** : un médicament à service médical rendu faible (5 % au 1er janvier 2027) n'est plus pris en charge à 100 % au titre d'une ALD [110]. Vérifier le taux des bains de bouche et des émollients prescrits.
 - **Séquelles** : maison départementale des personnes handicapées [1].
 
 ### À expliquer

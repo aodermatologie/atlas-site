@@ -17,7 +17,7 @@ misAJour: 2026-12-16
 - Diagnostic : zinc plasmatique prélevé le matin à jeun, dans un tube sans oligoéléments, interprété avec la CRP et l'albumine ; phosphatases alcalines (PAL) basses en appoint ; une zincémie normale n'exclut pas le diagnostic [5-7].
 - Le test thérapeutique est un argument fort : l'amélioration commence en quelques jours, avant la normalisation de la zincémie [5, 9].
 - Histologie : pâleur et ballonisation des kératinocytes de l'épiderme supérieur, nécrose, parakératose, aspect psoriasiforme si chronique ; ces signes sont communs à toutes les dermatoses carentielles [5, 10].
-- Traitement : AE héréditaire, zinc élément 3 mg/kg/j à vie, ajusté à la zincémie ; carence acquise, 0,5 à 1 mg/kg/j pendant 3 à 4 mois avec traitement de la cause [6]. En France, le gluconate de zinc (Rubozinc 15 mg) a l'AMM dans l'AE et est remboursé à 30 % [11].
+- Traitement : AE héréditaire, zinc élément 3 mg/kg/j à vie, ajusté à la zincémie ; carence acquise, 0,5 à 1 mg/kg/j pendant 3 à 4 mois avec traitement de la cause [6]. En France, le gluconate de zinc (Rubozinc 15 mg) a l'AMM dans l'AE et est remboursé à 15 % au 1er janvier 2027 [11].
 - Surveillance sous zinc : zincémie, PAL, cuivre et NFS tous les 3 à 6 mois ; un apport prolongé excessif provoque une carence en cuivre (anémie, neutropénie, myéloneuropathie) [5, 12, 13].
 - Éruption « AE-like » à zinc normal ou résistante au zinc : penser aux autres dermatoses carentielles (biotine, acides gras essentiels, acides aminés au cours des aciduries organiques et aminoacidopathies sous régime, mucoviscidose, pellagre, glucagonome) [5, 7, 10].
 - Conseil génétique : risque de 25 % pour chaque grossesse d'un couple ayant un enfant atteint ; les poussées d'AE sont caractéristiques de la grossesse, où le zinc doit être poursuivi [1, 11, 14].
@@ -324,7 +324,7 @@ La supplémentation en zinc est le traitement de toutes les formes ; la dose et 
 
 | Spécialité | Composition | Indications et posologie de l'AMM | Statut | Réf. |
 | --- | --- | --- | --- | --- |
-| RUBOZINC 15 mg, gélule (Labcatal) | 15 mg de zinc élément (gluconate) | Acné inflammatoire mineure et moyenne ; AE : 1 gélule/j au moins jusqu'à la puberté, 2 gélules/j à la puberté, retour possible à 1 gélule/j après la croissance sous contrôle de la zincémie | AMM nationale du 11/04/1988 ; remboursé à 30 % | [11] |
+| RUBOZINC 15 mg, gélule (Labcatal) | 15 mg de zinc élément (gluconate) | Acné inflammatoire mineure et moyenne ; AE : 1 gélule/j au moins jusqu'à la puberté, 2 gélules/j à la puberté, retour possible à 1 gélule/j après la croissance sous contrôle de la zincémie | AMM nationale du 11/04/1988 ; remboursé à 15 % au 1er janvier 2027 | [11] |
 | ZINC INJECTABLE 1 mg/ml (Aguettant) | 1 mg de zinc élément par mL (gluconate), flacon de 10 mL | Nutrition parentérale prolongée et situations à risque de carence (dénutrition, hypercatabolisme, fistules, diarrhées chroniques) ; adulte 2,5 à 5 mg/j ; prématuré 0,40 à 0,50 mg/kg/j ; moins de 3 mois 0,25 mg/kg/j ; 3 à 12 mois 0,1 mg/kg/j ; plus de 12 mois 0,05 mg/kg/j (maximum 5 mg/j) ; perfusion lente après dilution | AMM du 07/08/1986 ; non remboursable | [47] |
 
 La posologie de l'AMM de Rubozinc dans l'AE (15 mg/j jusqu'à la puberté) est fixe. Elle diffère de la dose pondérale recommandée par l'ESPEN (3 mg/kg/j), qui la dépasse dès 5 kg [6, 11].

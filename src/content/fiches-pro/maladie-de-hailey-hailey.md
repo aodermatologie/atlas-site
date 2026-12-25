@@ -529,7 +529,7 @@ Une personne atteinte transmet le variant une fois sur deux, à une fille comme 
 - **Travail** : éviter la chaleur, les tenues occlusives, la station debout prolongée avec frottement. Le médecin du travail peut aménager le poste ; la reconnaissance de la qualité de travailleur handicapé aide à le garder.
 - **ALD** : la maladie ne figure pas sur la liste des 30 affections. Une forme sévère peut relever d'une **ALD « hors liste » (ALD 31)**, sur protocole de soins du médecin traitant [81].
 
-> [!PRECAUTION] **Remboursement.** La plupart des traitements cités sont prescrits hors AMM : leur prise en charge n'est pas acquise, même en ALD. En parler avant de prescrire, surtout pour les traitements ciblés, la toxine et les préparations magistrales. Depuis le **1er octobre 2026**, les médicaments à service médical rendu faible, remboursés à 15 %, **ne sont plus pris en charge à 100 % au titre d'une ALD** [82] ; le tacrolimus en pommade est dans ce cas [53].
+> [!PRECAUTION] **Remboursement.** La plupart des traitements cités sont prescrits hors AMM : leur prise en charge n'est pas acquise, même en ALD. En parler avant de prescrire, surtout pour les traitements ciblés, la toxine et les préparations magistrales. Depuis le **1er octobre 2026**, les médicaments à service médical rendu faible, remboursés à 5 % au 1er janvier 2027, **ne sont plus pris en charge à 100 % au titre d'une ALD** [82] ; le tacrolimus en pommade est dans ce cas [53].
 
 ### Centres et association
 

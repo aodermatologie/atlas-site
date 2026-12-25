@@ -39,7 +39,7 @@ misAJour: 2026-12-25
 - **Nouveau-né en bonne santé** : pas d'émollient systématique (OMS) [6]. Les essais de prévention de la dermatite atopique se contredisent, et le risque d'infection cutanée augmente probablement [7].
 - **Nourrisson** : ni parfum, ni protéine alimentaire, ni urée, ni propylène glycol, ni huile essentielle, ni borax [3, 8, 9, 10]. **Acide salicylique contre-indiqué avant 2 ans** [11].
 - **Urée** : au-dessous de 10 %, elle hydrate ; à 10 % et plus, elle décape. Elle brûle sur une peau rouge, fissurée ou dans un pli [11].
-- **En France** : Dexeryl n'est plus un médicament depuis 2019 [12]. Ses génériques (glycérol, vaseline, paraffine) sont remboursés à 15 %, **5 % à partir du 1er janvier 2027**, à 3,53 € les 250 g [4]. Ils ne sont plus pris en charge à 100 % en affection de longue durée [13].
+- **En France** : Dexeryl n'est plus un médicament depuis 2019 [12]. Ses génériques (glycérol, vaseline, paraffine) sont remboursés à **5 % au 1er janvier 2027** ; le tube de 250 g coûte 3,53 € [4]. Ils ne sont plus pris en charge à 100 % en affection de longue durée [13].
 - **Feu** : un tissu imprégné d'émollient s'enflamme vite, avec ou sans paraffine. Ni cigarette ni flamme [14].
 - **Eczéma qui s'aggrave sous émollient** : penser à une allergie de contact (parfum, conservateur, lanoline) et tester.
 
@@ -65,7 +65,7 @@ misAJour: 2026-12-25
 
 | Statut | Ce qui est évalué | Prix | Prise en charge | Exemple |
 | --- | --- | --- | --- | --- |
-| **Médicament** | Autorisation de mise sur le marché, indications, notice, pharmacovigilance | Fixé : 3,53 € les 250 g [4] | 15 % [4], 5 % au 1er janvier 2027 | Crème glycérol 15 %, vaseline 8 %, paraffine 2 % |
+| **Médicament** | Autorisation de mise sur le marché, indications, notice, pharmacovigilance | Fixé : 3,53 € les 250 g [4] | 5 % au 1er janvier 2027 | Crème glycérol 15 %, vaseline 8 %, paraffine 2 % |
 | **Dispositif médical** | Marquage CE ; la HAS n'évalue que si le fabricant demande le remboursement | Libre, sauf produit inscrit | Seulement si inscrit sur la liste des produits et prestations | Une crème inscrite, évaluée par la HAS en 2021 [16] |
 | **Cosmétique** | Sécurité, étiquetage. Définition : nettoyer, protéger, garder la peau en bon état, pas soigner [17] | Libre | Aucune | Presque tous les « baumes » et « laits » de pharmacie |
 | **Préparation magistrale** | Rien d'autre que la prescription et la qualité de fabrication | Selon le pharmacien | Sous conditions (voir plus bas) | Cérat, cold cream, urée à 10 ou 20 % |
@@ -301,7 +301,7 @@ misAJour: 2026-12-25
 - **Rythme** : une à deux fois par jour au début, puis espacer dès que la peau s'amincit [11].
 - **Psoriasis** : surface limitée, et jamais avec le calcipotriol, que l'acide salicylique inactive. Voir [Psoriasis](/pathologies/psoriasis#detaillee).
 - **Avant une photothérapie** : pas d'acide salicylique, qui filtre les ultraviolets (avis de rédaction).
-- **Ongles** : une pommade à 40 % d'urée avec bifonazole est un médicament remboursé à 30 % [4], 15 % au 1er janvier 2027. Voir [Onychomycoses](/pathologies/onychomycoses#detaillee).
+- **Ongles** : une pommade à 40 % d'urée avec bifonazole est un médicament remboursé à 15 % au 1er janvier 2027. Voir [Onychomycoses](/pathologies/onychomycoses#detaillee).
 - **Verrues, cors** : produits à 11 à 50 % d'acide salicylique, en automédication, sur la lésion seule. Voir [Verrues](/pathologies/verrues#detaillee).
 
 > [!ALERTE] **Intoxication par l'acide salicylique.** Vomissements, bourdonnements d'oreille, vertiges, respiration rapide, somnolence ou confusion chez un patient traité : laver la peau, arrêter, appeler le 15 ou un centre antipoison. Le cuir chevelu d'un nourrisson suffit [49]. Aucune surface ni aucune teneur ne rassure à elle seule. **Acide lactique** : agitation, secousses musculaires, marche difficile, même conduite. Cas détaillés dans [Ichtyoses héréditaires](/pathologies/ichtyoses-hereditaires#detaillee).
@@ -319,13 +319,13 @@ misAJour: 2026-12-25
 ## Prise en charge en France | État au 25 décembre 2026
 
 > [!RESUME]
-> Une seule formule de médicament est remboursée comme émollient : glycérol 15 %, vaseline 8 %, paraffine liquide 2 %, à 15 % (5 % à partir du 1er janvier 2027), dans la dermatite atopique et l'ichtyose [4]. Les préparations magistrales le sont sous conditions. Les cosmétiques ne le sont pas.
+> Une seule formule de médicament est remboursée comme émollient : glycérol 15 %, vaseline 8 %, paraffine liquide 2 %, à 5 % au 1er janvier 2027, dans la dermatite atopique et l'ichtyose [4]. Les préparations magistrales le sont sous conditions. Les cosmétiques ne le sont pas.
 
 ### Ce qui est remboursé, ce qui ne l'est pas
 
 | Produit | Indication prise en charge | Taux et prix | À savoir |
 | --- | --- | --- | --- |
-| **Crème glycérol, vaseline, paraffine** (10 génériques) | AMM : sécheresse de « certaines dermatoses », dont dermatite atopique, états ichtyosiques, psoriasis ; petites brûlures superficielles. Service médical rendu faible dans les deux premières, **insuffisant** dans le psoriasis et les brûlures [4] | 15 % (5 % à partir du 1er janvier 2027) ; tube de 250 g à 3,53 €, honoraire compris [4] | Sans ordonnance obligatoire, mais remboursée seulement si prescrite |
+| **Crème glycérol, vaseline, paraffine** (10 génériques) | AMM : sécheresse de « certaines dermatoses », dont dermatite atopique, états ichtyosiques, psoriasis ; petites brûlures superficielles. Service médical rendu faible dans les deux premières, **insuffisant** dans le psoriasis et les brûlures [4] | 5 % au 1er janvier 2027 ; tube de 250 g à 3,53 €, honoraire compris [4] | Sans ordonnance obligatoire, mais remboursée seulement si prescrite |
 | **Dexeryl** | Aucune | Non remboursé | Tube de 250 g déremboursé le 20 juillet 2016, médicament arrêté le 11 mars 2019 ; la marque désigne aujourd'hui un dispositif médical, sans code de remboursement sur sa fiche Vidal [12] |
 | **Crème inscrite comme dispositif** (Atopiclair, 100 ml) | Dermatite atopique légère à modérée, dès 6 mois [16] | Tarif à vérifier | Avis de la HAS de juillet 2021, valable 5 ans : **demander au pharmacien si l'inscription est toujours en cours** |
 | **Vaseline officinale** | AMM : irritation et sécheresse, 7 jours au plus [4] | Non remboursée | Pas sur une lésion ulcérée, suintante ou infectée [4] |
@@ -334,11 +334,11 @@ misAJour: 2026-12-25
 | **Cosmétique** | Aucune | Non remboursé | — |
 
 - **Affection de longue durée** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible ne sont plus pris à 100 % [13]. C'est le cas de cette crème.
-- **Le calcul à faire avec l'adulte** : 15 % de 3,53 € font 0,53 € (5 % en 2027 : 0,18 €). La franchise est de 1 € par boîte [54]. Sans complémentaire, il ne touche donc rien. En sont exonérés, entre autres, les moins de 18 ans [54].
+- **Le calcul à faire avec l'adulte** : 5 % de 3,53 € font 0,18 €. La franchise est de 1 € par boîte [54]. Sans complémentaire, il ne touche donc rien. En sont exonérés, entre autres, les moins de 18 ans [54].
 - **Coût mensuel d'un adulte** à 250 g par semaine : 4 à 5 tubes, soit 14 à 18 € avant remboursement (calcul).
 - **Cancer du sein** : la loi du 5 février 2025 prévoit un forfait pour les crèmes hydratantes pendant la chimiothérapie ou la radiothérapie. Le projet publié en novembre 2026 le fixe à 125 € par an, sur prescription de l'oncologue ou du radiothérapeute. **Il n'est pas encore applicable** [55].
 
-- **Janvier 2027** : un arrêté du 18 décembre 2026 fait passer de 15 à 5 % le remboursement des médicaments à service médical rendu faible, et de 60 à 50 % celui des dispositifs médicaux ([Pharmactu, 19 décembre 2026](https://pharmactu.fr/articles/taux-remboursement-1er-janvier-2027-arrete-publie-15-5-pourcent)).
+- **Taux au 1er janvier 2027** : 5 % pour les médicaments à service médical rendu faible, 50 % pour les dispositifs médicaux, par arrêté du 18 décembre 2026 ([Pharmactu, 19 décembre 2026](https://pharmactu.fr/articles/taux-remboursement-1er-janvier-2027-arrete-publie-15-5-pourcent)).
 
 ### Préparation magistrale : quand et comment l'écrire
 

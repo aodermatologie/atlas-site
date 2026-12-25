@@ -292,7 +292,7 @@ Aucun traitement local n'a été évalué dans un essai randomisé positif. Les 
 
 | Traitement | Données dans la dermatose cendrée | Niveau de preuve | Statut en France |
 | --- | --- | --- | --- |
-| **Tacrolimus 0,1 %**, deux fois par jour | Deux patients améliorés en monothérapie [9]. Échec dans un autre cas [23] | Cas isolés ; retenu par le consensus de 2026 [4] | Hors AMM (dermatite atopique). Taux de 15 % ; prescription réservée aux dermatologues, allergologues et pédiatres [39] |
+| **Tacrolimus 0,1 %**, deux fois par jour | Deux patients améliorés en monothérapie [9]. Échec dans un autre cas [23] | Cas isolés ; retenu par le consensus de 2026 [4] | Hors AMM (dermatite atopique). Taux de 5 % au 1er janvier 2027 ; prescription réservée aux dermatologues, allergologues et pédiatres [39] |
 | **Dermocorticoïde** | Efface le liseré chez un patient, pas la pigmentation [17]. Avec l'hydroquinone, 5 patients améliorés sur 26 [23] | Petites séries ; retenu par le consensus de 2026 [4] | Utilisable en cure courte |
 | **Dépigmentants** (hydroquinone, rétinoïde, association de type Kligman) | Résultats inconstants ; association seule sans effet mesurable dans le bras témoin de l'essai laser [14] | Cas isolés ; non listés pour cette maladie en 2026 [4] | Voir la fiche « Ochronoses » : l'hydroquinone prolongée peut elle-même donner une pigmentation gris-bleu |
 | **Inhibiteur de JAK topique** | Retenu en 2026 pour le lichen plan pigmentogène, non pour l'erythema dyschromicum perstans [4] | Insuffisant | Hors AMM : la crème au ruxolitinib (Opzelura) est évaluée et remboursée dans le vitiligo [39] |

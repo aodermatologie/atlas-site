@@ -217,7 +217,7 @@ Aucun topique n'a été évalué par un essai dans la forme granulomateuse. Les 
 | Produit | Preuve | Emploi et statut en France (décembre 2026) |
 | --- | --- | --- |
 | **Ivermectine 1 %** (Soolantra) | Essais randomisés. Supérieure au métronidazole dans une méta-analyse en réseau de 32 essais : 4,2 lésions de moins en moyenne [7] | 1 application par jour, jusqu'à 4 mois ; arrêt si aucun effet à 3 mois. AMM : lésions papulopustuleuses de la rosacée de l'adulte. Non remboursée [8] |
-| **Métronidazole 0,75 %** (Rozex) | Essais randomisés, certitude modérée [37]. Un cas granulomateux amélioré en 10 semaines [26] | 2 applications par jour, 3 à 4 mois. AMM : rosacée. Remboursé à 30 % (gel) [8] |
+| **Métronidazole 0,75 %** (Rozex) | Essais randomisés, certitude modérée [37]. Un cas granulomateux amélioré en 10 semaines [26] | 2 applications par jour, 3 à 4 mois. AMM : rosacée. Remboursé à 15 % au 1er janvier 2027 (gel) [8] |
 | **Acide azélaïque 15 %** (Finacea) | Essais randomisés, certitude élevée [37] | 2 applications par jour. AMM : rosacée papulopustuleuse. Non remboursé [8] |
 | **Tacrolimus, pimécrolimus** | Études ouvertes et cas ; peuvent aussi **induire** une rosacée granulomateuse [18] | Hors AMM. À éviter en première intention |
 

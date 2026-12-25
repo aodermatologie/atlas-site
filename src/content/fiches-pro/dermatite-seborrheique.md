@@ -273,7 +273,7 @@ Les antifongiques locaux sont le socle du traitement. Un anti-inflammatoire s'aj
 - **Attaque** : efficacité proche de celle des corticoïdes, avec plus de réactions locales, surtout une brûlure [44].
 - **Entretien du visage** : essai français en double aveugle, 114 patients blanchis par 7 jours de désonide, puis deux applications par semaine pendant 24 semaines. Rechutes : 12 sur 57 sous **tacrolimus à 0,1 %** contre 23 sur 57 sous ciclopirox à 1 %. Le risque de rechute est divisé par deux (rapport de risques 0,44 ; IC à 95 % : 0,22 à 0,89) [14]. L'effectif prévu n'a pas été atteint.
 - **Position du consensus européen** : option de première ligne en attaque comme en entretien, surtout au visage et aux paupières [11].
-- **En France** : tacrolimus pommade remboursé à 15 %, dans la seule dermatite atopique sévère. Le pimécrolimus ne figure pas dans la base publique des médicaments [17].
+- **En France** : tacrolimus pommade remboursé à 5 % au 1er janvier 2027, dans la seule dermatite atopique sévère. Le pimécrolimus ne figure pas dans la base publique des médicaments [17].
 
 ### Lithium topique
 
@@ -323,18 +323,18 @@ Données de la base publique des médicaments (résumés des caractéristiques m
 
 | Spécialité | Indication dans la DS | Remboursement et prix |
 | --- | --- | --- |
-| **Kétoconazole à 2 %, gel en sachets** (Kétoderm et génériques) | Oui, dès 12 ans : peau et cuir chevelu [41] | 30 % ; 4,40 à 5,05 € les 8 sachets |
-| **Kétoconazole à 2 %, crème** | Non [41] | 30 % dans ses indications ; 2,21 à 2,64 € les 15 g |
-| **Ciclopirox olamine à 1,5 %, shampooing** (génériques) | Oui, dès 12 ans : cuir chevelu [42] | 30 % ; 5,13 € les 100 ml. Sebiprox n'est plus commercialisé |
-| **Ciclopirox à 1 %, shampooing** (Mycoster 10 mg/g) | Oui : cuir chevelu [42] | 30 % ; 4,88 € les 60 ml |
-| **Ciclopirox olamine à 1 %, crème** (Mycoster) | Oui : forme légère à modérée du visage [42] | 30 % ; 2,50 à 2,72 € les 30 g |
-| **Gluconate de lithium à 8 %, gel** (Lithioderm) | Oui : visage de l'adulte immunocompétent [46] | 30 % ; 8,20 € les 30 g ; commercialisé |
+| **Kétoconazole à 2 %, gel en sachets** (Kétoderm et génériques) | Oui, dès 12 ans : peau et cuir chevelu [41] | 15 % au 1er janvier 2027 ; 4,40 à 5,05 € les 8 sachets |
+| **Kétoconazole à 2 %, crème** | Non [41] | 15 % au 1er janvier 2027 dans ses indications ; 2,21 à 2,64 € les 15 g |
+| **Ciclopirox olamine à 1,5 %, shampooing** (génériques) | Oui, dès 12 ans : cuir chevelu [42] | 15 % au 1er janvier 2027 ; 5,13 € les 100 ml. Sebiprox n'est plus commercialisé |
+| **Ciclopirox à 1 %, shampooing** (Mycoster 10 mg/g) | Oui : cuir chevelu [42] | 15 % au 1er janvier 2027 ; 4,88 € les 60 ml |
+| **Ciclopirox olamine à 1 %, crème** (Mycoster) | Oui : forme légère à modérée du visage [42] | 15 % au 1er janvier 2027 ; 2,50 à 2,72 € les 30 g |
+| **Gluconate de lithium à 8 %, gel** (Lithioderm) | Oui : visage de l'adulte immunocompétent [46] | 15 % au 1er janvier 2027 ; 8,20 € les 30 g ; commercialisé |
 | **Hydrocortisone à 1 %, crème** (Corazed), classe I | Oui : visage [12] | Non remboursée |
 | **Désonide à 0,05 %** (Tridésonit) et **butyrate d'hydrocortisone** (Locoid), classe II | Oui, sauf le visage [12] | 65 % |
 | **Désonide à 0,1 %** (Locatop), **fluticasone** (Flixovate), **bétaméthasone et acide salicylique, lotion** (Diprosalic), classe III | Oui, sauf le visage [12] | 65 % |
 | **Valérate de bétaméthasone, émulsion** (Betneval lotion), classe III | Oui : cuir chevelu [12] | 65 % |
 | **Clobétasol, shampooing**, classe IV | Non : psoriasis du cuir chevelu [12] | 65 % dans son indication |
-| **Tacrolimus, pommade** (Protopic, Takrozem) | Non : dermatite atopique | 15 %, dermatite atopique sévère |
+| **Tacrolimus, pommade** (Protopic, Takrozem) | Non : dermatite atopique | 5 % au 1er janvier 2027, dermatite atopique sévère |
 | **Pimécrolimus, roflumilast topique** | Absents de la base | Non disponibles |
 
 Le service médical rendu est modéré pour le kétoconazole gel (2015), le ciclopirox (2017 et 2019) et le lithium (2016) [17]. Une prescription hors AMM doit être signalée sur l'ordonnance et expliquée au patient.

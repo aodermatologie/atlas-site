@@ -332,7 +332,7 @@ Un essai européen (105 malades) a comparé les deux : l'ongle malade était ent
 
 | Vernis | Application | Durée | Statut |
 | --- | --- | --- | --- |
-| **Amorolfine 5 %** (Locéryl et génériques) | 1 à 2 fois par semaine, après limage et dissolvant [8] | 6 mois aux mains, 9 mois aux pieds [8] | **AMM**, adulte, sans atteinte de la matrice ; sans ordonnance. 30 % si prescrit ; versions « Conseil » et Locérylpro non remboursées [8, 60, 66] |
+| **Amorolfine 5 %** (Locéryl et génériques) | 1 à 2 fois par semaine, après limage et dissolvant [8] | 6 mois aux mains, 9 mois aux pieds [8] | **AMM**, adulte, sans atteinte de la matrice ; sans ordonnance. 15 % au 1er janvier 2027 si prescrit ; versions « Conseil » et Locérylpro non remboursées [8, 60, 66] |
 | **Ciclopirox 8 %, vernis filmogène** (Mycoster 8 % et génériques) | 1 fois/j, le soir ; dissolvant une fois par semaine [59] | 3 mois aux mains, 6 mois aux pieds, **sans dépasser 6 mois** [59] | **AMM**, adulte, sans atteinte de la matrice ; 30 % [59] |
 | **Ciclopirox 8 %, solution hydro-alcoolique au chitosane** (Onytec) | 1 fois/j, au coucher, sur l'ongle et 5 mm de peau ; ne pas mouiller pendant 6 heures ; ni lime ni dissolvant [9] | 6 mois aux mains, 9 à 12 mois aux pieds [9] | **AMM**, formes légères à modérées, sans matrice ; contre-indiqué avant 18 ans ; 30 % [9] |
 

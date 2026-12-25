@@ -255,10 +255,10 @@ Aucun traitement n'est nécessaire sans gêne [1, 5]. Quand elle fait mal, on tr
 
 | Produit | Posologie du RCP | Statut | Remboursement |
 | --- | --- | --- | --- |
-| **Lidocaïne 2 %, crème buccale** (Dynexan) | Plus de 6 ans : 0,5 g sur la zone, 4 fois par jour au plus. Réévaluer après 5 jours | **Dans l'AMM** : lésions douloureuses de la bouche, courte durée [47] | 30 % |
+| **Lidocaïne 2 %, crème buccale** (Dynexan) | Plus de 6 ans : 0,5 g sur la zone, 4 fois par jour au plus. Réévaluer après 5 jours | **Dans l'AMM** : lésions douloureuses de la bouche, courte durée [47] | 15 % au 1er janvier 2027 |
 | **Lidocaïne 2 %, gel oral** (Xylocaïne visqueuse) | **Adulte seulement** : 10 à 15 ml au moment de la douleur, 3 prises par jour au plus | **Dans l'AMM** : douleur buccale [47] | 65 % |
 | **Bétaméthasone 0,1 mg, comprimé à sucer** (Buccobet) | À partir de 6 ans : 5 à 10 comprimés par jour, à laisser fondre. Réévaluer après 10 jours | **Dans l'AMM** : inflammation de la muqueuse buccale [47] | Non remboursé |
-| **Tacrolimus 0,1 %, pommade** (Protopic) | Pas de schéma validé en bouche | **Hors AMM** ; le RCP exclut les muqueuses [47] | 15 %, dans la seule dermatite atopique sévère |
+| **Tacrolimus 0,1 %, pommade** (Protopic) | Pas de schéma validé en bouche | **Hors AMM** ; le RCP exclut les muqueuses [47] | 5 % au 1er janvier 2027, dans la seule dermatite atopique sévère |
 
 Taux lus dans la base publique des médicaments, mise à jour du 30 novembre 2026 [47].
 

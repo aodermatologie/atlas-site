@@ -361,11 +361,11 @@ Deux produits d'action complémentaire font mieux que chacun seul [4]. C'est aus
 
 | Molécule (exemples) | Mode d'emploi selon le RCP [53] | Preuve et place | Remboursement [60] |
 | --- | --- | --- | --- |
-| **Adapalène 0,1 %** (Differine, génériques) | Un petit pois, 1 fois par jour, le soir | Rétinoïde préféré en Europe : le mieux toléré [8] | 30 % |
+| **Adapalène 0,1 %** (Differine, génériques) | Un petit pois, 1 fois par jour, le soir | Rétinoïde préféré en Europe : le mieux toléré [8] | 15 % au 1er janvier 2027 |
 | **Trétinoïne 0,05 %** (Effederm, Ketrel) | Le soir ; 1 jour sur 2 si irritation. Effederm : contre-indiqué si allergie à l'arachide ou au soja | Alternative (SFD) [4]. La forme à 0,025 % seule n'est plus vendue [60] | Effederm 30 % ; Ketrel non |
 | **Isotrétinoïne 0,05 %** (Roaccutane gel) | 1 à 2 fois par jour | Même classe | Non |
 | **Trifarotène** (Aklief) | Le soir : 1 pression pour le visage, 2 pour le haut du tronc, 1 de plus pour le bas du dos | Étudié sur le visage **et le tronc**. Aucune comparaison directe avec les autres rétinoïdes [8] | Non |
-| **Peroxyde de benzoyle** 2,5, 5 ou 10 % (Cutacnyl) | 1 à 2 fois par jour ; tous les 2 à 3 jours en entretien | Aucune concentration n'a fait mieux qu'une autre [4] : commencer bas. Pas de résistance [61] | 30 %, **radiation demandée par le laboratoire** [62] |
+| **Peroxyde de benzoyle** 2,5, 5 ou 10 % (Cutacnyl) | 1 à 2 fois par jour ; tous les 2 à 3 jours en entretien | Aucune concentration n'a fait mieux qu'une autre [4] : commencer bas. Pas de résistance [61] | 15 % au 1er janvier 2027, **radiation demandée par le laboratoire** [62] |
 | **Peroxyde de benzoyle 5 %, à rincer** (Curaspot) | 1 à 2 fois par jour, laisser 1 à 5 minutes, rincer | Utile sur le dos et les peaux irritables | Non |
 | **Adapalène 0,1 ou 0,3 % et peroxyde de benzoyle 2,5 %** (Epiduo, génériques) | 1 fois par jour, le soir. La forme 0,3 % quand les papulopustules sont nombreuses | Recommandation forte en Europe [8] | Non ¹ |
 | **Clindamycine 1 % et peroxyde de benzoyle 5 %** (Encallik) | 1 fois par jour, le soir, **12 semaines au plus** | Recommandation forte en Europe [8] | Non |
@@ -452,7 +452,7 @@ Une cycline se discute dans l'acné moyenne à sévère, ou dans l'acné légèr
 - **Dose** : 2 gélules de 15 mg en une prise, à 2 heures des repas, 3 mois, puis 1 gélule [13].
 - **Efficacité** : 31 % de succès contre 63 % sous minocycline, chez 332 patients [66].
 - **Effets** : nausées, douleurs d'estomac. Rubozinc est contre-indiqué en cas d'allergie au blé [13].
-- **Remboursement** : 30 % (Rubozinc, Effizinc) [60].
+- **Remboursement** : 15 % au 1er janvier 2027 (Rubozinc, Effizinc) [60].
 
 ## Traitements hormonaux | Chez la femme, selon le besoin de contraception
 

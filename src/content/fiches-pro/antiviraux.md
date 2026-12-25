@@ -69,7 +69,7 @@ L'aciclovir, le penciclovir (forme active du famciclovir) et le ganciclovir doiv
 
 *HSV : virus de l'herpès. VZV : virus de la varicelle et du zona. CMV : cytomégalovirus. Statuts et taux : base publique des médicaments, 25 décembre 2026 [16].*
 
-- **Les taux de 65 % ne bougent pas au 1er janvier 2027.** Seuls baissent les médicaments à 30 % et à 15 % [20].
+- **Les taux de 65 % ne bougent pas au 1er janvier 2027** [20].
 - **400 mg d'aciclovir** : ce dosage n'existe pas en France. Prescrire 2 comprimés à 200 mg.
 - **Hors AMM, le médicament n'est pas remboursable** : l'écrire sur l'ordonnance et prévenir le malade. Voir [Méthotrexate](/pathologies/methotrexate#detaillee) pour la mention exacte.
 
@@ -490,7 +490,7 @@ Doses pour une clairance normale. Rein altéré : voir « Rein, âge et poids »
 | **Docosanol 10 %** (Erazaban) | Bouton de fièvre avant les vésicules, dès 12 ans [56] | Faible | Sans ordonnance, non remboursé [16] |
 | **Aciclovir pommade ophtalmique 3 %, trifluridine, ganciclovir gel** | Œil | — | 65 % ; décision de l'ophtalmologiste |
 | **Podophyllotoxine 0,5 %** (Condyline) | [Condylomes](/pathologies/condylomes#detaillee) externes de moins de 4 cm² : 2 fois par jour, 3 jours par semaine, 5 semaines au plus | Voir la fiche | 65 %. Contre-indiquée : grossesse, allaitement, enfant [56] |
-| **Imiquimod 5 %** (Aldara) | Condylomes externes de l'adulte | Voir la fiche | 65 %. Zyclara (3,75 %) : kératoses seulement, 15 % (5 % à partir du 1er janvier 2027) [20, 56] |
+| **Imiquimod 5 %** (Aldara) | Condylomes externes de l'adulte | Voir la fiche | 65 %. Zyclara (3,75 %) : kératoses seulement, 5 % au 1er janvier 2027 [20, 56] |
 | **Fluorouracile 5 %** (Efudix) | Condylomes, kératoses, Bowen non opérable | Voir la fiche | 65 % [16]. Jamais avec la brivudine [14] |
 | **Sinécatéchines** (thé vert) | Condylomes | Mieux que l'excipient | Non disponibles [62] |
 | **Cidofovir 1 %, préparation** | Condylomes réfractaires, molluscum diffus de l'immunodéprimé | Molluscum : 3 enfants guéris sur 4 en 7 à 9 mois [63] | Pas de spécialité, troisième ligne [62]. Le RCP interdit d'appliquer la solution injectable [42] |

@@ -247,7 +247,7 @@ Plus d'examens ne donnent pas plus de diagnostics (revue de 29 études, 6 462 pa
 
 *Résumés des caractéristiques du produit lus le 23 décembre 2026 [47]. Débits de filtration en ml/min.*
 
-- **Remboursement** : 30 % à la dose de l'AMM pour ces neuf molécules. **Non remboursés** : cétirizine et loratadine vendues sans ordonnance, bilastine 10 mg orodispersible, Telfast 180 mg (ses génériques le sont) [9, 47].
+- **Remboursement** : 15 % au 1er janvier 2027 à la dose de l'AMM pour ces neuf molécules. **Non remboursés** : cétirizine et loratadine vendues sans ordonnance, bilastine 10 mg orodispersible, Telfast 180 mg (ses génériques le sont) [9, 47].
 - **Nourrisson** : aucune de ces molécules n'a d'AMM avant 1 an. Avis pédiatrique.
 - **Bilastine en solution buvable** : arrêt de commercialisation déclaré le 25 octobre 2026 [9]. Avant 6 ans, dissoudre le comprimé orodispersible dans l'eau [47].
 - **Prurit de rebond** : 1 à 5 jours après l'arrêt d'une cétirizine ou d'une lévocétirizine prise des mois. La reprise le fait céder dans presque tous les cas publiés [48].

@@ -333,7 +333,7 @@ Aucun de ces médicaments n'a la démodécie pour indication : la prescription e
 | --- | --- | --- | --- |
 | Ivermectine crème (Soolantra 10 mg/g) | Lésions papulopustuleuses de la rosacée de l'adulte [8] | Non remboursée [9] | Éviter paupières et lèvres |
 | Ivermectine orale (Stromectol 3 mg et génériques) | Gale, anguillulose, microfilarémie à *W. bancrofti* [43] | 65 % dans les indications de l'AMM [9] | Sans objet |
-| Métronidazole topique à 0,75 % (Rozex) | Rosacée [9] | 30 % [9] | Éviter les yeux |
+| Métronidazole topique à 0,75 % (Rozex) | Rosacée [9] | 15 % au 1er janvier 2027 [9] | Éviter les yeux |
 | Métronidazole oral (Flagyl) | Infections à protozoaires et à anaérobies [9] | 65 % [9] | Sans objet |
 | Perméthrine à 5 %, crème (Topiscab) | Gale, dès 2 mois [9] | 65 % [9] | Ne pas appliquer près des yeux |
 | Benzoate de benzyle à 10 % (Ascabiol) | Gale et trombidiose, dès 1 mois [9] | 65 %, gale seulement [9] | Le RCP demande d'**éviter le visage** et les muqueuses |

@@ -41,7 +41,7 @@ misAJour: 2026-12-25
 - **Barrière très altérée** (syndrome de Netherton, ichtyose lamellaire, érythrodermie, *pyoderma gangrenosum*, maladie du greffon) : non recommandé, car le produit passe dans le sang [3].
 - **Cancer** : pas de hausse du risque global dans les grandes synthèses, mais un signal persiste pour le lymphome T cutané [6, 7]. Le CIRC a classé le tacrolimus « cancérogène pour l'homme », surtout sur les données des greffés [8]. Devant un « eczéma » de l'adulte qui résiste : biopsie.
 - **Qui prescrit** : dermatologue, pédiatre ou allergologue [1]. Dans le vitiligo, dermatologue seul [9].
-- **Remboursement** : 15 %, dans les seules poussées de dermatite atopique sévère à partir de 16 ans [1]. Le vitiligo est pris en charge dans son cadre compassionnel [10].
+- **Remboursement** : 5 % au 1er janvier 2027, dans les seules poussées de dermatite atopique sévère à partir de 16 ans [1]. Le vitiligo est pris en charge dans son cadre compassionnel [10].
 
 ## Présentation | Une molécule disponible, deux dosages
 
@@ -52,9 +52,9 @@ misAJour: 2026-12-25
 
 | Produit | Dose | Âge de l'AMM | Tube et prix | Remboursement | À savoir |
 | --- | --- | --- | --- | --- | --- |
-| **Protopic 0,03 %** [1, 3] | 0,3 mg/g | Dès 2 ans | 30 g ; 27,19 € | 15 % | Pas de générique commercialisé |
-| **Protopic 0,1 %** [1, 3] | 1 mg/g | Dès 16 ans | 30 g ; 20,87 € | 15 % | Contient du butylhydroxytoluène (E321), irritant ou allergisant possible |
-| **Takrozem 0,1 %** [11] | 1 mg/g | Dès 16 ans | 30 g ; 12,16 € | 15 % | Générique, sans butylhydroxytoluène |
+| **Protopic 0,03 %** [1, 3] | 0,3 mg/g | Dès 2 ans | 30 g ; 27,19 € | 5 % au 1er janvier 2027 | Pas de générique commercialisé |
+| **Protopic 0,1 %** [1, 3] | 1 mg/g | Dès 16 ans | 30 g ; 20,87 € | 5 % au 1er janvier 2027 | Contient du butylhydroxytoluène (E321), irritant ou allergisant possible |
+| **Takrozem 0,1 %** [11] | 1 mg/g | Dès 16 ans | 30 g ; 12,16 € | 5 % au 1er janvier 2027 | Générique, sans butylhydroxytoluène |
 | **Tacrolimus Biogaran** [12] | 0,3 et 1 mg/g | Dès 2 ans et dès 16 ans | 30 g ; prix non publié | Avis favorable, 15 % | AMM du 29 juin 2026 ; absent de la base publique au 30 novembre 2026 [1] |
 | **Elidel** (pimécrolimus) [2] | 10 mg/g, crème | Sans objet | Non commercialisé | Non | AMM de 2003, archivée le 7 mai 2011 |
 
@@ -159,7 +159,7 @@ D'autres usages, appuyés par des séries ou des cas, sont détaillés dans leur
 ## Prescrire | Dose, durée, quantité, ordonnance
 
 > [!RESUME]
-> Dans la dermatite atopique : 2 applications par jour, à 0,1 % dès 16 ans jusqu'à guérison, à 0,03 % de 2 à 15 ans pendant 3 semaines au plus, puis 1 par jour. Chez l'adulte, sans effet à 2 semaines, changer. En entretien, 1 application 2 jours par semaine [3]. Un tube de 30 g traite le visage et le cou pendant environ 12 jours. Le remboursement, à 15 %, ne vaut que pour les poussées sévères à partir de 16 ans [1].
+> Dans la dermatite atopique : 2 applications par jour, à 0,1 % dès 16 ans jusqu'à guérison, à 0,03 % de 2 à 15 ans pendant 3 semaines au plus, puis 1 par jour. Chez l'adulte, sans effet à 2 semaines, changer. En entretien, 1 application 2 jours par semaine [3]. Un tube de 30 g traite le visage et le cou pendant environ 12 jours. Le remboursement, à 5 % au 1er janvier 2027, ne vaut que pour les poussées sévères à partir de 16 ans [1].
 
 ### Schémas
 
@@ -223,7 +223,7 @@ Une grande surface doit faire changer de stratégie. L'exposition augmente avec 
 
 | Situation | Qui prescrit | Statut | Remboursement | Ordonnance |
 | --- | --- | --- | --- | --- |
-| **Poussée sévère, 16 ans et plus**, après échec des corticoïdes | Dermatologue, pédiatre, allergologue [1] | AMM | 15 % [1] | Médicament d'exception [4, 13] |
+| **Poussée sévère, 16 ans et plus**, après échec des corticoïdes | Dermatologue, pédiatre, allergologue [1] | AMM | 5 % au 1er janvier 2027 [1] | Médicament d'exception [4, 13] |
 | **Poussée modérée** | Les mêmes | AMM | Non [13] | Simple, « non remboursable » |
 | **Enfant de 2 à 15 ans** | Les mêmes | AMM (0,03 %) | Pas à ce jour [1], malgré l'avis favorable de la HAS pour les formes sévères [13] | Simple, « non remboursable » |
 | **Entretien** | Les mêmes | AMM | Non [13] | Simple, « non remboursable » |
@@ -232,7 +232,7 @@ Une grande surface doit faire changer de stratégie. L'exposition augmente avec 
 
 - **Médecin généraliste** : la prescription est réservée aux trois spécialités, et les conditions publiées ne prévoient pas de renouvellement par un autre médecin [11].
 - **Mention du vitiligo** : « Prescription au titre d'un accès compassionnel en dehors du cadre de l'autorisation de mise sur le marché ». Remettre aussi la note d'information de l'ANSM [9].
-- **Affection de longue durée** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 %, même en ALD [49].
+- **Affection de longue durée** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 %, même en ALD [49].
 
 ### Ordonnances types
 
@@ -477,7 +477,7 @@ Chez les greffés, le tacrolimus par la bouche augmente le risque de lymphome et
 | **Je suis enceinte** | Dites-le. Sur une petite zone, le dermatologue peut le maintenir |
 | **Mon enfant doit être vacciné** | Oui, sans rien décaler. Pas de pommade sur la piqûre tant qu'elle est rouge |
 | **J'ai oublié une application** | Reprenez à la suivante, sans doubler |
-| **Est-ce remboursé ?** | Peu : 15 %, et seulement dans certains cas |
+| **Est-ce remboursé ?** | Peu : 5 % au 1er janvier 2027, et seulement dans certains cas |
 | **Où ranger le tube ?** | À moins de 25 °C [3]. Au réfrigérateur, c'est possible, et le froid peut soulager |
 
 ## Références | 65 références

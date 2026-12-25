@@ -776,7 +776,7 @@ Voir « Mycosis fongoïde de l'enfant » : formes hypopigmentées fréquentes, p
 - **ALD 30** : la liste comprend « tumeur maligne, affection maligne du tissu lymphatique ou hématopoïétique » [118].
 - **Stade limité** : le GFELC juge la demande inutile le plus souvent [16]. La refaire si un traitement général est prescrit.
 - **Stade étendu et SS** : le médecin traitant fait la demande [113].
-- **Reste à charge** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % dans le cadre de l'ALD [119]. Prévenir le malade pour ses émollients remboursés à ce taux.
+- **Reste à charge** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % dans le cadre de l'ALD [119]. Prévenir le malade pour ses émollients remboursés à ce taux.
 
 ### Ce que le malade doit savoir
 

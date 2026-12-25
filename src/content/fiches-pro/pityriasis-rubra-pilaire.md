@@ -654,7 +654,7 @@ Aucune série n'existe. Les choix viennent du psoriasis (recommandations frança
 ### Droits
 
 - **ALD** : la maladie ne figure pas sur la liste des 30 affections. Une **ALD hors liste (ALD 31)** se demande pour une forme sévère : traitement de plus de 6 mois et particulièrement coûteux, avec deux critères parmi hospitalisation, actes techniques répétés, biologie répétée, soins paramédicaux réguliers [108].
-- **Ce que l'ALD ne couvre pas** : les médicaments prescrits hors AMM, non remboursables [81] ; depuis le 1er octobre 2026, ceux remboursés à 15 % n'y sont plus pris en charge à 100 % [109], dont la crème glycérol-vaseline-paraffine.
+- **Ce que l'ALD ne couvre pas** : les médicaments prescrits hors AMM, non remboursables [81] ; depuis le 1er octobre 2026, ceux à service médical rendu faible (5 % au 1er janvier 2027) n'y sont plus pris en charge à 100 % [109], dont la crème glycérol-vaseline-paraffine.
 - **Biomédicaments sous-cutanés** : le dermatologue de ville peut les commencer depuis avril 2024 dans leurs indications [110]. Ici, hors indication, passer par l'hôpital.
 - **Travail** : arrêt, aménagement du poste, reconnaissance de la qualité de travailleur handicapé si les mains ou les pieds restent atteints.
 

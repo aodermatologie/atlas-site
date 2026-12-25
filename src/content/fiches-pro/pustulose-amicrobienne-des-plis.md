@@ -417,7 +417,7 @@ Un prélèvement bactérien, mycologique et viral précède tout renforcement du
 - **Signaler** : douleurs articulaires, sensibilité au soleil, essoufflement, urines mousseuses, diarrhée ou sang dans les selles.
 - **Vaccins** : grippe et pneumocoque avant un immunosuppresseur. Pas de vaccin vivant sous corticoïde général à dose immunosuppressive ni sous immunosuppresseur (avis de rédaction).
 - **ALD** : la pustulose des plis n'ouvre pas de droit par elle-même. Le lupus systémique relève de l'ALD 21, pas le lupus cutané isolé [8].
-- **Limite de l'ALD** : depuis le 1er octobre 2026, les médicaments remboursés à 15 %, dont le tacrolimus pommade, ne sont plus pris en charge à 100 % à ce titre [58].
+- **Limite de l'ALD** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027), dont le tacrolimus pommade, ne sont plus pris en charge à 100 % à ce titre [58].
 
 ## Références | 58 références
 

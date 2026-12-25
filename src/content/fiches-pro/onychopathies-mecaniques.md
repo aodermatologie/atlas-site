@@ -430,7 +430,7 @@ Aucun essai randomisé n'a été trouvé pour les ongles de pied déformés par 
 | Produit | Statut en France | Mode d'emploi officiel |
 | --- | --- | --- |
 | **Pommade à 40 % d'urée** (Onyster) | Dispositif médical de classe I, évalué par la HAS pour les seules mycoses distolatérales [78] | Une application par jour sous pansement occlusif, 1 à 3 semaines, puis ablation de l'ongle ramolli par un soignant [78] |
-| **Urée 40 % et bifonazole 1 %** (Amycor Onychoset) | AMM : mycoses des ongles. Remboursé à 30 % [79] | Une application par jour sous occlusion de 24 heures, 1 à 3 semaines [79] |
+| **Urée 40 % et bifonazole 1 %** (Amycor Onychoset) | AMM : mycoses des ongles. Remboursé à 15 % au 1er janvier 2027 [79] | Une application par jour sous occlusion de 24 heures, 1 à 3 semaines [79] |
 
 Employer l'urée pour un ongle épaissi sans mycose sort donc de ces indications. L'éviter sur une plaie, un pied neuropathique ou mal vascularisé : la HAS déconseille tout produit chimique contre la kératose chez le diabétique à risque [20].
 

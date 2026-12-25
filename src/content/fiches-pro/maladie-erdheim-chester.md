@@ -414,7 +414,7 @@ Tout projet de grossesse se discute avec le centre de référence avant de trait
 
 - La liste des ALD comprend les tumeurs malignes et les affections malignes du tissu hématopoïétique (ALD 30). Une maladie hors liste peut ouvrir droit à une ALD 31 si le traitement est prolongé et coûteux [77].
 - Aucun texte officiel citant la maladie d'Erdheim-Chester n'a été trouvé. Le classement par l'OMS parmi les néoplasmes histiocytaires [2] peut appuyer la demande ; la décision revient à l'Assurance maladie.
-- Les médicaments remboursés à 15 % restent en partie à la charge du malade, même en ALD, depuis le 1er octobre 2026 [78].
+- Les médicaments à service médical rendu faible (5 % au 1er janvier 2027) restent en partie à la charge du malade, même en ALD, depuis le 1er octobre 2026 [78].
 
 ### Ce qu'il faut dire au malade
 

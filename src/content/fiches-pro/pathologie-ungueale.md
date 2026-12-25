@@ -335,7 +335,7 @@ Elle dure plus de 6 semaines et touche souvent plusieurs doigts. L'eau et les ir
 
 1. **Protéger** : pas d'eau sans gants, sous-gants de coton, cuticules intactes, séchage. C'est la base du traitement.
 2. **Dermocorticoïde fort (classe III)** : bétaméthasone valérate 0,1 %, 1 à 2 fois par jour, 3 semaines, puis arrêt progressif. Le RCP de Betneval couvre l'eczéma de contact [31].
-3. **Si échec : tacrolimus 0,1 %**, 2 fois par jour, 3 semaines [62]. Hors AMM ici ; remboursé à 15 % dans sa seule indication, la dermatite atopique [31].
+3. **Si échec : tacrolimus 0,1 %**, 2 fois par jour, 3 semaines [62]. Hors AMM ici ; remboursé à 5 % au 1er janvier 2027 dans sa seule indication, la dermatite atopique [31].
 4. **Antifongique** : seulement si *Candida albicans* est prouvé et que le repli ne guérit pas. L'éradiquer n'a guéri que 2 porteurs sur 18 [9].
 5. **Chirurgie** (retrait du repli fibreux) : après 6 mois d'échec bien conduit [61].
 

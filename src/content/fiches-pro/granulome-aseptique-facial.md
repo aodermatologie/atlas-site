@@ -265,7 +265,7 @@ Une efficacité « spectaculaire » dans un cas isolé peut donc correspondre à
 
 | Traitement | Schéma publié chez l'enfant | Preuve | Statut en France [35] |
 |---|---|---|---|
-| **Métronidazole 0,75 %** (gel ou crème) | 2 applications par jour, 12 semaines [6, 20]. Préparation à 3 % à Besançon [19] | Séries sans témoin | AMM : rosacée. **Non recommandé chez l'enfant** faute de données. Remboursé à 30 % dans l'AMM |
+| **Métronidazole 0,75 %** (gel ou crème) | 2 applications par jour, 12 semaines [6, 20]. Préparation à 3 % à Besançon [19] | Séries sans témoin | AMM : rosacée. **Non recommandé chez l'enfant** faute de données. Remboursé à 15 % au 1er janvier 2027 dans l'AMM |
 | **Ivermectine 1 %** (crème) | 1 application par jour, 12 semaines dans la rosacée de l'enfant [20] | Un cas favorable à Saint-Brieuc [36] ; un échec, avec la forme orale [24] | AMM réservée à l'adulte. Non remboursée |
 | **Azithromycine 1,5 %** (collyre) | Forme palpébrale : 3 jours de suite tous les 15 jours, 3 mois [19]. Rosacée oculaire : 1 goutte 2 fois par jour, 3 jours de suite, tous les 10 jours, puis cures espacées [37] | Un cas ; 16 enfants pour la rosacée oculaire | AMM : conjonctivites purulentes et trachomateuses, dès la naissance. Remboursé à 65 % dans l'AMM |
 | **Tacrolimus 0,03 %** (pommade) | Un cas, après 22 mois d'évolution [26] | Très faible : la biopsie d'une autre lésion montrait un pilomatricome | AMM : dermatite atopique. À ne pas utiliser en première intention |

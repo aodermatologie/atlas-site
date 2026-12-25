@@ -46,7 +46,7 @@ misAJour: 2026-12-25
 ## Présentation | Quatre rétinoïdes oraux, quatre topiques
 
 > [!RESUME]
-> En décembre 2026, quatre molécules orales utiles en dermatologie sont vendues en France, remboursées à 65 %, ou à 100 % pour le bexarotène [15]. Parmi les topiques, seuls l'adapalène à 0,1 % et Effederm sont remboursés, à 30 % [15]. Aucun ne figure dans la liste des tensions de l'ANSM au 25 décembre 2026 [16].
+> En décembre 2026, quatre molécules orales utiles en dermatologie sont vendues en France, remboursées à 65 %, ou à 100 % pour le bexarotène [15]. Parmi les topiques, seuls l'adapalène à 0,1 % et Effederm sont remboursés, à 15 % au 1er janvier 2027 [15]. Aucun ne figure dans la liste des tensions de l'ANSM au 25 décembre 2026 [16].
 
 ### Mécanisme
 
@@ -81,7 +81,7 @@ Les rétinoïdes activent des récepteurs du noyau, les RAR et les RXR, qui règ
 
 | Molécule | Spécialités | Âge minimal (RCP) | Particularité | Remboursement |
 | --- | --- | --- | --- | --- |
-| **Adapalène 0,1 %** | Differine gel et crème, génériques | 12 ans | Le mieux toléré [17] | 30 % |
+| **Adapalène 0,1 %** | Differine gel et crème, génériques | 12 ans | Le mieux toléré [17] | 15 % au 1er janvier 2027 |
 | **Trétinoïne 0,05 %** | Effederm, Ketrel | Non précisé | Effederm : **huile d'arachide** ; seul à avoir une AMM hors acné | Effederm 30 %, dans l'acné ; Ketrel non |
 | **Isotrétinoïne 0,05 %** | Roaccutane gel | Non précisé | 1 à 2 fois par jour | Non |
 | **Trifarotène 0,005 %** | Aklief | 12 ans | Visage **et tronc** | Non |

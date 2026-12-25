@@ -254,7 +254,7 @@ Traiter tout le corps, et pas seulement les taches : la levure y vit partout, et
 | **Sachets de 6 g** : Arrow, Biogaran, Cristers, Viatris | **Oui** [5] | 4 sachets, une fois |
 | **Sachets de 6 g** : Kétoderm, EG, Sandoz, Zentiva, Zydus | **Non** : dermite séborrhéique seule [7] | – |
 
-Ces gels sont sur liste I et remboursés à 30 % dans leurs indications. Les sachets appartiennent au même groupe générique. Écrire la dose en toutes lettres : la notice de certains sachets ne parle que de la dermite séborrhéique, à la dose d'un seul sachet. Trois génériques existent en boîte de 4 sachets depuis mai ou juin 2026 [5].
+Ces gels sont sur liste I et remboursés à 15 % au 1er janvier 2027 dans leurs indications. Les sachets appartiennent au même groupe générique. Écrire la dose en toutes lettres : la notice de certains sachets ne parle que de la dermite séborrhéique, à la dose d'un seul sachet. Trois génériques existent en boîte de 4 sachets depuis mai ou juin 2026 [5].
 
 - **Preuve** : essai en double aveugle, 312 malades. Guérison clinique et mycologique à un mois : 69 % après une application, 73 % après trois jours, 5 % sous placebo. La différence entre une et trois applications n'est pas significative [63].
 - **Ailleurs, on répète** : une fois par jour pendant 5 jours au Danemark [2] et au Royaume-Uni, avec 10 minutes de pose [64]. Ces schémas dépassent l'AMM française.
@@ -262,7 +262,7 @@ Ces gels sont sur liste I et remboursés à 30 % dans leurs indications. Les sac
 
 ### Crèmes, gels et solutions
 
-Ils conviennent aux formes limitées. Tous ont l'indication « pityriasis versicolor » et sont remboursés à 30 %.
+Ils conviennent aux formes limitées. Tous ont l'indication « pityriasis versicolor » et sont remboursés à 15 % au 1er janvier 2027.
 
 | Produit | Schéma du RCP | Repère d'efficacité |
 | --- | --- | --- |
@@ -275,7 +275,7 @@ Ils conviennent aux formes limitées. Tous ont l'indication « pityriasis versic
 | **Fenticonazole 2 %**, crème | 1 fois par jour, 2 si besoin, 2 à 4 semaines [70] | Idem |
 | **Isoconazole 2 %**, crème | 2 fois par jour, 2 à 4 semaines [70] | Idem |
 
-**Éconazole : la forme compte.** La **solution** à 1 % (Pevaryl en flacon pulvérisateur, génériques) a pour seule indication le pityriasis versicolor : 2 applications par jour pendant 2 semaines ([RCP du 1er avril 2026](https://base-donnees-publique.medicaments.gouv.fr/medicament/62326387/extrait)). Elle est remboursée à 30 %. La **crème** n'a pas cette indication, malgré son activité sur la levure [70].
+**Éconazole : la forme compte.** La **solution** à 1 % (Pevaryl en flacon pulvérisateur, génériques) a pour seule indication le pityriasis versicolor : 2 applications par jour pendant 2 semaines ([RCP du 1er avril 2026](https://base-donnees-publique.medicaments.gouv.fr/medicament/62326387/extrait)). Elle est remboursée à 15 % au 1er janvier 2027. La **crème** n'a pas cette indication, malgré son activité sur la levure [70].
 
 ### Sulfure de sélénium, pyrithione de zinc
 

@@ -453,7 +453,7 @@ Aucune série de grossesses dans le syndrome de Blau n'a été trouvée.
 - **Mains** : kinésithérapie et orthèses de repos, ergothérapie [57].
 - **Sport** : encouragé et adapté. Protéger les yeux fragiles (avis de rédaction).
 - **Contagion** : aucune. Le dire à l'école.
-- **Prise en charge à 100 %** : demande d'affection de longue durée par le médecin traitant (avis de rédaction : aucun texte propre à cette maladie trouvé). Depuis octobre 2026, les médicaments remboursés à 15 % n'en bénéficient plus [84] ; certains émollients sont concernés.
+- **Prise en charge à 100 %** : demande d'affection de longue durée par le médecin traitant (avis de rédaction : aucun texte propre à cette maladie trouvé). Depuis octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) n'en bénéficient plus [84] ; certains émollients sont concernés.
 - **Consulter le jour même** : œil rouge ou vision trouble, fièvre sous traitement, contact avec la varicelle ou la rougeole, faiblesse d'un membre.
 
 ### Où adresser

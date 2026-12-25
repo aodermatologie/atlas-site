@@ -349,7 +349,7 @@ Aucun traitement n'a été testé contre placebo. Les réponses publiées vienne
 
 - **Schéma publié** : 0,1 %, deux applications par jour. Guérison en 1 mois chez un homme de 22 ans, sans rechute à 1 an. Trois autres cas ont répondu en 4 semaines à 4 mois [27].
 - **Intérêt** : visage et sourcils, sans atrophie.
-- **Statut** : hors AMM, réservée à la dermatite atopique [14]. Remboursement à 15 % dans cette seule indication [62].
+- **Statut** : hors AMM, réservée à la dermatite atopique [14]. Remboursement à 5 % au 1er janvier 2027 dans cette seule indication [62].
 
 > [!PRECAUTION] **Pas de tacrolimus sur une lésion suspecte.** Le RCP interdit l'application sur une lésion potentiellement maligne ou précancéreuse et demande d'éviter les UV thérapeutiques pendant le traitement [14]. Il faut donc une histologie rassurante avant, et ne pas l'associer à une photothérapie.
 

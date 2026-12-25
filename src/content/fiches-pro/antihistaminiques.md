@@ -46,7 +46,7 @@ misAJour: 2026-12-25
 ## Présentation | Molécules, formes, délivrance
 
 > [!RESUME]
-> En décembre 2026, neuf molécules de 2e génération sont vendues en comprimés, dont trois avec une forme pour l'enfant avant 6 ans : desloratadine, cétirizine, bilastine [22]. Celles de 1re génération endorment, bloquent aussi l'acétylcholine et ne sont pas un premier choix [1, 2]. Remboursement à 30 % pour la 2e génération, 65 % pour l'hydroxyzine [22] ; le taux de 30 % doit passer à 15 % le 1er janvier 2027 [23].
+> En décembre 2026, neuf molécules de 2e génération sont vendues en comprimés, dont trois avec une forme pour l'enfant avant 6 ans : desloratadine, cétirizine, bilastine [22]. Celles de 1re génération endorment, bloquent aussi l'acétylcholine et ne sont pas un premier choix [1, 2]. Remboursement : 15 % au 1er janvier 2027 pour la 2e génération [23], 65 % pour l'hydroxyzine [22].
 
 ### Mécanisme
 
@@ -127,12 +127,12 @@ Cimétidine et famotidine n'ont aucune AMM dans la peau [33]. En ajout dans l'ur
 
 ### Remboursement
 
-| Groupe | Taux au 25 décembre 2026 [22] | Au 1er janvier 2027 [23] |
-| --- | --- | --- |
-| **2e génération sur ordonnance** | 30 % | 15 % annoncés pour un service médical rendu modéré |
-| **Alimémazine** | 15 % | 5 % annoncés pour un service médical rendu faible |
-| **Hydroxyzine** | 65 % | Taux de 65 % maintenu |
-| **Vente libre, bilastine 10 mg, Telfast 180 mg de marque** | 0 % | – |
+| Groupe | Taux au 1er janvier 2027 [22, 23] |
+| --- | --- |
+| **2e génération sur ordonnance** | 15 % (service médical rendu modéré) |
+| **Alimémazine** | 5 % (service médical rendu faible) |
+| **Hydroxyzine** | 65 % |
+| **Vente libre, bilastine 10 mg, Telfast 180 mg de marque** | Non remboursés |
 
 - **Les génériques de la fexofénadine 180 mg** sont remboursés, la marque ne l'est pas [22].
 - **À vérifier après le 1er janvier** : le taux se lit boîte par boîte dans la liste du *Journal officiel* du 22 décembre 2026, non consultée ici.

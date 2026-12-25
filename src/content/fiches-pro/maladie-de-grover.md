@@ -325,11 +325,11 @@ Les preuves sont faibles : cas isolés, séries de cas et études rétrospective
 
 | Traitement | Schéma | Preuve dans la maladie de Grover | Statut et remboursement en France [11] |
 | --- | --- | --- | --- |
-| **Émollient** : crème glycérol 15 %, vaseline 8 %, paraffine 2 % | 1 à 2 fois par jour, ou plus | Avis d'experts | AMM : sécheresse cutanée de certaines dermatoses. 15 %, sans prise en charge à 100 % en ALD [51] |
+| **Émollient** : crème glycérol 15 %, vaseline 8 %, paraffine 2 % | 1 à 2 fois par jour, ou plus | Avis d'experts | AMM : sécheresse cutanée de certaines dermatoses. 5 % au 1er janvier 2027, sans prise en charge à 100 % en ALD [51] |
 | **Dermocorticoïde fort** (classe III), par exemple bétaméthasone valérate 0,1 % | 1 fois par jour, 2 fois au plus ; réévaluer entre 2 et 4 semaines | Réponse complète chez 31 malades sur 44, toutes classes confondues [1] ; 50 % dans une série suisse [18] | Maladie non citée dans l'AMM. 65 % dans les indications |
 | **Dermocorticoïde très fort** (classe IV), clobétasol 0,05 % | 1 à 2 fois par jour sur des lésions limitées, **2 semaines**, puis relais par un corticoïde moins fort | Échecs publiés dans des formes étendues (clobétasol, halobétasol) [10, 52] | AMM : lésions corticosensibles, limitées, résistantes à un corticoïde moins fort. 65 % |
 | **Calcipotriol** 50 µg/g, crème | 1 à 2 fois par jour ; 100 g par semaine au plus | 2 réponses complètes sur 4 malades [1] | Hors AMM (AMM : psoriasis en plaques) |
-| **Tacrolimus 0,1 %**, pommade | 2 fois par jour, schéma de la dermatite atopique | Aucune preuve quand il est seul ; échecs publiés [10, 53] | Hors AMM (AMM : dermatite atopique). 15 % dans cette indication, sans prise en charge à 100 % en ALD [51] |
+| **Tacrolimus 0,1 %**, pommade | 2 fois par jour, schéma de la dermatite atopique | Aucune preuve quand il est seul ; échecs publiés [10, 53] | Hors AMM (AMM : dermatite atopique). 5 % au 1er janvier 2027 dans cette indication, sans prise en charge à 100 % en ALD [51] |
 | **Antibiotique local** : érythromycine 2 %, clindamycine 1 % | non précisé | 6 réponses complètes sur 11 [1] | Hors AMM ; à éviter sans surinfection, à cause des résistances (avis d'expert) |
 | **Lotion ou crème au menthol** | à la demande | Soulagement du prurit, avis d'experts [2, 29] | Aucune indication dans cette maladie |
 

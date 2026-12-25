@@ -701,7 +701,7 @@ Dans sept hôpitaux français, 41 jeunes adultes sur 90 avec une malformation va
 ### Droits
 
 - **ALD** : pas de ligne dédiée dans la liste des 30 affections. Une **ALD hors liste (ALD 31)** se demande pour des soins de plus de 6 mois, particulièrement coûteux, avec deux critères parmi quatre [105]. Le protocole français la prévoit, parfois dès la naissance [3].
-- **Limites** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [106]. Un médicament hors AMM n'est pas couvert d'office : l'écrire sur l'ordonnance et vérifier avec la pharmacie.
+- **Limites** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [106]. Un médicament hors AMM n'est pas couvert d'office : l'écrire sur l'ordonnance et vérifier avec la pharmacie.
 - **Handicap** : dossier à la maison départementale des personnes handicapées dès le diagnostic pour l'allocation d'éducation, les aides humaines et la carte mobilité [3].
 - **École** : projet d'accueil individualisé avec la conduite en cas de douleur, de saignement ou d'essoufflement ; aménagements pour l'écriture et la marche.
 - **Assistante sociale et psychologue** : à proposer dès l'annonce [3].

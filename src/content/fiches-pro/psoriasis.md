@@ -517,7 +517,7 @@ En France, entre 2008 et 2016, l'acitrétine était pourtant prescrite en premie
 - **Efficacité** : PASI 75 à 16 semaines chez 35,1 % des patients dans le bras aprémilast de l'essai POETYK PSO-1 \[54\]. Le moins efficace des traitements systémiques ciblés \[11\].
 - **À éviter** : psoriasis unguéal, dépression ou idées suicidaires, grossesse et allaitement \[11\].
 - **Possible** : insuffisance rénale chronique, insuffisance cardiaque avancée, cirrhose, rectocolite hémorragique \[11\].
-- **Place et prise en charge** : en 2e intention après un traitement systémique non biologique, SMR modéré, remboursement à 30 % \[55, 56\]. Remboursé chez l'enfant dès 6 ans et 20 kg depuis 2025 \[55\]. Sa place face aux biomédicaments reste mal définie, faute de comparaison directe \[19\].
+- **Place et prise en charge** : en 2e intention après un traitement systémique non biologique, SMR modéré, remboursement à 15 % au 1er janvier 2027 \[55, 56\]. Remboursé chez l'enfant dès 6 ans et 20 kg depuis 2025 \[55\]. Sa place face aux biomédicaments reste mal définie, faute de comparaison directe \[19\].
 
 ### Deucravacitinib (inhibiteur de TYK2)
 

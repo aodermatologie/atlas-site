@@ -270,7 +270,7 @@ Ce tableau est une proposition de la rédaction, tirée de cas isolés.
 | **Forme étendue et mal vécue** | Avis d'un centre hospitalier : acitrétine à moins de 20 mg par jour si possible, essai de 3 mois, ou photothérapie UVB | Arrêt : ne pas prolonger un traitement sans effet |
 
 - **Pourquoi la trétinoïne d'abord** : c'est le seul produit local du tableau dont l'AMM couvre un trouble de la kératinisation. L'effet attendu est modeste.
-- **Prise en charge** : la commission de la transparence juge le service médical rendu d'Effederm **insuffisant** dans cette indication (avis du 19/10/2016) [42]. Le taux de 30 % affiché ne vaut donc que pour l'acné.
+- **Prise en charge** : la commission de la transparence juge le service médical rendu d'Effederm **insuffisant** dans cette indication (avis du 19/10/2016) [42]. Le taux affiché (15 % au 1er janvier 2027) ne vaut donc que pour l'acné.
 - **Contre-indications d'Effederm** : grossesse, projet de grossesse, allergie à l'arachide ou au soja [42].
 - **Hors AMM** : le dire au patient et le noter dans le dossier.
 - **Une piste, pas un traitement** : la voie des sphingolipides est une cible possible [4]. Aucun essai n'est enregistré sur ClinicalTrials.gov en décembre 2026.

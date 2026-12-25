@@ -291,7 +291,7 @@ Statuts lus sur la base publique des médicaments, mise à jour du 30 novembre 2
 | Cotrimoxazole (suspension) | Indication cutanée non listée | Contre-indiqué avant 6 semaines et en cas de déficit en G6PD ; toxidermies graves : dernier recours [12] |
 | Mupirocine | Impétigo et dermatoses impétiginisées | 5 à 10 jours selon l'AMM, 5 jours selon la HAS [13] |
 
-Remboursement affiché : 65 % pour les antibiotiques oraux, 30 % pour la mupirocine. Le cotrimoxazole n'est remboursé que dans certaines indications [29].
+Remboursement affiché : 65 % pour les antibiotiques oraux, 15 % au 1er janvier 2027 pour la mupirocine. Le cotrimoxazole n'est remboursé que dans certaines indications [29].
 
 ## Stratégie et suivi | Le TDR oriente, le contrôle à 48 heures corrige
 

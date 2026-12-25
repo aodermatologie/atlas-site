@@ -520,7 +520,7 @@ Le rythme est une proposition de rédaction : aucun texte ne le fixe pour la for
 ### Prise en charge à 100 % (ALD 21)
 
 - **Critères du PNDS** : vascularite avec manifestations extracutanées, ou vascularite cutanée avec rechutes multiples et lésions importantes qui demandent des soins locaux répétés [17]. Une forme limitée et calme n'y ouvre pas droit.
-- **Limite depuis le 1er octobre 2026** : les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [100].
+- **Limite depuis le 1er octobre 2026** : les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [100].
 - **Remboursement des principaux médicaments** : prednisone, dapsone et colchicine à 65 %, azathioprine et méthotrexate à 100 %, dans leurs indications officielles [68, 72-75]. Hors AMM, la prise en charge n'est pas acquise.
 
 ## À ne pas faire | Dix erreurs fréquentes

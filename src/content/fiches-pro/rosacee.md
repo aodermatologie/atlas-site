@@ -350,7 +350,7 @@ Les topiques agissent sur les papulopustules, peu sur la rougeur de fond et pas 
 
 | Médicament | Indication de l'AMM | Remboursement |
 | --- | --- | --- |
-| Métronidazole 0,75 % | Traitement local de la rosacée [10] | 30 % (service médical rendu modéré, 2020) [11, 78]. 50 g : 7,93 € hors honoraire |
+| Métronidazole 0,75 % | Traitement local de la rosacée [10] | 15 % au 1er janvier 2027 (service médical rendu modéré, 2020) [11, 78]. 50 g : 7,93 € hors honoraire |
 | Ivermectine 1 % | Papulopustules de la rosacée de l'adulte [10] | Non |
 | Acide azélaïque 15 % | Rosacée papulopustuleuse ; acné légère à modérée [10] | Non |
 | Brimonidine 3 mg/g | Érythème facial de la rosacée de l'adulte [16] | Non |

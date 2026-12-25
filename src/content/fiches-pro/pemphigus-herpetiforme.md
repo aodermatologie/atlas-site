@@ -528,7 +528,7 @@ Dans le cas publié sous anti-PD-1, l'éruption a cédé sous méthylprednisolon
 ### Prise en charge à 100 %
 
 - **ALD hors liste** : le pemphigus ne figure pas sur la liste des 30 affections. Le PNDS justifie la prise en charge au titre d'une affection hors liste, par un protocole de soins [15]. Il ne nomme pas cette forme, qui est un pemphigus : la demande se fait à ce titre (avis d'expert).
-- **Limite** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [69]. Prednisone, dapsone et clobétasol (65 %), azathioprine, mycophénolate et méthotrexate (100 %) ne sont pas concernés [50, 55].
+- **Limite** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [69]. Prednisone, dapsone et clobétasol (65 %), azathioprine, mycophénolate et méthotrexate (100 %) ne sont pas concernés [50, 55].
 - **Hors AMM** : la mention doit figurer sur l'ordonnance, avec l'information du malade.
 
 ## Références | 69 références

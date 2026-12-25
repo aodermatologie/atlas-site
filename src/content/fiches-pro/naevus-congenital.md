@@ -590,7 +590,7 @@ ANNA (outils sur le regard des autres, bande dessinée, ateliers) et Naevus 2000
 ### Prise en charge financière
 
 - **ALD** : le nævus congénital ne figure pas sur la liste des 30 affections. Une demande **hors liste** est possible pour une forme grave [1]. Conditions : plus de 6 mois de soins, un médicament ou un appareillage régulier, et au moins deux critères parmi hospitalisation, actes techniques répétés, biologie répétée, soins paramédicaux fréquents [92]. Un petit nævus isolé n'y ouvre pas droit.
-- **Même en ALD**, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % depuis le 1er octobre 2026, dont des émollients [93].
+- **Même en ALD**, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % depuis le 1er octobre 2026, dont des émollients [93].
 - **MDPH** : dossier à envisager pour une forme avec handicap neurologique, opérations répétées ou retentissement important [1]. L'allocation d'éducation de l'enfant handicapé demande un taux d'incapacité d'au moins 80 %, ou de 50 à 79 % avec des soins ou une scolarité adaptés [94].
 - **Non vérifié** : tarifs et accord préalable des exérèses, remboursement des silicones et des vêtements compressifs.
 

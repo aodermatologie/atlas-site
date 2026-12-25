@@ -40,7 +40,7 @@ misAJour: 2026-12-25
 - **Eau et savon ou sérum physiologique.** Ni antiseptique ni prélèvement de routine [9, 10].
 - **Argent** : 4 semaines au plus, et seulement si la plaie est inflammatoire [11]. **Sulfadiazine argentique (Flammazine)** : brûlures uniquement [12].
 - **Ordonnance** : catégorie, taille, quantité, rythme de changement, durée. La première délivrance couvre 7 jours [13].
-- **Remboursement** : 60 % jusqu'au 31 décembre 2026, **50 % à partir du 1er janvier 2027** ; 100 % en affection de longue durée (ALD) [14].
+- **Remboursement** : **50 % au 1er janvier 2027** ; 100 % en affection de longue durée (ALD) [14].
 - **Pas d'amélioration à 4 semaines** : revoir le diagnostic. **Plaie qui s'aggrave malgré 3 mois de traitement bien conduit** : biopsier ; 10,4 % de cancers dans une série française [15].
 
 ## Lire la plaie en une minute | La cause, le fond, l'exsudat, la peau autour
@@ -439,7 +439,7 @@ RR : rapport de risques ; HR : rapport de risques instantanés ; intervalle de c
 ### Prise en charge en décembre 2026
 
 - **Liste des produits et prestations remboursables (LPPR)** : les pansements y sont inscrits par catégorie ou sous nom de marque. Les plaies banales de la vie courante n'ouvrent pas droit au remboursement [1].
-- **Taux** : 60 % jusqu'au 31 décembre 2026, **50 % à partir du 1er janvier 2027** (arrêté du 18 décembre 2026). Le taux reste à 100 % en ALD pour l'affection concernée [14].
+- **Taux** : **50 % au 1er janvier 2027** (arrêté du 18 décembre 2026). Le taux reste à 100 % en ALD pour l'affection concernée [14].
 - **Première délivrance : 7 jours au plus**, même si l'ordonnance est plus longue. Ensuite, renouvellement à la demande expresse du malade, selon ses besoins, dans la durée prescrite [13].
 - **Conditionnement** : la HAS demande des boîtes adaptées à 7 jours et ne conseille pas au pharmacien d'ouvrir les boîtes pour en délivrer une partie [13]. En 2026, elle jugeait encore les boîtes de plusieurs marques inadaptées [20, 30].
 - **Limites d'indication** : la HAS n'a retenu l'argent et le TLC-NOSF que dans des situations précises (tableau plus haut). Le texte consolidé de la LPPR n'a pas pu être relu : vérifier la ligne exacte sur ameli.fr.

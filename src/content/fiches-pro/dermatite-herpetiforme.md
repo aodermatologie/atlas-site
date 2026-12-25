@@ -360,7 +360,7 @@ Le régime agit sur la peau et sur l'intestin, lentement. Il est le seul traitem
 ### Accompagnement et prise en charge
 
 - **Diététicien** : consultation dès le diagnostic, puis à chaque signe d'écart [1, 2].
-- **Remboursement** : l'Assurance maladie rembourse 60 % des aliments diététiques sans gluten, dans la limite de 45,73 €/mois chez l'adulte [1] et de 33,54 €/mois avant 10 ans [45].
+- **Remboursement** : l'Assurance maladie rembourse 60 % des aliments diététiques sans gluten (50 % au 1er janvier 2027 s'ils suivent la baisse de la liste des produits et prestations, à vérifier), dans la limite de 45,73 €/mois chez l'adulte [1] et de 33,54 €/mois avant 10 ans [45].
 - **Conditions** : maladie cœliaque **confirmée**, demande faite par le médecin au titre d'une affection de longue durée non exonérante, accord du médecin-conseil [1, 45]. Une dermatite herpétiforme sans maladie cœliaque prouvée n'ouvre donc pas ce droit.
 - **Biopsie digestive** : la réponse ministérielle de 2022 l'exigeait [45]. L'application de cette règle au diagnostic sans biopsie de 2026 est à vérifier auprès de la caisse.
 - **Démarches** : codes-barres à scanner dans l'application ameli, justificatifs à conserver [1].

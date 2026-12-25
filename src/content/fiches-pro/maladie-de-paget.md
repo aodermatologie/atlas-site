@@ -559,7 +559,7 @@ L'ordre de ce tableau est une synthèse de la rédaction, fondée sur les textes
 - **Forme extramammaire primitive** : elle entre dans le champ des carcinomes annexiels du **réseau CARADERM**, qui assure relecture et réunion de concertation spécialisée [14, 83]. La relecture par un expert a changé 21 % des diagnostics de carcinome annexiel, et 46 % quand le pathologiste demandait un avis [14].
 - **Qui associer** : dermatologue, gynécologue ou urologue ou chirurgien digestif, radiothérapeute, oncologue, pathologiste. **La forme mammaire relève d'un établissement autorisé à traiter le cancer du sein.**
 - **ALD 30** : la prise en charge à 100 % porte sur les affections malignes prouvées par l'histologie, pour 5 ans renouvelables [84]. Une forme invasive ou un cancer associé y répond. Pour une forme strictement in situ, la demande se justifie par le traitement et la surveillance ; la décision revient au médecin-conseil.
-- **Limites du 100 %** : les médicaments remboursés à 15 % n'y sont plus pris à 100 % depuis le 1er octobre 2026 [85], et une prescription **hors AMM** (imiquimod, Metvixia) n'ouvre pas droit d'office au remboursement. Prévenir le malade du coût.
+- **Limites du 100 %** : les médicaments à service médical rendu faible (5 % au 1er janvier 2027) n'y sont plus pris à 100 % depuis le 1er octobre 2026 [85], et une prescription **hors AMM** (imiquimod, Metvixia) n'ouvre pas droit d'office au remboursement. Prévenir le malade du coût.
 
 ## Vivre avec | Douleur, sexualité, image de soi
 

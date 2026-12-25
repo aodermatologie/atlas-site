@@ -406,7 +406,7 @@ Les soins mécaniques sont le premier traitement de toutes les formes. Dans une 
 - **Retirer la corne** : bain tiède, puis râpe, meule ou scalpel ; tous les 15 jours à 2 mois selon la repousse (rythme proposé). Laisser une fine épaisseur : trop enlever fait mal.
 - **Qui** : pédicure-podologue ou infirmière formée ; la filière FIMARAD propose une vidéo [10]. Beaucoup de patients se soignent seuls : vérifier leur technique et l'hygiène des outils.
 - **Pieds** : chaussures souples et aérées, chaussettes qui absorbent la sueur, moins de station debout, poids stable [54].
-- **Semelles sur mesure** : prescrites par un médecin ou, depuis mai 2023, par un pédicure-podologue. Remboursement à 60 % du tarif de la Sécurité sociale [65].
+- **Semelles sur mesure** : prescrites par un médecin ou, depuis mai 2023, par un pédicure-podologue. Remboursement à 50 %, au 1er janvier 2027, du tarif de la Sécurité sociale [65].
 - **Prudence** : diabète, artérite ou neuropathie imposent un soin par un professionnel, sans lame à domicile.
 
 ### Kératolytiques : l'âge décide
@@ -449,7 +449,7 @@ Ils traitent l'inflammation, pas la corne. Leur place est dans le psoriasis, l'e
 
 ### Rétinoïdes locaux
 
-- **Trétinoïne 0,05 %** (Effederm crème) : l'AMM couvre les « troubles de la kératinisation résistant aux émollients ». Une à deux applications par jour en moyenne ; remboursée à 30 % [71].
+- **Trétinoïne 0,05 %** (Effederm crème) : l'AMM couvre les « troubles de la kératinisation résistant aux émollients ». Une à deux applications par jour en moyenne ; remboursée à 15 % au 1er janvier 2027 [71].
 - **Intérêt** : formes légères à modérées, zones épaisses limitées [10]. Irritation fréquente : commencer un soir sur deux, sur une petite zone.
 - **Contre-indications** : grossesse, projet de grossesse, allergie à l'arachide ou au soja (huile d'arachide de l'excipient) [71].
 

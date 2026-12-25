@@ -271,7 +271,7 @@ Aucun essai n'a été trouvé, ni dans la PPJ ni dans la lucite polymorphe. Le p
 | **Desloratadine**, solution à 0,5 mg/mL | 1 à 5 ans : 1,25 mg (2,5 mL). 6 à 11 ans : 2,5 mg (5 mL). 12 ans et plus : 5 mg (10 mL). Une prise par jour | Rhinite allergique, urticaire |
 
 - **Choix** : la cétirizine d'abord, dès 2 ans (avis de rédaction). Le RCP de la desloratadine cite la **photosensibilité** parmi ses effets indésirables, à une fréquence indéterminée [37].
-- **Statut** : hors AMM dans la PPJ. Remboursés à 30 % dans leurs indications.
+- **Statut** : hors AMM dans la PPJ. Remboursés à 15 % au 1er janvier 2027 dans leurs indications.
 - **Durée** : 3 à 5 jours, arrêt dès que l'enfant dort bien (avis de rédaction).
 - **Prudence** : antécédent de convulsions pour les deux produits ; insuffisance rénale : dose à adapter pour la cétirizine [37].
 - **Éviter** les antihistaminiques sédatifs et tout antihistaminique **en crème**, qui peut sensibiliser (avis de rédaction).

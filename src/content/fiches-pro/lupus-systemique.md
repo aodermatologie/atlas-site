@@ -797,7 +797,7 @@ Le malade doit savoir reconnaître seul les signes d'alerte et ne jamais arrête
 ### Prise en charge
 
 - **ALD 21** : « Vascularites, lupus érythémateux systémique, sclérodermie systémique » [101]. Le médecin traitant fait la demande. **Le lupus cutané isolé n'y ouvre pas droit** [2].
-- **Limite** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [102].
+- **Limite** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [102].
 - **Travail, école** : aménagement de poste, médecin du travail, projet d'accueil individualisé. Penser à l'exposition au soleil et à la lumière du poste.
 
 ### Associations et centres

@@ -651,7 +651,7 @@ Situation en décembre 2026, d'après la base publique des médicaments [50].
 |---|---|---|
 | **Clobétasol (Dermoval)** | Maladie non nommée ; indication large « lésions corticosensibles limitées » | 65 % |
 | **Triamcinolone (Kenacort Retard)** | Hors AMM | 65 % |
-| **Tacrolimus à 0,1 % (Protopic)** | Hors AMM | 15 % |
+| **Tacrolimus à 0,1 % (Protopic)** | Hors AMM | 5 % au 1er janvier 2027 |
 | **Ruxolitinib en crème (Opzelura)** | Hors AMM ; prescription réservée à certains spécialistes | 65 % |
 | **Hydroxychloroquine (Plaquenil)** | Hors AMM | 65 % |
 | **Doxycycline** | Hors AMM | 65 % |
@@ -670,7 +670,7 @@ Situation en décembre 2026, d'après la base publique des médicaments [50].
 - **Nécrobiose seule** : elle ne figure pas dans la liste des ALD 30 [83].
 - **Diabète de type 1 ou 2** : il y figure [83]. Le découvrir ouvre donc des droits au malade.
 - **Forme ulcérée** : une ALD hors liste (ALD 31) peut se demander. Service-Public cite en exemple les « ulcères chroniques ou récidivants avec retentissement fonctionnel sévère ». Il faut un traitement de plus de six mois, coûteux, avec médicament ou appareillage, et deux critères parmi quatre : hospitalisation, actes techniques répétés, biologie répétée, soins paramédicaux réguliers [83].
-- **À ne pas promettre** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % en ALD. C'est le cas du tacrolimus en pommade [84].
+- **À ne pas promettre** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % en ALD. C'est le cas du tacrolimus en pommade [84].
 
 ## Éducation et prévention | Ce que le malade doit savoir
 

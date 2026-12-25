@@ -393,7 +393,7 @@ Aucun immunosuppresseur classique ne fait revenir la salive ni les larmes [4]. L
 | Mesure | En pratique | Statut en France |
 |---|---|---|
 | **Stimuler** | Gomme ou pastille sans sucre, au xylitol ; éviter citron et bonbons acides sucrés, qui abîment l'émail | — |
-| **Humidifier** | Eau en petites gorgées ; substitut salivaire en gel ou en spray. Artisial : 6 à 8 pulvérisations par jour [63] | AMM dans la bouche sèche, sans nommer la maladie ; remboursé à 15 % [63] |
+| **Humidifier** | Eau en petites gorgées ; substitut salivaire en gel ou en spray. Artisial : 6 à 8 pulvérisations par jour [63] | AMM dans la bouche sèche, sans nommer la maladie ; remboursé à 5 % au 1er janvier 2027 [63] |
 | **Dentifrice très fluoré** | À partir de 16 ans, 3 brossages par jour avec 2 cm de pâte à 500 mg/100 g (Duraphat) [63] | AMM : prévention des caries multiples |
 | **Gel fluoré en gouttière** | 5 minutes par jour si la salive manque beaucoup, selon le PNDS [4] | Le RCP de Fluogel réserve ce rythme à la radiothérapie et propose une application par semaine dans les hyposialies médicamenteuses [63] |
 | **Dentiste** | Tous les 6 mois ; implants possibles [4] | — |
@@ -431,7 +431,7 @@ Aucun immunosuppresseur classique ne fait revenir la salive ni les larmes [4]. L
 
 | Spécialité | Indication et dose | Prise en charge |
 |---|---|---|
-| **Vevizye 1 mg/mL** | Œil sec modéré à sévère malgré les larmes : 1 goutte par œil 2 fois par jour, à 12 heures d'intervalle [67]. **Dans l'AMM** | 15 %, commercialisé depuis août 2026 ; prescription par un ophtalmologiste [68]. Service médical rendu faible : pas de 100 % en ALD [69] |
+| **Vevizye 1 mg/mL** | Œil sec modéré à sévère malgré les larmes : 1 goutte par œil 2 fois par jour, à 12 heures d'intervalle [67]. **Dans l'AMM** | 5 % au 1er janvier 2027, commercialisé depuis août 2026 ; prescription par un ophtalmologiste [68]. Service médical rendu faible : pas de 100 % en ALD [69] |
 | **Ikervis 1 mg/mL** | Kératite sévère de l'œil sec | Non remboursé : service médical rendu insuffisant [68] |
 
 - Le PNDS de 2022 écrit qu'Ikervis n'est plus vendu en France. La base publique le déclare commercialisé au 30 novembre 2026 [4, 68].
@@ -583,7 +583,7 @@ L'année 2026 a apporté les premières autorisations au monde, en Chine puis au
 
 - **ALD hors liste (ALD 31)** : la maladie ne figure pas parmi les 30 affections de la liste. La demande est possible pour une forme évolutive ou invalidante, avec des soins prévus pour plus de 6 mois [4, 96].
 - **ALD 21** : elle couvre les vascularites, et donc la vascularite cryoglobulinémique [96].
-- **Limite** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % en ALD. Cela concerne ici Vevizye, Artisial, le tacrolimus en pommade et la crème au glycérol, à la vaseline et à la paraffine [69].
+- **Limite** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % en ALD. Cela concerne ici Vevizye, Artisial, le tacrolimus en pommade et la crème au glycérol, à la vaseline et à la paraffine [69].
 
 ## Situations particulières | Grossesse, enfant, sujet âgé, vaccins
 

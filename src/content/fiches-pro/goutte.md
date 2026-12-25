@@ -465,7 +465,7 @@ Le RCP demande de la prudence et une surveillance régulière en cas de maladie 
 
 Ils font passer l'acide urique dans l'urine. Ils sont réservés à la rhumatologie.
 
-- **Probénécide (Santuril 500 mg)** : AMM si les deux premiers sont inefficaces ou mal tolérés, remboursé à 30 %. Contre-indiqué si la clairance est inférieure à 50 mL/min, en cas de calculs, avec le **méthotrexate**, dans les hyperuricémies des hémopathies et en cas de surproduction d'acide urique [53].
+- **Probénécide (Santuril 500 mg)** : AMM si les deux premiers sont inefficaces ou mal tolérés, remboursé à 15 % au 1er janvier 2027. Contre-indiqué si la clairance est inférieure à 50 mL/min, en cas de calculs, avec le **méthotrexate**, dans les hyperuricémies des hémopathies et en cas de surproduction d'acide urique [53].
 - **Benzbromarone** : pas d'AMM. Accès compassionnel pour une goutte sévère ou tophacée, après échec ou contre-indication des trois autres. Toxique pour le foie [53].
 
 ### Pégloticase : pas d'autorisation en Europe

@@ -706,11 +706,11 @@ La maladie coûte du temps et de l'argent : jusqu'à deux heures de soins par jo
 
 | Produit | Prise en charge |
 | --- | --- |
-| **Crème glycérol 15 %, vaseline 8 %, paraffine 2 %** (médicaments génériques) | Remboursée à **15 %** ; 3,53 € le tube de 250 g, honoraire compris [65] |
+| **Crème glycérol 15 %, vaseline 8 %, paraffine 2 %** (médicaments génériques) | Remboursée à 5 % au 1er janvier 2027 ; 3,53 € le tube de 250 g, honoraire compris [65] |
 | **Préparations magistrales** à but thérapeutique | Remboursables sous conditions ; le PNDS les recommande et en donne les formules [1, 34] |
 | **Crèmes cosmétiques**, huiles de bain, shampooings, produits à l'urée du commerce | Non remboursés [1] |
 
-> [!PRECAUTION] **Changement au 1er octobre 2026.** Les médicaments à service médical rendu faible, remboursés à 15 %, **ne sont plus pris en charge à 100 % au titre d'une affection de longue durée (ALD)** (décret n° 2026-285 du 16 avril 2026) [83]. La crème au glycérol, à la vaseline et à la paraffine est dans ce cas. Vérifier la complémentaire santé, et discuter une préparation magistrale avec la famille.
+> [!PRECAUTION] **Changement au 1er octobre 2026.** Les médicaments à service médical rendu faible, remboursés à 5 % au 1er janvier 2027, **ne sont plus pris en charge à 100 % au titre d'une affection de longue durée (ALD)** (décret n° 2026-285 du 16 avril 2026) [83]. La crème au glycérol, à la vaseline et à la paraffine est dans ce cas. Vérifier la complémentaire santé, et discuter une préparation magistrale avec la famille.
 
 ### ALD et aides
 

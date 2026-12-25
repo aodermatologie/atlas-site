@@ -557,7 +557,7 @@ Une personne atteinte transmet le variant une fois sur deux, à une fille comme 
 - **Travail** : éviter la chaleur, l'effort physique intense et le plein soleil [5]. Le médecin du travail peut aménager le poste ; la reconnaissance de la qualité de travailleur handicapé aide à le garder. En Allemagne, un quart des 47 malades du registre avaient été arrêtés 1 à 10 jours dans l'année à cause de leur peau [21].
 - **ALD** : la maladie ne figure pas sur la liste des 30 affections. Une forme sévère peut relever d'une **ALD « hors liste » (ALD 31)**, sur protocole de soins du médecin traitant [86].
 
-> [!PRECAUTION] Depuis le **1er octobre 2026**, les médicaments à service médical rendu faible, remboursés à 15 %, **ne sont plus pris en charge à 100 % au titre d'une ALD** [87]. Le tacrolimus en pommade et la crème au glycérol, à la vaseline et à la paraffine sont dans ce cas. L'acitrétine, remboursée à 65 % [9], n'est pas concernée.
+> [!PRECAUTION] Depuis le **1er octobre 2026**, les médicaments à service médical rendu faible, remboursés à 5 % au 1er janvier 2027, **ne sont plus pris en charge à 100 % au titre d'une ALD** [87]. Le tacrolimus en pommade et la crème au glycérol, à la vaseline et à la paraffine sont dans ce cas. L'acitrétine, remboursée à 65 % [9], n'est pas concernée.
 
 ### Centres et associations
 

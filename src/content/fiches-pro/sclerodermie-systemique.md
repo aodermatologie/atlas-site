@@ -464,7 +464,7 @@ Statuts vérifiés en décembre 2026, sauf mention contraire.
 | Cyclophosphamide | NFS, bandelette urinaire ; fertilité à discuter avant ; prévention de la pneumocystose [1] | Tératogène : à arrêter et remplacer avant la conception [1] ; délai selon le RCP | Hors AMM [1] |
 | Rituximab (MabThera et biosimilaires) | Sérologie de l'hépatite B [56] ; vaccins à jour avant la première perfusion [1] | Contraception jusqu'à 12 mois après l'arrêt [56] | Hors AMM : la ScS ne figure pas dans les indications européennes [56] |
 | Tocilizumab (RoActemra) | Infections, lipides [6] | Non autorisé par le PNDS, à remplacer avant la conception [1] | Hors AMM ; demande européenne retirée le 13 septembre 2023 [57] ; cadre de prescription compassionnelle non établi (instruction 2024) [58] |
-| Nintédanib (Ofev et génériques) | Bilan hépatique, poids, transit [1, 8] | Contre-indiqué [51] | AMM à partir de 6 ans [51] ; service médical rendu modéré, amélioration mineure (ASMR IV) [9] ; remboursé à 30 %, génériques disponibles [10] |
+| Nintédanib (Ofev et génériques) | Bilan hépatique, poids, transit [1, 8] | Contre-indiqué [51] | AMM à partir de 6 ans [51] ; service médical rendu modéré, amélioration mineure (ASMR IV) [9] ; remboursé à 15 % au 1er janvier 2027, génériques disponibles [10] |
 | Bosentan (Tracleer et génériques) | Aminotransférases mensuelles, hémoglobine [1] | Contre-indiqué [45] | AMM (prévention des ulcères, HTAP) [44] |
 | Iloprost intraveineux (Ilomedine et génériques) | Pression artérielle, céphalées pendant la perfusion [6] | — | AMM (Raynaud sévère), hospitalier [43] |
 

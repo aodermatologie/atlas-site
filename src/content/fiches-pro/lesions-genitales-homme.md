@@ -506,7 +506,7 @@ Un tube prescrit sans date de fin expose au scrotum rouge ; un tube prescrit ave
 | Traitement | Schéma | Statut en France |
 | --- | --- | --- |
 | **Clotrimazole crème à 1 %** | 2 fois par jour, 7 à 14 jours : premier choix de l'IUSTI [3] | **Hors AMM chez l'homme** : le RCP limite l'indication à la vulve [89] |
-| **Sertaconazole crème à 2 %** (Monazol) | 1 fois par jour. Le RCP écrit 21 jours pour les indications « dermatologiques », 8 jours pour les « gynécologiques », sans préciser la balanite [90] | **AMM : « vulvite, balanite »**. Remboursé à 30 % [90] |
+| **Sertaconazole crème à 2 %** (Monazol) | 1 fois par jour. Le RCP écrit 21 jours pour les indications « dermatologiques », 8 jours pour les « gynécologiques », sans préciser la balanite [90] | **AMM : « vulvite, balanite »**. Remboursé à 15 % au 1er janvier 2027 [90] |
 | **Fluconazole 150 mg** par la bouche | Dose unique | **AMM** : balanite candidosique, si un traitement local n'est pas possible [91]. L'IUSTI le réserve aux formes sévères [3] |
 
 Le fluconazole interagit avec de nombreux médicaments et allonge l'intervalle QT : relire l'ordonnance [91]. Suite : fiche **Candidoses cutanéo-muqueuses**.

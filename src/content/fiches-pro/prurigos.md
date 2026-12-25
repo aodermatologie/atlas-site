@@ -490,7 +490,7 @@ Il soulage surtout la plaque ortiée du début. Son effet sur la papule install�
 
 *Doses des RCP : gouttes de cétirizine à 10 mg/mL, solution de desloratadine à 0,5 mg/mL [77].*
 
-- **Statut** : hors AMM. Les indications sont la rhinite allergique et l'urticaire (chronique idiopathique pour la cétirizine). Remboursement à 30 % dans ces indications [77].
+- **Statut** : hors AMM. Les indications sont la rhinite allergique et l'urticaire (chronique idiopathique pour la cétirizine). Remboursement à 15 % au 1er janvier 2027 dans ces indications [77].
 - **Prudence** : antécédent de convulsions ; rein : cétirizine à 5 mg par jour si le débit de filtration est de 30 à 59 mL/min, contre-indiquée au-dessous de 15 [77].
 - **Durée** : quelques jours, pendant la poussée. Un prurit de rebond est possible à l'arrêt de la cétirizine [77].
 - **Hydroxyzine** (Atarax sirop) : la seule des trois à avoir une AMM dans le « traitement symptomatique du prurit », dès 30 mois : 1 mg/kg/j, jusqu'à 2 mg/kg/j en doses fractionnées, sans dépasser 100 mg/j [77]. Elle endort, peut provoquer des convulsions chez le petit enfant et est contre-indiquée si l'intervalle QT est long. À réserver à quelques nuits, en second recours.

@@ -774,7 +774,7 @@ Le traitement échoue souvent faute de bras. Organiser les soins avant la sortie
 ### Droits
 
 - **ALD** : la pemphigoïde peut être reconnue au titre des affections **hors liste**, pour la maladie et ses complications [1]. La demande est faite par le médecin traitant.
-- **Exception depuis le 1er octobre 2026** : les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [114]. Vérifier le taux de l'émollient prescrit. Le clobétasol, remboursé à 65 % [7], n'est pas concerné.
+- **Exception depuis le 1er octobre 2026** : les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [114]. Vérifier le taux de l'émollient prescrit. Le clobétasol, remboursé à 65 % [7], n'est pas concerné.
 - **Aides** : assistante sociale pour l'aide à domicile et l'allocation personnalisée d'autonomie ; maison départementale des personnes handicapées en cas de séquelles [1].
 
 ### Aidants

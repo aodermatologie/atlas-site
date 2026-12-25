@@ -320,8 +320,8 @@ Le traitement local suffit pour une atteinte isolée des plis ou des lésions pe
 
 | Produit (exemple) | Applications | Durée selon le RCP | Statut et précautions |
 | --- | --- | --- | --- |
-| **Terbinafine 1 %** crème (Lamisil) | 1 fois/j ; 2 fois/j à la plante | Interorteils, peau glabre, plis cruraux : 1 semaine. Plante : 2 semaines [7] | Liste II, remboursée à 30 %. Prudence chez le nourrisson ; à éviter par précaution pendant la grossesse et l'allaitement [7] |
-| **Ciclopirox olamine 1 %** crème (Mycoster) | 2 fois/j | 21 jours en moyenne [8] | Sans ordonnance, remboursé à 30 % s'il est prescrit. Actif aussi sur *Candida* ; à éviter par précaution pendant la grossesse [8] |
+| **Terbinafine 1 %** crème (Lamisil) | 1 fois/j ; 2 fois/j à la plante | Interorteils, peau glabre, plis cruraux : 1 semaine. Plante : 2 semaines [7] | Liste II, remboursée à 15 % au 1er janvier 2027. Prudence chez le nourrisson ; à éviter par précaution pendant la grossesse et l'allaitement [7] |
+| **Ciclopirox olamine 1 %** crème (Mycoster) | 2 fois/j | 21 jours en moyenne [8] | Sans ordonnance, remboursé à 15 % au 1er janvier 2027 s'il est prescrit. Actif aussi sur *Candida* ; à éviter par précaution pendant la grossesse [8] |
 | **Kétoconazole 2 %** crème (Ketoderm) | 1 à 2 fois/j | Aine : 2 à 4 semaines ; corps : 3 à 4 ; pied : 4 à 6 [9] | Liste I, 30 %. **Réservé à l'adulte** ; utilisable pendant la grossesse et l'allaitement [9] |
 | **Éconazole 1 %** crème (Pevaryl) | 2 à 3 fois/j | 2 à 4 semaines [52] | Sans ordonnance, 30 %. Plis non macérés. **Interaction avec les antivitamines K** : contrôler l'INR. Pas au 1er trimestre, sauf nécessité [52] |
 | **Bifonazole 1 %** crème (Amycor) | 1 fois/j | 3 semaines [10] | Liste I, 30 %. Prudence chez le nourrisson ; pas au 1er trimestre [10] |

@@ -269,7 +269,7 @@ Aucun médicament n'est autorisé pour cette maladie [18]. Aucun essai comparant
 | --- | --- |
 | **Dose** | **60 mg une fois par jour** dans les deux études ouvertes, de 27 [10] et 41 malades [18, 56] |
 | **Statut** | **Hors AMM.** En France, l'AMM se limite à l'arthrose de l'adulte : 30 mg par jour, 60 mg au plus [11] |
-| **Remboursement** | 30 % dans l'arthrose, service médical rendu modéré, au 30 novembre 2026 [11]. Non prévu hors indication |
+| **Remboursement** | 15 % au 1er janvier 2027 dans l'arthrose, service médical rendu modéré, au 30 novembre 2026 [11]. Non prévu hors indication |
 | **Contre-indications** [11] | Moins de 16 ans ; grossesse et allaitement ; ulcère ou saignement digestif ; **maladie inflammatoire de l'intestin** ; insuffisance cardiaque (classe II à IV) ; hypertension mal contrôlée (plus de 140/90 mmHg de façon durable) ; coronaropathie, artériopathie, AVC ; clairance de la créatinine sous 30 mL/min ; insuffisance hépatique sévère ; allergie aux AINS |
 | **Interactions** [11] | Anticoagulants oraux (surveiller l'INR), lithium, éthinylestradiol (exposition augmentée de 37 % à 60 mg), antihypertenseurs, autre AINS |
 | **Tension** | À contrôler dans les deux semaines, puis régulièrement [11] |

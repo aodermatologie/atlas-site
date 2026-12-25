@@ -583,7 +583,7 @@ Les activités **forte** et **très forte** (classes III et IV) sont celles qui 
 
 - Le **syndrome génito-urinaire de la ménopause** associe sécheresse, brûlure, prurit, douleur aux rapports et signes urinaires [35].
 - **D'abord** : lubrifiants, hydratants vaginaux, acide hyaluronique, pour toutes les femmes [35].
-- **Œstrogènes locaux** à faible dose si cela ne suffit pas ; préférés à la voie orale [35]. Deux exemples ayant l'**AMM**, remboursés à 30 % :
+- **Œstrogènes locaux** à faible dose si cela ne suffit pas ; préférés à la voie orale [35]. Deux exemples ayant l'**AMM**, remboursés à 15 % au 1er janvier 2027 :
 
 | Produit (estriol à 0,1 %) | Dose du RCP | Particularité |
 | --- | --- | --- |

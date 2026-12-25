@@ -553,7 +553,7 @@ Mettre à jour le calendrier dès le diagnostic de MICI, avant tout immunosuppre
 
 - **ALD 24, « rectocolite hémorragique et maladie de Crohn évolutives »** : toute MICI prouvée par la clinique, l'imagerie ou l'endoscopie et l'histologie. Exonération initiale de 3 ans, renouvelable [99].
 - **Le dermatologue figure parmi les recours prévus**, pour les comorbidités et les effets des traitements [99]. Une dermatose liée à la MICI ou à son traitement peut donc figurer dans le protocole de soins établi par le médecin traitant.
-- **Limite** : depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % au titre d'une ALD [100].
+- **Limite** : depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % au titre d'une ALD [100].
 
 ### Ce que le malade doit savoir
 

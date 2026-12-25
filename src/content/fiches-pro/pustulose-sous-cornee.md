@@ -458,7 +458,7 @@ Dapsone contre-indiquée si le déficit est sévère [11]. UVB à spectre étroi
 - **Photographier** les pustules neuves : elles disparaissent en deux jours.
 - **Signaler** : douleur osseuse, fatigue inhabituelle, ganglion, ulcère douloureux de jambe, diarrhée ou sang dans les selles, plaque de psoriasis.
 - **Vaccins** : grippe et pneumocoque avant un immunosuppresseur ou un anti-TNF (avis de rédaction).
-- **ALD** : la maladie ne figure pas sur la liste. Une demande hors liste se défend pour un traitement général prolongé (avis de rédaction). Depuis le 1er octobre 2026, les médicaments remboursés à 15 % ne sont plus pris en charge à 100 % à ce titre [59].
+- **ALD** : la maladie ne figure pas sur la liste. Une demande hors liste se défend pour un traitement général prolongé (avis de rédaction). Depuis le 1er octobre 2026, les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne sont plus pris en charge à 100 % à ce titre [59].
 
 ## Références | 59 références
 

@@ -428,7 +428,7 @@ Doses du RCP de Lamprène [16], recoupées pour l'adulte et l'enfant de 10 à 14
 | **Prednisone, méthotrexate** | La lèpre et ses réactions ne figurent pas dans les indications des RCP consultés : hors AMM [57] | – |
 | **Clarithromycine, minocycline, ofloxacine, lévofloxacine** | Lèpre absente des indications des RCP consultés : hors AMM [57] | Minocycline : AMM limitée aux infections sans autre antibiotique oral adapté [57] |
 
-- **Affection de longue durée** : « tuberculose active, lèpre » figure sur la liste des ALD 30, avec prise en charge à 100 % des soins liés à la maladie [58]. La règle d'octobre 2026 sur les médicaments remboursés à 15 % ne touche pas les trois antibiotiques.
+- **Affection de longue durée** : « tuberculose active, lèpre » figure sur la liste des ALD 30, avec prise en charge à 100 % des soins liés à la maladie [58]. La règle d'octobre 2026 sur les médicaments à service médical rendu faible (5 % au 1er janvier 2027) ne touche pas les trois antibiotiques.
 
 ### Résistance ou intolérance
 
