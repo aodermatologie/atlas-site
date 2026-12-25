@@ -232,16 +232,16 @@ Les dermocorticoïdes sont recommandés en première intention, avec le tacrolim
 | Activité | Exemples (DCI, spécialité) \[[25](https://www.larevuedupraticien.fr/outil/dermatite-atopique-classification-des-dermocorticoides-et-galeniques-disponibles-dapres-le)\] | Usage dans la DA \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\] |
 | --- | --- | --- |
 | Très forte | Clobétasol propionate (Dermoval), bétaméthasone dipropionate (Diprolène) | Mains et pieds chez l'enfant si besoin |
-| Forte | Bétaméthasone valérate (Betneval), bétaméthasone dipropionate (Diprosone), butyrate d'hydrocortisone (Locoid), acéponate d'hydrocortisone (Efficort), fluticasone (Flixovate), désonide 0,1 % (Locatop), difluprednate 0,05 % (Epitopic) | Corps, en poussée ; enveloppements humides |
-| Modérée | Désonide 0,05 % (Locapred, Tridésonit), difluprednate 0,02 % (Epitopic) | Visage |
-| Faible | Hydrocortisone | Sans intérêt dans la DA \[[24](https://www.vidal.fr/recommandations/2731/dermatite_atopique_de_l_adulte/la_maladie/)\] |
+| Forte | Bétaméthasone valérate (Betneval), bétaméthasone dipropionate (Diprosone), acéponate d'hydrocortisone (Efficort), fluticasone (Flixovate), désonide 0,1 % (Locatop), difluprednate 0,05 % (Epitopic) | Corps, en poussée ; enveloppements humides |
+| Modérée | Désonide 0,05 % (Tridésonit), butyrate d'hydrocortisone (Locoïd) | Visage |
+| Faible | Hydrocortisone | Peu d'intérêt sur le corps ; Corazed 1 % a une AMM pour le visage et les paupières \[[24](https://www.vidal.fr/recommandations/2731/dermatite_atopique_de_l_adulte/la_maladie/)\] |
 
-*La numérotation des classes (I à IV) s'inverse selon les classifications : mieux vaut nommer le niveau d'activité.*
+*La numérotation des classes (I à IV) s'inverse selon les classifications : mieux vaut nommer le niveau d'activité. Produits vendus en décembre 2026, quantités et effets indésirables : [Dermocorticoïdes](/pathologies/dermocorticoides#detaillee).*
 
-*Butyrate d'hydrocortisone (Locoid) : fort dans cette classification, mais **modéré** dans son [résumé des caractéristiques du produit](https://base-donnees-publique.medicaments.gouv.fr/medicament/66841235/extrait) du 20 avril 2026.*
+*Butyrate d'hydrocortisone (Locoïd) : fort dans certaines classifications, **modéré** dans son [résumé des caractéristiques du produit](https://base-donnees-publique.medicaments.gouv.fr/medicament/66841235/extrait) du 20 avril 2026.*
 
 - **Poussée** : 1 application par jour jusqu'à disparition des lésions, sans décroissance progressive (avis d'experts) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
-- **Quantité** : règle de l'unité phalangette, soit la quantité qui couvre la surface de deux paumes de main d'adulte (suggéré) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf), [18](https://www.sfdermato.org/upload/groupe/bloc/annexe-9-boite-a-outils-reco-da.pdf)\].
+- **Quantité** : règle de l'unité phalangette, soit la quantité qui couvre la surface de deux paumes de main d'adulte (suggéré) \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf), [18](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-annexe-FR-20250909.pdf)\].
 - **Seuil d'alerte** : plus de 4 tubes de 30 g par mois de dermocorticoïde fort chez l'adulte justifient un avis spécialisé et font discuter un traitement systémique \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 - **Enveloppements humides** (*wet wrapping*) avec un dermocorticoïde fort, quelques jours, pour des lésions suintantes, érosives ou lichénifiées \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 - **Précautions** : sur le visage, un dermocorticoïde très fort prolongé expose à une dermite cortico-induite avec rebond ; sur les paupières, à un risque de cataracte et de glaucome \[[26](https://www.vidal.fr/medicaments/dermoval-0-05-creme-4955.html)\]. Hors visage, les effets indésirables sont exceptionnels si les règles sont respectées \[[24](https://www.vidal.fr/recommandations/2731/dermatite_atopique_de_l_adulte/la_maladie/)\].
@@ -494,7 +494,7 @@ L'échec apparent des topiques tient souvent à une sous-utilisation : la cortic
 
 - **Pour les adultes, enfants et parents**
 - **Corticophobie** : évaluation par exemple avec le score TOPICOP. Jusqu'à un tiers des patients ou parents reconnaissent ne pas suivre le traitement \[[45](https://doi.org/10.1111/j.1365-2133.2011.10449.x)\].
-- **Contenus utiles** : quantités (unité phalangette), technique d'enveloppement humide, ressources patients (fiches, applications mobile) \[[18](https://www.sfdermato.org/upload/groupe/bloc/annexe-9-boite-a-outils-reco-da.pdf)\].
+- **Contenus utiles** : quantités (unité phalangette), technique d'enveloppement humide, ressources patients (fiches, applications mobile) \[[18](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-annexe-FR-20250909.pdf)\].
 - **Soutien psychologique** : évaluer régulièrement la qualité de vie et proposer une prise en charge psychologique, surtout si la DA est sévère \[[1](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-FR-20250909.pdf)\].
 
 ### Mesures environnementales et alimentation
@@ -536,7 +536,7 @@ A priori, les soins cutanés dès la naissance (émollients) ne modifient probab
 15. Castagnoli R, Lougaris V, Giardino G, Volpi S, Leonardi L, La Torre F, et al. Inborn errors of immunity with atopic phenotypes: a practical guide for allergists. World Allergy Organ J. 2021;14(2):100513. doi:10.1016/j.waojou.2021.100513. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7907539)
 16. Tétart F, Joly P. Eczema in elderly people. Eur J Dermatol. 2020;30(6):663-7. doi:10.1684/ejd.2020.3915. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33258454/)
 17. Leshem YA, Hajar T, Hanifin JM, Simpson EL. What the Eczema Area and Severity Index score tells us about the severity of atopic dermatitis: an interpretability study. Br J Dermatol. 2015;172(5):1353-7. doi:10.1111/bjd.13662. [DOI](https://doi.org/10.1111/bjd.13662)
-18. GREAT, Société française de dermatologie. Boîte à outils Dermatite atopique (annexe 9 des recommandations françaises). [PDF](https://www.sfdermato.org/upload/groupe/bloc/annexe-9-boite-a-outils-reco-da.pdf)
+18. Centre de preuves en dermatologie, Société française de dermatologie. Annexes des recommandations françaises sur la dermatite atopique, dont la boîte à outils (annexe 9). [PDF](https://cdp.sfdermato.org/upload/reco/CDP-reco-DA-annexe-FR-20250909.pdf)
 19. Charman CR, Venn AJ, Ravenscroft JC, Williams HC. Translating Patient-Oriented Eczema Measure (POEM) scores into clinical practice by suggesting severity strata derived using anchor-based methods. Br J Dermatol. 2013;169(6):1326-32. doi:10.1111/bjd.12590. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3920642)
 20. De Bruin-Weller M, Biedermann T, Bissonnette R, Deleuran M, Foley P, Girolomoni G, et al. Treat-to-target in atopic dermatitis: an international consensus on a set of core decision points for systemic therapies. Acta Derm Venereol. 2021;101(2):adv00402. doi:10.2340/00015555-3751. [DOI](https://doi.org/10.2340/00015555-3751)
 21. Wang Z, Zhang L, Fan R, Shi J, Qin M, Xu S, et al. Treat-to-target in clinical practice: evaluating real-world achievement rates against consensus guidelines for atopic dermatitis. Dermatol Ther (Heidelb). 2025;15(10):2897-910. doi:10.1007/s13555-025-01508-w. [Lien](https://link.springer.com/article/10.1007/s13555-025-01508-w)

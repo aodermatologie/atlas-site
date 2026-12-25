@@ -378,9 +378,9 @@ misAJour: 2026-12-07
 | --- | --- | --- |
 | Plaques du corps | Puissance modérée à très forte, cures de 2 à 4 semaines | Hors plis \[16\] |
 | Cuir chevelu | Toutes puissances, au moins 4 semaines, en attaque et en entretien (niveau A) | Les dermocorticoïdes battent la vitamine D sur ce site \[16, 17\] |
-| Visage et plis | Faible puissance | Éviter le pourtour des yeux (glaucome, cataracte) \[16\] |
+| Visage et plis | Faible puissance \[16\] ; Locoïd et Tridésonit, modérés, ont une AMM dans les plis (voir [Dermocorticoïdes](/pathologies/dermocorticoides#detaillee)) | Éviter le pourtour des yeux (glaucome, cataracte) \[16\] |
 | Ongles | Jusqu'à 12 semaines | Risque d'atrophie \[16\] |
-| Paumes et plantes | Très forte puissance, au-delà de 4 semaines si besoin | Surveiller atrophie, tachyphylaxie, dermatophytie \[16\] |
+| Paumes et plantes | Très forte puissance, au-delà de 4 semaines si besoin ; le RCP du clobétasol demande un relais au-delà de 2 semaines | Surveiller atrophie, tachyphylaxie, dermatophytie \[16\] |
 
 - **Arrêt** : décroissance progressive pour éviter le rebond \[16\].
 - **Effets systémiques** (axe corticotrope, Cushing) : rares, sauf au-delà de 20 % de surface ou sous occlusion plus de 4 semaines \[16\].

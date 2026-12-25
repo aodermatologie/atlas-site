@@ -428,7 +428,7 @@ Traiter une candidose reconnue à l'œil, et non un prélèvement positif isolé
 La couche agit comme un pansement occlusif et augmente l'absorption. Le corticoïde se réserve à une inflammation nette non infectée : psoriasis, dermatite séborrhéique ou eczéma sévères, irritation intense malgré les soins.
 
 - **Classe.** La Revue du praticien recommande une activité faible, 1 fois par jour le matin, pendant 7 jours au plus [6].
-- **Difficulté française.** L'hydrocortisone à 0,5 % (Cortapaisyl), d'activité faible (classe I), n'est autorisée qu'après 6 ans, pour 3 jours. L'autorisation de Locapred, d'activité modérée (classe II), est archivée depuis le 25 septembre 2026 [34].
+- **Difficulté française.** L'hydrocortisone à 0,5 % (Cortapaisyl), d'activité faible (classe I), n'est autorisée qu'après 6 ans, pour 3 jours. Locapred, d'activité modérée (classe II), n'est plus vendu depuis septembre 2023 ; son autorisation est archivée depuis le 25 septembre 2026 [34].
 - **Reste le désonide à 0,05 %** (Tridésonit), d'activité modérée (classe II), remboursé à 65 %. Son RCP conseille d'éviter cette classe chez le nourrisson si possible et met en garde contre l'occlusion sous la couche [34].
 - **Proposition de rédaction** : désonide à 0,05 %, 1 application le matin, en couche fine, 3 à 7 jours, sans renouvellement avant un nouvel examen.
 - **Ne pas appliquer** sur une infection non traitée ni sur une ulcération : contre-indications du RCP [34].

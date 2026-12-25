@@ -521,7 +521,7 @@ Le choix dépend de la forme (non segmentaire ou segmentaire), de l'activité, d
 
 - La maladie peut s'aggraver pendant ou peu après la grossesse, ce qui justifie un suivi plus rapproché. Une association avec la fausse couche spontanée a été rapportée [7].
 - **Traitements considérés comme sûrs** pendant la grossesse et l'allaitement [7] :
-  - dermocorticoïdes sur des surfaces limitées ; dermocorticoïdes très forts à limiter à moins de 300 g sur toute la grossesse, en raison d'une association possible avec un petit poids de naissance ;
+  - dermocorticoïdes sur des surfaces limitées ; dermocorticoïdes très forts à limiter à moins de 300 g sur toute la grossesse, en raison d'une association possible avec un petit poids de naissance, que la cohorte danoise de 2021 et le CRAT ne confirment pas (voir [Dermocorticoïdes](/pathologies/dermocorticoides#detaillee)) ;
   - UVB à spectre étroit, avec supplémentation en folates et surveillance d'un mélasma.
 - **À ne pas utiliser** :
   - ruxolitinib crème pendant la grossesse et l'allaitement [64] ;
