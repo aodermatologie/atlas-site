@@ -511,7 +511,7 @@ Les IgIV améliorent le muscle et la peau avec le meilleur niveau de preuve disp
 - **Essai ProDERM** : 95 adultes, 2 g/kg toutes les 4 semaines contre placebo. Réponse à 16 semaines chez 79 % contre 44 % [11]. Le CDASI d'activité a baissé de 9,4 points contre 1,2 [52].
 - **Limites** : l'essai n'incluait ni forme amyopathique, ni cancer associé, ni femme enceinte [13].
 - **AMM** : Octagam 100 mg/ml seul, depuis juin 2021, chez l'adulte ayant une dermatomyosite active traitée par immunosuppresseurs, ou en cas d'intolérance ou de contre-indication à ces médicaments [13]. Service médical rendu important, amélioration mineure (ASMR IV) ; usage hospitalier [13].
-- **Dose** : 2 g/kg par cure, répartis sur 2 à 5 jours, toutes les 4 semaines ; arrêt si aucun effet à 6 mois [63].
+- **Dose** : 2 g/kg par cure, 1,6 g/kg si l'IMC atteint 30 (ANSM, voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)), répartis sur 2 à 5 jours, toutes les 4 semaines ; arrêt si aucun effet à 6 mois [63].
 - **Accès** : les tensions d'approvisionnement imposent des priorités. Dysphagie grave : indication prioritaire. Échec, dépendance ou contre-indication aux corticoïdes et immunosuppresseurs : indication réservée aux urgences ou aux échecs. Avis de RCP dans les deux cas ; 3 cures mensuelles, jusqu'à 6 si besoin [64].
 - **Atteinte cutanée isolée** : le PNDS les réserve aux formes sévères [3]. La HAS les destine aux patients dont l'atteinte musculaire est sévère [13].
 

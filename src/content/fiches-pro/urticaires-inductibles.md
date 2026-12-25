@@ -385,7 +385,7 @@ Le traitement associe la réduction de l'exposition au stimulus et un traitement
 | Urticaire aquagénique | Anti-H1 (C), photothérapie UV associée (C), crème barrière (C) [2, 18] | – |
 | Angiœdème vibratoire | Anti-H1 dans la forme acquise (C) [2, 19] | – |
 
-- **Immunoglobulines intraveineuses dans l'urticaire solaire** : dans un essai de phase II multicentrique (cure unique de 2 g/kg, 9 patients), 2 patients avaient des phototests négatifs à 12 semaines ; 56 % avaient des céphalées modérées à sévères ; une cure unique paraît insuffisante [63].
+- **Immunoglobulines intraveineuses dans l'urticaire solaire** : dans un essai de phase II multicentrique (cure unique de 2 g/kg, 9 patients), 2 patients avaient des phototests négatifs à 12 semaines ; 56 % avaient des céphalées modérées à sévères ; une cure unique paraît insuffisante [63]. L'ANSM classe l'urticaire parmi les usages non justifiés : voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee).
 
 ### Molécules récentes et en développement (statuts en décembre 2026)
 

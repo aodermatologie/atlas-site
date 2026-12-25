@@ -249,7 +249,7 @@ Un quart des patients passent en réanimation. Sous ventilation invasive, la mor
 | Étanercept | Un essai randomisé ouvert contre corticoïdes (96 patients) : cicatrisation en 14 contre 19 jours dans les formes modérées à sévères ; mortalité non différente (RR 0,51 ; IC 95 % 0,16-1,63) [29, 30]. Méta-analyse : RR 0,32 contre les soins de support, preuve de très faible certitude [16, 28] | 25 mg sous-cutané deux fois par semaine, 50 mg si poids > 65 kg [30] |
 | Ciclosporine | Résultats contradictoires. Cohorte française de 174 patients avec score de propension : aucun bénéfice, davantage d'insuffisance rénale aiguë [31] | 3 à 5 mg/kg/j pendant 10 jours [16] |
 | Corticoïdes généraux | Études observationnelles discordantes ; certitude très faible [28, 30] | 0,5 à 2,5 mg/kg/j pendant 5 à 7 jours, ou bolus de 250 à 500 mg/j pendant 3 jours [16] |
-| Immunoglobulines intraveineuses | Pas de bénéfice démontré ; moins bonnes que la ciclosporine sur la mortalité (RR 0,18 en faveur de la ciclosporine) [28] | 1,5 à 3 g/kg au total en 3 à 5 jours [16] |
+| Immunoglobulines intraveineuses | **Usage jugé non justifié par l'ANSM** (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)). Pas de bénéfice démontré ; moins bonnes que la ciclosporine sur la mortalité (RR 0,18 en faveur de la ciclosporine) [28] | 1,5 à 3 g/kg au total en 3 à 5 jours [16] |
 | Inhibiteurs de JAK | 15 patients publiés au 12 juin 2025, cas isolés pour la plupart ; aucun essai comparatif [32] | Aucune dose établie |
 | Thalidomide | Essai randomisé interrompu : surmortalité (RR 2,78 ; IC 95 % 1,04-7,4) [16] | Contre-indiqué |
 

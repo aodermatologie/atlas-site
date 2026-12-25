@@ -471,7 +471,7 @@ L'ECCO recommande l'anti-TNF, surtout l'infliximab, pour le *pyoderma* des MICI,
 
 - **Dose** : 0,5 à 2 g/kg par cure [11], répartis sur 2 à 5 jours, chaque mois [77].
 - **Résultats** : 49 malades réfractaires, 88 % de réponses, 53 % de guérisons ; un corticoïde était associé 9 fois sur 10 [98].
-- **Place** : infection en cours ou répétée, cancer ou hémopathie, grossesse. Hors AMM, avec des tensions d'approvisionnement et des indications hiérarchisées [96]. Risque de thrombose.
+- **Place** : infection en cours ou répétée, cancer ou hémopathie, grossesse. Hors AMM, absent du tableau de l'ANSM : avis d'une réunion de concertation (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)). Tensions d'approvisionnement [96]. Risque de thrombose.
 
 ### Dapsone
 

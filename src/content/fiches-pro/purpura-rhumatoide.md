@@ -592,7 +592,7 @@ Statuts contrôlés le 23 décembre 2026. Les doses sont dans les sections préc
 | **Cyclophosphamide** (Endoxan) | « Néphropathies auto-immunes cortico-résistantes », à faible dose [85] |
 | **Mycophénolate mofétil** | Hors AMM : prévention du rejet de greffe seulement [85] |
 | **Rituximab** (MabThera) | Hors AMM : autorisé dans la granulomatose avec polyangéite et la polyangéite microscopique, pas dans la vascularite à IgA [87] |
-| **Immunoglobulines intraveineuses** | Statut non vérifié |
+| **Immunoglobulines intraveineuses** | Hors AMM, absentes du tableau de l'ANSM (voir [Immunoglobulines intraveineuses](/pathologies/immunoglobulines-intraveineuses#detaillee)) |
 
 **Remboursement** : prednisone, colchicine et dapsone à 65 %, dans leurs indications. Hors AMM, la prise en charge n'est pas acquise. Le mentionner sur l'ordonnance et l'expliquer au malade.
 
