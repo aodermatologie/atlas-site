@@ -455,3 +455,26 @@ test('modèle : l’espace de travail n’est envoyé que s’il est réglé', a
   await new Lupus(donnees, { essai: true, modele: configModele({ ANTHROPIC_API_KEY: 'x', LUPUS_ESPACE: 'wrkspc_1' }), fetch: f }).repond({ question: 'traitement de la gale' });
   assert.ok(vus.length && vus.every((v) => v.init.headers['anthropic-workspace-id'] === 'wrkspc_1'));
 });
+
+test('urgences : une tension basse seule ne nomme aucune cause, et se lit sans espace', async () => {
+  for (const q of ['TA 7/4', 'TA7/4', 'T.A 7/4', 'PAS75']) {
+    const u = lireUrgence(q);
+    assert.equal(u?.nom, 'Hypotension : état de choc possible', q);
+    assert.equal(u.fiche, undefined);
+  }
+  for (const q of ['TA12/7', 'ta 13', 'fc80', 'sat98', 'mtx 7.5']) assert.equal(lireUrgence(q), null, q);
+  assert.equal(lireUrgence('éruption et TA 7/4').nom, 'Éruption avec signe de choc');
+  assert.equal(lireUrgence('éruption, TA 7/4, tampon').nom, 'Choc toxique');
+  // Écartée sous ce nom, elle ne revient pas sous un autre.
+  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: ['TA 7/4'] }]), null);
+  const r = await new Lupus(donnees, { essai: true }).repond({ question: 'TA7/4' });
+  assert.equal(r.urgence.fiche, null);
+});
+
+test('urgences : le modèle ne peut pas donner une cause à un signe isolé', async () => {
+  const f = faux((c) => (c.system.startsWith('Tu relis') ? { urgence: true, signes: ['marbré'], nom: 'Choc toxique' } : { genre: 'cas', choix: [0, 0, 0], sur: false, recherche: '', partie: '' }));
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'très gris' });
+  assert.equal(r.voie, 'urgence');
+  assert.equal(r.urgence.nom, 'Signe de gravité');
+  assert.equal(r.urgence.fiche, null);
+});

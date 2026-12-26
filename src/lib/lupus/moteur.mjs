@@ -188,7 +188,7 @@ export class Lupus {
     if (precision) {
       // On ne cherche pas avant de savoir de quoi on parle, mais la seconde lecture des urgences passe d'abord.
       const lecture = await relecture;
-      if (lecture.r) return { ...base, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
+      if (lecture.r) return { ...base, voie: 'urgence', ...this.#urgence(this.#nommee(lecture.r, dehors), 'modele') };
       return { ...base, corrections: [], voie: 'precision', precision: { ...precision, urgence: grave?.nom ?? null } };
     }
     const sens = await this.#parSens(sansDoute(nettoie(a.lu))); // lieux et métiers masqués : le service peut être hors du site
@@ -198,7 +198,7 @@ export class Lupus {
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
-    if (lecture.r) return { ...base, traces, voie: 'urgence', ...this.#urgence({ ...lecture.r, ...this.#ficheUrgence(lecture.r.nom) }, 'modele') };
+    if (lecture.r) return { ...base, traces, voie: 'urgence', ...this.#urgence(this.#nommee(lecture.r, dehors), 'modele') };
 
     const r = this.voieParRegles(a, liste, score, a.lu);
     let finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
@@ -236,12 +236,19 @@ export class Lupus {
     return choisi && { recherche: ecrit.recherche, nommees: b.maladies.fiches.some((f) => !a.maladies.fiches.includes(f)), finale: this.#fusionneChoix({ ...a, maladies: { ...a.maladies, fiches } }, r, choisi, montres, liste) };
   }
 
+  /** Un ou deux mots, ou une constante seule (« TA7/4 ») : un signe ne suffit pas à nommer une cause, quoi qu'en dise le modèle. */
+  #nommee(u, texte) {
+    const t = nu(texte);
+    const unSigne = t.split(' ').length <= 3 && !LESION.test(t) && !this.reperage.maladiesDe(jetons(texte)).noms.length;
+    return unSigne ? { ...u, nom: 'Signe de gravité' } : { ...u, ...this.#ficheUrgence(u.nom) };
+  }
+
   /** Une urgence nommée par le modèle ouvre une fiche seulement si son nom y mène. */
   #ficheUrgence(nom) { const f = this.reperage.maladiesDe(jetons(nom)).fiches[0]; return f ? { fiche: f } : {}; }
 
-  #urgence({ nom, signes, fiche, repli }, source) {
+  #urgence({ nom, signes, fiche, repli, selon }, source) {
     const p = fiche && this.fiches[fiche] ? this.passageDe(fiche, repli?.[0] === fiche ? repli[1] : '') : repli ? this.passageDe(repli[0], repli[1]) : null;
-    return { urgence: { nom, signes, source, fiche: p, manquante: Boolean(fiche) && !p } };
+    return { urgence: { nom, signes, source, fiche: p, manquante: Boolean(fiche) && !p, selon: (selon ?? []).map((f) => (this.fiches[f] ? this.passageDe(f) : null)).filter(Boolean) } };
   }
 
   #lignesAffichees(a, premiere = null) {

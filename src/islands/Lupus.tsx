@@ -22,7 +22,7 @@ type Reponse = {
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
   reformule?: string;
-  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
+  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
   incertain?: boolean;
@@ -207,6 +207,7 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
           </Encadre>
         </div>
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
+        {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
       </>
