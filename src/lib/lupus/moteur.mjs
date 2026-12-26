@@ -7,10 +7,10 @@ import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
-import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero } from './fil.mjs';
+import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
 import { choisit, configModele, reecrit, relieAuFil, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
-import { candidats, fusionne, MotsCles } from './recherche.mjs';
+import { candidats, fusionne, MotsCles, NB_CANDIDATS } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
 import { Sens } from './sens.mjs';
 import { SensApi } from './sensApi.mjs';
@@ -26,6 +26,9 @@ const CHERCHE_DIAGNOSTIC = /\b(diagnostic|quoi evoquer|j'evoque|hypothes|pense a
 const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decollement', 'urticaire']);
 /** Le nom médical des signes écrits autrement (« 39 », « cloques ») : les fiches, elles, écrivent « fièvre », « bulles ». */
 const enClair = (a) => a.signes.filter((x) => SIGNES[x.id].cherche !== false && !a.t.includes(nu(x.nom))).map((x) => x.nom).join(' ');
+
+const POLITESSE = /\b(?:(?:est-ce que )?(?:je|on) peu(?:x|t)|puis-je|peut-on|prescri\w*|donner|mettre|un patient|une patiente|le patient|la patiente)\b/g; // « puis-je prescrire » ramènerait les passages d'ordonnance
+const PROCHES = 4; // deux maladies qui se citent dans quatre passages de leurs fiches se discutent ensemble (zona et varicelle : 29 ; psoriasis et gale : 2)
 
 const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `${m.slice(0, n).join(' ')}…` : t; };
 
@@ -89,7 +92,8 @@ export class Lupus {
    * @param {string} message
    * @param {import('./fil.mjs').Tour[]} fil
    * @param {boolean} force la personne a dit « c'est le même problème »
-   * @returns {Promise<{ lien: 'question' | 'precision' | 'autre', sujet: string, patient: string, dose?: boolean }>} dose : le message en demande une
+   * @returns {Promise<{ lien: 'question' | 'precision' | 'autre', sujet: string, patient: string, dose?: boolean, cible?: string[], fond?: string[], seul?: boolean }>}
+   *   dose : le message en demande une ; cible : la maladie dont parle ce message ; fond : celles dont on parlait avant ; seul : il se comprend sans la suite
    */
   async relie(message, fil, force, avecModele) {
     const t = nu(this.ecriture.lit(message).t);
@@ -108,14 +112,18 @@ export class Lupus {
     const lien = propose && propose.lien !== 'autre' ? propose.lien : estQuestion(t) ? 'question' : 'precision';
     // « contraception ? » après une dose d'isotrétinoïne ne demande pas la dose une seconde fois.
     const dose = DEMANDE_DOSE.test(t) || ((m.molecules.length > 0 || (tours.at(-1).voie === 'dose' && parleDuPatient(t))) && !AUTRE_QUE_DOSE.test(t));
+    // « et la gale ? » après un psoriasis : la réponse porte sur la gale. Le reste n'est que le terrain. Mais Raynaud après une sclérodermie en fait partie.
+    const maladie = (f) => !this.fiches[f].traitement;
+    const nouvelles = m.fiches.filter((f) => maladie(f) && !connus.fiches.has(f));
+    const cible = nouvelles.length && !nouvelles.some((f) => [...connus.fiches].some((g) => maladie(g) && this.#proches(f, g))) && !/\b(?:versus|vs|diff|differences?|distinguer|ou)\b/.test(t) ? { cible: m.fiches.filter(maladie), fond: [...connus.fiches].filter((f) => maladie(f) && !m.fiches.includes(f)), seul: seSuffit(t) && !m.molecules.length && !dose } : {};
     // Le patient se complète mot pour mot : rien de ce que la personne a écrit ne doit se perdre.
-    if (lien === 'precision' && patient) { const p = accroche(patient, message); return { lien, sujet: p, patient: p, dose }; }
+    if (lien === 'precision' && patient) { const p = accroche(patient, message); return { lien, sujet: p, patient: p, dose, ...cible }; }
     const complet = propose && propose.lien !== 'autre' ? this.#verifieComplet(propose.complet, message, tours, m) : null;
     let sujet = complet ?? this.#compose(message, m, tours, patient);
     const s = this.noms(sujet);
     if (s.molecules.length || s.autre) sujet = [sujet, ...faitsOublies(sujet, fil)].join(', ');
     // « Kawasaki, critères ? », puis un enfant décrit : la discussion porte maintenant sur ce patient.
-    return { lien, dose, sujet, patient: !patient && lien === 'precision' && CAS.test(t) && LESION.test(t) ? message : patient };
+    return { lien, dose, ...cible, sujet, patient: !patient && lien === 'precision' && CAS.test(t) && LESION.test(t) ? message : patient };
   }
 
   /** Sans modèle : une maladie nommée, ou un médicament, qui n'a rien à voir avec celle dont on parle. */
@@ -125,6 +133,19 @@ export class Lupus {
     const lignes = this.doses.filter((l) => m.molecules.includes(l.base));
     return lignes.length > 0 && !lignes.some((l) => connus.fiches.has(l.fiche));
   }
+
+  /** Nombre de passages d'une fiche qui citent un de ces noms. */
+  #cite(fiche, noms) {
+    this.textes ??= new Map();
+    if (!this.textes.has(fiche)) this.textes.set(fiche, this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === fiche).map((d) => ` ${jetons(`${d.h2} ${d.h3 ?? ''} ${d.texte}`)} `));
+    const cherche = noms.map((n) => ` ${jetons(n)} `);
+    return this.textes.get(fiche).filter((t) => cherche.some((n) => t.includes(n))).length;
+  }
+
+  #nomsDe(fiche) { return [...this.reperage.maladies].filter(([, f]) => f.length === 1 && f[0] === fiche).map(([n]) => n); }
+
+  /** Deux maladies qui se discutent ensemble : leurs fiches se citent souvent. */
+  #proches(f, g) { return this.#cite(f, this.#nomsDe(g)) + this.#cite(g, this.#nomsDe(f)) >= PROCHES; }
 
   /** La question complète écrite par le modèle, refusée au moindre ajout ou oubli. */
   #verifieComplet(complet, message, tours, m) {
@@ -159,22 +180,31 @@ export class Lupus {
     return [debut, ...ajouts, ...faitsOublies(message, tours)].join(', ');
   }
 
-  /** Tout ce que les règles savent dire de la question, sans modèle. */
-  analyse(texte) {
+  /**
+   * Tout ce que les règles savent dire de la question, sans modèle.
+   * @param {{ cible?: string[], fond?: string[], seul?: boolean, demande?: string }} lien ce que la discussion a appris (voir relie) ; demande : le dernier message, tel quel
+   */
+  analyse(texte, { cible, fond: avant = [], seul = false, demande } = {}) {
     const { t: lu, corrections } = this.ecriture.lit(texte);
     const t = nu(lu);
     const j = jetons(lu);
     const maladies = this.reperage.maladiesDe(j);
-    const molecules = this.reperage.moleculesDe(j);
-    const autre = molecules.length ? null : this.reperage.autreMedicament(j);
+    let molecules = this.reperage.moleculesDe(j);
+    // Le terrain (« sous méthotrexate pour psoriasis ») ne compte pas quand une autre maladie est nommée.
+    const estMaladie = (f) => !this.fiches[f].traitement;
+    const enQuestion = cible ?? this.reperage.maladiesDe(jetons(sansTerrain(t))).fiches.filter(estMaladie);
+    const fond = enQuestion.length ? [...new Set([...avant, ...maladies.fiches.filter((f) => estMaladie(f) && !enQuestion.includes(f))])] : [];
+    maladies.fiches = maladies.fiches.filter((f) => !fond.includes(f));
     const lignes = lignesPour(this.doses, molecules, maladies.fiches, t);
+    if (seul && !lignes.length) molecules = [];
+    const autre = molecules.length || seul ? null : this.reperage.autreMedicament(j);
     const cas = CAS.test(t);
     const signes = signesLus(lu);
     const lesion = LESION.test(t) || signes.some((x) => DE_LA_PEAU.has(x.id));
     const cherche = CHERCHE_DIAGNOSTIC.test(t);
     const veutDose = DEMANDE_DOSE.test(t) || (PEUT_ETRE_DOSE.test(t) && !AUTRE_QUE_DOSE.test(t));
     const inconnue = maladies.noms.length && !maladies.fiches.length ? maladies.noms[0] : null;
-    return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue, signes };
+    return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue, signes, fond, enQuestion, demande: nu(demande ?? sansTerrain(t)).replace(POLITESSE, ' ') };
   }
 
   /** Voie choisie par les règles seules : sert de repli, et de garde-fou pour les doses. */
@@ -207,8 +237,19 @@ export class Lupus {
   extraits(a, scoreMots, sens) {
     const score = fusionne(scoreMots, sens);
     const verrou = a.molecules.length ? a.lignes.map((x) => this.nbPassages + x.ligne.i) : a.autre ? [] : null;
-    const liste = candidats(this.documents, score, { fiches: a.maladies.fiches, verrou });
-    return { score, liste };
+    return { score, liste: this.#liste(a, score, a.maladies.fiches, verrou) };
+  }
+
+  /**
+   * Avec un terrain, la maladie en question garde dix places sur quinze : cinq pour ce qui est demandé (« traitement de la gale »),
+   * cinq pour la question entière (rein, immunodépression). Le médicament déjà pris a le reste.
+   */
+  #liste(a, score, fiches, verrou) {
+    const tous = candidats(this.documents, score, { fiches, verrou });
+    if (!a.fond.length) return tous;
+    const duSujet = (note, n) => candidats(this.documents, note, { fiches: a.enQuestion, verrou }, NB_CANDIDATS).filter((i) => a.enQuestion.includes(this.documents[i].fiche)).slice(0, n);
+    const demande = duSujet(this.motsCles.scores(a.demande), 5);
+    return [...new Set([...demande, ...duSujet(score, 10).filter((i) => !demande.includes(i)).slice(0, 5), ...tous])].slice(0, NB_CANDIDATS);
   }
 
   async #parSens(texte) { try { return await this.sens.scores(texte); } catch { return null; } }
@@ -272,6 +313,7 @@ export class Lupus {
     const lu = this.ecriture.lit(message);
     let texte = message;
     let demandeDose;
+    let sujetDit = {};
     let sansSigne = false;
     if (suite) {
       const lien = await this.relie(message, fil, lie, modele);
@@ -285,11 +327,12 @@ export class Lupus {
       }
       texte = lien.sujet;
       demandeDose = lien.dose;
+      sujetDit = { cible: lien.cible, fond: lien.fond, seul: lien.seul, ...(seSuffit(nu(lu.t)) && { demande: lu.t }) };
       Object.assign(base, { suite: true, sujet: texte, patient: lien.patient });
       // « Quel antiviral ? » n'apporte aucun signe : une alerte du modèle ne ferait que répéter ce qui a déjà été lu.
       sansSigne = lien.lien === 'question' && !signesLus(message).length && !LESION.test(nu(message));
     }
-    const a = { ...this.analyse(texte), dose: demandeDose };
+    const a = { ...this.analyse(texte, sujetDit), dose: demandeDose };
     // « 39 » : fièvre. On montre comment un chiffre a été compris.
     base.corrections = [...lu.corrections, ...signesLus(message).filter((x) => x.chiffre).map((x) => ({ ecrit: x.ecrit, lu: x.nom }))];
     if (!suite && (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t)) base.patient = texte;
@@ -362,9 +405,9 @@ export class Lupus {
     const t = nettoie(`${ecrit.recherche} ${ecrit.partie}`).t;
     const b = this.analyse(t);
     const autre = fusionne(this.motsCles.scores(b.lu), await this.#parSens(sansDoute(nettoie(b.lu))));
-    const fiches = [...new Set([...a.maladies.fiches, ...b.maladies.fiches])];
+    const fiches = [...new Set([...a.maladies.fiches, ...b.maladies.fiches])].filter((f) => !a.fond.includes(f));
     const verrou = a.molecules.length ? a.lignes.map((x) => this.nbPassages + x.ligne.i) : [];
-    const liste = candidats(this.documents, score.map((x, i) => x + autre[i]), { fiches, verrou });
+    const liste = this.#liste(a, score.map((x, i) => x + autre[i]), fiches, verrou);
     const montres = this.#montres(liste);
     const choisi = await this.#choisit(dehors, montres);
     return choisi && { recherche: ecrit.recherche, nommees: b.maladies.fiches.some((f) => !a.maladies.fiches.includes(f)), finale: this.#fusionneChoix({ ...a, maladies: { ...a.maladies, fiches } }, r, choisi, montres, liste) };
@@ -415,7 +458,7 @@ export class Lupus {
       return s ? this.#situation(s) : { voie: 'contexte' };
     }
     if (premier?.type === 'situation') return this.#situation(premier.situation);
-    if (premier?.type === 'dose') return { voie: 'dose', dose: a.lignes.length ? this.#lignesAffichees(a, ligne) : { lignes: [ligne], autres: [], aucune: false }, passages, incertain };
+    if (premier?.type === 'dose') return { voie: 'dose', dose: this.#lignesAffichees(a.lignes.length ? a : { lignes: lignesPour(this.doses, [premier.ligne.base], [premier.ligne.fiche], a.t) }, premier.ligne), passages, incertain };
     // Maladie connue mais sans fiche : le passage d'une fiche voisine est proposé, jamais présenté comme la réponse.
     if (a.inconnue) return { voie: 'contexte', passages };
     if (a.autre && incertain && !a.maladies.fiches.length) return { voie: 'rien', passages };
