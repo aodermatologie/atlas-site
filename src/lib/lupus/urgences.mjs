@@ -10,7 +10,7 @@ export const SEUILS = { tas: 90, pam: 64, tasHaute: 180, fcHaute: 120, fcBasse: 
 // Signes de gravité isolés : un seul suffit.
 export const GRAVITE = un('hypotension', 'hypothermie', 'choc', 'tachycardie', 'bradycardie', 'conscience', 'urines', 'decollement',
   // Respiration : « dyspnée » seule ne suffit pas.
-  /(?:tire|tirage)\b(?: en respir)?|\bo2 a \d|oxygene a \d|sous (?:o2|oxygene)|masque (?:a )?haute concentration|sature mal|desaturation|desature|polypn|tachypn|cyanos|tout(?:e)? bleue?s?\b|(?:difficulte|mal|peine) a respirer|(?:gene|gene pour) respir|respire (?:mal|plus)|s'etouffe|manque d'air|dyspnee (?:aigu|brutal|de repos)|detresse/,
+  /\btirage\b|(?:il|elle|bebe|enfant|nourrisson)(?: qui)? tire\b|^tire\b|\bo2 a \d|oxygene a \d|sous (?:o2|oxygene)|masque (?:a )?haute concentration|sature mal|desaturation|desature|polypn|tachypn|cyanos|tout(?:e)? bleue?s?\b|(?:difficulte|mal|peine) a respirer|(?:gene|gene pour) respir|respire (?:mal|plus)|s'etouffe|suffo[cq]|asphyxi|manque d'air|dyspnee (?:aigu|brutal|de repos)|detresse/,
   // Saignement important.
   /crache du sang|hemoptys|saigne (?:a flots?|sans arret|du nez sans|beaucoup)|hematemese|vomit (?:du |des )?sang|vomissements? de sang|melena|rectorrag|hemorragie(?! (?:sous|en flamm|conjonct|retin|intra|filif))|saignements? (?:massif|abondant|incontrol|important)/,
   // Vision, parole, déglutition.
@@ -18,7 +18,7 @@ export const GRAVITE = un('hypotension', 'hypothermie', 'choc', 'tachycardie', '
   // Petit enfant.
   /ne (?:mange|s'alimente|boit|tete) plus|refus(?:e|ant)? (?:de |le )?(?:boire|teter|s'alimenter|biberon)|hypotoni|geignard|\bgeint/,
   // Le reste.
-  /sueurs?\b(?! (?:noctur|la nuit|excessi))|\bpaleur\b.{0,20}(?:vertige|malaise|sueur)|malaise|ne tient (?:plus|pas) debout|mal en point|etat general (?:tres )?altere|morsure de (?:vipere|serpent)|instable|arret cardiaque|douleurs? thoracique|raideur (?:de (?:la )?)?nuque|nuque raide|tension tres elevee|fievre tres elevee|(?:transaminases|asat|alat) a (?:\d{2,} ?n\b|\d{3,})/);
+  /sueurs?\b(?! (?:noctur|la nuit|excessi|palm|plant|axill|(?:abondantes? )?(?:au niveau )?(?:des|aux) (?:mains|pieds|aisselles|paumes)|qui gene))|\bpaleur\b.{0,20}(?:vertige|malaise|sueur)|malaise|ne tient (?:plus|pas) debout|mal en point|etat general (?:tres )?altere|morsure de (?:vipere|serpent)|instable|arret cardiaque|douleurs? thoracique|raideur (?:de (?:la )?)?nuque|nuque raide|tension tres elevee|fievre tres elevee|(?:transaminases|asat|alat) a (?:\d{2,} ?n\b|\d{3,})/);
 
 const SUICIDE = /idees? (?:suicid|noires)|envie (?:de |d')(?:mourir|en finir)|en finir avec (?:la|ma|sa) vie|tentative de suicide|(?:tente|essaye|essaie) de (?:se suicider|se tuer|mettre fin)|mettre fin a (?:ses|mes) jours|veut (?:mourir|se tuer|en finir)|veux (?:mourir|me tuer|en finir)|(?:me|se) (?:suicider|tuer)\b|suicidaire(?! (?:et|sous) (?:isotr|roacc))/;
 
@@ -94,8 +94,8 @@ export const URGENCES_LUPUS = [
   {
     nom: 'Peau noire ou violacée douloureuse', fiche: 'lesions-necrotiques', repli: ['lesions-necrotiques', 'Urgences à reconnaître d\'emblée'],
     groupes: [
-      un('necrose', /violace|bulles? de sang|bulles? hemorrag/),
-      un('douleur', 'fievre', /dialys|diabet/),
+      un('necrose', /violet|violace|bulles? de sang|bulles? hemorrag/),
+      un('douleur', 'fievre', 'diabete', 'anticoagulant', /dialys/),
       /plaque|peau|jambe|cuisse|pied|bras|main|ventre|abdomen|sein|membre/,
     ],
   },
@@ -104,6 +104,13 @@ export const URGENCES_LUPUS = [
     groupes: [
       /varicel/,
       un('grossesse'),
+    ],
+  },
+  {
+    nom: 'Varicelle chez un patient immunodéprimé', fiche: 'varicelle',
+    groupes: [
+      /(?<!vaccin[a-z]* (?:contre la |anti-?)?)varicel(?!.*vaccin)/,
+      un('immunodepression'),
     ],
   },
   {
@@ -168,7 +175,7 @@ export const URGENCES_LUPUS = [
     nom: 'Eczéma herpétique (Kaposi-Juliusberg)', fiche: 'syndrome-de-kaposi-juliusberg', repli: ['dermatite-atopique', 'Complications infectieuses'],
     groupes: [
       /atopi|eczema|\bda\b/,
-      /vesicul|ombiliqu|herpe|erosions? (?:groupee|monomorph)/,
+      /vesicul|ombiliqu|cupul|herpe|erosions? (?:groupee|monomorph)/,
     ],
   },
   {
@@ -182,7 +189,7 @@ export const URGENCES_LUPUS = [
     nom: 'DRESS (toxidermie avec atteinte d\'organe)', fiche: 'toxidermies', repli: ['toxidermies', ''],
     groupes: [
       un('eruption', /\bdress\b|visage gonfl/),
-      un('organe'),
+      un('organe', 'ganglions', 'foie'),
       un('medicament', /\bdress\b|eosinophil|transaminase|cytolyse/),
     ],
   },
@@ -217,7 +224,7 @@ export const URGENCES_LUPUS = [
   {
     nom: 'Brûlure grave possible', fiche: 'brulures', repli: ['brulures', 'Critères de gravité (RPP SFAR, SFB, SFMU et ADARPEF 2020)'],
     groupes: [
-      /brul(?:e|ee|es|ees) (?:par|avec|au|a l|sur)|brulures? (?:du visage|de la main|des mains|du perine|circulaire|par|a l|au|sur \d|avec|acide|soude|electri|chimi|etendu|profond|du? [23])|acide sur|ebouill|bouillant|flamme|electrocut/,
+      /brul(?:e|ee|es|ees) (?:par|avec|au|a l|sur)|brulures? (?:du visage|de la main|des mains|du perine|circulaire|par|a l|au|sur \d|avec|acide|soude|electri|chimi|etendu|profond|du? [23]|de tout|de la moitie)|acide sur|ebouill|bouillant|flamme|electrocut/,
     ],
   },
   {
@@ -244,9 +251,18 @@ export const URGENCES_LUPUS = [
 // La négation s'arrête à la virgule et à « et » : « sans pouls et marbrée » reste une alerte.
 const NEGATION = /\b(pas|sans|aucune?|ni|absence)\b(?:(?! et )[^.,;]){0,25}$/;
 
-/** Premier passage du texte qui correspond, sauf s'il est nié juste avant (« pas de fièvre »). */
+/** « ancien purpura », « antécédent de choc », « ne saigne plus » : juste avant ou juste après, le signe est dit passé ou absent. */
+const PASSE_AVANT = /(?:\banciens?|\bancienne|\banciennes|\b(?:antecedents?|atcd)(?: d[e'])?|\bnon|\brien ne|\bjamais (?:de|eu de)|\bdepuis la fin d[eu]s?(?: la)?) ?$/;
+const PASSE_APRES = /^[a-z]*(?: ?\? ?non\b| [a-z' -]{0,26}?\b(?:exclue?s?|eliminee?s?|ecartee?s?|corrigee?s?|guerie?s?|ancien(?:ne)?s?|resolue?s?|disparue?s?|cicatrisee?s?|terminee?s?|tombee?s? depuis|en remission|negati(?:f|ve)s?|normale?s?|normaux|passagere?|operee?s? en|(?:en|en ete|hiver) (?:19|20)\d\d|il y a \d+ ans|dans l'enfance|de l'enfance|pendant l'enfance)\b|[^.;,]{0,40}, ?(?:c'est |est )?(?:guerie?s?|terminee?s?|passee?s?|finie?s?|resolue?s?|reglee?s?|normale?s?|normaux|ancien(?:ne)?)(?= ?(?:$|[,.;])))/;
+const nie = (texte, m) => {
+  const avant = texte.slice(0, m.index);
+  const apres = texte.slice(m.index + m[0].length);
+  return NEGATION.test(avant) || PASSE_AVANT.test(avant) || PASSE_APRES.test(apres) || (/\b(?:ne|n')\s?$/.test(avant) && /^[a-z]* (?:pas|plus|jamais)\b/.test(apres));
+};
+
+/** Premier passage du texte qui correspond, sauf s'il est nié (« pas de fièvre ») ou passé (« purpura guéri »). */
 export function present(texte, regle) {
-  for (const m of texte.matchAll(new RegExp(regle.source, 'g'))) if (!NEGATION.test(texte.slice(0, m.index))) return m[0];
+  for (const m of texte.matchAll(new RegExp(regle.source, 'g'))) if (!nie(texte, m)) return m[0];
   return '';
 }
 
@@ -265,9 +281,10 @@ export function constantes(t, original = t) {
   const mmHg = (n, dixieme = 0) => (n < 30 ? n * 10 + dixieme : n);
   const deuxChiffres = (m) => { const x = mmHg(+m[1]); return x <= S.tas && mmHg(+m[2]) < x ? 'hypotension' : ''; };
 
-  lire(new RegExp(String.raw`\b(?:t\.?a\.?|p\.?a\.?|tas|pression(?: arterielle)?|tensions?(?: arterielle)?)(?![a-z])${LIEN}(\d{1,3})(?:[.,](\d))?(?:\s*(?:/|sur)\s*\d{1,3})?(?!\s*(?:ans|mg|jours|mois|%))`, 'g'),
+  lire(new RegExp(String.raw`\b(?:t\.?a\.?|p\.?a\.?|tas|(?<!a la |vitro-?|digi[a-z]*-?)pression(?: arterielle)?|tensions?(?: arterielle)?)(?![a-z])${LIEN}(\d{1,3})(?:[.,](\d))?(?:\s*(?:/|sur)\s*\d{1,3})?(?!\s*(?:ans|mg|jours|mois|%))`, 'g'),
     (m) => { const x = mmHg(+m[1], +m[2] || 0); return x >= 30 && x <= S.tas ? 'hypotension' : x >= S.tasHaute ? 'tension tres elevee' : ''; });
   lire(/\b(\d{1,3})\s*\/\s*(\d{1,3})\s*(?:de |en )?(?:ta|pa|tension)\b/g, deuxChiffres);
+  lire(/\b(?:a )?(\d{1,3}) (?:de |en )?(?:systolique|syst)\b/g, (m) => (mmHg(+m[1]) >= 30 && mmHg(+m[1]) <= S.tas ? 'hypotension' : ''));
   lire(/\b(?:il|elle|patiente?|est) (?:a|est a)?\s*(\d{1,3})\s*\/\s*(\d{1,3})\b(?!\s*(?:mg|par|j))/g, deuxChiffres);
   lire(/^(\d{1,3})\s*\/\s*(\d{1,3})(?! *(?:mg|par|jour|j\b))/g, deuxChiffres);
   if (meme) {
@@ -275,7 +292,7 @@ export function constantes(t, original = t) {
       if (+m[2] <= (m[1] === 'PAM' ? S.pam : S.tas)) trouvees.push({ mot: 'hypotension', ecrit: m[0] });
     }
   }
-  lire(new RegExp(String.raw`\b(?:fc|pouls|pls|frequence cardiaque|tachycarde?i?e?|tachy|bradycardie?|brady|coeur|bat)(?![a-z])${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] >= S.fcHaute ? 'tachycardie' : +m[1] <= S.fcBasse ? 'bradycardie' : ''));
+  lire(new RegExp(String.raw`\b(?:fc|pouls|pls|frequence cardiaque|tachycarde?i?e?|tachy|bradycardie?|brady|coeur|bat|rythme|frequence|fa rapide)(?![a-z])(?: (?:cardiaque|tres|rapide|lente?|autour|sous [a-z]+|au monitoring|symptomatique))*${LIEN}(\d{2,3})(?! ?(?:ans|mg|kg|jours|h\b|%|semaines))`, 'g'), (m) => (+m[1] >= S.fcHaute ? 'tachycardie' : +m[1] <= S.fcBasse ? 'bradycardie' : ''));
   lire(new RegExp(String.raw`\b(?:satu?|saturation|sature|spo2|sao2|desature|desaturation|desat)(?![a-z])${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] <= S.spo2 ? 'desaturation' : ''));
   lire(new RegExp(String.raw`\b(?:fr|frequence respiratoire)(?![a-z])${LIEN}(\d{2})`, 'g'), (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
   lire(/\brespire a (\d{2})/g, (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
@@ -284,6 +301,13 @@ export function constantes(t, original = t) {
   lire(/\b(3[89]|4[0-3])(?:[.,](\d))?\s*(?:°c?|de (?:fievre|temperature)|de t\b)/g, (m) => fievre(+m[1]));
   lire(/\b(3[89]|4[0-3])[.,](\d)\b(?!\s*(?:mg|kg|%|cm|mm|ans))/g, (m) => fievre(+m[1]));
   lire(/(?:\bt°?|\btemperature|\btemp|\bfievre|\bfebrile?)[^a-z0-9]{0,3}(?:a )?(3\d|4[0-3])(?:[.,](\d))?(?!\d|\s*(?:ans|mg|jours|mois|sem|%|kg))/g, (m) => fievre(+m[1] + (+m[2] || 0) / 10));
+  lire(/\b(3[89]|4[0-2])(?:[.,]\d)? (?:au thermo|de temp|en (?:rectal|axillaire|tympanique)|sous le bras)/g, (m) => fievre(+m[1]));
+  if (!/\b(?:bain|lavage|laver|linge|eau|machine|conserv|frigo|piscine)/.test(t)) {
+    lire(/\b(?:t|t°|temp[a-z]*)(?: (?:corporelle|centrale|rectale|axillaire|tympanique|basse|a))+ ?(2\d|3[0-5])(?!\d)/g, (m) => fievre(+m[1]));
+    lire(/\b(2[6-9]|3[0-5])(?:[.,]\d)? ?(?:°|de temp(?:erature)?\b)/g, (m) => fievre(+m[1]));
+  }
+  // Neutrophiles : « PNN 200 », « neutro à 0,4 ». En G/L sous 10, sinon par mm³.
+  lire(/\b(?:pnn|neutro[a-z]*|polynucleaires)(?: neutrophiles)?[ :a=<]{1,5}(\d{1,5})(?:[.,](\d+))?(?! ?%|\d)/g, (m) => { const x = +`${m[1]}.${m[2] ?? 0}`; return x < 1 || (x >= 10 && x < 1000) ? 'neutrophiles bas' : ''; });
   // « purpura, 39 » : un nombre seul entre deux virgules est une température, sauf s'il suit une personne (un âge) ou dans une question de dose ou de score.
   if (!/\bmg\b|\bdos[ea]|poso|combien|\b(?:pasi|dlqi|scorad|easi|bsa)\b|encein|grossess/.test(t)) {
     for (const m of t.matchAll(/(?:^|[,;+.] ?|\bet )(3[89]|4[01])(?= ?(?:$|[,;+]|\.(?!\d)|et\b))/g)) {

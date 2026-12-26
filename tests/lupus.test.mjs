@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -618,4 +619,30 @@ test('alerte du modèle : elle bloque pour un patient décrit, et s’affiche au
   // L'alerte douce ne revient pas en rappel à chaque réponse.
   const apres = await l('question').repond({ question: 'quel antiviral ?', fil: [{ ...tours[0], alerte: { n: 'Zona ophtalmique', s: [], douce: true } }] });
   assert.equal(apres.rappel, null);
+});
+
+/* ---------- listes proposées par Haiku : ne doivent pas régresser ---------- */
+
+const listes = JSON.parse(readFileSync(new URL('./donnees/signes.json', import.meta.url), 'utf8'));
+const memeBloc = { ganglions: ['ganglions', 'organe'], foie: ['foie', 'organe'] };
+
+test('signes : au moins 93 % des façons d’écrire reconnues, 12 % des pièges au plus', () => {
+  const lu = (bloc) => (q) => signesLus(q).some((s) => (memeBloc[bloc] ?? [bloc]).includes(s.id));
+  const compte = (cle) => Object.entries(listes[cle]).reduce(([a, b], [bloc, l]) => [a + l.filter(lu(bloc)).length, b + l.length], [0, 0]);
+  const [vus, tous] = compte('variantes');
+  const [pris, pieges] = compte('pieges');
+  assert.ok(vus / tous >= 0.93, `${vus} sur ${tous}`);
+  assert.ok(pris / pieges <= 0.12, `${pris} sur ${pieges}`);
+});
+
+test('signes : toutes les phrases graves alertent, aucune phrase banale', () => {
+  assert.deepEqual(listes.graves.filter((q) => !lireUrgence(nettoie(q).t)), []);
+  assert.deepEqual(listes.banales.filter((q) => lireUrgence(nettoie(q).t)), []);
+});
+
+test('signes : passé, nié ou voisin, un mot ne compte pas', () => {
+  for (const q of ['peau qui tire', 'sueurs des mains', 'ancien purpura', 'purpura guéri', 'antécédent de choc septique', 'ne saigne plus', 'décollement de rétine', 'vésicule biliaire']) assert.equal(lireUrgence(q), null, q);
+  assert.equal(lireUrgence('tache qui ne s’efface pas à la pression, 39')?.nom, 'Purpura fulminans'); // « pression » n'est pas une tension
+  assert.ok(!signesLus('angioedème bradykinique').some((s) => s.id === 'bradycardie'));
+  assert.ok(!signesLus('tachyphylaxie aux dermocorticoïdes').some((s) => s.id === 'tachycardie'));
 });
