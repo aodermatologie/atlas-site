@@ -214,7 +214,7 @@ Mise en service, dans l'ordre :
 4. Doses : prenez vos décisions dans le tableau, téléchargez-le en CSV, puis `npm run lupus:doses -- posologies.csv`.
 5. Avant `LUPUS_ACTIF=oui`, voir la liste ci-dessous.
 
-Où changer quoi : `src/lib/lupus/urgences.mjs` (seuils, signes), `cas.mjs` (situations, questions du contexte), `donnees/alias-maladies.json` (abréviations et synonymes), `modele.mjs` (consignes du modèle).
+Où changer quoi : `src/lib/lupus/signes.mjs` (les blocs de signes : « 39 », « frissons », « hyperthermie » sont le bloc « fièvre » ; un mot ajouté sert aux urgences et à la recherche), `urgences.mjs` (seuils, associations de signes), `cas.mjs` (situations, questions du contexte), `donnees/alias-maladies.json` (abréviations et synonymes), `modele.mjs` (consignes du modèle).
 
 À faire avant d'ouvrir Lupus à tous :
 

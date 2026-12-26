@@ -14,13 +14,18 @@ import { candidats, fusionne, MotsCles } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
 import { Sens } from './sens.mjs';
 import { SensApi } from './sensApi.mjs';
-import { lireUrgence, present } from './urgences.mjs';
+import { SIGNES } from './signes.mjs';
+import { lireUrgence, present, signesLus } from './urgences.mjs';
 
 const DEMANDE_DOSE = /combien|poso|\bdos[ea]|\bmg\b|rythme|clairance|schema/;
 // Moins net : « prise de sang avant de commencer l'isotrétinoïne » demande un bilan, pas une dose.
 const PEUT_ETRE_DOSE = /mettre|prescri|adapt|je peux|debut|commenc|donner/;
 const AUTRE_QUE_DOSE = /contre-?indic|effets? |tolerance|surveill|bilan|interaction|vaccin|prise de (?:sang|poids)|conjonctiv|alcool|mecanisme|efficac/;
 const CHERCHE_DIAGNOSTIC = /\b(diagnostic|quoi evoquer|j'evoque|hypothes|pense a quoi|c'est quoi)\b/;
+
+const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decollement', 'urticaire']);
+/** Le nom médical des signes écrits autrement (« 39 », « cloques ») : les fiches, elles, écrivent « fièvre », « bulles ». */
+const enClair = (a) => a.signes.filter((x) => SIGNES[x.id].cherche !== false && !a.t.includes(nu(x.nom))).map((x) => x.nom).join(' ');
 
 const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `${m.slice(0, n).join(' ')}…` : t; };
 
@@ -163,11 +168,12 @@ export class Lupus {
     const autre = molecules.length ? null : this.reperage.autreMedicament(j);
     const lignes = lignesPour(this.doses, molecules, maladies.fiches, t);
     const cas = CAS.test(t);
-    const lesion = LESION.test(t);
+    const signes = signesLus(lu);
+    const lesion = LESION.test(t) || signes.some((x) => DE_LA_PEAU.has(x.id));
     const cherche = CHERCHE_DIAGNOSTIC.test(t);
     const veutDose = DEMANDE_DOSE.test(t) || (PEUT_ETRE_DOSE.test(t) && !AUTRE_QUE_DOSE.test(t));
     const inconnue = maladies.noms.length && !maladies.fiches.length ? maladies.noms[0] : null;
-    return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue };
+    return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue, signes };
   }
 
   /** Voie choisie par les règles seules : sert de repli, et de garde-fou pour les doses. */
@@ -280,14 +286,15 @@ export class Lupus {
       Object.assign(base, { suite: true, sujet: texte, patient: lien.patient });
     }
     const a = { ...this.analyse(texte), dose: demandeDose };
-    base.corrections = lu.corrections;
+    // « 39 » : fièvre. On montre comment un chiffre a été compris.
+    base.corrections = [...lu.corrections, ...signesLus(message).filter((x) => x.chiffre).map((x) => ({ ecrit: x.ecrit, lu: x.nom }))];
     if (!suite && (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t)) base.patient = texte;
     if (nouveau && patientDe(fil)) base.patient = patientDe(fil);
     const dehors = sansDoute(nettoie(texte)); // ce qui part vers le modèle
-    const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''}`.trim();
+    const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''} ${enClair(a)}`.trim();
     // Demandée d'avance pour ne pas faire attendre, utilisée seulement si le premier choix hésite.
     const reecriture = modele ? reecrit(this.modele, dehors, this.options).catch(() => null) : null;
-    const sens = await this.#parSens(sansDoute(nettoie(a.lu))); // lieux et métiers masqués : le service peut être hors du site
+    const sens = await this.#parSens(`${sansDoute(nettoie(a.lu))} ${enClair(a)}`.trim()); // lieux et métiers masqués : le service peut être hors du site
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = this.#montres(liste);
     const choix = modele ? this.#choisit(dehors, montres) : null;
@@ -417,7 +424,7 @@ export class Lupus {
     for (const l of f.dose?.lignes?.slice(0, 2) ?? []) extraits.push(`${l.molecule}, ${l.maladie}, ${l.qui} : ${l.dose || l.note}`);
     if (f.passages?.length && f.voie === 'fiche') { const p = f.passages[0]; extraits.push(`Fiche ${p.nom}, ${p.h3 || p.h2} : ${p.extrait}`); }
     return {
-      contexte: { cas: a.cas || diag, diag, ...lacunes(a.t, { cas: a.cas, diag }), extraits },
+      contexte: { cas: a.cas || diag, diag, ...lacunes(`${a.t} ${nu(enClair(a))}`, { cas: a.cas, diag }), extraits },
       // Jamais de texte libre ici : des noms tirés des listes du site.
       sansFiche: a.inconnue,
       horsTableau: a.autre,

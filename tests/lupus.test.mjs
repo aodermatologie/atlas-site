@@ -14,7 +14,8 @@ import { candidats } from '../src/lib/lupus/recherche.mjs';
 import { SensApi } from '../src/lib/lupus/sensApi.mjs';
 import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
-import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
+import { lireUrgence, signesLus } from '../src/lib/lupus/urgences.mjs';
+import { un } from '../src/lib/lupus/signes.mjs';
 import { lireCsv, reporter } from '../scripts/lupus-doses.mjs';
 
 let donnees;
@@ -471,7 +472,7 @@ test('urgences : une tension basse seule ne nomme aucune cause, et se lit sans e
   assert.equal(lireUrgence('éruption et TA 7/4').nom, 'Éruption avec signe de choc');
   assert.equal(lireUrgence('éruption, TA 7/4, tampon').nom, 'Choc toxique');
   // Écartée sous ce nom, elle ne revient pas sous un autre.
-  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: ['TA 7/4'] }]), null);
+  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: lireUrgence('TA 7/4').signes }]), null);
   const r = await new Lupus(donnees, { essai: true }).repond({ question: 'TA7/4' });
   assert.equal(r.urgence.fiche, null);
 });
@@ -571,4 +572,27 @@ test('nettoyage : « Dose MTX » n’est pas un nom, « Lucie MARTIN » en est u
     assert.equal(nettoie(nettoie(q).t).t, q);
   }
   for (const q of ['Lucie MARTIN gale', 'Gale chez Paul DURAND', 'Zoé LEROY psoriasis', 'Patient MARTIN eczéma']) assert.doesNotMatch(nettoie(q).t, /MARTIN|DURAND|LEROY/, q);
+});
+
+/* ---------- blocs de signes ---------- */
+
+test('signes : toutes les façons d’écrire la fièvre donnent le même bloc', () => {
+  for (const x of ['39', '38,5', '38.7 ce matin', 'T 39', '40 de fièvre', 'frissons', 'hyperthermie', 'fébrile', 'fébricule', 'pyrexie', 'il grelotte']) {
+    const u = lireUrgence(`purpura des jambes, ${x}`);
+    assert.equal(u?.nom, 'Purpura fulminans', x);
+    assert.ok(u.signes.some((s) => /fièvre/i.test(s)), `${x} : ${u.signes}`);
+    assert.ok(signesLus(`purpura, ${x}`).some((s) => s.id === 'fievre'), x);
+  }
+  for (const x of ['afébrile', 'apyrétique', 'apyrexie', 'pas de fièvre', '37,2', 'sans frissons', '39 ans']) {
+    assert.equal(lireUrgence(`purpura des jambes, ${x}`), null, x);
+    assert.ok(!signesLus(`purpura, ${x}`).some((s) => s.id === 'fievre'), x);
+  }
+  for (const q of ['homme, 39, purpura', 'isotrétinoïne, 40 mg', 'PASI 39', 'bouton de fièvre', 'fièvre méditerranéenne familiale', 'enceinte de 39 SA']) assert.ok(!signesLus(q).some((s) => s.id === 'fievre'), q);
+});
+
+test('signes : chaque règle d’urgence cite des blocs qui existent, et une négation compte', () => {
+  assert.throws(() => un('fievreux'));
+  assert.ok(signesLus('TA 7/4').some((s) => s.id === 'hypotension'));
+  assert.ok(!signesLus('pas d’hypotension').some((s) => s.id === 'hypotension'));
+  assert.equal(lireUrgence('greffé rénal, 39')?.nom, 'Fièvre chez un patient immunodéprimé');
 });
