@@ -431,3 +431,27 @@ test('aller-retour : une panne de la réécriture laisse le premier résultat', 
   assert.equal(r.voie, 'fiche');
   assert.equal(r.traces.relance, undefined);
 });
+
+test('modèle : une clé refusée se lit dans le journal, sans le texte de la question', async (c) => {
+  const lignes = [];
+  c.mock.method(console, 'error', (x) => lignes.push(x));
+  c.mock.timers.enable({ apis: ['Date'], now: Date.now() + 3_600_000 });
+  const refus = (status, message) => async () => new Response(JSON.stringify({ error: { type: 'x', message } }), { status });
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: refus(401, 'invalid x-api-key') }).repond({ question: 'traitement de la gale' });
+  assert.equal(r.voie, 'fiche'); // Lupus continue par mots-clés
+  assert.deepEqual(lignes, ['[lupus] modèle : réponse 401, clé refusée ou expirée']);
+  c.mock.timers.tick(61_000);
+  await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: refus(400, 'must include the anthropic-workspace-id header') }).repond({ question: 'traitement de la gale' });
+  assert.match(lignes[1], /LUPUS_ESPACE/);
+  assert.ok(lignes.every((x) => !/gale/.test(x)));
+});
+
+test('modèle : l’espace de travail n’est envoyé que s’il est réglé', async () => {
+  const vus = [];
+  const f = faux({ genre: 'question', choix: [1, 0, 0], sur: true }, vus);
+  await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.ok(vus.length && vus.every((v) => !('anthropic-workspace-id' in v.init.headers)));
+  vus.length = 0;
+  await new Lupus(donnees, { essai: true, modele: configModele({ ANTHROPIC_API_KEY: 'x', LUPUS_ESPACE: 'wrkspc_1' }), fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.ok(vus.length && vus.every((v) => v.init.headers['anthropic-workspace-id'] === 'wrkspc_1'));
+});

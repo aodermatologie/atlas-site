@@ -19,27 +19,44 @@ export function configModele(env = process.env) {
     // Autres modèles Mistral : vide, donc réglage par défaut du modèle.
     effort: env.LUPUS_EFFORT || (fournisseur === 'claude' ? 'low' : modele.startsWith('mistral-small') ? 'none' : ''),
     adresse: env.LUPUS_MODELE_URL || (fournisseur === 'mistral' ? 'https://api.mistral.ai/v1/chat/completions' : 'https://api.anthropic.com/v1/messages'),
+    espace: env.LUPUS_ESPACE || '', // utile seulement si la clé Anthropic vaut pour toute l'organisation
     pret: Boolean(cle),
   };
 }
 
 const objet = (properties) => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false });
 
+/** Une panne du modèle est invisible pour le lecteur (Lupus continue par mots-clés) : on l'écrit dans le journal, une fois par minute au plus. */
+let dernierSignal = 0;
+function signale(e) {
+  if (Date.now() - dernierSignal < 60_000) return;
+  dernierSignal = Date.now();
+  console.error(`[lupus] ${e.name === 'TimeoutError' ? 'modèle : trop lent' : e.message}`);
+}
+
 /** Une question au modèle, une réponse JSON conforme au schéma. Lève une erreur sans jamais y mettre le texte de la question. */
-export async function demande(config, { consigne, message, schema }, { fetch: appel = fetch, delai = DELAI } = {}) {
+export async function demande(...tout) {
+  try { return await appelle(...tout); } catch (e) { signale(e); throw e; }
+}
+
+async function appelle(config, { consigne, message, schema }, { fetch: appel = fetch, delai = DELAI } = {}) {
   const claude = config.fournisseur === 'claude';
   const r = await appel(config.adresse, {
     method: 'POST',
     signal: AbortSignal.timeout(delai),
     headers: claude
-      ? { 'content-type': 'application/json', 'x-api-key': config.cle, 'anthropic-version': '2026-10-21' }
+      ? { 'content-type': 'application/json', 'x-api-key': config.cle, 'anthropic-version': '2026-10-21', ...(config.espace ? { 'anthropic-workspace-id': config.espace } : {}) }
       : { 'content-type': 'application/json', authorization: `Bearer ${config.cle}` },
     body: JSON.stringify(claude
       ? { model: config.modele, max_tokens: 2000, system: consigne, messages: [{ role: 'user', content: message }], output_config: { effort: config.effort, format: { type: 'json_schema', schema } } }
       : { model: config.modele, max_tokens: 4000, ...(/^mistral-5/.test(config.modele) ? {} : { temperature: 0 }), // Mistral 5 règle lui-même la température
           ...(config.effort ? { reasoning_effort: config.effort } : {}), messages: [{ role: 'system', content: consigne }, { role: 'user', content: message }], response_format: { type: 'json_schema', json_schema: { name: 'reponse', strict: true, schema } } }),
   });
-  if (!r.ok) throw new Error(`modèle : réponse ${r.status}`);
+  if (!r.ok) {
+    const { error } = await r.json().catch(() => ({})) ?? {};
+    const aide = r.status === 401 ? ', clé refusée ou expirée' : /workspace/i.test(error?.message ?? '') ? ', clé valable pour toute l’organisation : régler LUPUS_ESPACE' : /credit/i.test(error?.message ?? '') ? ', crédit épuisé' : '';
+    throw new Error(`modèle : réponse ${r.status}${aide}`);
+  }
   const d = await r.json();
   if (claude && d.stop_reason !== 'end_turn') throw new Error(`modèle : arrêt ${d.stop_reason}`);
   // Quand il réfléchit, Mistral rend une liste (réflexion, puis texte) ; sinon, une simple chaîne.
