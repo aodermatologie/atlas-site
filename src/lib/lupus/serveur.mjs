@@ -59,21 +59,24 @@ export function lupus(env = process.env) {
   return instance;
 }
 
-const VOIES = new Set(['detresse', 'urgence', 'dose', 'fiche', 'situation', 'contexte', 'rien']);
+const VOIES = new Set(['urgence', 'selon', 'precision', 'dose', 'fiche', 'situation', 'contexte', 'rien']);
+const TOURS = 6; // le premier message, qui pose le problème, et les cinq derniers
 const texte = (x, max) => (typeof x === 'string' ? x.trim().slice(0, max) : '');
 
 /** Vérifie et borne ce qui vient du navigateur. null si la demande est inutilisable. */
 export function lireMessage(corps) {
   const question = texte(corps?.question, 1500);
   if (!question) return null;
-  const sujet = texte(corps?.avant?.sujet, 3000);
-  const ecartees = (Array.isArray(corps?.ecartees) ? corps.ecartees : []).slice(0, 10)
-    .map((e) => ({ n: texte(e?.n, 80), s: (Array.isArray(e?.s) ? e.s : []).slice(0, 12).map((x) => texte(x, 60)).filter(Boolean) }))
-    .filter((e) => e.n);
+  const alerte = (e) => ({ n: texte(e?.n, 80), s: (Array.isArray(e?.s) ? e.s : []).slice(0, 12).map((x) => texte(x, 60)).filter(Boolean) });
+  const ecartees = (Array.isArray(corps?.ecartees) ? corps.ecartees : []).slice(0, 10).map(alerte).filter((e) => e.n);
+  const tous = (Array.isArray(corps?.fil) ? corps.fil : []).slice(0, 60)
+    .map((t) => ({ sujet: texte(t?.sujet, 1500), voie: VOIES.has(t?.voie) ? t.voie : 'rien', montre: texte(t?.montre, 200), patient: texte(t?.patient, 3000), alerte: t?.alerte?.n ? { ...alerte(t.alerte), f: (Array.isArray(t.alerte.f) ? t.alerte.f : []).slice(0, 6).map((x) => texte(x, 80)).filter(Boolean) } : null }))
+    .filter((t) => t.sujet);
   return {
     question,
-    avant: sujet ? { sujet, voie: VOIES.has(corps.avant.voie) ? corps.avant.voie : 'rien' } : undefined,
+    fil: tous.length > TOURS ? [tous[0], ...tous.slice(1 - TOURS)] : tous,
     ecartees,
     nouveau: corps?.nouveau === true,
+    lie: corps?.lie === true,
   };
 }

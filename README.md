@@ -184,6 +184,7 @@ Le compteur d'essais est gardé en mémoire. Si un jour le site tourne sur plusi
 ```
 message ─► nettoyage (navigateur, puis serveur)
         ─► urgences, première lecture : règles et constantes ──────────────► alerte
+        ─► à partir du deuxième message : même problème ? si oui, question complète ; sinon, nouvelle discussion proposée
         ─► recherche : mots-clés + sens (VPS), verrou sur les médicaments ─► 15 candidats
         ─► petit modèle (Haiku) : choisit un numéro, et relit le message pour les urgences
         ─► s'il hésite : il a réécrit la question en termes médicaux, une seconde recherche, un second choix
@@ -191,7 +192,9 @@ message ─► nettoyage (navigateur, puis serveur)
            sinon : fiche de situation clinique, ou texte à copier dans un grand modèle
 ```
 
-- Le modèle n'écrit jamais de réponse. Deux textes viennent de lui : le nom d'une urgence repérée à la seconde lecture, et la question réécrite quand il a hésité (« J'ai cherché : … »).
+- Le modèle n'écrit jamais de réponse. Trois textes viennent de lui : le nom d'une urgence repérée à la seconde lecture, la question réécrite quand il a hésité (« J'ai cherché : … »), et la question complète d'une suite (« J'ai compris : … »).
+- Une discussion porte sur un seul problème (`fil.mjs`). Les règles refusent une question complète qui ajoute une maladie, un médicament ou un chiffre, et y remettent l'âge, la grossesse et le rein déjà dits quand un médicament est en jeu. La description d'un patient se complète mot pour mot.
+- Une alerte déjà montrée ne revient pas pour les mêmes signes : elle reste affichée au-dessus des réponses, jusqu'à « Urgence écartée ».
 - Une question réécrite ne peut ni ouvrir une ligne de dose, ni faire d'un patient décrit un diagnostic.
 - Une dose choisie est vérifiée par les règles (âge, rein, grossesse). Une dose non relue n'est jamais montrée en accès public.
 - Sans clé de modèle, sans VPS ou au-delà du plafond du jour, Lupus continue par règles et mots-clés.

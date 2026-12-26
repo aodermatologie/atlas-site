@@ -263,6 +263,7 @@ export function constantes(t, original = t) {
   lire(new RegExp(String.raw`\b(?:fr|frequence respiratoire)(?![a-z])${LIEN}(\d{2})`, 'g'), (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
   lire(/\brespire a (\d{2})/g, (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
   const fievre = (x) => (x >= S.tHaute ? 'hyperthermie fievre' : x <= S.tBasse ? 'hypothermie' : x >= S.tFievre ? 'fievre' : '');
+  lire(/(?<=^|[,.] ?|\bet |\ba )(3[89]|4[0-2])(?:[.,](\d))? (?:depuis (?:hier|ce matin|cette nuit|\d+ ?(?:h|j))|hier|ce (?:matin|soir)|cette nuit)/g, (m) => fievre(+m[1]));
   lire(/\b(3[89]|4[0-3])(?:[.,](\d))?\s*(?:°c?|de (?:fievre|temperature)|de t\b)/g, (m) => fievre(+m[1]));
   lire(/\b(3[89]|4[0-3])[.,](\d)\b(?!\s*(?:mg|kg|%|cm|mm|ans))/g, (m) => fievre(+m[1]));
   lire(/(?:\bt°?|\btemperature|\btemp|\bfievre|\bfebrile?)[^a-z0-9]{0,3}(?:a )?(3\d|4[0-3])(?:[.,](\d))?(?!\d|\s*(?:ans|mg|jours|mois|sem|%|kg))/g, (m) => fievre(+m[1] + (+m[2] || 0) / 10));
@@ -305,7 +306,8 @@ export function lireUrgence(texte, ecartees = []) {
     const chiffres = generale || u.groupes.length === 1 ? cst.filter((c) => GRAVITE.test(c.mot)).map((c) => c.ecrit) : [];
     const signes = [...new Set([...vus.map((x) => motEcrit(x, t, texte, cst)), ...chiffres])];
     // Une urgence écartée ne se tait que si TOUS ses signes ont déjà été écartés. L'alerte générale ne répète pas les signes écartés sous un autre nom.
-    if (ecartees.some((e) => (generale || e.n === u.nom) && signes.every((s) => e.s.some((x) => nu(x) === nu(s))))) continue;
+    const connus = ecartees.filter((e) => generale || e.n === u.nom).flatMap((e) => e.s.map(nu));
+    if (connus.length && signes.every((s) => connus.includes(nu(s)))) continue;
     return { type: 'urgence', nom: u.nom, signes, fiche: u.fiche, repli: u.repli, selon: u.selon };
   }
   return null;

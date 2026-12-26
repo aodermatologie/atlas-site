@@ -5,7 +5,10 @@
 .aod-lupus-idees .aod-pastille { height: auto; min-height: 44px; padding: 8px 16px; text-align: start; line-height: 1.3; font-size: 14px; }
 
 .aod-lupus-fil { width: 100%; max-width: 720px; margin: 0 auto; padding-bottom: 190px; }
-.aod-lupus-tete { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; color: var(--aod-texte-3); font-size: 14px; }
+.aod-lupus-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 4px; color: var(--aod-texte-3); font-size: 14px; }
+.aod-lupus-tete > span { display: flex; flex-direction: column; min-width: 0; }
+.aod-lupus-tete strong { overflow: hidden; color: var(--aod-texte); font-size: 16px; text-overflow: ellipsis; white-space: nowrap; }
+.aod-lupus-tete .aod-btn { flex: none; }
 .aod-lupus-tour { scroll-margin-top: 88px; margin-bottom: 4px; }
 .aod-lupus-tour:last-child:not(:first-child) { min-height: calc(100dvh - 88px - 190px); } /* laisse la place d'amener le dernier message en haut */
 .aod-lupus-discussion .aod-pied { display: none; }
@@ -14,6 +17,7 @@
 .aod-lupus-bas > div { max-width: 720px; margin: auto; }
 
 .aod-lupus-gris { color: var(--aod-texte-2); font-size: 14px; }
+.aod-lupus-rappel { padding: 8px 12px; border-left: 3px solid var(--aod-alerte); font-size: 14px; }
 .aod-lupus-a-relire { color: var(--aod-precaution); font-weight: 600; }
 .aod-lupus-dose { font-size: 20px; line-height: 1.4; font-weight: 500; }
 .aod-lupus-ligne { display: flex; flex-direction: column; gap: 4px; }

@@ -43,8 +43,8 @@ export function ReponseLupus({ children, sources = [], actions }: { children: Re
 }
 
 /** Zone de saisie : Entrée envoie, Maj + Entrée passe à la ligne ; le champ s'agrandit jusqu'à 160 px. */
-export function ZoneDeSaisie({ valeur, onChange, onEnvoyer, occupe = false }:
-  { valeur: string; onChange: (v: string) => void; onEnvoyer: () => void; occupe?: boolean }) {
+export function ZoneDeSaisie({ valeur, onChange, onEnvoyer, occupe = false, invite = 'Pose ta question…' }:
+  { invite?: string; valeur: string; onChange: (v: string) => void; onEnvoyer: () => void; occupe?: boolean }) {
   const ref = React.useRef<HTMLTextAreaElement>(null);
   const id = React.useId();
   const possible = valeur.trim().length > 0 && !occupe;
@@ -59,7 +59,7 @@ export function ZoneDeSaisie({ valeur, onChange, onEnvoyer, occupe = false }:
     <div>
       <div className="aod-saisie">
         <label htmlFor={id} className="aod-sr-only">Ta question pour Lupus</label>
-        <textarea id={id} ref={ref} rows={1} placeholder="Pose ta question…" value={valeur}
+        <textarea id={id} ref={ref} rows={1} placeholder={invite} value={valeur}
           onChange={(e) => onChange(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); envoyer(); } }} />
         <button type="button" className="aod-icon-btn aod-icon-btn--plein" aria-label="Envoyer la question" aria-disabled={!possible} onClick={envoyer}>

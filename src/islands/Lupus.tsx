@@ -9,15 +9,17 @@ import { Lupus3D } from '../kit/Lupus';
 import { composeContexte } from '../lib/lupus/cas.mjs';
 import { nettoie } from '../lib/lupus/nettoyage.mjs';
 import { remplace } from '../lib/lupus/ecriture.mjs';
-import { lireUrgence } from '../lib/lupus/urgences.mjs';
+import { accroche, alerteDuFil, patientDe, rappelDuFil } from '../lib/lupus/fil.mjs';
 import { texteDeFiche } from './lupusFiche';
 
 type Passage = { fiche: string; nom: string; relue: boolean; h2: string; h3: string; ancre: string; extrait: string };
 type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; dose: string; note: string; rcp: string; decision: string };
-type Ecartee = { n: string; s: string[] };
+type Ecartee = { n: string; s: string[]; f?: string[] };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
 type Reponse = {
-  voie: 'detresse' | 'urgence' | 'precision' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  patient?: string; titre?: string; montre?: string;
+  rappel?: Ecartee | null;
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
@@ -33,7 +35,7 @@ type Reponse = {
   sansLigne?: string[];
   traces?: { recherche: 'sens' | 'mots'; choix: 'modele' | 'regles'; urgences: 'une' | 'deux' };
 };
-type Tour = { id: number; dit: string; envoi: { question: string; nouveau: boolean; ecartees: Ecartee[] }; r?: Reponse; erreur?: string };
+type Tour = { id: number; dit: string; envoi: { question: string; nouveau: boolean; lie?: boolean; ecartees: Ecartee[] }; r?: Reponse; erreur?: string };
 
 const EXEMPLES = ['mtx pso clairance 45', 'éviction scolaire teigne', 'homme, purpura des jambes et fièvre depuis ce matin', 'nodules du bras depuis 2 mois, il a un chien'];
 const VERS = [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']] as const;
@@ -163,7 +165,12 @@ function PourUnGrandModele({ r, onRetirer }: { r: Reponse; onRetirer: (mot: stri
   );
 }
 
-function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: Tour; r: Reponse; onAutreSujet: () => void; onPreciser: (sens: string) => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
+/** Les tours déjà passés, renvoyés avec chaque message : le serveur ne garde rien. */
+const filDe = (tours: Tour[]) => tours.flatMap(({ r }) => (!r || r.voie === 'autre' || r.voie === 'detresse' ? [] : [{
+  sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.selon ?? [])].flatMap((p) => (p ? [p.fiche] : [])) } : null,
+}]));
+
+function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetirer }: { t: Tour; r: Reponse; titre: string; onNouvelle: () => void; onLier: () => void; onPreciser: (sens: string) => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
   const [contexte, setContexte] = React.useState(false);
   const entete = (
     <>
@@ -175,9 +182,10 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
       )}
       {r.reformule && <p className="aod-lupus-gris">J’ai cherché : {r.reformule}</p>}
       {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
+      {r.rappel && <p className="aod-lupus-rappel"><strong>Alerte toujours valable :</strong> {r.rappel.n}{r.rappel.s.length > 0 && ` (${r.rappel.s.join(', ')})`}.</p>}
       {r.suite && (
-        <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}
-          <button type="button" className="aod-lupus-lien" onClick={onAutreSujet}>C’est un autre sujet</button>
+        <p className="aod-lupus-gris">J’ai compris : {r.sujet}{' '}
+          <button type="button" className="aod-lupus-lien" onClick={onNouvelle}>C’est un autre sujet</button>
         </p>
       )}
     </>
@@ -210,6 +218,18 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
         {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
+      </>
+    );
+  }
+
+  if (r.voie === 'autre') {
+    return (
+      <>
+        <p>Ça m’a l’air d’un autre sujet{titre && <> que <strong>{titre}</strong></>}. Je garde une discussion par problème, pour ne rien mélanger.</p>
+        <div className="aod-lupus-actions">
+          <Bouton onClick={onNouvelle}>Nouvelle discussion</Bouton>
+          <Bouton variante="secondaire" onClick={onLier}>C’est le même problème</Bouton>
+        </div>
       </>
     );
   }
@@ -256,7 +276,9 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
       {r.voie === 'rien' && !r.horsTableau && <p>Je n’ai rien trouvé dans Atlas. Reformule, ou je prépare ta question pour un grand modèle.</p>}
       {r.voie === 'contexte' && !r.sansFiche && <p>Je n’ai pas de fiche de situation clinique pour ce cas.</p>}
 
-      {r.voie !== 'fiche' && r.passages && r.passages.length > 0 && <Sources titre={r.sansFiche ? 'Dans une autre fiche' : 'À lire aussi'} sources={r.passages.slice(0, 2).map(source)} />}
+      {r.voie === 'selon' && <><p>Ça dépend de la cause. Ouvre la fiche qui correspond aux signes :</p><Sources titre="À ouvrir" sources={(r.passages ?? []).map(source)} /></>}
+
+      {r.voie !== 'fiche' && r.voie !== 'selon' && r.passages && r.passages.length > 0 && <Sources titre={r.sansFiche ? 'Dans une autre fiche' : 'À lire aussi'} sources={r.passages.slice(0, 2).map(source)} />}
 
       {montreContexte ? <PourUnGrandModele r={r} onRetirer={onRetirer} /> : (
         <div className="aod-lupus-actions">
@@ -290,13 +312,13 @@ export default function Lupus() {
   /** Envoie un message déjà nettoyé. `remplace` : le tour à recalculer (« c'est un autre sujet », mot retiré). */
   const poser = async (dit: string, envoi: Tour['envoi'], remplace?: number) => {
     const id = remplace ?? suivant.current++;
-    const avantTour = refTours.current.filter((t) => t.id < id && t.r).at(-1);
-    const avant = avantTour?.r && !envoi.nouveau ? { sujet: avantTour.r.sujet, voie: avantTour.r.voie } : undefined;
+    const fil = filDe(refTours.current.filter((t) => t.id < id));
     // Alerte immédiate, avant le réseau : elle s'affiche même si le serveur ne répond pas.
     const net = nettoie(envoi.question);
-    const u = lireUrgence(net.t, envoi.ecartees);
+    const u = alerteDuFil(net.t, envoi.nouveau ? [] : fil, envoi.ecartees);
+    const patient = u?.type === 'urgence' && !envoi.nouveau && patientDe(fil) ? accroche(patientDe(fil), net.t) : net.t;
     const local: Reponse | undefined = u ? {
-      voie: u.type, suite: false, propre: net.t, sujet: net.t, ote: net.ote, doute: net.doute as [string, string][],
+      voie: u.type, suite: false, propre: net.t, sujet: patient, patient, ote: net.ote, doute: net.doute as [string, string][],
       ...(u.type === 'urgence' ? { urgence: { nom: u.nom, signes: u.signes, source: 'regles', fiche: null, manquante: false } } : {}),
     } : undefined;
     if (remplace === undefined) setTours((l) => [...l, { id, dit, envoi, r: local }]);
@@ -305,7 +327,7 @@ export default function Lupus() {
     try {
       const r = await fetch('/api/lupus', {
         method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...envoi, question: net.t, avant }),
+        body: JSON.stringify({ ...envoi, question: net.t, fil }),
       });
       const d = await r.json().catch(() => ({}));
       if (r.ok) changer(id, { r: { ...d, ote: [...new Set([...net.ote, ...d.ote])] } });
@@ -317,13 +339,21 @@ export default function Lupus() {
     } finally { setOccupe(false); }
   };
 
-  /** Les urgences déjà écartées suivent la discussion ; le serveur les oublie si le patient change. */
+  /** Les urgences déjà écartées suivent la discussion. */
   const ecarteesEnCours = () => tours.at(-1)?.envoi.ecartees ?? [];
   const envoyer = (q: string) => {
     const question = q.trim();
     if (!question || occupe) return;
     setSaisie('');
     poser(nettoie(question).t, { question, nouveau: false, ecartees: ecarteesEnCours() });
+  };
+  /** Une discussion, un problème : un autre sujet repart d'une page blanche, avec le même message. */
+  const nouvelle = (question?: string) => {
+    if (occupe) return;
+    refTours.current = [];
+    setTours([]);
+    if (question) poser(nettoie(question).t, { question, nouveau: false, ecartees: [] });
+    else window.scrollTo(0, 0);
   };
   const ecarter = (t: Tour) => {
     if (!t.r?.urgence || occupe) return;
@@ -340,15 +370,17 @@ export default function Lupus() {
     e?.scrollIntoView({ block: 'start', behavior: reduit || dernier === 0 ? 'auto' : 'smooth' });
   }, [dernier]);
 
-  const zone = <ZoneDeSaisie valeur={saisie} onChange={setSaisie} onEnvoyer={() => envoyer(saisie)} occupe={occupe} />;
+  const titres = tours.flatMap((t) => t.r?.titre || []);
+  const titre = titres.findLast((x) => x.startsWith('Patient')) ?? titres[0] ?? '';
+  const zone = <ZoneDeSaisie invite={enDiscussion ? 'Continue sur ce sujet…' : undefined} valeur={saisie} onChange={setSaisie} onEnvoyer={() => envoyer(saisie)} occupe={occupe} />;
 
   if (enDiscussion) {
     return (
       <div className="aod-lupus-fil">
         <h1 className="aod-sr-only">Discussion avec Lupus</h1>
         <div className="aod-lupus-tete">
-          <span>Rien n’est conservé.</span>
-          <Bouton variante="discret" compact onClick={() => { setTours([]); window.scrollTo(0, 0); }}>Nouvelle discussion</Bouton>
+          <span>{titre && <strong>{titre}</strong>}<span>Rien n’est conservé.</span></span>
+          <Bouton variante="discret" compact onClick={() => nouvelle()}>Nouvelle discussion</Bouton>
         </div>
         <div aria-live="polite" className="aod-fil">
           {tours.map((t) => (
@@ -356,9 +388,10 @@ export default function Lupus() {
               <BulleQuestion>{t.dit}</BulleQuestion>
               {t.r ? (
                 <ReponseLupus>
-                  <Corps t={t} r={t.r}
-                    onAutreSujet={() => poser(t.dit, { ...t.envoi, nouveau: true, ecartees: [] }, t.id)}
-                    onPreciser={(sens) => { const q = remplace(t.r!.sujet, t.r!.precision!.ecrit, sens); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }}
+                  <Corps t={t} r={t.r} titre={titre}
+                    onNouvelle={() => nouvelle(t.envoi.question)}
+                    onLier={() => poser(t.dit, { ...t.envoi, lie: true }, t.id)}
+                    onPreciser={(sens) => { const q = remplace(t.r!.sujet, t.r!.precision!.ecrit, sens); poser(q, { ...t.envoi, question: q }, t.id); }}
                     onEcarter={() => ecarter(t)}
                     onRetirer={(mot) => { const q = t.r!.sujet.replace(new RegExp(`\\s*(?:(?:à|de|en|au|habite)\\s+)*${mot.replace(/[^\p{L}]/gu, '.')}(?!\\p{L})`, 'iu'), ''); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }} />
                 </ReponseLupus>
