@@ -20,6 +20,12 @@ const RECIT = /\bdepuis\b|\bsous\b|\bprend\b|\bpris\b|\brecu\b|\ba eu\b|\bdeja\b
 /** Une question, ou une information de plus sur le patient ? Sert quand le modèle se tait. */
 export const estQuestion = (t) => QUESTION.test(t) || (MOT_QUESTION.test(t) && !RECIT.test(t));
 
+/** « traitement de la gale » : la maladie et ce qu'on veut en savoir sont dans le message. */
+export const seSuffit = (t) => MOT_QUESTION.test(t);
+
+/** « sous méthotrexate pour psoriasis » : le psoriasis est le terrain, pas la question. Rend ce qui reste du texte. */
+export const sansTerrain = (t) => t.replace(/\b(?:sous|traitee?s? (?:par|avec)|prend|prenant|recoit|recevant)\b[^,.;?]{1,60}? (?:pour|dans)\b(?:(?! (?:avec|et|qui|depuis|chez)\b)[^,.;?])*/g, ' ');
+
 export const accroche = (debut, suite) => `${debut.replace(/[\s.?!,]+$/, '')}, ${suite.replace(/^et\s+/i, '').replace(/^\p{Lu}(?=\p{Ll}|\s)/u, (c) => c.toLowerCase())}`;
 
 /** La description du patient, telle qu'elle a été écrite, message après message. */

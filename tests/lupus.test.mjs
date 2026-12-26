@@ -567,6 +567,49 @@ test('fil : la question complète du modèle est refusée au moindre ajout ou ou
   assert.notEqual((await suite({ lien: 'autre', complet: '' }, 'surveillance ?')).voie, 'autre');
 });
 
+test('fil : même patient, nouvelle maladie : la réponse porte sur la nouvelle, le reste est le terrain', async () => {
+  // Discussion de Thomas, 26/12/2026 : méthotrexate, psoriasis et rein, puis la gale. Lupus répondait sur l'acitrétine.
+  const vus = [];
+  const complet = 'Puis-je prescrire le traitement de la gale à un patient avec insuffisance rénale traité par méthotrexate pour psoriasis ?';
+  const reseau = faux((c) => {
+    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet };
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: `${complet} interactions et adaptation posologique`, partie: 'traitement' };
+    vus.push(c.messages[0].content);
+    return { genre: 'question', choix: [1, 0, 0], sur: false };
+  });
+  const a = await new Lupus(donnees, { essai: true }).repond({ question: 'méthotrexate psoriasis insuffisance rénale' });
+  const l = new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: reseau });
+  const r = await l.repond({ question: 'puis-je prescrire un traitement de la gale ?', fil: fil(a) });
+  assert.equal(r.sujet, complet); // la question reste reliée au patient
+  assert.equal(r.voie, 'fiche');
+  assert.ok(r.passages.every((p) => p.fiche === 'gale'));
+  assert.equal(vus.length, 2); // les deux recherches
+  for (const m of vus) {
+    assert.ok((m.match(/Fiche Gale >/g) ?? []).length >= 10);
+    assert.doesNotMatch(m, /Fiche Psoriasis >|Tableau des doses : Méthotrexate/);
+    assert.match(m, /Fiche Gale > Situations particulières > Immunodéprimé/);
+    assert.match(m, /Fiche Gale > Traitements locaux/);
+  }
+  // Une ligne de dose choisie par le modèle suit le rein du patient, même si le médicament n'était pas nommé.
+  const zona = faux((c) => {
+    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet: 'Traitement du zona chez un patient avec insuffisance rénale sous méthotrexate pour psoriasis' };
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
+    const n = c.messages[0].content.match(/(\d+)\D{0,4}Tableau des doses : Valaciclovir/)?.[1];
+    return { genre: 'question', choix: [Number(n), 0, 0], sur: true };
+  });
+  const z = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: zona }).repond({ question: 'traitement du zona ?', fil: fil(a) });
+  assert.equal(z.voie, 'dose');
+  assert.ok(z.dose.lignes.every((x) => x.molecule === 'Valaciclovir' && /rénale/.test(x.qui)));
+  // En un seul message aussi.
+  const seul = await new Lupus(donnees, { essai: true }).repond({ question: 'traitement de la gale chez un patient sous méthotrexate pour psoriasis' });
+  assert.equal(seul.voie, 'fiche');
+  assert.equal(seul.passages[0].fiche, 'gale');
+  // Le médicament reste la question quand la maladie nommée est la sienne.
+  assert.equal((await new Lupus(donnees, { essai: true }).repond({ question: 'psoriasis sous adalimumab, quelle dose' })).voie, 'dose');
+});
+
 test('nettoyage : « Dose MTX » n’est pas un nom, « Lucie MARTIN » en est un', () => {
   for (const q of ['Dose MTX psoriasis', 'Score EASI ou SCORAD', 'Bilan NFS', 'Test VIH', 'Critère ACR lupus', 'Angine SGA', 'Classification CTCAE', 'Psoriasis PASI 12']) {
     assert.equal(nettoie(q).t, q);
