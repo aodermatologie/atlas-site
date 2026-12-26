@@ -52,7 +52,7 @@ export const SIGNES = {
   croutes: { nom: 'croûtes', mots: /crout/ },
   xerose: { nom: 'xérose', mots: /xeros|peau (?:tres )?seche|secheresse (?:de la peau|cutanee)/ },
   nodule: { nom: 'nodule', mots: /nodul|\bboules?\b|\bgrosseur|\bbosses?\b/ },
-  hyperhidrose: { nom: 'hyperhidrose', mots: /hyperhidros|transpir|\bsueurs?\b|mains? moites?/ },
+  hyperhidrose: { nom: 'hyperhidrose', mots: /hyperhidros|transpir(?!.{0,14}nuit)|mains? moites?/ },
   organe: { nom: 'atteinte d\'un organe', cherche: false, mots: /adenopath|ganglion|transaminase|hepatit|cytolyse|eosinophil|insuffisance renale/ },
 };
 

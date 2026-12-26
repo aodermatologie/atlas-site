@@ -303,7 +303,7 @@ export class Lupus {
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     if (lecture.r) return { ...grave(nommee(lecture.r), 'modele'), traces };
 
-    const r = this.voieParRegles(a, liste, score, a.lu);
+    const r = this.voieParRegles(a, liste, score, `${a.lu} ${enClair(a)}`.trim());
     let finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
     // Haiku hésite : il a réécrit la question en termes médicaux, on repart du début une fois, pas plus.
     if (choisi && r.voie !== 'dose' && (!choisi.sur || !choisi.choix.length || choisi.genre === 'cas') && !(choisi.genre === 'hors' && choisi.sur)) {
