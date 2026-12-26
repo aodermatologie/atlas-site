@@ -14,7 +14,8 @@ import { candidats } from '../src/lib/lupus/recherche.mjs';
 import { SensApi } from '../src/lib/lupus/sensApi.mjs';
 import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
-import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
+import { lireUrgence, signesLus } from '../src/lib/lupus/urgences.mjs';
+import { un } from '../src/lib/lupus/signes.mjs';
 import { lireCsv, reporter } from '../scripts/lupus-doses.mjs';
 
 let donnees;
@@ -211,14 +212,17 @@ test('chaîne : aucune dose non relue en accès public', async () => {
   assert.deepEqual(r.sansLigne, ['Méthotrexate']);
 });
 
+/** Les tours tels que le navigateur les renvoie. */
+const fil = (...r) => r.map((x) => ({ sujet: x.sujet, voie: x.voie, montre: x.montre ?? '', patient: x.patient ?? '', alerte: x.urgence ? { n: x.urgence.nom, s: x.urgence.signes, f: [x.urgence.fiche, ...(x.urgence.selon ?? [])].filter(Boolean).map((p) => p.fiche) } : null }));
+
 test('chaîne : discussion, puis nouveau patient', async () => {
   const l = new Lupus(donnees, { essai: true });
   const a = await l.repond({ question: 'dupi DA adulte' });
-  const b = await l.repond({ question: 'et à 8 ans ?', avant: { sujet: a.sujet, voie: a.voie } });
+  const b = await l.repond({ question: 'et à 8 ans ?', fil: fil(a) });
   assert.equal(b.suite, true);
   assert.match(b.dose.lignes[0].qui, /6 à 11 ans/);
-  const c = await l.repond({ question: 'homme, plaques du dos', avant: { sujet: b.sujet, voie: b.voie } });
-  assert.equal(c.suite, false);
+  const c = await l.repond({ question: 'autre patient, plaques du dos', fil: fil(a, b) });
+  assert.equal(c.voie, 'autre');
 });
 
 test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
@@ -248,7 +252,9 @@ test('plafond du jour : au-delà, plus d’appel ; il repart le lendemain', () =
 test('message : borné et vérifié', () => {
   assert.equal(lireMessage({}), null);
   assert.equal(lireMessage({ question: 'a'.repeat(9000) }).question.length, 1500);
-  assert.deepEqual(lireMessage({ question: 'x', avant: { sujet: 's', voie: 'piège' }, ecartees: [{ n: 'N', s: ['a', 3] }, null] }), { question: 'x', avant: { sujet: 's', voie: 'rien' }, ecartees: [{ n: 'N', s: ['a'] }], nouveau: false });
+  assert.deepEqual(lireMessage({ question: 'x', fil: [{ sujet: 's', voie: 'piège', alerte: { n: 'N', s: ['a', 3] } }, { voie: 'fiche' }], ecartees: [{ n: 'N', s: ['a', 3] }, null] }), { question: 'x', fil: [{ sujet: 's', voie: 'rien', montre: '', patient: '', alerte: { n: 'N', s: ['a'], f: [] } }], ecartees: [{ n: 'N', s: ['a'] }], nouveau: false, lie: false });
+  const long = lireMessage({ question: 'x', fil: Array.from({ length: 20 }, (_, i) => ({ sujet: `s${i}`, voie: 'fiche' })) }).fil.map((t) => t.sujet);
+  assert.deepEqual(long, ['s0', 's15', 's16', 's17', 's18', 's19']); // le problème de départ reste
 });
 
 test('décisions du tableau : seules « Valider » et « Corriger » remplies ouvrent une ligne', () => {
@@ -466,7 +472,7 @@ test('urgences : une tension basse seule ne nomme aucune cause, et se lit sans e
   assert.equal(lireUrgence('éruption et TA 7/4').nom, 'Éruption avec signe de choc');
   assert.equal(lireUrgence('éruption, TA 7/4, tampon').nom, 'Choc toxique');
   // Écartée sous ce nom, elle ne revient pas sous un autre.
-  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: ['TA 7/4'] }]), null);
+  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: lireUrgence('TA 7/4').signes }]), null);
   const r = await new Lupus(donnees, { essai: true }).repond({ question: 'TA7/4' });
   assert.equal(r.urgence.fiche, null);
 });
@@ -477,4 +483,116 @@ test('urgences : le modèle ne peut pas donner une cause à un signe isolé', as
   assert.equal(r.voie, 'urgence');
   assert.equal(r.urgence.nom, 'Signe de gravité');
   assert.equal(r.urgence.fiche, null);
+});
+
+/* ---------- une discussion, un problème ---------- */
+
+/** Joue une discussion entière, comme le navigateur. */
+const joue = async (l, messages) => {
+  const tours = [];
+  for (const m of messages) tours.push(await l.repond({ question: m, fil: fil(...tours.filter((r) => r.voie !== 'autre')) }));
+  return tours;
+};
+
+test('fil : les questions suivantes restent sur la maladie et le médicament de départ', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  const [a, bilan, rein] = await joue(l, ['mtx pso', 'quel bilan avant ?', 'clairance 45']);
+  assert.equal(a.voie, 'dose');
+  assert.equal(bilan.voie, 'fiche'); // la dose n'est pas répétée
+  assert.match(bilan.sujet, /Méthotrexate, Psoriasis/);
+  assert.equal(rein.voie, 'dose');
+  assert.match(rein.sujet, /Psoriasis/);
+  const [, igiv] = await joue(l, ['kawasaki traitement', 'et si la fièvre persiste après les IgIV ?']);
+  assert.match(igiv.sujet, /Kawasaki/); // une fiche de traitement ne remplace pas la maladie
+  assert.match(igiv.titre, /Kawasaki/);
+});
+
+test('fil : un autre sujet demande une autre discussion, sauf si la personne dit que c’est le même', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  const [a, b] = await joue(l, ['kawasaki critères', 'dose méthotrexate psoriasis']);
+  assert.equal(b.voie, 'autre');
+  assert.equal(b.dose, undefined);
+  const c = await l.repond({ question: 'dose méthotrexate psoriasis', fil: fil(a), lie: true });
+  assert.equal(c.voie, 'dose');
+});
+
+test('fil : le patient se complète mot pour mot, et l’alerte tient compte de tout', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  const [, chien, sans] = await joue(l, ['homme de 50 ans, nodules du bras depuis 2 mois', 'il a un chien', 'pas de fièvre']);
+  assert.match(sans.patient, /nodules du bras depuis 2 mois, il a un chien, pas de fièvre$/);
+  assert.equal(chien.voie, 'contexte');
+  const [, fievre] = await joue(l, ['purpura des jambes chez un homme', '39 depuis hier']);
+  assert.equal(fievre.urgence?.nom, 'Purpura fulminans');
+});
+
+test('fil : après une alerte, on peut poser une question ; un signe nouveau alerte de nouveau', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  const [a, quoi, signe, encore] = await joue(l, ['TA 7/4', 'conduite à tenir ?', 'marbrures', 'quel antibiotique ?']);
+  assert.equal(a.voie, 'urgence');
+  assert.equal(quoi.voie, 'selon');
+  assert.ok(quoi.passages.some((p) => p.fiche === 'anaphylaxie' && /Conduite/.test(p.h2)));
+  assert.equal(quoi.rappel.n, 'Hypotension : état de choc possible');
+  assert.equal(signe.voie, 'urgence');
+  assert.notEqual(encore.voie, 'urgence');
+  assert.ok(encore.rappel);
+  // Écartée : plus de rappel.
+  const e = await l.repond({ question: 'conduite à tenir ?', fil: fil(a), ecartees: [{ n: a.urgence.nom, s: a.urgence.signes }] });
+  assert.equal(e.rappel, null);
+  // Un autre patient n'hérite pas des signes écartés pour le premier.
+  const n = await l.repond({ question: 'autre patient, TA 7/4', fil: fil(a), ecartees: [{ n: a.urgence.nom, s: ['TA 7/4'] }] });
+  assert.equal(n.voie, 'urgence');
+});
+
+test('fil : la question complète du modèle est refusée au moindre ajout ou oubli', async () => {
+  const relie = (r) => faux((c) => {
+    if (c.system.startsWith('Tu suis')) return r;
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
+    return { genre: 'question', choix: [1, 0, 0], sur: true };
+  });
+  const a = await new Lupus(donnees, { essai: true }).repond({ question: 'mtx pso' });
+  const suite = (r, question = 'quel bilan avant ?', plus = {}) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: relie(r) }).repond({ question, fil: fil(a), ...plus });
+  assert.equal((await suite({ lien: 'question', complet: 'Bilan avant méthotrexate dans le psoriasis' })).sujet, 'Bilan avant méthotrexate dans le psoriasis');
+  for (const complet of ['Bilan avant méthotrexate et ciclosporine dans le psoriasis', 'Bilan avant méthotrexate dans le psoriasis et la gale', 'Bilan avant méthotrexate 15 mg dans le psoriasis', '']) {
+    assert.match((await suite({ lien: 'question', complet })).sujet, /^Quel bilan avant, Méthotrexate, Psoriasis/, complet);
+  }
+  // Le rein déjà dit n'est jamais perdu quand un médicament est en jeu.
+  const b = await new Lupus(donnees, { essai: true }).repond({ question: 'mtx pso clairance 45' });
+  const c = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: relie({ lien: 'question', complet: 'Dose de méthotrexate dans le psoriasis à 70 ans' }) }).repond({ question: 'et à 70 ans ?', fil: fil(b) });
+  assert.match(c.sujet, /clairance 45/);
+  // « Autre » : pas de réponse, sauf si la personne insiste ; un message trop court reste dans la discussion.
+  assert.equal((await suite({ lien: 'autre', complet: '' }, 'quelle éviction scolaire pour les poux')).voie, 'autre');
+  assert.notEqual((await suite({ lien: 'autre', complet: '' }, 'quelle éviction scolaire pour les poux', { lie: true })).voie, 'autre');
+  assert.notEqual((await suite({ lien: 'autre', complet: '' }, 'surveillance ?')).voie, 'autre');
+});
+
+test('nettoyage : « Dose MTX » n’est pas un nom, « Lucie MARTIN » en est un', () => {
+  for (const q of ['Dose MTX psoriasis', 'Score EASI ou SCORAD', 'Bilan NFS', 'Test VIH', 'Critère ACR lupus', 'Angine SGA', 'Classification CTCAE', 'Psoriasis PASI 12']) {
+    assert.equal(nettoie(q).t, q);
+    assert.equal(nettoie(nettoie(q).t).t, q);
+  }
+  for (const q of ['Lucie MARTIN gale', 'Gale chez Paul DURAND', 'Zoé LEROY psoriasis', 'Patient MARTIN eczéma']) assert.doesNotMatch(nettoie(q).t, /MARTIN|DURAND|LEROY/, q);
+});
+
+/* ---------- blocs de signes ---------- */
+
+test('signes : toutes les façons d’écrire la fièvre donnent le même bloc', () => {
+  for (const x of ['39', '38,5', '38.7 ce matin', 'T 39', '40 de fièvre', 'frissons', 'hyperthermie', 'fébrile', 'fébricule', 'pyrexie', 'il grelotte']) {
+    const u = lireUrgence(`purpura des jambes, ${x}`);
+    assert.equal(u?.nom, 'Purpura fulminans', x);
+    assert.ok(u.signes.some((s) => /fièvre/i.test(s)), `${x} : ${u.signes}`);
+    assert.ok(signesLus(`purpura, ${x}`).some((s) => s.id === 'fievre'), x);
+  }
+  for (const x of ['afébrile', 'apyrétique', 'apyrexie', 'pas de fièvre', '37,2', 'sans frissons', '39 ans']) {
+    assert.equal(lireUrgence(`purpura des jambes, ${x}`), null, x);
+    assert.ok(!signesLus(`purpura, ${x}`).some((s) => s.id === 'fievre'), x);
+  }
+  for (const q of ['homme, 39, purpura', 'isotrétinoïne, 40 mg', 'PASI 39', 'bouton de fièvre', 'fièvre méditerranéenne familiale', 'enceinte de 39 SA']) assert.ok(!signesLus(q).some((s) => s.id === 'fievre'), q);
+});
+
+test('signes : chaque règle d’urgence cite des blocs qui existent, et une négation compte', () => {
+  assert.throws(() => un('fievreux'));
+  assert.ok(signesLus('TA 7/4').some((s) => s.id === 'hypotension'));
+  assert.ok(!signesLus('pas d’hypotension').some((s) => s.id === 'hypotension'));
+  assert.equal(lireUrgence('greffé rénal, 39')?.nom, 'Fièvre chez un patient immunodéprimé');
 });
