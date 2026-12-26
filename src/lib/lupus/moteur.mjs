@@ -10,7 +10,7 @@ import { Ecriture, remplace } from './ecriture.mjs';
 import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
 import { choisit, configModele, reecrit, relieAuFil, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
-import { candidats, fusionne, MotsCles, NB_CANDIDATS } from './recherche.mjs';
+import { candidats, fusionne, mots, MotsCles, NB_CANDIDATS } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
 import { Sens } from './sens.mjs';
 import { SensApi } from './sensApi.mjs';
@@ -20,7 +20,9 @@ import { lireUrgence, present, signesLus } from './urgences.mjs';
 const DEMANDE_DOSE = /combien|poso|\bdos[ea]|\bmg\b|rythme|clairance|schema/;
 // Moins net : « prise de sang avant de commencer l'isotrétinoïne » demande un bilan, pas une dose.
 const PEUT_ETRE_DOSE = /mettre|prescri|adapt|je peux|debut|commenc|donner/;
-const AUTRE_QUE_DOSE = /contre-?indic|effets? |tolerance|surveill|bilan|interaction|vaccin|prise de (?:sang|poids)|conjonctiv|alcool|mecanisme|efficac/;
+const AUTRE_QUE_DOSE = /contracep|(?:et|sous) (?:la |une )?pilule|prevention|paternit|desir d'enfant|contre-?indic|effets? |tolerance|surveill|bilan|interaction|vaccin|prise de (?:sang|poids)|conjonctiv|alcool|mecanisme|efficac/;
+/** « Contraception, combien de temps ? » demande une durée, pas une dose. */
+const demandeDose = (t) => DEMANDE_DOSE.test(AUTRE_QUE_DOSE.test(t) ? t.replace(/combien de (?:temps|mois|semaines|jours|ans)/g, ' ') : t);
 const CHERCHE_DIAGNOSTIC = /\b(diagnostic|quoi evoquer|j'evoque|hypothes|pense a quoi|c'est quoi)\b/;
 
 const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decollement', 'urticaire']);
@@ -28,6 +30,10 @@ const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decol
 const enClair = (a) => a.signes.filter((x) => SIGNES[x.id].cherche !== false && !a.t.includes(nu(x.nom))).map((x) => x.nom).join(' ');
 
 const POLITESSE = /\b(?:(?:est-ce que )?(?:je|on) peu(?:x|t)|puis-je|peut-on|prescri\w*|donner|mettre|un patient|une patiente|le patient|la patiente)\b/g; // « puis-je prescrire » ramènerait les passages d'ordonnance
+const DEBUT = 45; // mots montrés au modèle pour chaque passage
+const FENETRE = 30; // et autour de ce qu'on cherche, si c'est plus loin
+const AVANT = 8;
+const RARE = 2.5;
 const PROCHES = 4; // deux maladies qui se citent dans quatre passages de leurs fiches se discutent ensemble (zona et varicelle : 29 ; psoriasis et gale : 2)
 
 const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `${m.slice(0, n).join(' ')}…` : t; };
@@ -111,7 +117,7 @@ export class Lupus {
     if (!tenu && (propose ? propose.lien === 'autre' : this.#sansRapport(m, connus, patient, t))) return { lien: 'autre', sujet: message, patient: '' };
     const lien = propose && propose.lien !== 'autre' ? propose.lien : estQuestion(t) ? 'question' : 'precision';
     // « contraception ? » après une dose d'isotrétinoïne ne demande pas la dose une seconde fois.
-    const dose = DEMANDE_DOSE.test(t) || ((m.molecules.length > 0 || (tours.at(-1).voie === 'dose' && parleDuPatient(t))) && !AUTRE_QUE_DOSE.test(t));
+    const dose = demandeDose(t) || ((m.molecules.length > 0 || (tours.at(-1).voie === 'dose' && parleDuPatient(t))) && !AUTRE_QUE_DOSE.test(t));
     // « et la gale ? » après un psoriasis : la réponse porte sur la gale. Le reste n'est que le terrain. Mais Raynaud après une sclérodermie en fait partie.
     const maladie = (f) => !this.fiches[f].traitement;
     const nouvelles = m.fiches.filter((f) => maladie(f) && !connus.fiches.has(f));
@@ -195,6 +201,12 @@ export class Lupus {
     const enQuestion = cible ?? this.reperage.maladiesDe(jetons(sansTerrain(t))).fiches.filter(estMaladie);
     const fond = enQuestion.length ? [...new Set([...avant, ...maladies.fiches.filter((f) => estMaladie(f) && !enQuestion.includes(f))])] : [];
     maladies.fiches = maladies.fiches.filter((f) => !fond.includes(f));
+    const veutDose = demandeDose(t) || (PEUT_ETRE_DOSE.test(t) && !AUTRE_QUE_DOSE.test(t));
+    // « metho prévention grossesse » : ni dose ni maladie, la réponse est dans la fiche du médicament, même nommé par une abréviation.
+    if (!veutDose && (AUTRE_QUE_DOSE.test(t) || /encein|grossess|allait/.test(t))) {
+      const siennes = molecules.flatMap((x) => this.reperage.maladies.get(jetons(x)) ?? []).filter((f) => this.fiches[f]?.traitement);
+      maladies.fiches = [...new Set([...maladies.fiches, ...siennes])];
+    }
     const lignes = lignesPour(this.doses, molecules, maladies.fiches, t);
     if (seul && !lignes.length) molecules = [];
     const autre = molecules.length || seul ? null : this.reperage.autreMedicament(j);
@@ -202,7 +214,6 @@ export class Lupus {
     const signes = signesLus(lu);
     const lesion = LESION.test(t) || signes.some((x) => DE_LA_PEAU.has(x.id));
     const cherche = CHERCHE_DIAGNOSTIC.test(t);
-    const veutDose = DEMANDE_DOSE.test(t) || (PEUT_ETRE_DOSE.test(t) && !AUTRE_QUE_DOSE.test(t));
     const inconnue = maladies.noms.length && !maladies.fiches.length ? maladies.noms[0] : null;
     return { lu, corrections, t, maladies, molecules, autre, lignes, cas, lesion, cherche, veutDose, inconnue, signes, fond, enQuestion, demande: nu(demande ?? sansTerrain(t)).replace(POLITESSE, ' ') };
   }
@@ -312,7 +323,7 @@ export class Lupus {
     // 4. Une discussion, un seul problème : le message est relié à ce qui a été dit, ou part dans une autre discussion.
     const lu = this.ecriture.lit(message);
     let texte = message;
-    let demandeDose;
+    let doseDite;
     let sujetDit = {};
     let sansSigne = false;
     if (suite) {
@@ -326,13 +337,13 @@ export class Lupus {
         return { ...base, rappel: null, voie: 'autre', ...(lecture.r ? { vigilance: this.#urgence(nommee(lecture.r), 'modele').urgence } : {}) };
       }
       texte = lien.sujet;
-      demandeDose = lien.dose;
+      doseDite = lien.dose;
       sujetDit = { cible: lien.cible, fond: lien.fond, seul: lien.seul, ...(seSuffit(nu(lu.t)) && { demande: lu.t }) };
       Object.assign(base, { suite: true, sujet: texte, patient: lien.patient });
       // « Quel antiviral ? » n'apporte aucun signe : une alerte du modèle ne ferait que répéter ce qui a déjà été lu.
       sansSigne = lien.lien === 'question' && !signesLus(message).length && !LESION.test(nu(message));
     }
-    const a = { ...this.analyse(texte, sujetDit), dose: demandeDose };
+    const a = { ...this.analyse(texte, sujetDit), dose: doseDite };
     // « 39 » : fièvre. On montre comment un chiffre a été compris.
     base.corrections = [...lu.corrections, ...signesLus(message).filter((x) => x.chiffre).map((x) => ({ ecrit: x.ecrit, lu: x.nom }))];
     if (!suite && (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t)) base.patient = texte;
@@ -344,7 +355,7 @@ export class Lupus {
     const sens = await this.#parSens(`${sansDoute(nettoie(a.lu))} ${enClair(a)}`.trim()); // lieux et métiers masqués : le service peut être hors du site
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = this.#montres(liste);
-    const choix = modele ? this.#choisit(dehors, montres) : null;
+    const choix = modele ? this.#choisit(dehors, montres, requete) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
@@ -392,8 +403,32 @@ export class Lupus {
 
   #montres(liste) { return [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))]; }
 
-  #choisit(dehors, montres) {
-    return choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: d.texte })), this.options).catch(() => null);
+  /** @param {string} requete les mots cherchés : ils guident l'extrait montré au modèle */
+  #choisit(dehors, montres, requete) {
+    return choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: this.#extrait(d.texte, requete) })), this.options).catch(() => null);
+  }
+
+  /**
+   * Le début du passage, puis, s'il est plus loin, l'endroit qui parle de la question.
+   * « Méthotrexate > Chez la femme » : la contraception vient au 57e mot, le modèle ne la voyait pas.
+   */
+  #extrait(texte, requete) {
+    const m = texte.split(' ');
+    if (m.length <= DEBUT) return texte;
+    const debut = m.slice(0, DEBUT).join(' ');
+    const vus = new Set(mots(debut));
+    const poids = new Map(mots(requete).filter((x) => !vus.has(x)).map((x) => [x, this.motsCles.poids(x)]));
+    const suite = m.slice(DEBUT).map((x) => mots(x).filter((y) => poids.has(y)));
+    let place = -1;
+    let mieux = RARE; // un mot courant (« patient ») ne vaut pas un second extrait
+    for (let i = 0; i < suite.length; i++) {
+      if (!suite[i].length) continue;
+      const total = [...new Set(suite.slice(i, i + FENETRE - AVANT).flat())].reduce((t, x) => t + poids.get(x), 0);
+      if (total > mieux) { mieux = total; place = i; }
+    }
+    if (place < 0) return debut;
+    const de = Math.max(0, place - AVANT);
+    return `${debut} ${de ? '… ' : ''}${m.slice(DEBUT + de, DEBUT + de + FENETRE).join(' ')}`;
   }
 
   /**
@@ -409,7 +444,7 @@ export class Lupus {
     const verrou = a.molecules.length ? a.lignes.map((x) => this.nbPassages + x.ligne.i) : [];
     const liste = this.#liste(a, score.map((x, i) => x + autre[i]), fiches, verrou);
     const montres = this.#montres(liste);
-    const choisi = await this.#choisit(dehors, montres);
+    const choisi = await this.#choisit(dehors, montres, b.lu);
     return choisi && { recherche: ecrit.recherche, nommees: b.maladies.fiches.some((f) => !a.maladies.fiches.includes(f)), finale: this.#fusionneChoix({ ...a, maladies: { ...a.maladies, fiches } }, r, choisi, montres, liste) };
   }
 
@@ -478,7 +513,8 @@ export class Lupus {
       // Jamais de texte libre ici : des noms tirés des listes du site.
       sansFiche: a.inconnue,
       horsTableau: a.autre,
-      sansLigne: a.molecules.length && !a.lignes.length ? a.molecules : [],
+      // Seulement si on demande une dose dans une maladie : « prévention de la grossesse » n'en demande pas.
+      sansLigne: a.molecules.length && !a.lignes.length && a.dose !== false && (a.veutDose || !AUTRE_QUE_DOSE.test(a.t)) && a.maladies.fiches.some((f) => !this.fiches[f].traitement) ? a.molecules : [],
     };
   }
 }

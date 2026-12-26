@@ -90,10 +90,8 @@ const SCHEMA_CHOIX = objet({
   sur: { type: 'boolean' },
 });
 
-const debut = (t, n) => t.split(' ').slice(0, n).join(' ');
-
-/** @param {{ etiquette: string, texte: string }[]} extraits */
-export const messageChoix = (question, extraits) => `Message : « ${question} »\n\nExtraits :\n${extraits.map((e, i) => `${i + 1}. [${e.etiquette}] ${debut(e.texte, 45)}`.trim()).join('\n')}`;
+/** @param {{ etiquette: string, texte: string }[]} extraits déjà raccourcis (moteur.mjs) */
+export const messageChoix = (question, extraits) => `Message : « ${question} »\n\nExtraits :\n${extraits.map((e, i) => `${i + 1}. [${e.etiquette}] ${e.texte}`.trim()).join('\n')}`;
 
 export async function choisit(config, question, extraits, options) {
   const r = await demande(config, { consigne: CONSIGNE_CHOIX, message: messageChoix(question, extraits), schema: SCHEMA_CHOIX }, options);

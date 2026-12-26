@@ -610,6 +610,24 @@ test('fil : même patient, nouvelle maladie : la réponse porte sur la nouvelle,
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question: 'psoriasis sous adalimumab, quelle dose' })).voie, 'dose');
 });
 
+test('choix : le modèle voit l’endroit du passage qui parle de la question, pas seulement son début', async () => {
+  // Question de Thomas, 26/12/2026 : « Metho prevention grosseSe ». La contraception vient au 57e mot, Haiku proposait le passage sur l'homme.
+  const vus = [];
+  const recherche = 'méthotrexate : contraception et prévention de la grossesse chez la femme en âge de procréer sous traitement';
+  const reseau = faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche, partie: 'contraception' };
+    vus.push(c.messages[0].content);
+    return { genre: 'question', choix: [1, 0, 0], sur: false };
+  });
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: reseau }).repond({ question: 'Metho prevention grosseSe' });
+  assert.equal(r.voie, 'fiche');
+  assert.deepEqual(r.sansLigne, []); // on ne demande pas de dose
+  assert.match(vus[1].split('\n').find((x) => x.includes('> Chez la femme]')), /contraception efficace/);
+  assert.ok(vus.every((m) => m.split('\n').every((x) => x.split(' ').length < 110)));
+  assert.equal((await new Lupus(donnees, { essai: true }).repond({ question: 'isotrétinoïne contraception' })).voie, 'fiche');
+});
+
 test('nettoyage : « Dose MTX » n’est pas un nom, « Lucie MARTIN » en est un', () => {
   for (const q of ['Dose MTX psoriasis', 'Score EASI ou SCORAD', 'Bilan NFS', 'Test VIH', 'Critère ACR lupus', 'Angine SGA', 'Classification CTCAE', 'Psoriasis PASI 12']) {
     assert.equal(nettoie(q).t, q);
