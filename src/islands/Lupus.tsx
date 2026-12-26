@@ -21,7 +21,8 @@ type Reponse = {
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
   suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
-  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean };
+  reformule?: string;
+  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
   incertain?: boolean;
@@ -172,6 +173,7 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
           {r.ote.some((x) => REMPLACES[x]) && <>J’ai remplacé {liste(r.ote.filter((x) => REMPLACES[x]).map((x) => REMPLACES[x]))}.</>}
         </p>
       )}
+      {r.reformule && <p className="aod-lupus-gris">J’ai cherché : {r.reformule}</p>}
       {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
       {r.suite && (
         <p className="aod-lupus-gris">Je complète ce que tu m’as dit : {r.sujet}{' '}
@@ -205,6 +207,7 @@ function Corps({ t, r, onAutreSujet, onPreciser, onEcarter, onRetirer }: { t: To
           </Encadre>
         </div>
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
+        {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
       </>

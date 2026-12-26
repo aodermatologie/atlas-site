@@ -1,3 +1,6 @@
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { composeContexte } from '../src/lib/lupus/cas.mjs';
@@ -8,6 +11,7 @@ import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
 import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
 import { candidats } from '../src/lib/lupus/recherche.mjs';
+import { SensApi } from '../src/lib/lupus/sensApi.mjs';
 import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
 import { lireUrgence } from '../src/lib/lupus/urgences.mjs';
@@ -221,7 +225,7 @@ test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
   const vus = [];
   const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
   await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
-  assert.equal(vus.length, 2);
+  assert.equal(vus.length, 3); // choix, urgences, réécriture
   for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
 });
 
@@ -344,4 +348,133 @@ test('nettoyage : une ville devient sa région ou son pays, les origines restent
   }
   assert.equal(t('Habite 12 rue des Lilas, 13005 Marseille'), "Habite à [Provence-Alpes-Côte d'Azur]");
   assert.equal(t(t('Habite à Marseille')), t('Habite à Marseille'));
+});
+
+test('sens par API : vecteurs calculés une seule fois, le bon passage en tête, rien sans dossier durable', async () => {
+  const dossier = mkdtempSync(join(tmpdir(), 'vecteurs-'));
+  const appels = [];
+  // Faux modèle : « enceinte » et « attend un bébé » donnent la même direction.
+  const vecteur = (t) => Array.from({ length: 1024 }, (_, i) => (/enceinte|bébé/.test(t) ? i % 2 : (i + 1) % 2) + (i % 7) / 100);
+  const faux = async (url, o) => { const { input } = JSON.parse(o.body); appels.push(input.length); return new Response(JSON.stringify({ data: input.map((t, index) => ({ index, embedding: vecteur(t) })) })); };
+  const textes = [...Array.from({ length: 40 }, (_, i) => `passage ${i}`), 'femme enceinte'];
+  const a = new SensApi(textes, { cle: 'x', dossier, fetch: faux });
+  assert.equal(await a.declarer(), true);
+  assert.deepEqual(appels.sort((x, y) => x - y), [16, 25]);
+  const s = await a.scores('elle attend un bébé');
+  assert.equal(s.indexOf(Math.max(...s)), 40);
+  appels.length = 0;
+  const b = new SensApi([...textes, 'nouveau'], { cle: 'x', dossier, fetch: faux });
+  await b.declarer();
+  assert.deepEqual(appels, [1]); // seul le nouveau passage est calculé
+  assert.equal(new SensApi(textes, { cle: 'x', dossier: join(dossier, 'absent'), fetch: faux }).actif, false);
+});
+
+test('sens par API : clé refusée, pas d\'insistance', async () => {
+  let n = 0;
+  const a = new SensApi(['a'], { cle: 'x', dossier: mkdtempSync(join(tmpdir(), 'vecteurs-')), fetch: async () => { n++; return new Response('', { status: 401 }); }, pause: 1 });
+  await assert.rejects(a.declarer());
+  assert.equal(n, 1);
+  assert.equal(await a.scores('q'), null);
+});
+
+test('aiguillage : « prise de sang avant de commencer » demande un bilan, pas une dose', async () => {
+  const l = new Lupus(donnees, { essai: true });
+  assert.notEqual((await l.repond({ question: "prise de sang avant de commencer l'isotrétinoïne" })).voie, 'dose');
+  assert.equal((await l.repond({ question: 'isotrétinoïne dose' })).voie, 'dose');
+});
+
+test('aller-retour : Haiku hésite, réécrit, et Lupus cherche une seconde fois', async () => {
+  const vus = [];
+  const repond = (premierSur) => {
+    let tour = 0;
+    return faux((c) => {
+      if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+      if (c.system.startsWith('Tu réécris')) return { recherche: 'pédiculose du cuir chevelu, poux, méthotrexate', partie: 'traitement' };
+      tour += 1;
+      const extraits = c.messages[0].content.split('\n').filter((x) => /^\d+\. \[/.test(x));
+      vus.push(extraits);
+      const poux = extraits.findIndex((x) => /pou|pédiculose/i.test(x)) + 1;
+      return tour === 1 ? { genre: 'question', choix: [premierSur ? 1 : 0, 0, 0], sur: premierSur } : { genre: 'question', choix: [poux, 0, 0], sur: true };
+    }, []);
+  };
+  const q = 'des bêtes dans la tête du petit, quel produit';
+  const hesite = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: repond(false) }).repond({ question: q });
+  assert.equal(hesite.traces.relance, true);
+  assert.equal(hesite.voie, 'fiche');
+  assert.match(hesite.reformule, /poux/);
+  assert.equal(vus.length, 2);
+  // La réécriture a glissé un médicament : aucune ligne de dose ne s'ouvre pour autant.
+  assert.ok(vus[1].every((x) => !/^\d+\. \[Dose/i.test(x) && !/Tableau/i.test(x.split(']')[0])));
+  vus.length = 0;
+  const sur = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: repond(true) }).repond({ question: q });
+  assert.equal(vus.length, 1); // sûr : pas de second tour
+  assert.equal(sur.reformule, undefined);
+});
+
+test('aller-retour : une réécriture qui nomme une maladie ne transforme pas un patient décrit en diagnostic', async () => {
+  const q = 'homme de 60 ans, des plaques qui grattent sur les coudes depuis trois mois';
+  let tour = 0;
+  const f = faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'plaques prurigineuses des coudes, psoriasis', partie: 'traitement' };
+    tour += 1;
+    return tour === 1 ? { genre: 'cas', choix: [0, 0, 0], sur: false } : { genre: 'question', choix: [1, 0, 0], sur: true };
+  });
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: q });
+  assert.notEqual(r.voie, 'fiche');
+  assert.equal(r.reformule, undefined);
+});
+
+test('aller-retour : une panne de la réécriture laisse le premier résultat', async () => {
+  const f = faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : c.system.startsWith('Tu réécris') ? new Error('panne') : { genre: 'question', choix: [1, 0, 0], sur: false }));
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.equal(r.voie, 'fiche');
+  assert.equal(r.traces.relance, undefined);
+});
+
+test('modèle : une clé refusée se lit dans le journal, sans le texte de la question', async (c) => {
+  const lignes = [];
+  c.mock.method(console, 'error', (x) => lignes.push(x));
+  c.mock.timers.enable({ apis: ['Date'], now: Date.now() + 3_600_000 });
+  const refus = (status, message) => async () => new Response(JSON.stringify({ error: { type: 'x', message } }), { status });
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: refus(401, 'invalid x-api-key') }).repond({ question: 'traitement de la gale' });
+  assert.equal(r.voie, 'fiche'); // Lupus continue par mots-clés
+  assert.deepEqual(lignes, ['[lupus] modèle : réponse 401, clé refusée ou expirée']);
+  c.mock.timers.tick(61_000);
+  await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: refus(400, 'must include the anthropic-workspace-id header') }).repond({ question: 'traitement de la gale' });
+  assert.match(lignes[1], /LUPUS_ESPACE/);
+  assert.ok(lignes.every((x) => !/gale/.test(x)));
+});
+
+test('modèle : l’espace de travail n’est envoyé que s’il est réglé', async () => {
+  const vus = [];
+  const f = faux({ genre: 'question', choix: [1, 0, 0], sur: true }, vus);
+  await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.ok(vus.length && vus.every((v) => !('anthropic-workspace-id' in v.init.headers)));
+  vus.length = 0;
+  await new Lupus(donnees, { essai: true, modele: configModele({ ANTHROPIC_API_KEY: 'x', LUPUS_ESPACE: 'wrkspc_1' }), fetch: f }).repond({ question: 'traitement de la gale' });
+  assert.ok(vus.length && vus.every((v) => v.init.headers['anthropic-workspace-id'] === 'wrkspc_1'));
+});
+
+test('urgences : une tension basse seule ne nomme aucune cause, et se lit sans espace', async () => {
+  for (const q of ['TA 7/4', 'TA7/4', 'T.A 7/4', 'PAS75']) {
+    const u = lireUrgence(q);
+    assert.equal(u?.nom, 'Hypotension : état de choc possible', q);
+    assert.equal(u.fiche, undefined);
+  }
+  for (const q of ['TA12/7', 'ta 13', 'fc80', 'sat98', 'mtx 7.5']) assert.equal(lireUrgence(q), null, q);
+  assert.equal(lireUrgence('éruption et TA 7/4').nom, 'Éruption avec signe de choc');
+  assert.equal(lireUrgence('éruption, TA 7/4, tampon').nom, 'Choc toxique');
+  // Écartée sous ce nom, elle ne revient pas sous un autre.
+  assert.equal(lireUrgence('TA 7/4', [{ n: 'Hypotension : état de choc possible', s: ['TA 7/4'] }]), null);
+  const r = await new Lupus(donnees, { essai: true }).repond({ question: 'TA7/4' });
+  assert.equal(r.urgence.fiche, null);
+});
+
+test('urgences : le modèle ne peut pas donner une cause à un signe isolé', async () => {
+  const f = faux((c) => (c.system.startsWith('Tu relis') ? { urgence: true, signes: ['marbré'], nom: 'Choc toxique' } : { genre: 'cas', choix: [0, 0, 0], sur: false, recherche: '', partie: '' }));
+  const r = await new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f }).repond({ question: 'très gris' });
+  assert.equal(r.voie, 'urgence');
+  assert.equal(r.urgence.nom, 'Signe de gravité');
+  assert.equal(r.urgence.fiche, null);
 });

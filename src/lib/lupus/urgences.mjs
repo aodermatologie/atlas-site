@@ -13,6 +13,7 @@ const SUICIDE = /idees? (?:suicid|noires)|envie (?:de |d')(?:mourir|en finir)|en
 
 // Tous les groupes d'une urgence doivent être présents, hors négation.
 // fiche : la fiche idéale, ouverte dès qu'elle existe ; repli : [fiche, titre de section] en attendant.
+// selon : plusieurs causes possibles, aucune n'est affirmée ; les fiches sont proposées ensemble.
 export const URGENCES_LUPUS = [
   {
     // Pas de fiche : hors dermatologie. Un antécédent ancien ne doit pas alerter.
@@ -142,6 +143,15 @@ export const URGENCES_LUPUS = [
     groupes: [
       /eruption|erythem|rougeur|scarlat|erythroderm|exanthem/,
       /hypoten|confus|\bchoc\b|tampon|malaise|marbr/,
+      /choc toxi|tampon/,
+    ],
+  },
+  {
+    // Plusieurs causes possibles : on nomme ce qu'on voit, et on propose les fiches.
+    nom: 'Éruption avec signe de choc', selon: ['anaphylaxie', 'chocs-toxiques', 'purpura-fulminans', 'toxidermies'],
+    groupes: [
+      /eruption|erythem|rougeur|scarlat|erythroderm|exanthem/,
+      /hypoten|confus|\bchoc\b|malaise|marbr/,
     ],
   },
   {
@@ -201,6 +211,12 @@ export const URGENCES_LUPUS = [
     ],
   },
   {
+    nom: 'Hypotension : état de choc possible', selon: ['anaphylaxie', 'purpura-fulminans', 'fasciite-necrosante', 'chocs-toxiques'],
+    groupes: [
+      /hypota\b|hypotens|hypotent|hypotendu|(?:ta|pa|tension) (?:effondr|imprenable|basse|tres basse)|imprenable|(?:chute|effondrement) (?:de )?(?:la )?tension|collapsus|(?:etat de|en) choc/,
+    ],
+  },
+  {
     nom: 'Signe de gravité',
     groupes: [
       GRAVITE,
@@ -232,19 +248,19 @@ export function constantes(t, original = t) {
   const mmHg = (n, dixieme = 0) => (n < 30 ? n * 10 + dixieme : n);
   const deuxChiffres = (m) => { const x = mmHg(+m[1]); return x <= S.tas && mmHg(+m[2]) < x ? 'hypotension' : ''; };
 
-  lire(new RegExp(String.raw`\b(?:ta|pa|tas|pression(?: arterielle)?|tensions?(?: arterielle)?)\b${LIEN}(\d{1,3})(?:[.,](\d))?(?:\s*(?:/|sur)\s*\d{1,3})?(?!\s*(?:ans|mg|jours|mois|%))`, 'g'),
+  lire(new RegExp(String.raw`\b(?:t\.?a\.?|p\.?a\.?|tas|pression(?: arterielle)?|tensions?(?: arterielle)?)(?![a-z])${LIEN}(\d{1,3})(?:[.,](\d))?(?:\s*(?:/|sur)\s*\d{1,3})?(?!\s*(?:ans|mg|jours|mois|%))`, 'g'),
     (m) => { const x = mmHg(+m[1], +m[2] || 0); return x >= 30 && x <= S.tas ? 'hypotension' : x >= S.tasHaute ? 'tension tres elevee' : ''; });
   lire(/\b(\d{1,3})\s*\/\s*(\d{1,3})\s*(?:de |en )?(?:ta|pa|tension)\b/g, deuxChiffres);
   lire(/\b(?:il|elle|patiente?|est) (?:a|est a)?\s*(\d{1,3})\s*\/\s*(\d{1,3})\b(?!\s*(?:mg|par|j))/g, deuxChiffres);
   lire(/^(\d{1,3})\s*\/\s*(\d{1,3})(?! *(?:mg|par|jour|j\b))/g, deuxChiffres);
   if (meme) {
-    for (const m of original.matchAll(/\b(PAS|PAM)\b[^A-Za-z0-9]{0,3}(?:à )?(\d{2,3})/g)) {
+    for (const m of original.matchAll(/\b(PAS|PAM)(?![A-Za-z])[^A-Za-z0-9]{0,3}(?:à )?(\d{2,3})/g)) {
       if (+m[2] <= (m[1] === 'PAM' ? S.pam : S.tas)) trouvees.push({ mot: 'hypotension', ecrit: m[0] });
     }
   }
-  lire(new RegExp(String.raw`\b(?:fc|pouls|frequence cardiaque|tachycarde?i?e?|tachy|bradycardie?|brady|coeur|bat)\b${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] >= S.fcHaute ? 'tachycardie' : +m[1] <= S.fcBasse ? 'bradycardie' : ''));
-  lire(new RegExp(String.raw`\b(?:satu?|saturation|sature|spo2|sao2|desature|desaturation|desat)\b${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] <= S.spo2 ? 'desaturation' : ''));
-  lire(new RegExp(String.raw`\b(?:fr|frequence respiratoire)\b${LIEN}(\d{2})`, 'g'), (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
+  lire(new RegExp(String.raw`\b(?:fc|pouls|frequence cardiaque|tachycarde?i?e?|tachy|bradycardie?|brady|coeur|bat)(?![a-z])${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] >= S.fcHaute ? 'tachycardie' : +m[1] <= S.fcBasse ? 'bradycardie' : ''));
+  lire(new RegExp(String.raw`\b(?:satu?|saturation|sature|spo2|sao2|desature|desaturation|desat)(?![a-z])${LIEN}(\d{2,3})`, 'g'), (m) => (+m[1] <= S.spo2 ? 'desaturation' : ''));
+  lire(new RegExp(String.raw`\b(?:fr|frequence respiratoire)(?![a-z])${LIEN}(\d{2})`, 'g'), (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
   lire(/\brespire a (\d{2})/g, (m) => (+m[1] >= S.fr ? 'polypnee' : ''));
   const fievre = (x) => (x >= S.tHaute ? 'hyperthermie fievre' : x <= S.tBasse ? 'hypothermie' : x >= S.tFievre ? 'fievre' : '');
   lire(/\b(3[89]|4[0-3])(?:[.,](\d))?\s*(?:°c?|de (?:fievre|temperature)|de t\b)/g, (m) => fievre(+m[1]));
@@ -252,7 +268,7 @@ export function constantes(t, original = t) {
   lire(/(?:\bt°?|\btemperature|\btemp|\bfievre|\bfebrile?)[^a-z0-9]{0,3}(?:a )?(3\d|4[0-3])(?:[.,](\d))?(?!\d|\s*(?:ans|mg|jours|mois|sem|%|kg))/g, (m) => fievre(+m[1] + (+m[2] || 0) / 10));
   lire(/\blactates?\b[^a-z0-9]{0,3}(?:a )?(\d{1,2})/g, (m) => (+m[1] >= S.lactates ? 'lactates eleves' : ''));
   lire(/\b(?:trc|temps de recolo[a-z]*)\b[^a-z0-9]{0,3}(?:a |> ?)?(\d)/g, (m) => (+m[1] >= S.recoloration ? 'recoloration lente' : ''));
-  lire(new RegExp(String.raw`\b(?:gcs|glasgow)\b${LIEN}(\d{1,2})`, 'g'), (m) => (+m[1] < 15 && +m[1] >= 3 ? 'glasgow bas' : ''));
+  lire(new RegExp(String.raw`\b(?:gcs|glasgow)(?![a-z])${LIEN}(\d{1,2})`, 'g'), (m) => (+m[1] < 15 && +m[1] >= 3 ? 'glasgow bas' : ''));
   return trouvees;
 }
 
@@ -271,7 +287,7 @@ function motEcrit(x, t, original, cst) {
 /**
  * @param {string} texte message déjà nettoyé
  * @param {{ n: string, s: string[] }[]} ecartees urgences déjà écartées par le médecin, avec leurs signes
- * @returns {{ type: 'detresse' } | { type: 'urgence', nom: string, signes: string[], fiche?: string, repli?: [string, string] } | null}
+ * @returns {{ type: 'detresse' } | { type: 'urgence', nom: string, signes: string[], fiche?: string, repli?: [string, string], selon?: string[] } | null}
  */
 export function lireUrgence(texte, ecartees = []) {
   const t = nu(texte);
@@ -285,11 +301,12 @@ export function lireUrgence(texte, ecartees = []) {
     if (u.contexte && !u.contexte.test(t)) continue;
     const vus = u.groupes.map((g) => present(avecConstantes, g));
     if (!vus.every(Boolean)) continue;
-    const chiffres = u.groupes[0] === GRAVITE ? cst.filter((c) => GRAVITE.test(c.mot)).map((c) => c.ecrit) : [];
+    const generale = u.groupes[0] === GRAVITE;
+    const chiffres = generale || u.groupes.length === 1 ? cst.filter((c) => GRAVITE.test(c.mot)).map((c) => c.ecrit) : [];
     const signes = [...new Set([...vus.map((x) => motEcrit(x, t, texte, cst)), ...chiffres])];
-    // Une urgence écartée ne se tait que si TOUS ses signes ont déjà été écartés.
-    if (ecartees.some((e) => e.n === u.nom && signes.every((s) => e.s.some((x) => nu(x) === nu(s))))) continue;
-    return { type: 'urgence', nom: u.nom, signes, fiche: u.fiche, repli: u.repli };
+    // Une urgence écartée ne se tait que si TOUS ses signes ont déjà été écartés. L'alerte générale ne répète pas les signes écartés sous un autre nom.
+    if (ecartees.some((e) => (generale || e.n === u.nom) && signes.every((s) => e.s.some((x) => nu(x) === nu(s))))) continue;
+    return { type: 'urgence', nom: u.nom, signes, fiche: u.fiche, repli: u.repli, selon: u.selon };
   }
   return null;
 }

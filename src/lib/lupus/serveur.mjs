@@ -12,7 +12,10 @@ export function configLupus(env = process.env) {
   return {
     mode,
     modele: configModele(env),
-    sens: { adresse: env.LUPUS_RECHERCHE_URL, jeton: env.LUPUS_RECHERCHE_JETON },
+    // Une clé OVHcloud suffit ; sinon, le service à héberger soi-même (services/recherche).
+    sens: env.LUPUS_SENS_CLE
+      ? { cle: env.LUPUS_SENS_CLE.trim(), dossier: env.LUPUS_SENS_DOSSIER || 'vecteurs', ...(env.LUPUS_SENS_URL && { url: env.LUPUS_SENS_URL }), ...(env.LUPUS_SENS_MODELE && { modele: env.LUPUS_SENS_MODELE }) }
+      : { adresse: env.LUPUS_RECHERCHE_URL, jeton: env.LUPUS_RECHERCHE_JETON },
     maxJour: Number.parseInt(env.LUPUS_MAX_JOUR ?? '', 10) || 1000,
   };
 }
