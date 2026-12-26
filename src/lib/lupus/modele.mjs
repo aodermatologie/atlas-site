@@ -108,7 +108,7 @@ const CONSIGNE_URGENCE = `Tu relis des messages tapés vite par des professionne
 
 urgence = true si le message décrit un patient qui présente maintenant un signe ou une association de signes pouvant correspondre à une urgence, vitale ou à voir dans la journée, même si le message ne contient que ce signe.
 urgence = false pour une question de cours, une dose, un nom de maladie seul, ou un patient sans signe de gravité.
-Dans le doute sur un patient réel, réponds true. Un signe nié (« pas de fièvre ») ne compte pas.
+Dans le doute sur un patient réel, réponds true. Un signe nié (« pas de fièvre », « afébrile », « apyrétique », « 37,2 ») ne compte pas : une lésion ancienne ou isolée dont la gravité est niée n'est pas une urgence. Un nombre seul peut être un âge (« psoriasis, 39, homme »).
 
 signes : les mots du message qui t'ont fait répondre true, sinon une liste vide.
 nom : ce que le message permet vraiment de dire, en 6 mots au plus, sinon une chaîne vide. Si plusieurs causes sont possibles, nomme le signe ou le syndrome (« hypotension », « détresse respiratoire », « œdème du visage brutal »), pas une cause parmi d'autres (« choc toxique »).

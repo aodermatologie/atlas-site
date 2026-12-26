@@ -14,7 +14,7 @@ import { texteDeFiche } from './lupusFiche';
 
 type Passage = { fiche: string; nom: string; relue: boolean; h2: string; h3: string; ancre: string; extrait: string };
 type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; dose: string; note: string; rcp: string; decision: string };
-type Ecartee = { n: string; s: string[]; f?: string[] };
+type Ecartee = { n: string; s: string[]; f?: string[]; douce?: boolean };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
 type Reponse = {
   voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
@@ -25,6 +25,8 @@ type Reponse = {
   corrections?: { ecrit: string; lu: string }[];
   reformule?: string;
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
+  /** Doute du modèle sur une question : l'alerte s'affiche au-dessus de la réponse, sans la bloquer. */
+  vigilance?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
   incertain?: boolean;
@@ -167,13 +169,14 @@ function PourUnGrandModele({ r, onRetirer }: { r: Reponse; onRetirer: (mot: stri
 
 /** Les tours déjà passés, renvoyés avec chaque message : le serveur ne garde rien. */
 const filDe = (tours: Tour[]) => tours.flatMap(({ r }) => (!r || r.voie === 'autre' || r.voie === 'detresse' ? [] : [{
-  sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.selon ?? [])].flatMap((p) => (p ? [p.fiche] : [])) } : null,
+  sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.selon ?? [])].flatMap((p) => (p ? [p.fiche] : [])) } : r.vigilance ? { n: r.vigilance.nom, s: r.vigilance.signes, douce: true } : null,
 }]));
 
 function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetirer }: { t: Tour; r: Reponse; titre: string; onNouvelle: () => void; onLier: () => void; onPreciser: (sens: string) => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
   const [contexte, setContexte] = React.useState(false);
   const entete = (
     <>
+      {r.vigilance && <div className="aod-lupus-rappel"><strong>Urgence possible :</strong> {r.vigilance.nom}{r.vigilance.signes.length > 0 && ` (${r.vigilance.signes.join(', ')})`}. En cas de signe de gravité, appelle le 15.{r.vigilance.fiche && <Sources titre="À ouvrir" sources={[source(r.vigilance.fiche)]} />}</div>}
       {r.ote.length > 0 && !t.envoi.ecartees.length && (
         <p className="aod-lupus-gris">
           {r.ote.some((x) => !REMPLACES[x]) && <>J’ai retiré {liste(r.ote.filter((x) => !REMPLACES[x]))} avant de chercher. </>}
@@ -225,6 +228,7 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
   if (r.voie === 'autre') {
     return (
       <>
+        {entete}
         <p>Ça m’a l’air d’un autre sujet{titre && <> que <strong>{titre}</strong></>}. Je garde une discussion par problème, pour ne rien mélanger.</p>
         <div className="aod-lupus-actions">
           <Bouton onClick={onNouvelle}>Nouvelle discussion</Bouton>

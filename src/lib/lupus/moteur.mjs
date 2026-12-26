@@ -94,8 +94,8 @@ export class Lupus {
   async relie(message, fil, force, avecModele) {
     const t = nu(this.ecriture.lit(message).t);
     const m = this.noms(message);
-    const tours = fil.map((x) => ({ ...x, noms: this.noms(`${x.sujet} . ${x.montre ?? ''}`) }));
-    const connus = { fiches: new Set(tours.flatMap((x) => x.noms.fiches)), molecules: new Set(tours.flatMap((x) => [...x.noms.molecules, x.noms.autre]).filter(Boolean)) };
+    const tours = fil.map((x) => ({ ...x, noms: this.noms(x.sujet), vus: this.noms(x.montre ?? '') }));
+    const connus = { fiches: new Set(tours.flatMap((x) => [...x.noms.fiches, ...x.vus.fiches])), molecules: new Set(tours.flatMap((x) => [x.noms, x.vus].flatMap((n) => [...n.molecules, n.autre])).filter(Boolean)) };
     const patient = patientDe(fil);
     if (!force && repartDeZero(message, patient)) return { lien: 'autre', sujet: message, patient: '' };
 
@@ -131,7 +131,7 @@ export class Lupus {
     const c = nettoie(complet).t;
     if (!c) return null;
     const n = this.noms(c);
-    const permis = [m, ...tours.map((x) => x.noms)];
+    const permis = [m, ...tours.flatMap((x) => [x.noms, x.vus])];
     const dans = (cle, x) => permis.some((p) => [p[cle]].flat().includes(x));
     if (n.fiches.some((f) => !dans('fiches', f)) || n.molecules.some((x) => !dans('molecules', x)) || (n.autre && !dans('autre', n.autre))) return null;
     if (m.fiches.some((f) => !n.fiches.includes(f)) || m.molecules.some((x) => !n.molecules.includes(x)) || (m.autre && m.autre !== n.autre)) return null;
@@ -143,13 +143,14 @@ export class Lupus {
 
   /** Sans modèle : le message, plus la dernière maladie et le dernier médicament dont on a parlé. */
   #compose(message, m, tours, patient) {
-    const dernier = (cle) => [...tours].reverse().map((x) => [x.noms[cle]].flat().filter(Boolean)).find((x) => x.length) ?? [];
+    // Ce que la personne a écrit d'abord, ce que le site a affiché ensuite.
+    const dernier = (cle, garde = (l) => l) => ['noms', 'vus'].map((ou) => [...tours].reverse().map((x) => garde([x[ou][cle]].flat().filter(Boolean))).find((x) => x.length)).find(Boolean) ?? [];
     const ajouts = [];
     // La maladie d'abord : une fiche de traitement ne remplace pas le problème de départ.
     const maladie = (l) => l.filter((f) => !this.fiches[f].traitement);
-    const fiches = maladie(m.fiches).length || (m.maladies.length && !m.fiches.length) ? [] : ([...tours].reverse().map((x) => maladie(x.noms.fiches)).find((l) => l.length) ?? (m.fiches.length ? [] : dernier('fiches'))).slice(0, 1);
+    const fiches = maladie(m.fiches).length || (m.maladies.length && !m.fiches.length) ? [] : [...dernier('fiches', maladie), ...(m.fiches.length ? [] : dernier('fiches'))].slice(0, 1);
     if (!m.molecules.length && !m.autre) {
-      const l = tours.at(-1).noms;
+      const d = tours.at(-1), l = d.noms.molecules.length || d.noms.autre ? d.noms : d.vus;
       ajouts.push(...(l.molecules.length ? l.molecules : l.autre ? [l.autre] : tours.at(-1).voie === 'dose' ? dernier('molecules') : []));
     }
     ajouts.push(...fiches.map((f) => this.fiches[f].nom));
@@ -271,6 +272,7 @@ export class Lupus {
     const lu = this.ecriture.lit(message);
     let texte = message;
     let demandeDose;
+    let sansSigne = false;
     if (suite) {
       const lien = await this.relie(message, fil, lie, modele);
       if (lien.lien === 'autre') {
@@ -278,12 +280,14 @@ export class Lupus {
         // Les signes écartés l'ont été pour l'autre patient : on relit sans eux.
         const seul = alerteDuFil(message, [], [], (x) => this.ecriture.lit(x).t);
         if (seul?.type === 'urgence') return { ...grave(seul, 'regles'), sujet: message, patient: message };
-        if (lecture.r) return { ...grave(nommee(lecture.r), 'modele'), sujet: message, patient: message };
-        return { ...base, rappel: null, voie: 'autre' };
+        // La nouvelle discussion relira ce message ; en attendant, le doute du modèle reste affiché.
+        return { ...base, rappel: null, voie: 'autre', ...(lecture.r ? { vigilance: this.#urgence(nommee(lecture.r), 'modele').urgence } : {}) };
       }
       texte = lien.sujet;
       demandeDose = lien.dose;
       Object.assign(base, { suite: true, sujet: texte, patient: lien.patient });
+      // « Quel antiviral ? » n'apporte aucun signe : une alerte du modèle ne ferait que répéter ce qui a déjà été lu.
+      sansSigne = lien.lien === 'question' && !signesLus(message).length && !LESION.test(nu(message));
     }
     const a = { ...this.analyse(texte), dose: demandeDose };
     // « 39 » : fièvre. On montre comment un chiffre a été compris.
@@ -301,7 +305,9 @@ export class Lupus {
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
-    if (lecture.r) return { ...grave(nommee(lecture.r), 'modele'), traces };
+    // Un patient décrit : l'alerte du modèle passe avant tout. Une question (« aciclovir IV, femme enceinte, zona ») garde sa réponse, avec l'alerte au-dessus.
+    const doute = lecture.r && !sansSigne ? nommee(lecture.r) : null;
+    if (doute && choisi?.genre !== 'question') return { ...grave(doute, 'modele'), traces };
 
     const r = this.voieParRegles(a, liste, score, `${a.lu} ${enClair(a)}`.trim());
     let finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
@@ -323,7 +329,8 @@ export class Lupus {
       };
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
-    return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale) };
+    if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return { ...grave(doute, 'modele'), traces };
+    return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
   }
 
   /** De quoi parle la discussion, en quelques mots. */

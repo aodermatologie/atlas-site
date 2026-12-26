@@ -6,8 +6,8 @@ import { lireUrgence, present } from './urgences.mjs';
 
 /**
  * Un tour déjà passé, tel que le navigateur le renvoie (le serveur ne garde rien).
- * alerte.f : les fiches proposées avec l'alerte.
- * @typedef {{ sujet: string, voie: string, montre?: string, patient?: string, alerte?: { n: string, s: string[], f?: string[] } | null }} Tour
+ * alerte.f : les fiches proposées avec l'alerte ; alerte.douce : montrée au-dessus d'une réponse, sans la bloquer.
+ * @typedef {{ sujet: string, voie: string, montre?: string, patient?: string, alerte?: { n: string, s: string[], f?: string[], douce?: boolean } | null }} Tour
  */
 
 const DECRIT_QUELQU_UN = /^(?:(?:un|une|mon|ma|jeune|j'ai|autre)\s+)*(?:homme|femme|patiente?|fille|garcon|nourrisson|bebe|enfant)\b/;
@@ -47,7 +47,7 @@ export function alerteDuFil(message, fil = [], ecartees = [], lit = (t) => t) {
 
 /** L'alerte de la discussion qui n'a pas été écartée : elle reste affichée au-dessus des réponses suivantes. */
 export function rappelDuFil(fil, ecartees = []) {
-  const a = fil.map((t) => t.alerte).filter(Boolean).at(-1);
+  const a = fil.map((t) => t.alerte).filter((x) => x && !x.douce).at(-1);
   return a && !ecartees.some((e) => e.n === a.n) ? a : null;
 }
 

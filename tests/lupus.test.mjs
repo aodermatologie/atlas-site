@@ -596,3 +596,26 @@ test('signes : chaque règle d’urgence cite des blocs qui existent, et une né
   assert.ok(!signesLus('pas d’hypotension').some((s) => s.id === 'hypotension'));
   assert.equal(lireUrgence('greffé rénal, 39')?.nom, 'Fièvre chez un patient immunodéprimé');
 });
+
+test('alerte du modèle : elle bloque pour un patient décrit, et s’affiche au-dessus de la réponse pour une question', async () => {
+  const f = (genre) => faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: true, signes: ['enceinte'], nom: 'Zona chez une femme enceinte' };
+    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet: 'Quel antiviral dans le zona ophtalmique' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
+    return { genre, choix: [genre === 'question' ? 1 : 0, 0, 0], sur: true };
+  });
+  const l = (genre) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: f(genre) });
+  const dose = await l('question').repond({ question: 'aciclovir iv femme enceinte zona' });
+  assert.equal(dose.voie, 'dose');
+  assert.equal(dose.vigilance.nom, 'Zona chez une femme enceinte');
+  assert.equal((await l('cas').repond({ question: 'bulles du ventre depuis hier, il se gratte' })).voie, 'urgence');
+  // Une question de suite sans signe nouveau n'alerte pas ; un signe nouveau, si.
+  const tours = [{ sujet: 'Zona ophtalmique', voie: 'fiche', montre: '', patient: '', alerte: null }];
+  const suite = await l('question').repond({ question: 'quel antiviral ?', fil: tours });
+  assert.equal(suite.vigilance, undefined);
+  assert.notEqual(suite.voie, 'urgence');
+  assert.ok((await l('question').repond({ question: 'et avec des cloques sur le nez ?', fil: tours })).vigilance);
+  // L'alerte douce ne revient pas en rappel à chaque réponse.
+  const apres = await l('question').repond({ question: 'quel antiviral ?', fil: [{ ...tours[0], alerte: { n: 'Zona ophtalmique', s: [], douce: true } }] });
+  assert.equal(apres.rappel, null);
+});
