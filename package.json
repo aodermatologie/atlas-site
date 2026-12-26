@@ -13,6 +13,7 @@
     "start": "node server.mjs",
     "check": "astro check",
     "test": "node --test \"tests/*.test.mjs\"",
+    "lupus:blocs": "node scripts/lupus-blocs.mjs",
     "lupus:passages": "node scripts/lupus-passages.mjs",
     "lupus:doses": "node scripts/lupus-doses.mjs",
     "coffre:hacher": "node scripts/hacher-code.mjs",

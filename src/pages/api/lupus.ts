@@ -1,5 +1,5 @@
 // GET  /api/lupus → { acces: 'ouvert' | 'code' | 'ferme' }
-// POST /api/lupus { question, avant?, ecartees?, nouveau? } → la réponse de Lupus (voir src/lib/lupus/moteur.mjs)
+// POST /api/lupus { question, fil?, ecartees?, nouveau?, lie? } → la réponse de Lupus (voir src/lib/lupus/moteur.mjs)
 // Rien n'est conservé : ni la question, ni la réponse, ni l'adresse (hors compteur en mémoire).
 import type { APIRoute } from 'astro';
 import { adresseClient } from '../../lib/coffre.mjs';
@@ -22,7 +22,7 @@ export const GET: APIRoute = ({ request }) => {
 export const POST: APIRoute = async ({ request, clientAddress }) => {
   const a = acces(request);
   if (a !== 'ouvert') return json({ erreur: a }, a === 'code' ? 401 : 503);
-  if (Number(request.headers.get('content-length') ?? 0) > 20_000) return json({ erreur: 'trop-long' }, 413);
+  if (Number(request.headers.get('content-length') ?? 0) > 60_000) return json({ erreur: 'trop-long' }, 413);
 
   const { moteur, plafond, limiteur } = lupus();
   const ip = adresseClient(request, clientAddress);

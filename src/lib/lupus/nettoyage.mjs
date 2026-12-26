@@ -1,6 +1,7 @@
 // Nettoyage d'un message avant tout envoi. Tourne deux fois : dans le navigateur, puis sur le serveur.
 // Il retire ce qui peut identifier un patient. Il ne repère pas tout : l'interface le dit, et EDS-Pseudo le complète.
 
+import { SIGLES } from './donnees/sigles.mjs';
 import { LIEUX_GARDES, VILLES } from './donnees/lieux.mjs';
 
 /** Minuscules, sans accents. Garde la longueur du texte, sauf pour « œ » : voir `meme` dans urgences.mjs. */
@@ -8,6 +9,8 @@ export const nu = (s) => String(s).toLowerCase().replace(/œ/g, 'oe').normalize(
 
 const NOMS_PROPRES_MEDICAUX = /^(Behçet|Verneuil|Merkel|Bowen|Raynaud|Kaposi|Gorlin|Crohn|Wells|Wood|Nikolsky|Chlamydia|Candida|Staph|Strepto|Lyell|Cowden|Bier|Gibert|Lyme|Buruli|Berloque|Alep|Malte)/;
 const METIER = /\b(ma[çc]on|infirmi[eè]re?|enseignante?|professeure?|instituteur|institutrice|agriculteur|agricultrice|coiffeu(?:r|se)|boulang[eè]re?|chauffeur|avocate?|m[ée]decin|policier|polici[eè]re|militaire|comptable|ing[ée]nieure?|serveu(?:r|se)|cuisini[eè]re?|m[ée]canicien(?:ne)?|jardini[eè]re?|peintre|ouvri[eè]re?|secr[ée]taire|vendeu(?:r|se)|notaire|maire)\b/giu;
+
+const JAMAIS_PRENOM = /^(?:Scores?|Échelle|Echelle|Indice|Critères?|Criteres?|Classification|Doses?|Posologie|Bilan|Tests?|Dosage|Scanner|Grade|Stade|Protocole|Schéma|Recommandations?|Traitement)$/;
 
 const NOM = String.raw`\p{Lu}[\p{L}'-]+(?:\s+\p{Lu}[\p{L}'-]+)?`;
 const APRES_CIVILITE = String.raw`(?!ag[ée]|encein|diab|sous|avec|suivi|trait|qui|pour|de\b|d')\p{Ll}[\p{L}'-]{2,}`;
@@ -28,7 +31,11 @@ const RETRAITS = [
   [new RegExp(String.raw`(^|\s)(?:M\.|Mr\.?|Monsieur|mr|monsieur)\s+${NOM}`, 'gu'), '$1Patient', 'un nom'],
   [new RegExp(String.raw`\b(?:mme|mlle|madame)\s+${APRES_CIVILITE}`, 'giu'), 'Patiente', 'un nom'],
   [new RegExp(String.raw`\b(?:mr|monsieur)\s+${APRES_CIVILITE}`, 'giu'), 'Patient', 'un nom'],
-  [/\b\p{Lu}\p{Ll}+\s+\p{Lu}{3,}\b/gu, 'Patient', 'un nom'],
+  [/(?<!\p{L})\p{Lu}\p{Ll}+\s+\p{Lu}{3,}(?![\p{L}\d])/gu, (tout) => {
+    // « Dose MTX », « Score EASI » : le téléphone met une majuscule au premier mot. Aucun nom de famille ne s'écrit sans voyelle.
+    const [mot, sigle] = tout.split(/\s+/);
+    return !/[AEIOUYÀ-Ü]/.test(sigle) || SIGLES.has(sigle) || JAMAIS_PRENOM.test(mot) ? tout : 'Patient';
+  }, 'un nom'],
   [/(?:\bl')?\b(?:CHU|CH|[hH][ôo]pital|[cC]linique)(?:\s+(?:de|du|des|la|le|les|Saint|Sainte|d'|\p{Lu}[\p{L}'-]+))*\s+\p{Lu}[\p{L}'-]+/gu, "l'hôpital", 'un hôpital'],
 ];
 

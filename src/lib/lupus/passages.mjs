@@ -60,7 +60,7 @@ export function lireFiches(racine = process.cwd()) {
   const passages = [];
   for (const f of pro) for (const p of f.passages) passages.push({ fiche: f.id, ...p });
   return {
-    fiches: Object.fromEntries(pro.map((f) => [f.id, { nom: f.entete.titre, relue: f.entete.statut === 'relue' }])),
+    fiches: Object.fromEntries(pro.map((f) => [f.id, { nom: f.entete.titre, relue: f.entete.statut === 'relue', ...(f.entete.famille === 'traitements' ? { traitement: true } : {}) }])),
     aVenir: Object.fromEntries(lire('fiches').filter((f) => !publiees.has(f.id)).map((f) => [f.id, f.entete.titre])),
     passages,
   };
