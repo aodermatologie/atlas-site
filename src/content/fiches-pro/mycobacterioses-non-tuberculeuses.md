@@ -215,7 +215,7 @@ Espèce à croissance lente émergente, responsable d'une épidémie mondiale li
 
 ### Forme sporotrichoïde (lymphangite nodulaire)
 
-Des nodules inflammatoires s'échelonnent en chapelet le long d'un trajet lymphatique, en amont de la lésion d'inoculation. C'est une présentation caractéristique de *M. marinum* [2] et un piège diagnostique courant [59]. La lymphangite nodulaire n'est pas spécifique : elle impose de discuter sporotrichose, nocardiose, leishmaniose et tularémie [60]. Voir les fiches *Sporotrichose*, *Leishmanioses cutanées*, *Actinomycoses* et *Granulomes cutanés*.
+Des nodules inflammatoires s'échelonnent en chapelet le long d'un trajet lymphatique, en amont de la lésion d'inoculation. C'est une présentation caractéristique de *M. marinum* [2] et un piège diagnostique courant [59]. La lymphangite nodulaire n'est pas spécifique : elle impose de discuter sporotrichose, nocardiose, leishmaniose et tularémie [60]. Voir les fiches *Sporotrichose*, *Leishmanioses*, *Actinomycoses* et *Granulomes cutanés*.
 
 ### Atteinte articulaire et osseuse
 
@@ -231,7 +231,7 @@ Elles surviennent presque exclusivement chez l'immunodéprimé profond : VIH ava
 
 ### Peaux foncées (phototypes V et VI)
 
-L'érythème est difficile à percevoir : il faut s'appuyer sur l'**induration à la palpation**, la chaleur locale, l'œdème et la modification de la texture plutôt que sur la couleur. Les lésions résiduelles se traduisent surtout par une **hyperpigmentation post-inflammatoire durable** : dans l'épidémie d'acupuncture, tous les patients ont gardé une cicatrice ou une hyperpigmentation [43]. L'ulcère de Buruli est endémique en Afrique de l'Ouest et en Guyane, où la peau foncée est la règle : les signes retenus par l'OMS sont la **tuméfaction indolore**, la plaque indurée et l'œdème, c'est-à-dire des signes de palpation et non de couleur [14]. Devant une plaque indurée hypopigmentée ou hyperpigmentée d'un membre chez une personne venant d'une zone d'endémie, discuter aussi la lèpre et la leishmaniose (fiches *Lèpre* et *Leishmanioses cutanées*).
+L'érythème est difficile à percevoir : il faut s'appuyer sur l'**induration à la palpation**, la chaleur locale, l'œdème et la modification de la texture plutôt que sur la couleur. Les lésions résiduelles se traduisent surtout par une **hyperpigmentation post-inflammatoire durable** : dans l'épidémie d'acupuncture, tous les patients ont gardé une cicatrice ou une hyperpigmentation [43]. L'ulcère de Buruli est endémique en Afrique de l'Ouest et en Guyane, où la peau foncée est la règle : les signes retenus par l'OMS sont la **tuméfaction indolore**, la plaque indurée et l'œdème, c'est-à-dire des signes de palpation et non de couleur [14]. Devant une plaque indurée hypopigmentée ou hyperpigmentée d'un membre chez une personne venant d'une zone d'endémie, discuter aussi la lèpre et la leishmaniose (fiches *Lèpre* et *Leishmanioses*).
 
 ### Enfant
 
@@ -328,7 +328,7 @@ Il est pauvre et sert surtout au bilan pré-thérapeutique : hémogramme, CRP, c
 | Diagnostic | Éléments distinctifs |
 | --- | --- |
 | **Sporotrichose** | Nodules en chapelet après piqûre végétale ou contact avec de la mousse ; culture fongique à 25-30 °C ; corps asteroïdes à l'histologie. Évoquée devant toute lymphangite nodulaire [60]. Fiche *Sporotrichose* |
-| **Leishmaniose cutanée** | Séjour en zone d'endémie (bassin méditerranéen, Guyane, Amérique latine) ; lésion infiltrée indolore à bordure surélevée ; PCR et identification d'espèce. Fiche *Leishmanioses cutanées* |
+| **Leishmaniose cutanée** | Séjour en zone d'endémie (bassin méditerranéen, Guyane, Amérique latine) ; lésion infiltrée indolore à bordure surélevée ; PCR et identification d'espèce. Fiche *Leishmanioses* |
 | **Tuberculose cutanée** | Chancre d'inoculation, forme verruqueuse ou lupus tuberculeux ; IGRA et IDR fortement positifs ; PCR *M. tuberculosis*, culture. Fiche *Tuberculoses cutanées* |
 | **Lèpre** | Lésion hypoesthésique, nerf hypertrophié ; biopsie avec index bacillaire ; zone d'endémie. Fiche *Lèpre* |
 | **Nocardiose et actinomycétome** | Lymphangite nodulaire, grains dans le pus pour l'actinomycétome ; *Nocardia* est aussi acido-alcoolo-résistante, d'où les confusions à l'examen direct. Fiche *Actinomycoses* |

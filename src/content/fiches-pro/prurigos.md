@@ -115,7 +115,7 @@ Aucune donnée de population n'a été trouvée pour la France. Les chiffres vie
 | **Punaises de lit** | Au réveil, lésions parfois en ligne ou groupées par trois : signe absent plus d'une fois sur deux | « Punaises de lit » |
 | **Acariens** : aoûtats, *Cheyletiella*, pou rouge des oiseaux | Plis et élastiques ; chat ou lapin ; nid de pigeons | « Ectoparasitoses : myiases, puces, tiques, aoûtats » |
 | ***Pyemotes ventricosus*** | Meuble vermoulu, traînée en comète | « Dermatite à Pyemotes ventricosus » |
-| **Phlébotomes, moucherons** | Soir d'été, Sud, tropiques | « Leishmanioses cutanées » |
+| **Phlébotomes, moucherons** | Soir d'été, Sud, tropiques | « Leishmanioses » |
 
 *Indices tirés de [6, 22] et des fiches citées.*
 
@@ -613,7 +613,7 @@ Les preuves sont faibles : un seul petit essai randomisé, dans le prurigo subai
 - Les piqûres d'arthropodes comptent parmi les quatre affections cutanées les plus fréquentes du voyageur [90]. Les atteintes liées aux arthropodes formaient 31 % des diagnostics cutanés du réseau GeoSentinel de 1997 à 2006 [91].
 - **Avant le départ** : répulsif, moustiquaire imprégnée si la destination l'exige, dermocorticoïde fort dans la trousse, consignes de surinfection.
 - **Fièvre au retour** : ce n'est pas un strophulus. Paludisme, dengue, rickettsiose. Voir « Arboviroses : manifestations cutanées ».
-- **« Piqûre » qui persiste plus d'un mois** : leishmaniose, myiase, tungose. Voir « Leishmanioses cutanées ».
+- **« Piqûre » qui persiste plus d'un mois** : leishmaniose, myiase, tungose. Voir « Leishmanioses ».
 - **Cordon qui avance** : voir « Larva migrans cutanée ankylostomienne ».
 
 ## Information, école, à ne pas faire | Rassurer, protéger, ne pas culpabiliser

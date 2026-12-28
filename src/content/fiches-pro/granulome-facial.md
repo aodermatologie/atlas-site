@@ -268,7 +268,7 @@ Le granulome facial est un diagnostic d'histologie. Les cellules sans appel de r
 | **Maladie associée aux IgG4** | Nodules de la tête et du cou, glandes salivaires ou orbites atteintes | Fibrose storiforme, plasmocytes IgG4, atteinte d'organe |
 | **Granulome aseptique facial idiopathique** | Nodule mou de la joue, enfant | Infiltrat inflammatoire riche en neutrophiles et granulomes |
 
-Voir les fiches *Erythema elevatum diutinum*, *Sarcoïdose*, *Lupus cutané*, *Jessner-Kanof (infiltrat lymphocytaire de)*, *Hyperplasies lymphocytaires réactionnelles (pseudolymphomes cutanés)*, *Lymphomes B cutanés*, *Lyme (maladie de)*, *Rosacée granulomateuse*, *Tuberculoses cutanées*, *Leishmanioses cutanées*, *Lèpre*, *Granulome annulaire* et *Granulome aseptique facial idiopathique*.
+Voir les fiches *Erythema elevatum diutinum*, *Sarcoïdose*, *Lupus cutané*, *Jessner-Kanof (infiltrat lymphocytaire de)*, *Hyperplasies lymphocytaires réactionnelles (pseudolymphomes cutanés)*, *Lymphomes B cutanés*, *Lyme (maladie de)*, *Rosacée granulomateuse*, *Tuberculoses cutanées*, *Leishmanioses*, *Lèpre*, *Granulome annulaire* et *Granulome aseptique facial idiopathique*.
 
 > [!RETENIR] Le mot « granulome » sur un compte rendu n'est pas un détail. Si le pathologiste décrit de vrais granulomes, le diagnostic de granulome facial est à revoir : chercher une sarcoïdose, une tuberculose, une lèpre ou une leishmaniose.
 

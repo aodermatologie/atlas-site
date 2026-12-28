@@ -433,7 +433,7 @@ Le panel du CNR réunit des sérums de malades déjà diagnostiqués : dans les 
 | **Condylomes plats** | Condylomes à papillomavirus (plus secs, filiformes). « Condylomes » |
 | **Plaques de la langue** | Langue géographique (contours blancs, migrante), lichen, candidose. « Langue géographique et stomatite géographique », « Lésions buccales » |
 | **Alopécie en clairières** | « Alopécie areata », « Teignes », « Trichotillomanie », « Effluvium télogène » |
-| **Gommes** | « Tuberculoses cutanées », « Leishmanioses cutanées », sarcoïdose, « Pyoderma gangrenosum » |
+| **Gommes** | « Tuberculoses cutanées », « Leishmanioses », sarcoïdose, « Pyoderma gangrenosum » |
 | **Rectite** | Gonocoque, LGV, herpès, maladie de Crohn. « Pathologies de la muqueuse anale » |
 | **Nouveau-né** | « Dermatoses du nouveau-né et du nourrisson » |
 

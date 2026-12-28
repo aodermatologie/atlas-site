@@ -435,7 +435,7 @@ Le siège, les squames et la durée de la lésion orientent. Les cellules sans r
 | | Mycosis fongoïde | Fesses et zones couvertes, évolution en années |
 | | Syphilis secondaire | Sérologie |
 | **Plaque atrophique du visage ou de l'oreille** | Kératose actinique, carcinome épidermoïde | Biopsie au moindre doute. Voir « Kératoses actiniques » |
-| | Lupus tuberculeux, leishmaniose, lèpre | Granulomes, séjour en zone d'endémie. Voir « Tuberculoses cutanées », « Leishmanioses cutanées », « Lèpre » |
+| | Lupus tuberculeux, leishmaniose, lèpre | Granulomes, séjour en zone d'endémie. Voir « Tuberculoses cutanées », « Leishmanioses », « Lèpre » |
 | | Sarcoïdose | Aspect lupoïde, pas de bouchon corné. Voir « Sarcoïdose » |
 | | Granulome facial | Plaque brune, pores dilatés |
 | | Dermatose discoïde faciale | Plaques squameuses chroniques, résistantes, sans cicatrice. Voir « Dermatose discoïde faciale » |

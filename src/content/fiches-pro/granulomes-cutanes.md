@@ -188,7 +188,7 @@ Une infection doit être discutée devant **tout** granulome cutané [3]. Les ge
 | ***M. marinum*** | Nodule de la main ou du bras ; aquarium dans 84 % des 63 cas français [29] | Culture à **30 °C**, plusieurs semaines [32] | Mycobactérioses non tuberculeuses |
 | **Mycobactéries à croissance rapide** | Nodules et abcès après chirurgie, injection, mésothérapie, acupuncture ou encre contaminée [17] | Culture mycobactérienne ; bacilles parfois visibles dans le pus [17] | Mycobactérioses non tuberculeuses |
 | **Lèpre** | Taches ou plaques insensibles, gros nerfs, séjour en zone d'endémie | Biopsie au **bord actif** de la lésion [15], Ziehl ou Fite ; granulomes ou bacilles **dans un nerf** : signe spécifique [25] | Lèpre |
-| **Leishmaniose** | Lésion croûteuse d'une zone découverte, voyage ou Midi | **PCR sur la lésion**, avec identification de l'espèce [33, 34] | Leishmanioses cutanées |
+| **Leishmaniose** | Lésion croûteuse d'une zone découverte, voyage ou Midi | **PCR sur la lésion**, avec identification de l'espèce [33, 34] | Leishmanioses |
 | **Syphilis** | Papules et nodules infiltrés, plasmocytes nombreux | Sérologie. La forme granulomateuse épargne souvent paumes et plantes, et n'implique pas une infection par le VIH [35] | Syphilis |
 | **Mycoses profondes** : sporotrichose, chromoblastomycose, histoplasmose, cryptococcose, phæohyphomycoses | Granulome suppuré, épiderme épaissi, surface verruqueuse [17] | PAS et Grocott, culture mycologique | Sporotrichose ; Chromoblastomycose ; Histoplasmose |
 | **Mycétome, actinomycose, nocardiose** | Fistules, grains | Examen des grains, culture prolongée | Mycétome ; Actinomycoses |

@@ -399,7 +399,7 @@ Trois questions trient l'oreille rouge : le lobule est-il pris ? Combien de temp
 | **Photodermatose printanière** | Bord de l'oreille | Enfant ou jeune homme, papules, vésicules et prurit après soleil et froid | Voir **Photodermatose printanière juvénile** |
 | **Lupus, sarcoïdose** | Variable | Plaque fixe, squames et cicatrices, ou infiltration violacée [1] | Biopsie ; **Lupus cutané**, **Sarcoïdose** |
 | **Lèpre** | **Épaissi** | Infiltration sans poussée, sourcils clairsemés, plaques insensibles, séjour en zone d'endémie. Le lobe sert aux frottis [66] | Voir **Lèpre** |
-| **Leishmaniose** (« ulcère des chicleros ») | Variable | Ulcère unique qui dure, retour d'Amérique centrale ou du Mexique [67] | PCR ; voir **Leishmanioses cutanées** |
+| **Leishmaniose** (« ulcère des chicleros ») | Variable | Ulcère unique qui dure, retour d'Amérique centrale ou du Mexique [67] | PCR ; voir **Leishmanioses** |
 | **Lymphome, leucémie cutanée** | Souvent pris | Infiltration durable, sans crise [1] | Biopsie |
 | **Cocaïne coupée au lévamisole** | Variable | Purpura et **nécrose** des oreilles, ANCA à double cible, neutropénie | Voir **Vascularites à ANCA : versant cutané** |
 | **Otite externe nécrosante** | Variable | Diabète, âge, douleur de la nuit, conduit atteint [1] | **ORL en urgence** |
