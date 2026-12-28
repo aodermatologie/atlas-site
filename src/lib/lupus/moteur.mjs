@@ -7,7 +7,7 @@ import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
-import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
+import { accroche, alerteDuFil, dejaDit, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansDemande, sansTerrain, seSuffit } from './fil.mjs';
 import { choisit, proposePistes, configModele, reecrit, relieAuFil, relitPistes, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, mots, MotsCles, NB_CANDIDATS } from './recherche.mjs';
@@ -128,7 +128,12 @@ export class Lupus {
     const nouvelles = m.fiches.filter((f) => maladie(f) && !connus.fiches.has(f));
     const cible = nouvelles.length && !nouvelles.some((f) => [...connus.fiches].some((g) => maladie(g) && this.#proches(f, g))) && !/\b(?:versus|vs|diff|differences?|distinguer|ou)\b/.test(t) ? { cible: m.fiches.filter(maladie), fond: [...connus.fiches].filter((f) => maladie(f) && !m.fiches.includes(f)), seul: seSuffit(t) && !m.molecules.length && !dose } : {};
     // Le patient se complète mot pour mot : rien de ce que la personne a écrit ne doit se perdre.
-    if (lien === 'precision' && patient) { const p = accroche(patient, message); return { lien, sujet: p, patient: p, dose, ...cible }; }
+    if (lien === 'precision' && patient) {
+      const p = accroche(patient, message);
+      // « …, quel traitement ? », puis « il a 8 mois » : on demande toujours le traitement.
+      const reste = tours.at(-1).sujet.startsWith(patient) ? tours.at(-1).sujet.slice(patient.length) : '';
+      return { lien, sujet: `${p}${reste}`, patient: p, dose, ...cible };
+    }
     const complet = propose && propose.lien !== 'autre' ? this.#verifieComplet(propose.complet, message, tours, m) : null;
     let sujet = complet ?? this.#compose(message, m, tours, patient);
     const s = this.noms(sujet);
@@ -295,7 +300,9 @@ export class Lupus {
     const base = { suite: false, propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: message, patient: '', titre: '', montre: '', rappel: rappelDuFil(fil, ecartees) };
     const grave = (u, source) => {
       const patient = suite && patientDe(fil) && !repartDeZero(message, patientDe(fil)) ? accroche(patientDe(fil), message) : nouveau && patientDe(fil) ? patientDe(fil) : message;
-      return { ...base, rappel: null, voie: 'urgence', patient, sujet: patient, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
+      // L'alerte dit à quoi elle est reliée : sans cela, « hypotension » semblait ouvrir une autre discussion (Thomas, 29/12/2026).
+      const avant = suite ? dejaDit(message, fil) : '';
+      return { ...base, rappel: null, voie: 'urgence', patient, sujet: avant && patient === message ? accroche(avant, message) : patient, avant, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
     };
 
     const modele = avecModele && this.modele.pret;
@@ -356,6 +363,13 @@ export class Lupus {
     base.corrections = [...lu.corrections, ...signesLus(message).filter((x) => x.chiffre).map((x) => ({ ecrit: x.ecrit, lu: x.nom }))];
     if (!suite && (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t)) base.patient = texte;
     if (nouveau && patientDe(fil)) base.patient = patientDe(fil);
+    const sansNom = !a.maladies.fiches.length && !a.inconnue;
+    // « Plaques aux plis des coudes chez un bébé, quel traitement ? » : des lésions, aucune maladie nommée. Il faut d'abord savoir de quoi on parle.
+    // La recherche seule ouvrait le traitement d'une autre maladie (pityriasis rosé, essai de Thomas du 28/12/2026).
+    const lesionSansNom = a.lesion && sansNom && !a.molecules.length && !a.autre;
+    const aSoigner = lesionSansNom && SOIGNER.test(a.t);
+    // Ce patient reste celui de la discussion, même s'il a été décrit dans une question.
+    if (!suite && !base.patient && lesionSansNom && (a.cas || a.cherche || aSoigner)) base.patient = sansDemande(texte);
     const dehors = sansDoute(nettoie(texte)); // ce qui part vers le modèle
     const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''} ${enClair(a)}`.trim();
     // Demandée d'avance pour ne pas faire attendre, utilisée seulement si le premier choix hésite.
@@ -365,19 +379,16 @@ export class Lupus {
     const montres = this.#montres(liste);
     const choix = modele ? this.#choisit(dehors, montres) : null;
     // Demandées d'avance pour un patient décrit sans diagnostic, pour ne pas faire attendre.
-    const sansNom = !a.maladies.fiches.length && !a.inconnue;
     const decrit = (a.cas || a.lesion) && sansNom && !estQuestion(a.t);
-    // « Plaques aux plis des coudes chez un bébé, quel traitement ? » : des lésions, aucune maladie nommée. Il faut d'abord savoir de quoi on parle.
-    // La recherche seule ouvrait le traitement d'une autre maladie (pityriasis rosé, essai de Thomas du 28/12/2026).
-    const aSoigner = a.lesion && sansNom && !a.molecules.length && !a.autre && SOIGNER.test(a.t);
-    const pistes = modele && (decrit || aSoigner) ? this.#demandePistes(dehors) : null;
+    const cherche = decrit || aSoigner || (lesionSansNom && a.cherche);
+    const pistes = modele && cherche ? this.#demandePistes(dehors) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     // Un patient décrit : l'alerte du modèle passe avant tout. Une question (« aciclovir IV, femme enceinte, zona ») garde sa réponse, avec l'alerte au-dessus.
     const doute = lecture.r && !sansSigne ? nommee(lecture.r) : null;
     // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
-    const patientDecrit = decrit || aSoigner || (choisi?.genre === 'cas' && !a.inconnue);
+    const patientDecrit = cherche || (choisi?.genre === 'cas' && !a.inconnue);
     const aComparer = async () => {
       if (!modele || !patientDecrit) return null;
       const nommees = await (pistes ?? this.#demandePistes(dehors));
@@ -410,9 +421,11 @@ export class Lupus {
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
     // Le modèle hésite sur des lésions sans nom : plutôt les fiches des maladies possibles, ouvertes au traitement, qu'un passage pris au hasard.
-    if (aSoigner && (finale.incertain || ['contexte', 'rien'].includes(finale.voie)) && !(doute && finale.voie !== 'fiche')) {
+    if (cherche && ((finale.voie === 'fiche' && finale.incertain) || (aSoigner && !doute && ['contexte', 'rien'].includes(finale.voie)))) {
       const p = await aComparer();
-      if (p) finale = { voie: 'pistes', pistes: { ...p, soin: true, fiches: p.fiches.map((x) => ({ ...x, ...this.#soin(x.fiche) })) } };
+      // Le passage qu'il avait choisi dans une de ces fiches est plus précis que l'introduction du traitement : on le garde.
+      const choisie = (f) => finale.passages?.find((x) => x.fiche === f) ?? (aSoigner ? this.#soin(f) : {});
+      if (p) finale = { voie: 'pistes', pistes: { ...p, soin: aSoigner, fiches: p.fiches.map((x) => ({ ...x, ...choisie(x.fiche) })) } };
     }
     if (doute && !['fiche', 'dose', 'selon', 'pistes'].includes(finale.voie)) return alerte();
     if (['contexte', 'situation', 'rien'].includes(finale.voie)) {

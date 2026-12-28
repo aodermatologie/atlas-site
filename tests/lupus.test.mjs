@@ -9,6 +9,7 @@ import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
 import { cle, Ecriture, remplace } from '../src/lib/lupus/ecriture.mjs';
 import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
 import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
+import { sansDemande } from '../src/lib/lupus/fil.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
 import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
 import { candidats } from '../src/lib/lupus/recherche.mjs';
@@ -676,6 +677,26 @@ test('lésions décrites sans nom, « quel traitement ? » : les maladies possib
   assert.equal((await avec(true).repond({ question })).voie, 'fiche');
   assert.equal((await avec(false, null).repond({ question })).voie, 'fiche');
   assert.equal((await avec(false).repond({ question: 'plaques de psoriasis des coudes, quel traitement ?' })).voie, 'fiche');
+});
+
+test('discussion : le patient décrit dans une question reste celui des messages suivants, alerte comprise', async () => {
+  // Essai de Thomas, 29/12/2026 : après « … chez un bébé, quel traitement ? », « hypotension » semblait ouvrir une autre discussion.
+  const l = new Lupus(donnees, { essai: true });
+  const tour = (r) => ({ sujet: r.sujet, voie: r.voie, montre: r.montre, patient: r.patient, alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes } : null });
+  const un = await l.repond({ question: 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?' });
+  assert.equal(un.patient, 'Plaques qui grattent aux plis des coudes chez un bébé');
+  const deux = await l.repond({ question: 'hypotension', fil: [tour(un)] });
+  assert.equal(deux.voie, 'urgence');
+  assert.equal(deux.avant, un.patient);
+  assert.equal(deux.patient, 'Plaques qui grattent aux plis des coudes chez un bébé, hypotension');
+  // Une précision garde ce qui était demandé.
+  assert.equal((await l.repond({ question: 'il a 8 mois', fil: [tour(un)] })).sujet, 'Plaques qui grattent aux plis des coudes chez un bébé, il a 8 mois, quel traitement ?');
+  // Un autre patient, ou une première phrase : rien à relier. Après une maladie nommée, l'alerte cite la question d'avant.
+  assert.equal((await l.repond({ question: 'autre patient, hypotension', fil: [tour(un)] })).avant, '');
+  assert.equal((await l.repond({ question: 'hypotension' })).avant, '');
+  assert.equal((await l.repond({ question: 'hypotension', fil: [tour(await l.repond({ question: 'traitement du psoriasis' }))] })).avant, 'Traitement du psoriasis');
+  assert.equal(sansDemande('quel traitement pour des plaques qui grattent chez un bébé ?'), 'Des plaques qui grattent chez un bébé');
+  assert.equal(sansDemande('combien de temps ?'), 'combien de temps');
 });
 
 test('patient décrit : les fiches s’affichent aussi sous une alerte des règles', async () => {

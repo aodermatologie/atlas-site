@@ -9,7 +9,7 @@ import { Lupus3D } from '../kit/Lupus';
 import { composeContexte } from '../lib/lupus/cas.mjs';
 import { nettoie } from '../lib/lupus/nettoyage.mjs';
 import { remplace } from '../lib/lupus/ecriture.mjs';
-import { accroche, alerteDuFil, patientDe, rappelDuFil } from '../lib/lupus/fil.mjs';
+import { accroche, alerteDuFil, dejaDit, patientDe, rappelDuFil } from '../lib/lupus/fil.mjs';
 import { texteDeFiche } from './lupusFiche';
 
 type Passage = { fiche: string; nom: string; relue: boolean; h2: string; h3: string; ancre: string; extrait: string };
@@ -21,7 +21,7 @@ type Reponse = {
   patient?: string; titre?: string; montre?: string;
   rappel?: Ecartee | null;
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
-  suite: boolean; propre: string; sujet: string; ote: string[]; doute: [string, string][];
+  suite: boolean; avant?: string; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
   reformule?: string;
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
@@ -215,6 +215,11 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
     return (
       <>
         {entete}
+        {r.avant && (
+          <p className="aod-lupus-gris">J’ai relié ce signe à ce que tu as dit avant : {r.avant}.{' '}
+            <button type="button" className="aod-lupus-lien" onClick={onNouvelle}>C’est un autre patient</button>
+          </p>
+        )}
         <div role="alert">
           <Encadre type="alerte" titre="Urgence possible">
             <h3 style={{ margin: '0 0 6px' }}>{u.nom}</h3>
@@ -224,7 +229,7 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
         </div>
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
         {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
-        {!!r.pistes && <><p>Fiches à comparer avec ton patient. Ce n’est pas un diagnostic.</p><Sources titre="Fiches à comparer" sources={pistesEnSources(r.pistes)} /></>}
+        {!!r.pistes && <><p>{r.avant ? 'Fiches à comparer avec tout ce que tu as décrit.' : 'Fiches à comparer avec ton patient.'} Ce n’est pas un diagnostic.</p><Sources titre="Fiches à comparer" sources={pistesEnSources(r.pistes)} /></>}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
       </>
@@ -340,9 +345,10 @@ export default function Lupus() {
     // Alerte immédiate, avant le réseau : elle s'affiche même si le serveur ne répond pas.
     const net = nettoie(envoi.question);
     const u = alerteDuFil(net.t, envoi.nouveau ? [] : fil, envoi.ecartees);
-    const patient = u?.type === 'urgence' && !envoi.nouveau && patientDe(fil) ? accroche(patientDe(fil), net.t) : net.t;
+    const avant = u?.type === 'urgence' && !envoi.nouveau ? dejaDit(net.t, fil) : '';
+    const patient = avant && patientDe(fil) ? accroche(avant, net.t) : net.t;
     const local: Reponse | undefined = u ? {
-      voie: u.type, suite: false, propre: net.t, sujet: patient, patient, ote: net.ote, doute: net.doute as [string, string][],
+      voie: u.type, suite: false, propre: net.t, sujet: avant ? accroche(avant, net.t) : net.t, patient, avant, ote: net.ote, doute: net.doute as [string, string][],
       ...(u.type === 'urgence' ? { urgence: { nom: u.nom, signes: u.signes, source: 'regles', fiche: null, manquante: false } } : {}),
     } : undefined;
     if (remplace === undefined) setTours((l) => [...l, { id, dit, envoi, r: local }]);
