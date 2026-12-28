@@ -367,7 +367,7 @@ Dépigmentation en « peau de léopard » : plaques blanches symétriques des ti
 - **Quand ?** Sous-continent indien et Afrique de l'Est, le plus souvent de 6 mois à 5 ans après une leishmaniose viscérale ; 15 % des malades n'en ont pas le souvenir [52].
 - **Aspect** : macules hypopigmentées, puis papules et nodules, souvent sur le visage. Elle ressemble à la lèpre ; la sensibilité est en principe conservée (enseignement classique).
 - **Examen** : l'histologie ne voit les parasites que dans 7 à 33 % des formes maculeuses, contre 67 à 100 % des nodules. Demander une PCR : 94 % de positivité dans une série indienne de 48 biopsies [52].
-- Voir la fiche « Leishmanioses cutanées ».
+- Voir la fiche « Leishmanioses ».
 
 ## Lymphome, sarcoïdose et mélanome | Trois causes à garder en tête
 

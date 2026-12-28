@@ -266,7 +266,7 @@ misAJour: 2026-12-25
 
 ### Leishmaniose cutanée : quatre médicaments à connaître
 
-Espèce, siège et terrain décident ; tout est dans [Leishmanioses cutanées](/pathologies/leishmanioses-cutanees#detaillee). Les recommandations françaises de 2026, lues sur résumé, placent la paromomycine en crème très largement [52], mais ce produit n'est plus accessible [27].
+Espèce, siège et terrain décident ; tout est dans [Leishmanioses](/pathologies/leishmanioses-cutanees#detaillee). Les recommandations françaises de 2026, lues sur résumé, placent la paromomycine en crème très largement [52], mais ce produit n'est plus accessible [27].
 
 | Médicament | Dose | Statut | Le piège |
 | --- | --- | --- | --- |

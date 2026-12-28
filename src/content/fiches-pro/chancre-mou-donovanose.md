@@ -265,7 +265,7 @@ Les causes s'associent : infection mixte avec la syphilis ou l'herpès dans 10 %
 - **Un mpox pris pour un chancre mou ou un herpès** : la PCR sur la lésion tranche. Fiche **Mpox (variole du singe)**.
 - **Un herpès chronique pris pour une donovanose** chez un immunodéprimé, et l'inverse : la PCR HSV et le frottis tranchent [30].
 - **Un carcinome épidermoïde** qui imite une donovanose, ou qui la complique : la biopsie est obligatoire devant un ulcère bourgeonnant qui ne cicatrise pas [10, 11].
-- **Une tuberculose, une leishmaniose, une amibiase, une mycose profonde ou un pyoderma gangrenosum** devant une ulcération bourgeonnante chronique de retour de voyage [1, 10, 12]. Fiches **Tuberculoses cutanées**, **Leishmanioses cutanées**, **Pyoderma gangrenosum**.
+- **Une tuberculose, une leishmaniose, une amibiase, une mycose profonde ou un pyoderma gangrenosum** devant une ulcération bourgeonnante chronique de retour de voyage [1, 10, 12]. Fiches **Tuberculoses cutanées**, **Leishmanioses**, **Pyoderma gangrenosum**.
 - **Une « inflammation non spécifique » sur la biopsie** n'écarte rien : dans le cas marocain, deux biopsies profondes successives n'ont montré qu'un infiltrat lympho-plasmocytaire et histiocytaire, et le diagnostic n'a été porté qu'après deux ans, sur un frottis écrasé [24].
 
 ## Complications | Mutilation, lymphœdème, cancer
@@ -411,7 +411,7 @@ Aucun essai comparatif de qualité n'existe ; les données reposent sur de petit
 - **Interrogatoire** : pays et dates, rapports pendant le séjour, protection, partenaire originaire d'une zone d'endémie, délai entre le rapport et la lésion (**3 à 7 jours oriente vers le chancre mou, 6 à 7 semaines vers la donovanose**) [1, 3].
 - **Prélever avant tout antiseptique ou antibiotique local** (avis d'expert) : une antibiothérapie préalable rend les corps de Donovan beaucoup plus difficiles à trouver [3].
 - **Prévenir le laboratoire** : sans demande explicite, ni la PCR *H. ducreyi* ni la recherche de corps de Donovan ne seront faites [4].
-- **Penser aussi**, selon la région, au pian [12] et à la leishmaniose, à la tuberculose ou à une mycose profonde [10] devant une ulcération chronique ; et à l'amibiase ou à l'ulcère de Buruli (avis d'expert). Fiches **Leishmanioses cutanées**, **Mycobactérioses non tuberculeuses**, **Tuberculoses cutanées**.
+- **Penser aussi**, selon la région, au pian [12] et à la leishmaniose, à la tuberculose ou à une mycose profonde [10] devant une ulcération chronique ; et à l'amibiase ou à l'ulcère de Buruli (avis d'expert). Fiches **Leishmanioses**, **Mycobactérioses non tuberculeuses**, **Tuberculoses cutanées**.
 
 ## Surveillance et déclaration | Ni l'une ni l'autre à signaler en France
 

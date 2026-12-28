@@ -218,7 +218,7 @@ Elle montre des zones blanches ou orangées sans structure et des vaisseaux lin�
 | **Nævus de Spitz** (fiche Nævus) | Papule ou nodule rouge ferme de l'enfant, à examiner en dermoscopie ; diagnostic à évoquer selon plusieurs revues [9, 20, 22] |
 | **Acné infantile nodulaire** (fiche Acné) | Début entre 6 et 16 mois, surtout chez le garçon ; lésions multiples, comédons, risque de cicatrices [28] |
 | **Piqûre d'insecte** | Prurit, évolution en jours. Deux granulomes de la série histologique d'Athènes avaient d'abord été pris pour une piqûre [29] |
-| **Leishmaniose cutanée** (fiche Leishmanioses cutanées) | Séjour exposant, croûte. Échographie : lésion mal limitée, épaississement diffus du derme et de l'hypoderme [7]. Recherche du parasite |
+| **Leishmaniose cutanée** (fiche Leishmanioses) | Séjour exposant, croûte. Échographie : lésion mal limitée, épaississement diffus du derme et de l'hypoderme [7]. Recherche du parasite |
 | **Mycobactérie non tuberculeuse, adénite** (fiches Mycobactérioses non tuberculeuses et Griffes du chat) | Masse ganglionnaire indolore, puis peau violacée et amincie, puis fistule [30] |
 | **Lymphoprolifération, lymphome, leucémie cutanée** | Une lymphoprolifération T CD4+ s'est présentée comme un nodule rouge indolore de la joue chez une fille de 6 ans : seule l'histologie a tranché [31]. Leucémie cutanée : signes généraux, hémogramme [24] |
 | **Rhabdomyosarcome et autre tumeur maligne** | Exceptionnel. Un cas rapporté sous forme de nodule douloureux du visage [32] |

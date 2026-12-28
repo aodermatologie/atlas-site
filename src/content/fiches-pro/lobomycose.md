@@ -193,7 +193,7 @@ Le scotch-test dépend de l'élimination du champignon à travers l'épiderme, r
 | **Lèpre lépromateuse** | Infiltration des deux oreilles, perte des sourcils, gros nerfs ; bacilles à la coloration de Ziehl ou de Fite. Les deux maladies peuvent coexister : 10 cas sur 249 dans l'Acre [10]. Voir « Lèpre » |
 | **Chromoblastomycose** | Plaque verruqueuse à points noirs ; cellules fumagoïdes brunes, culture positive. Voir « Chromoblastomycose » |
 | **Paracoccidioïdomycose** | Atteinte de la bouche, des poumons, des ganglions ; forme isolée de l'oreille publiée en français [34] ; bourgeons multiples, culture possible |
-| **Leishmaniose cutanée**, surtout diffuse | Ulcère ou nodules ; amastigotes, PCR. Voir « Leishmanioses cutanées » |
+| **Leishmaniose cutanée**, surtout diffuse | Ulcère ou nodules ; amastigotes, PCR. Voir « Leishmanioses » |
 | **Sporotrichose** | Nodules en chapelet le long d'un trajet lymphatique ; culture positive en quelques jours |
 | **Mycobactérioses**, tuberculose cutanée | Ziehl, cultures, PCR |
 | **Lymphome cutané** | Nodules de croissance rapide ; un lymphome T a été pris pour une lobomycose [35] ; immunohistochimie |

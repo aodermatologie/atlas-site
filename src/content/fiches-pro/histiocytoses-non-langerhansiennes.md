@@ -126,7 +126,7 @@ L'article est publié avant impression. Son usage en routine n'est pas encore é
 
 - Le Rosai-Dorfman ganglionnaire est plus fréquent chez les personnes d'origine africaine ; la forme cutanée est rapportée surtout chez des femmes asiatiques [41]. La série parisienne de 7 malades avait des origines variées [40].
 - L'érythème est peu visible. Une plaque de Rosai-Dorfman peut avoir un bord hyperpigmenté [43]. L'histiocytose éruptive généralisée d'une fillette indienne associait des papules brunes et des macules pigmentées résiduelles [36].
-- Devant des papules multiples chez un malade venant d'une zone d'endémie, chercher une lèpre, une leishmaniose et une mycobactériose atypique [2]. Voir les fiches *Lèpre* et *Leishmanioses cutanées*.
+- Devant des papules multiples chez un malade venant d'une zone d'endémie, chercher une lèpre, une leishmaniose et une mycobactériose atypique [2]. Voir les fiches *Lèpre* et *Leishmanioses*.
 
 ## Histologie et immunomarquage | Un panel court suffit le plus souvent
 

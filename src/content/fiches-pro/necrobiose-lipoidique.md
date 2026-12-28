@@ -316,7 +316,7 @@ Trois questions trient la plupart des cas. La peau est-elle **fine** ou **épais
 | **Érythème noueux, autres panniculites** | Nodules profonds, chauds, douloureux | Évolution brève. Voir « Érythème noueux » et « Panniculites » |
 | **Mycosis fongoïde** | Plaques qui s'étendent aux cuisses et au tronc. Un cas a été pris pour une nécrobiose pendant deux ans [43] | Lymphocytes atypiques, clone T. Voir « Mycosis fongoïde et syndrome de Sézary » |
 | **Xanthomes** | Papules ou nodules jaunes sans atrophie | Lipides, histiocytes spumeux. Voir « Xanthomes et xanthélasma » |
-| **Leishmaniose, mycobactérie, mycose profonde** | Voyage, plaie unique, trajet lymphatique | Culture, PCR. Voir « Leishmanioses cutanées » et « Mycobactérioses non tuberculeuses » |
+| **Leishmaniose, mycobactérie, mycose profonde** | Voyage, plaie unique, trajet lymphatique | Culture, PCR. Voir « Leishmanioses » et « Mycobactérioses non tuberculeuses » |
 | **Lèpre tuberculoïde, syphilis tertiaire** | Anesthésie, gros nerfs ; lésions arciformes | Biopsie, sérologie. Voir « Lèpre » et « Syphilis » |
 | **Ulcère : pyoderma gangrenosum** | Bord violet décollé, extension en quelques jours, douleur extrême | Clinique et biopsie. Voir « Pyoderma gangrenosum » |
 | **Ulcère : carcinome épidermoïde** | Bourgeon, bord dur, saignement | Biopsies multiples |

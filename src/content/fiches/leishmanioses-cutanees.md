@@ -1,6 +1,6 @@
 ---
 # Périmètre : Ancien Monde et Nouveau Monde
-titre: "Leishmanioses cutanées"
+titre: "Leishmanioses"
 famille: infections
 statut: a-rediger
 ---

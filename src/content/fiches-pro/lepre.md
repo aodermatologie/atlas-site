@@ -333,7 +333,7 @@ Le diagnostic est clinique et s'appuie sur trois signes cardinaux, dont un seul 
 | **Granulome annulaire** | Anneaux des mains et des pieds | Sensibilité normale ; collagène altéré et mucine au centre du granulome [12] |
 | **Dermatophytie** | Anneaux squameux | Sensibilité normale, pas de gros nerf [43] ; examen mycologique |
 | **Lupus cutané** | Plaques rouges du visage | Squame, atrophie, photosensibilité ; histologie et immunofluorescence. Voir « Lupus cutané » |
-| **Leishmaniose** | Forme diffuse à nodules, « gros nez », leishmaniose dermique post-kala-azar | Amastigotes au frottis, PCR *Leishmania*. Les deux infections peuvent coexister. Voir « Leishmanioses cutanées » |
+| **Leishmaniose** | Forme diffuse à nodules, « gros nez », leishmaniose dermique post-kala-azar | Amastigotes au frottis, PCR *Leishmania*. Les deux infections peuvent coexister. Voir « Leishmanioses » |
 | **Neurofibromatose de type 1** | Nodules mous multiples | Taches café au lait, lentigines, début dans l'enfance ; nodules dépressibles. Voir « Neurofibromatose de type 1 » |
 | **Autres nodules et infiltrations** | Lymphome, histiocytose, xanthomes, syphilis secondaire ou tertiaire, mycose profonde [9, 20] | Histologie avec coloration de Fite : sans elle, une forme lépromateuse passe pour une histiocytose [12] |
 | **Tuberculose cutanée** | Plaque papulo-nodulaire | Nécrose caséeuse sans atteinte des nerfs [12] |
