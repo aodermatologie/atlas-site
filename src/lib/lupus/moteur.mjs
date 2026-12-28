@@ -471,7 +471,8 @@ export class Lupus {
 
   /**
    * Le modèle relit les fiches qu'il a nommées, plus celles que la recherche a trouvées, et les reclasse.
-   * Rien ne se perd : une maladie sans fiche et celle à ne pas manquer restent, même s'il les a écartées.
+   * La lecture classe et ajoute, elle ne retire rien (Thomas, 28/12/2026 : une kératose séborrhéique gratte souvent, il faut la laisser).
+   * Avant cette règle, elle ôtait une idée de départ à 31 patients sur 115, dont de vrais diagnostics différentiels.
    * @param {string} requete la description, avec sa version en termes médicaux si elle existe
    */
   async #relitFiches({ pistes, grave }, dehors, requete) {
@@ -486,7 +487,7 @@ export class Lupus {
     if (!r?.fiches.length) return null;
     const nom = (i) => pistes.find((p) => p.fiche === i)?.nom ?? '';
     const lues = r.fiches.map((k) => ({ nom: nom(ordre[k]), fiche: ordre[k] }));
-    const aGarder = [r.grave >= 0 ? ordre[r.grave] : -1, pistes[grave]?.fiche ?? -1].filter((i) => i >= 0 && !lues.some((p) => p.fiche === i)).slice(0, 1).map((i) => ({ nom: nom(i), fiche: i }));
+    const aGarder = [r.grave >= 0 ? ordre[r.grave] : -1, ...pistes.map((p) => p.fiche)].filter((i, k, t) => i >= 0 && t.indexOf(i) === k && !lues.some((p) => p.fiche === i)).map((i) => ({ nom: nom(i), fiche: i }));
     const toutes = [...lues, ...aGarder, ...pistes.filter((p) => p.fiche < 0)];
     const danger = r.grave >= 0 ? ordre[r.grave] : pistes[grave]?.fiche ?? -1;
     return { pistes: toutes, grave: danger < 0 ? -1 : toutes.findIndex((p) => p.fiche === danger) };

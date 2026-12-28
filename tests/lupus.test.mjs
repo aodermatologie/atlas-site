@@ -689,7 +689,8 @@ test('patient décrit : le modèle relit les fiches avant de les classer', async
   const question = 'alopécie femme 61 ans avec bordure frontale';
   const r = await avec(true).repond({ question });
   // La recherche a ajouté la fiche que le modèle n'avait pas nommée ; il l'a gardée après lecture.
-  assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['alopecie-frontale-fibrosante']);
+  // Et la pelade, qu'il avait nommée de mémoire puis écartée, reste proposée après.
+  assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['alopecie-frontale-fibrosante', 'alopecie-areata']);
   assert.deepEqual(r.pistes.sansFiche, ['pseudopelade de Brocq']);
   assert.match(vus[0], /lisière frontotemporale/); // le contenu des fiches, pas seulement leur titre
   assert.ok(!/61 ans/.test(vus[0]));
