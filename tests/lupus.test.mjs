@@ -654,6 +654,20 @@ test('patient décrit : le modèle nomme des maladies, le site ouvre ses fiches'
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question })).voie, 'contexte');
 });
 
+test('patient décrit : une alerte du modèle reste en premier et ne cache pas les fiches', async () => {
+  const l = new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: true, signes: ['bulles tendues'], nom: 'bulles tendues étendues' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
+    if (c.system.startsWith('Un professionnel')) return { pistes: [{ nom: 'pemphigoïde bulleuse', fiche: Number(c.messages[0].content.match(/(\d+)\. Pemphigoïde bulleuse/)[1]) }], grave: 1 };
+    return { genre: 'cas', choix: [0, 0, 0], sur: true };
+  }) });
+  const r = await l.repond({ question: 'bulles tendues chez une personne âgée qui se gratte' });
+  assert.equal(r.voie, 'urgence');
+  assert.equal(r.urgence.nom, 'bulles tendues étendues');
+  assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['pemphigoide-bulleuse']);
+  assert.equal((await l.repond({ question: 'marbrures genoux' })).pistes ?? null, null); // deux mots : l'alerte seule
+});
+
 test('urgences : un nom de maladie ou de médicament n’alerte pas parce qu’il contient un signe', () => {
   // Thomas, 28/12/2026 : « Graham-Little-Piccardi-Lassueur » était lu « sueur », avec appel au SAMU.
   const l = new Lupus(donnees, { essai: true });

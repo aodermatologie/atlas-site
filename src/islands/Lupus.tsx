@@ -32,7 +32,7 @@ type Reponse = {
   incertain?: boolean;
   situation?: { nom: string; passage: Passage | null };
   /** Un patient décrit : les fiches des maladies nommées par le modèle, et les noms qui n'ont pas de fiche. */
-  pistes?: { fiches: (Passage & { grave: boolean; precis: string })[]; sansFiche: string[] };
+  pistes?: { fiches: (Passage & { grave: boolean; precis: string })[]; sansFiche: string[] } | null;
   contexte?: Contexte;
   sansFiche?: string | null;
   horsTableau?: { ecrit: string; molecule: string } | null;
@@ -174,6 +174,9 @@ const filDe = (tours: Tour[]) => tours.flatMap(({ r }) => (!r || r.voie === 'aut
   sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.selon ?? [])].flatMap((p) => (p ? [p.fiche] : [])) } : r.vigilance ? { n: r.vigilance.nom, s: r.vigilance.signes, douce: true } : null,
 }]));
 
+/** Les fiches à comparer au patient, celle à ne pas manquer signalée. */
+const pistesEnSources = (p: Reponse['pistes']): Source[] => (p?.fiches ?? []).map((f) => ({ ...source(f), titre: `${f.nom}${f.precis && ` (${minuscule(f.precis)})`}${f.grave ? ' : à ne pas manquer' : ''}` }));
+
 function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetirer }: { t: Tour; r: Reponse; titre: string; onNouvelle: () => void; onLier: () => void; onPreciser: (sens: string) => void; onEcarter: () => void; onRetirer: (mot: string) => void }) {
   const [contexte, setContexte] = React.useState(false);
   const entete = (
@@ -221,6 +224,7 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
         </div>
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
         {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
+        {!!r.pistes && <><p>Fiches à comparer avec ton patient. Ce n’est pas un diagnostic.</p><Sources titre="Fiches à comparer" sources={pistesEnSources(r.pistes)} /></>}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>
       </>
@@ -288,7 +292,7 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
           <TexteDeFiche p={pistes[0]} />
         </>
       )}
-      {pistes.length > 0 && <Sources titre={r.voie === 'situation' ? 'Maladies à comparer' : 'Fiches à ouvrir'} sources={pistes.map((p) => ({ ...source(p), titre: `${p.nom}${p.precis && ` (${minuscule(p.precis)})`}${p.grave ? ' : à ne pas manquer' : ''}` }))} />}
+      {pistes.length > 0 && <Sources titre={r.voie === 'situation' ? 'Maladies à comparer' : 'Fiches à ouvrir'} sources={pistesEnSources(r.pistes)} />}
       {!!r.pistes?.sansFiche.length && <p className="aod-lupus-gris">Aussi proposé, sans fiche dans Atlas : {liste(r.pistes.sansFiche.map(minuscule))}.</p>}
       {r.voie === 'rien' && !r.horsTableau && <p>Je n’ai rien trouvé dans Atlas. Reformule, ou je prépare ta question pour un grand modèle.</p>}
       {r.voie === 'contexte' && !r.sansFiche && <p>Je n’ai pas de fiche de situation clinique pour ce cas.</p>}

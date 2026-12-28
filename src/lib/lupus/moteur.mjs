@@ -34,6 +34,7 @@ const DEBUT = 45; // mots montrés au modèle pour chaque passage
 const FENETRE = 30; // et autour de ce qu'on cherche, si c'est plus loin
 const AVANT = 8;
 const RARE = 2.5;
+const RESUME = /^(?:l.essentiel|messages? |information du patient|a ne pas faire|erreurs a eviter|education|conseils )/; // parlent de tout : un second extrait les ferait préférer au passage précis
 const PROCHES = 4; // deux maladies qui se citent dans quatre passages de leurs fiches se discutent ensemble (zona et varicelle : 29 ; psoriasis et gale : 2)
 
 const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `${m.slice(0, n).join(' ')}…` : t; };
@@ -355,7 +356,7 @@ export class Lupus {
     const sens = await this.#parSens(`${sansDoute(nettoie(a.lu))} ${enClair(a)}`.trim()); // lieux et métiers masqués : le service peut être hors du site
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = this.#montres(liste);
-    const choix = modele ? this.#choisit(dehors, montres, requete) : null;
+    const choix = modele ? this.#choisit(dehors, montres) : null;
     // Demandées d'avance pour un patient décrit sans diagnostic, pour ne pas faire attendre.
     const decrit = (a.cas || a.lesion) && !a.maladies.fiches.length && !a.inconnue && !estQuestion(a.t);
     const pistes = modele && decrit ? this.#demandePistes(dehors) : null;
@@ -364,7 +365,17 @@ export class Lupus {
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     // Un patient décrit : l'alerte du modèle passe avant tout. Une question (« aciclovir IV, femme enceinte, zona ») garde sa réponse, avec l'alerte au-dessus.
     const doute = lecture.r && !sansSigne ? nommee(lecture.r) : null;
-    if (doute && choisi?.genre !== 'question') return { ...grave(doute, 'modele'), traces };
+    // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
+    const patientDecrit = decrit || (choisi?.genre === 'cas' && !a.inconnue);
+    const aComparer = async () => {
+      if (!modele || !patientDecrit) return null;
+      const nommees = await (pistes ?? this.#demandePistes(dehors));
+      const p = nommees && this.#pistes(nommees);
+      return p?.fiches.length ? p : null;
+    };
+    // L'alerte reste entière et en premier ; elle ne cache plus les fiches. Deux ou trois mots (« marbrures ») ne décrivent pas un patient.
+    const alerte = async () => ({ ...grave(doute, 'modele'), traces, pistes: a.t.split(' ').length > 3 ? await aComparer() : null });
+    if (doute && choisi?.genre !== 'question') return alerte();
 
     const r = this.voieParRegles(a, liste, score, `${a.lu} ${enClair(a)}`.trim());
     let finale = choisi ? this.#fusionneChoix(a, r, choisi, montres, liste) : this.#sansModele(a, r);
@@ -386,13 +397,10 @@ export class Lupus {
       };
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
-    if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return { ...grave(doute, 'modele'), traces };
-    // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
-    const patientDecrit = decrit || (choisi?.genre === 'cas' && !a.inconnue);
-    if (patientDecrit && ['contexte', 'situation', 'rien'].includes(finale.voie)) {
-      const nommees = pistes ? await pistes : modele ? await this.#demandePistes(dehors) : null;
-      const p = nommees && this.#pistes(nommees);
-      if (p?.fiches.length) finale = { ...finale, voie: finale.voie === 'situation' ? 'situation' : 'pistes', pistes: p };
+    if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return alerte();
+    if (['contexte', 'situation', 'rien'].includes(finale.voie)) {
+      const p = await aComparer();
+      if (p) finale = { ...finale, voie: finale.voie === 'situation' ? 'situation' : 'pistes', pistes: p };
     }
     return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
   }
@@ -447,9 +455,12 @@ export class Lupus {
 
   #montres(liste) { return [...liste.map((i) => this.documents[i]), ...SITUATIONS.map((s) => ({ type: 'situation', situation: s }))]; }
 
-  /** @param {string} requete les mots cherchés : ils guident l'extrait montré au modèle */
-  #choisit(dehors, montres, requete) {
-    return choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: this.#extrait(d.texte, requete) })), this.options).catch(() => null);
+  /**
+   * @param {string} requete au second tour seulement : les mots cherchés, qui guident l'extrait montré au modèle.
+   *   Au premier tour, cet extrait rendait les résumés plus attirants que le passage précis (28/12/2026 : 85 bons passages en premier sur 120, contre 87).
+   */
+  #choisit(dehors, montres, requete = '') {
+    return choisit(this.modele, dehors, montres.map((d) => (d.type === 'situation' ? { etiquette: 'Situation clinique', texte: d.situation.nom } : { etiquette: this.etiquette(d), texte: this.#extrait(d.texte, RESUME.test(nu(d.h2 ?? '')) || RESUME.test(nu(d.h3 ?? '')) ? '' : requete) })), this.options).catch(() => null);
   }
 
   /**
@@ -460,6 +471,7 @@ export class Lupus {
     const m = texte.split(' ');
     if (m.length <= DEBUT) return texte;
     const debut = m.slice(0, DEBUT).join(' ');
+    if (!requete) return debut;
     const vus = new Set(mots(debut));
     const poids = new Map(mots(requete).filter((x) => !vus.has(x)).map((x) => [x, this.motsCles.poids(x)]));
     const suite = m.slice(DEBUT).map((x) => mots(x).filter((y) => poids.has(y)));
