@@ -108,7 +108,7 @@ La plupart des lésions guérissent seules, en laissant une cicatrice déprimée
 | ***L. braziliensis*** | Exceptionnelle | Toute l'Amérique latine : l'espèce la plus répandue [1] | Mal établi [8] | Ulcère souvent unique, lymphangite ; première cause de forme muqueuse [1] |
 | ***L. panamensis*** | Non décrite | Panama, nord-ouest de l'Amérique du Sud [1] | Non précisé dans les textes cités | Proche de *L. guyanensis* |
 | ***L. mexicana*** | Exceptionnelle | Yucatan, Belize [1] | Rongeurs, opossums, tatous [22] | Ulcère unique, volontiers de l'oreille [22] ; exceptionnellement diffuse [2] |
-| ***L. amazonensis*** | Exceptionnelle | Amazonie, Guyane [8] | Rongeurs [8] | Localisée ; diffuse sur terrain anergique [1] |
+| ***L. amazonensis*** | Rare | Amazonie, Guyane [8] | Rongeurs [8] | Localisée ; diffuse sur terrain anergique [1] |
 | ***L. naiffi*, *L. lainsoni*** | Non décrite | Guyane [8] | Tatou ; agouti [8] | *L. naiffi* : lésion unique et bénigne [8, 24] |
 | ***L. martiniquensis*** | Rare | Martinique [8], Thaïlande, foyers dispersés [30] | Mal connu ; moucherons piqueurs (cératopogonidés) soupçonnés comme vecteurs [30] | Cutanée ou disséminée, surtout chez l'immunodéprimé [30] |
 
@@ -582,15 +582,15 @@ Le parasite se dissémine dans les macrophages de la rate, du foie et de la moel
 |---|---|---|
 | **Habituelle** | ***L. donovani*** | Sous-continent indien et Afrique de l'Est ; réservoir humain [1]. Donne aussi l'éruption post-kala-azar [1] et, au Sri Lanka, des formes cutanées [2] |
 | **Habituelle** | ***L. infantum*** (ou *L. chagasi*) | Bassin méditerranéen, Moyen-Orient, Asie centrale, Amérique latine [1, 80]. Seule espèce des cas contractés en France métropolitaine, et 94 % des formes viscérales importées [8]. Donne aussi des formes cutanées et muqueuses [1] |
-| **Rare** | *L. tropica* | Sept malades en Turquie, tous avec fièvre et grosse rate [81] ; forme atypique chez des soldats de la guerre du Golfe et deux malades kényans [82] |
-| **Rare** | *L. martiniquensis* | Martinique, chez un homme vivant avec le VIH [83] ; Asie. Formes graves surtout chez l'immunodéprimé [30] |
-| **Exceptionnelle** | *L. amazonensis* | Cas isolés au Brésil, dont un enfant de 8 ans [84, 85] |
-| **Exceptionnelle** | *L. mexicana* | Greffé du rein en Colombie, contaminé par transfusion, décédé [86] |
-| **Exceptionnelle** | *L. braziliensis* | Greffé du rein [87] et nourrisson vivant avec le VIH [88], au Brésil |
-| **Exceptionnelle** | *L. major* | Un malade en Iran, espèce identifiée par PCR [89] |
-| **Exceptionnelle** | *L. colombiensis* | Quelques malades au Venezuela [90] |
+| **Rare** | *L. tropica* | Le mieux documenté : Inde, 4 souches sur 15 chez des malades atteints de kala-azar [81] ; Kenya, deux malades résistants à l'antimoine [82] ; Turquie, sept malades, tous avec fièvre et grosse rate [83]. Chez huit soldats de la guerre du Golfe (espèce identifiée six fois), forme atténuée sans tableau de kala-azar [84] |
+| **Rare** | *L. martiniquensis* | Thaïlande [85] et Martinique [86], surtout chez l'immunodéprimé [30]. Certains cas sont publiés sous l'ancien nom *L. siamensis*, dont une femme immunocompétente, probablement contaminée au Guyana (pays distinct de la Guyane française) [87] |
+| **Rare** | *L. amazonensis* | Brésil : 11 formes viscérales sur 46 dans une série de Bahia en 1991 [88], très peu de cas publiés depuis, dont un enfant de 8 ans [89] et un malade atteint d'un lymphome de Hodgkin [90] |
+| **Exceptionnelle** | *L. mexicana* | Immunodéprimés : VIH [91, 92] ; greffé du rein contaminé par transfusion, décédé [93] |
+| **Exceptionnelle** | *L. braziliensis* | Immunodéprimés : VIH, dont un nourrisson [94, 95] ; greffé du rein [96] |
+| **Exceptionnelle** | *L. major* | Signalements isolés en Iran [97, 98] et en Algérie [99], sur PCR seulement ; à interpréter avec prudence. Chercher une co-infection par *L. infantum* ou *L. donovani* [100-102] |
+| **Exceptionnelle** | *L. colombiensis* | Quelques malades au Venezuela [103] |
 
-**Aucune forme viscérale décrite** : *L. aethiopica*, *L. guyanensis*, *L. panamensis*, *L. peruviana*, *L. naiffi* et *L. lainsoni*. La revue des espèces ne leur attribue que des formes cutanées ou muqueuses [91], aucune forme viscérale ne figure parmi 4 126 leishmanioses contractées en Guyane [8], et une recherche PubMed du 28 décembre 2026 n'a retrouvé aucun cas humain.
+**Aucune forme viscérale décrite** : *L. aethiopica*, *L. guyanensis*, *L. panamensis*, *L. peruviana*, *L. naiffi* et *L. lainsoni*. La revue des espèces ne leur attribue que des formes cutanées ou muqueuses [104], aucune forme viscérale ne figure parmi 4 126 leishmanioses contractées en Guyane [8], et une recherche PubMed du 28 décembre 2026 n'a retrouvé aucun cas où l'une d'elles soit seule en cause. *L. aethiopica* a été trouvée une fois au Soudan, avec *L. donovani*, chez un malade atteint de kala-azar [102].
 
 > [!RETENIR] L'espèce oriente, elle n'exclut pas. Chez une personne vivant avec le VIH, presque toutes les espèces peuvent diffuser à la peau, aux muqueuses ou aux viscères [2]. Devant une fièvre ou une cytopénie, chercher une forme viscérale quelle que soit l'espèce trouvée dans la peau (avis de rédaction).
 
@@ -608,16 +608,16 @@ Le parasite se dissémine dans les macrophages de la rate, du foie et de la moel
 - **Biologie** : anémie, leucopénie, thrombopénie, syndrome inflammatoire, hypergammaglobulinémie polyclonale, élévation des transaminases [1, 2].
 - **Piège du dermatologue.** Des anticorps antinucléaires, un facteur rhumatoïde ou une cryoglobuline sont fréquents [1] : ne pas conclure trop vite à un lupus ou à une vascularite (avis de rédaction).
 - **Causes de décès** : surinfection bactérienne et hémorragie digestive [1].
-- **Syndrome d'activation macrophagique** : rare, souvent reconnu tard. Le myélogramme est souvent négatif au début : le répéter [92].
+- **Syndrome d'activation macrophagique** : rare, souvent reconnu tard. Le myélogramme est souvent négatif au début : le répéter [105].
 - **À écarter** : paludisme, tuberculose miliaire, brucellose, endocardite, histoplasmose, lymphome, leucémie [2].
 
 ### Signes cutanés et muqueux
 
 | Signe | À savoir |
 |---|---|
-| **Peau qui fonce** | Malades infectés en Inde ou au Bangladesh [2] ; c'est le sens de kala-azar, « fièvre noire » [91] |
-| **Macules, papules, nodules** | Chez les personnes vivant avec le VIH, avant ou en même temps que les autres signes [80] ; parfois proches d'un sarcome de Kaposi [93]. La biopsie cutanée a révélé la forme viscérale chez deux malades d'une série espagnole [94] |
-| **Leishmanies dans une autre dermatose** | Trouvées dans un psoriasis, un dermatofibrome ou une cryptococcose chez des malades atteints du VIH et d'une forme viscérale : leur présence ne prouve pas la cause de la lésion [94], mais fait chercher la forme viscérale |
+| **Peau qui fonce** | Malades infectés en Inde ou au Bangladesh [2] ; c'est le sens de kala-azar, « fièvre noire » [104] |
+| **Macules, papules, nodules** | Chez les personnes vivant avec le VIH, avant ou en même temps que les autres signes [80] ; parfois proches d'un sarcome de Kaposi [106]. La biopsie cutanée a révélé la forme viscérale chez deux malades d'une série espagnole [107] |
+| **Leishmanies dans une autre dermatose** | Trouvées dans un psoriasis, un dermatofibrome ou une cryptococcose chez des malades atteints du VIH et d'une forme viscérale : leur présence ne prouve pas la cause de la lésion [107], mais fait chercher la forme viscérale |
 | **Nodule, ulcère ou lésion muqueuse contenant le parasite** | Soudan surtout [18] |
 | **Atteinte muqueuse à *L. infantum*** | Chercher une forme viscérale associée [5] ; voir « Atteinte muqueuse » |
 | **Éruption post-kala-azar** | Après la guérison, avec *L. donovani* : jusqu'à 50 % des malades en Afrique de l'Est et 17 % dans le sous-continent indien [18]. Voir plus haut |
@@ -625,8 +625,8 @@ Le parasite se dissémine dans les macrophages de la rate, du foie et de la moel
 ### Confirmer le diagnostic
 
 - **Première intention : PCR sur sang périphérique et sérologie, avec confirmation par Western blot** [5]. Résultat douteux ou forte suspicion : refaire ces examens et ajouter une PCR sur moelle osseuse [5].
-- **Laboratoire.** Les PCR du commerce sont peu sensibles : envoyer les prélèvements à un centre qui maîtrise les techniques de référence [5]. Pour le CNR : 5 mL de sang sur EDTA (PCR), 5 mL sur tube avec gel séparateur (sérologie), 0,5 mL de moelle sur EDTA, à 4 °C [95].
-- **Immunodéprimé.** Une sérologie négative n'élimine rien : sa sensibilité est inférieure à 50 % chez les personnes vivant avec le VIH, contre 92 % pour la PCR sanguine et 98 % pour la PCR sur moelle [80]. Chez les greffés, la sérologie était positive dans 79 % des cas d'une série espagnole, contre 14 % avec le VIH [96].
+- **Laboratoire.** Les PCR du commerce sont peu sensibles : envoyer les prélèvements à un centre qui maîtrise les techniques de référence [5]. Pour le CNR : 5 mL de sang sur EDTA (PCR), 5 mL sur tube avec gel séparateur (sérologie), 0,5 mL de moelle sur EDTA, à 4 °C [108].
+- **Immunodéprimé.** Une sérologie négative n'élimine rien : sa sensibilité est inférieure à 50 % chez les personnes vivant avec le VIH, contre 92 % pour la PCR sanguine et 98 % pour la PCR sur moelle [80]. Chez les greffés, la sérologie était positive dans 79 % des cas d'une série espagnole, contre 14 % avec le VIH [109].
 - **Une sérologie positive ne suffit pas** : elle existe sans maladie [80] et persiste des années après la guérison [2].
 - **Bilan associé** : sérologie VIH et recherche d'une autre immunodépression [2] ; créatinine, potassium, magnésium et bilan hépatique avant traitement ; ferritine, triglycérides et fibrinogène si une activation macrophagique est suspectée (avis de rédaction).
 
@@ -642,11 +642,11 @@ L'amphotéricine B liposomale est le traitement de première intention en France
 | **Autre immunodépression** | Même schéma de 40 mg/kg **au total** pour l'IDSA ; diminuer l'immunosuppresseur chaque fois que possible [2]. Données limitées selon le RCP [19] |
 | ***L. donovani* d'Afrique de l'Est** | 3 à 5 mg/kg par jour, 6 à 10 jours, jusqu'à 30 mg/kg **au total** [18]. L'OMS y propose d'abord paromomycine injectable et miltéfosine, 14 jours [18] : avis du CNR |
 | ***L. donovani* du sous-continent indien** | 10 mg/kg **au total**, en 1 à 3 perfusions [1] |
-| **VIH, *L. donovani*** | 30 mg/kg **au total** (5 mg/kg à J1, J3, J5, J7, J9 et J11) avec miltéfosine 100 mg **par jour** : 28 jours pour l'Afrique de l'Est, 14 jours pour l'Asie du Sud-Est [80, 97] |
+| **VIH, *L. donovani*** | 30 mg/kg **au total** (5 mg/kg à J1, J3, J5, J7, J9 et J11) avec miltéfosine 100 mg **par jour** : 28 jours pour l'Afrique de l'Est, 14 jours pour l'Asie du Sud-Est [80, 110] |
 
-- **Miltéfosine avec le VIH : 100 mg par jour, pas par kilo.** L'argumentaire de la HAS imprime « 100 mg/kg » [80] : erreur probable, l'OMS écrit 100 mg par jour [97].
+- **Miltéfosine avec le VIH : 100 mg par jour, pas par kilo.** L'argumentaire de la HAS imprime « 100 mg/kg » [80] : erreur probable, l'OMS écrit 100 mg par jour [110].
 - **Administration et surveillance** : voir « Amphotéricine B » et « Bilan et surveillance ». Ne jamais remplacer AmBisome par Fungizone à la même dose [70].
-- **Enfant.** Dans le Midi, 97 % de succès avec 18 à 24 mg/kg au total (32 enfants, une rechute) [98].
+- **Enfant.** Dans le Midi, 97 % de succès avec 18 à 24 mg/kg au total (32 enfants, une rechute) [111].
 - **Antimoniate de méglumine** : AMM, 20 mg/kg/j d'antimoine sans dépasser 850 mg, au moins 20 jours [14]. Solution de recours, à cause de sa toxicité [20] ; avec le VIH, toxicité cardiaque et mortalité plus élevées [80].
 - **Miltéfosine** : accès compassionnel après échec, intolérance ou contre-indication de l'amphotéricine B, de l'antimoniate et de la pentamidine [16]. Tératogène : voir « Miltéfosine ».
 - **Grossesse.** La forme viscérale se traite sans attendre l'accouchement [2] : amphotéricine B liposomale. Antimoniate, pentamidine et miltéfosine sont contre-indiqués [20].
@@ -664,24 +664,24 @@ L'amphotéricine B liposomale est le traitement de première intention en France
 | **Rechute** | Surtout dans les 6 premiers mois, possible à 12 mois et plus [2]. Immunodéprimé sans VIH : suivi d'au moins 1 an [2] |
 
 - **VIH** : PCR sanguine chaque semaine jusqu'à négativation, puis prophylaxie secondaire jusqu'à plus de 200 CD4/mm³ stables pendant 3 à 6 mois, avec une PCR par mois [80]. Le choix du médicament revient à l'infectiologue ; la HAS privilégie la miltéfosine orale [80].
-- **Avis thérapeutique** : CNR, 04 67 33 23 76 ; un formulaire propre à la forme viscérale est sur son site [95].
+- **Avis thérapeutique** : CNR, 04 67 33 23 76 ; un formulaire propre à la forme viscérale est sur son site [108].
 
 ## Situations particulières | Enfant, grossesse, immunodépression, comorbidités
 
 ### Enfant
 
-- **Particularité.** Les lésions siègent souvent au visage : 76 % des enfants israéliens infectés par *L. tropica* [99]. Les gestes locaux sont douloureux : prémédication, anesthésie locale en crème, parfois sédation [2, 26].
+- **Particularité.** Les lésions siègent souvent au visage : 76 % des enfants israéliens infectés par *L. tropica* [112]. Les gestes locaux sont douloureux : prémédication, anesthésie locale en crème, parfois sédation [2, 26].
 - **Petit nodule du visage à *L. infantum*** : surveillance ou cryothérapie seule. Lésions nombreuses ou grandes : miltéfosine, 2,5 à 3 mg/kg/j, ou fluconazole (dose pédiatrique non précisée) selon LeishMan [15]. Les deux sont hors AMM.
-- **Miltéfosine.** 1,5 à 2,5 mg/kg/j pendant 28 jours pour l'OPS [52]. Chez 116 enfants colombiens de 2 à 12 ans, 17 % d'échecs contre 31 % avec l'antimoniate [100]. La notice américaine s'arrête à 12 ans et 30 kg [17]. Contraception chez l'adolescente.
-- **Pentamidine.** En Guyane, 84 % de guérison après une ou deux cures chez 55 enfants, sans effet grave [101].
+- **Miltéfosine.** 1,5 à 2,5 mg/kg/j pendant 28 jours pour l'OPS [52]. Chez 116 enfants colombiens de 2 à 12 ans, 17 % d'échecs contre 31 % avec l'antimoniate [113]. La notice américaine s'arrête à 12 ans et 30 kg [17]. Contraception chez l'adolescente.
+- **Pentamidine.** En Guyane, 84 % de guérison après une ou deux cures chez 55 enfants, sans effet grave [114].
 - **Antimoniate.** 20 mg/kg/j d'antimoine, en dernier choix pour l'OPS [52]. Le jeune enfant l'élimine plus vite et y répond moins bien [2].
-- **Amphotéricine B liposomale.** 3 à 5 mg/kg/j dans la série israélienne : réponse chez 83 % en 3 mois [99].
+- **Amphotéricine B liposomale.** 3 à 5 mg/kg/j dans la série israélienne : réponse chez 83 % en 3 mois [112].
 
 ### Grossesse et allaitement
 
-- **Tableau.** Lésions plus grandes, parfois bourgeonnantes ; 10,5 % de prématurité et 10,5 % de mort fœtale dans une petite série rétrospective brésilienne (26 grossesses), sans lien prouvé [102].
+- **Tableau.** Lésions plus grandes, parfois bourgeonnantes ; 10,5 % de prématurité et 10,5 % de mort fœtale dans une petite série rétrospective brésilienne (26 grossesses), sans lien prouvé [115].
 - **Conduite.** Différer le traitement général après l'accouchement si possible. Soins locaux, cryothérapie ou thermothérapie en premier [2, 15, 52].
-- **Injection locale d'antimoine et paromomycine** : innocuité non établie [15]. Cinq femmes traitées localement ont eu une grossesse sans malformation [103]. Le RCP réserve Glucantime aux situations vitales [14].
+- **Injection locale d'antimoine et paromomycine** : innocuité non établie [15]. Cinq femmes traitées localement ont eu une grossesse sans malformation [116]. Le RCP réserve Glucantime aux situations vitales [14].
 - **Si un traitement général est indispensable** : amphotéricine B liposomale, 2 à 3 mg/kg/j, 20 à 40 mg/kg au total [52].
 - **Contre-indiqués** : miltéfosine, antimoine général et pentamidine selon l'OPS [52]. Ne pas considérer les azolés oraux comme une solution sûre [2].
 - **Allaitement.** Thermothérapie ou, selon l'OPS, antimoine local [52] ; le RCP français déconseille l'allaitement sous Glucantime [14].
@@ -714,26 +714,26 @@ Il n'existe ni vaccin humain ni médicament préventif : la prévention repose s
 ### En voyage et dans le Midi
 
 - **Quand.** Du coucher au lever du soleil ; aussi le jour en forêt tropicale. Ne pas marcher la nuit avec une lampe frontale [27]. En France, de juin à octobre [8].
-- **Moustiquaire imprégnée de pyréthrinoïdes** : fortement recommandée contre les phlébotomes, surtout si une moustiquaire à mailles très fines est mal acceptée [104].
-- **Vêtements longs et couvrants** le soir. **Ne plus imprégner les vêtements de perméthrine** : le Haut Conseil de la santé publique juge le rapport bénéfice-risque défavorable [104]. Des textes plus anciens la conseillent encore [1, 2].
-- **Répulsifs cutanés.** DEET 20 à 50 % ou IR3535 10 à 30 %, efficaces contre les phlébotomes, avec une AMM en France [104].
+- **Moustiquaire imprégnée de pyréthrinoïdes** : fortement recommandée contre les phlébotomes, surtout si une moustiquaire à mailles très fines est mal acceptée [117].
+- **Vêtements longs et couvrants** le soir. **Ne plus imprégner les vêtements de perméthrine** : le Haut Conseil de la santé publique juge le rapport bénéfice-risque défavorable [117]. Des textes plus anciens la conseillent encore [1, 2].
+- **Répulsifs cutanés.** DEET 20 à 50 % ou IR3535 10 à 30 %, efficaces contre les phlébotomes, avec une AMM en France [117].
 
 | Répulsif | Enfant | Grossesse |
 |---|---|---|
 | **DEET** | 20 % à partir de 2 ans ; 30 % à partir de 12 ans | 30 % au plus, en zone à risque élevé |
 | **IR3535** | 10 % de 0 à 1 an ; 20 % à partir de 2 ans ; 30 % à partir de 12 ans | 20 % au plus |
 
-Source du tableau : [104]. L'icaridine n'y est pas indiquée contre les phlébotomes.
+Source du tableau : [117]. L'icaridine n'y est pas indiquée contre les phlébotomes.
 
 ### Le chien
 
 - Il est le réservoir de *L. infantum*. Dans les Cévennes, 12 à 20 % des chiens testés en 2024 avaient une sérologie positive, selon la technique [5].
-- **Colliers insecticides** : ils ont réduit de moitié les leishmanioses viscérales de l'enfant dans un essai iranien par villages [105]. Conseiller au propriétaire un avis vétérinaire sur le collier et le vaccin.
+- **Colliers insecticides** : ils ont réduit de moitié les leishmanioses viscérales de l'enfant dans un essai iranien par villages [118]. Conseiller au propriétaire un avis vétérinaire sur le collier et le vaccin.
 - Le contact avec le chien ne transmet pas la maladie : il faut un phlébotome.
 
 ### Déclaration
 
-- **Pas de signalement obligatoire** : les leishmanioses ne figurent pas sur la liste de Santé publique France [106].
+- **Pas de signalement obligatoire** : les leishmanioses ne figurent pas sur la liste de Santé publique France [119].
 - **Déclarer au CNR**, sur la base du volontariat. Le système repose sur ces notifications ; les cas soignés en ville échappent souvent au recensement [5, 8].
 - **Ni isolement ni éviction** scolaire ou professionnelle.
 
@@ -746,7 +746,7 @@ Source du tableau : [104]. L'icaridine n'y est pas indiquée contre les phlébot
 - Signaler cet antécédent avant un don du sang, une greffe ou un traitement immunosuppresseur [2].
 - Une nouvelle infection reste possible : continuer à se protéger [2].
 
-## Références | 106 références
+## Références | 119 références
 
 1. Collège des universitaires de maladies infectieuses et tropicales (CMIT). Leishmanioses (chapitre 110), avec les chapitres « Infections de la peau, des tissus mous et des muscles », « Mycoses profondes tropicales » et « Tuberculose ». Dans : ePILLY trop 2022 - Maladies infectieuses tropicales. 2022 [consulté le 22 décembre 2026]. [Lien](https://www.infectiologie.com/UserFiles/File/formation/epilly-trop/livre-epillytrop2022.pdf)
 2. Aronson N, Herwaldt BL, Libman M, Pearson R, Lopez-Velez R, Weina P, et al. Diagnosis and treatment of leishmaniasis: clinical practice guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Clin Infect Dis. 2016;63(12):e202-e264. doi:10.1093/cid/ciw670. PMID: 27941151. [Lien](https://www.idsociety.org/practice-guideline/leishmaniasis/)
@@ -828,29 +828,42 @@ Source du tableau : [104]. L'icaridine n'y est pas indiquée contre les phlébot
 78. Banihashemi M, Nahidi Y, Maleki M, Esmaily H, Moghimi HR. Efficacy of fractional CO2 laser in treatment of atrophic scar of cutaneous leishmaniasis. Lasers Med Sci. 2016;31(4):733-9. doi:10.1007/s10103-016-1919-6. PMID: 26984344. [Lien](https://pubmed.ncbi.nlm.nih.gov/26984344/)
 79. ANSM. Kenacort Retard 40 mg/ml, suspension injectable (triamcinolone acétonide) : résumé des caractéristiques du produit, mis à jour le 18 août 2026. Base de données publique des médicaments [consulté le 22 décembre 2026]. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/65061047/extrait)
 80. Haute Autorité de santé, Conseil national du sida et des hépatites virales, ANRS Maladies infectieuses émergentes. Prise en charge des complications infectieuses associées à l'infection par le VIH. Argumentaire, chapitre 19 : leishmaniose viscérale. HAS ; validé le 27 juin 2024 [consulté le 28 décembre 2026]. [Lien](https://cns.sante.fr/sites/cns-sante/files/2024/07/reco484_argumentaire_vih_complications_cd_20240627_pd_ap.pdf)
-81. Özbilgin A, Tunalı V, Çavuş İ, Tetik AV, Dinç M, Yalçın T, et al. Visceral Leishmaniasis Caused by Leishmania Tropica. Acta Parasitol. 2023;68(3):699-704. doi:10.1007/s11686-023-00695-w. PMID: 37351773. [Lien](https://pubmed.ncbi.nlm.nih.gov/37351773/)
-82. Kreutzer RD, Grogl M, Neva FA, Fryauff DJ, Magill AJ, Aleman-Munoz MM. Identification and genetic comparison of leishmanial parasites causing viscerotropic and cutaneous disease in soldiers returning from Operation Desert Storm. Am J Trop Med Hyg. 1993;49(3):357-63. doi:10.4269/ajtmh.1993.49.357. PMID: 8372957. [Lien](https://pubmed.ncbi.nlm.nih.gov/8372957/)
-83. Liautaud B, Vignier N, Miossec C, Plumelle Y, Kone M, Delta D, et al. First case of visceral leishmaniasis caused by Leishmania martiniquensis. Am J Trop Med Hyg. 2015;92(2):317-9. doi:10.4269/ajtmh.14-0205. PMID: 25404076. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4347334/)
-84. Barral A, Badaró R, Barral-Netto M, Grimaldi G Jr, Momem H, Carvalho EM. Isolation of Leishmania mexicana amazonensis from the bone marrow in a case of American visceral leishmaniasis. Am J Trop Med Hyg. 1986;35(4):732-4. doi:10.4269/ajtmh.1986.35.732. PMID: 3728794. [Lien](https://pubmed.ncbi.nlm.nih.gov/3728794/)
-85. Aleixo JA, Nascimento ET, Monteiro GR, Fernandes MZ, Ramos AM, Wilson ME, et al. Atypical American visceral leishmaniasis caused by disseminated Leishmania amazonensis infection presenting with hepatitis and adenopathy. Trans R Soc Trop Med Hyg. 2006;100(1):79-82. doi:10.1016/j.trstmh.2005.06.025. PMID: 16198385. [Lien](https://pubmed.ncbi.nlm.nih.gov/16198385/)
-86. Mestra L, Lopez L, Robledo SM, Muskus CE, Nicholls RS, Vélez ID. Transfusion-transmitted visceral leishmaniasis caused by Leishmania (Leishmania) mexicana in an immunocompromised patient: a case report. Transfusion. 2011;51(9):1919-23. doi:10.1111/j.1537-2995.2011.03092.x. PMID: 21392021. [Lien](https://pubmed.ncbi.nlm.nih.gov/21392021/)
-87. Gontijo CM, Pacheco RS, Orefice F, Lasmar E, Silva ES, Melo MN. Concurrent cutaneous, visceral and ocular leishmaniasis caused by Leishmania (Viannia) braziliensis in a kidney transplant patient. Mem Inst Oswaldo Cruz. 2002;97(5):751-3. doi:10.1590/s0074-02762002000500029. PMID: 12219147. [Lien](https://pubmed.ncbi.nlm.nih.gov/12219147/)
-88. Silva ES, Pacheco RS, Gontijo CM, Carvalho IR, Brazil RP. Visceral leishmaniasis caused by Leishmania (Viannia) braziliensis in a patient infected with human immunodeficiency virus. Rev Inst Med Trop Sao Paulo. 2002;44(3):145-9. doi:10.1590/s0036-46652002000300006. PMID: 12163907. [Lien](https://pubmed.ncbi.nlm.nih.gov/12163907/)
-89. Karamian M, Motazedian MH, Mehrabani D, Gholami K. Leishmania major infection in a patient with visceral leishmaniasis: treatment with Amphotericin B. Parasitol Res. 2007;101(5):1431-4. doi:10.1007/s00436-007-0649-x. PMID: 17659388. [Lien](https://pubmed.ncbi.nlm.nih.gov/17659388/)
-90. Rodriguez-Bonfante C, Bonfante-Garrido R, Grimaldi G Jr, Momen H, Cupolillo E. Genotypically distinct Leishmania colombiensis isolates from Venezuela cause both cutaneous and visceral leishmaniasis in humans. Infect Genet Evol. 2003;3(2):119-24. doi:10.1016/s1567-1348(03)00012-1. PMID: 12809806. [Lien](https://pubmed.ncbi.nlm.nih.gov/12809806/)
-91. Akhoundi M, Kuhls K, Cannet A, Votýpka J, Marty P, Delaunay P, et al. A Historical Overview of the Classification, Evolution, and Dispersion of Leishmania Parasites and Sandflies. PLoS Negl Trop Dis. 2016;10(3):e0004349. doi:10.1371/journal.pntd.0004349. PMID: 26937644. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777430/)
-92. Rajagopala S, Dutta U, Chandra KS, Bhatia P, Varma N, Kochhar R. Visceral leishmaniasis associated hemophagocytic lymphohistiocytosis--case report and systematic review. J Infect. 2008;56(5):381-8. doi:10.1016/j.jinf.2008.02.013. PMID: 18405976. [Lien](https://pubmed.ncbi.nlm.nih.gov/18405976/)
-93. González-Beato MJ, Moyano B, Sánchez C, González-Beato MT, Pérez-Molina JA, Miralles P, et al. Kaposi's sarcoma-like lesions and other nodules as cutaneous involvement in AIDS-related visceral leishmaniasis. Br J Dermatol. 2000;143(6):1316-8. doi:10.1046/j.1365-2133.2000.03909.x. PMID: 11122042. [Lien](https://pubmed.ncbi.nlm.nih.gov/11122042/)
-94. Bosch RJ, Rodrigo AB, Sánchez P, de Gálvez MV, Herrera E. Presence of Leishmania organisms in specific and non-specific skin lesions in HIV-infected individuals with visceral leishmaniasis. Int J Dermatol. 2002;41(10):670-5. doi:10.1046/j.1365-4362.2002.01610.x. PMID: 12390190. [Lien](https://pubmed.ncbi.nlm.nih.gov/12390190/)
-95. Centre national de référence des leishmanioses. Diagnostic biologique (prélèvements et envoi) et Conseil thérapeutique (formulaire « leishmaniose viscérale ») [consultés le 28 décembre 2026]. [Diagnostic](https://cnr-leish.edu.umontpellier.fr/diagnostic-biologique/) ; [Conseil](https://cnr-leish.edu.umontpellier.fr/conseil-therapeutique/)
-96. Ramos JM, León R, Merino E, Montero M, Aljibe A, Blanes M, et al. Is Visceral Leishmaniasis Different in Immunocompromised Patients Without Human Immunodeficiency Virus? A Comparative, Multicenter Retrospective Cohort Analysis. Am J Trop Med Hyg. 2017;97(4):1127-1133. doi:10.4269/ajtmh.16-0940. PMID: 29016284. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5637592/)
-97. Organisation mondiale de la santé. WHO guideline for the treatment of visceral leishmaniasis in HIV co-infected patients in East Africa and South-East Asia. Genève : OMS ; 2022. PMID: 35763584 [consulté le 28 décembre 2026]. [Lien](https://www.who.int/publications/i/item/9789240048294)
-98. Minodier P, Robert S, Noël G, Blanc P, Retornaz K, Garnier JM. [First-line liposomal amphotericin B for pediatric visceral leishmaniasis in southern France]. Arch Pediatr. 2005;12(7):1102-8. doi:10.1016/j.arcped.2005.01.009. PMID: 15964525. [Lien](https://pubmed.ncbi.nlm.nih.gov/15964525/)
-99. Solomon M, Schwartz E, Pavlotsky F, Sakka N, Barzilai A, Greenberger S. Leishmania tropica in children: a retrospective study. J Am Acad Dermatol. 2014;71(2):271-7. doi:10.1016/j.jaad.2013.12.047. PMID: 24775403. [Lien](https://pubmed.ncbi.nlm.nih.gov/24775403/)
-100. Rubiano LC, Miranda MC, Muvdi Arenas S, Montero LM, Rodríguez-Barraquer I, Garcerant D, et al. Noninferiority of miltefosine versus meglumine antimoniate for cutaneous leishmaniasis in children. J Infect Dis. 2012;205(4):684-92. doi:10.1093/infdis/jir816. PMID: 22238470. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266136/)
-101. Heleine M, Elenga N, Njuieyon F, Martin E, Piat C, Pansart C, et al. Using pentamidine to treat cutaneous leishmaniasis in children: a 10-year study in French Guiana. Clin Exp Dermatol. 2023;48(8):913-915. doi:10.1093/ced/llad146. PMID: 37075241. [Lien](https://pubmed.ncbi.nlm.nih.gov/37075241/)
-102. Morgan DJ, Guimaraes LH, Machado PR, D'Oliveira A Jr, Almeida RP, Lago EL, et al. Cutaneous leishmaniasis during pregnancy: exuberant lesions and potential fetal complications. Clin Infect Dis. 2007;45(4):478-82. doi:10.1086/520017. PMID: 17638198. [Lien](https://pubmed.ncbi.nlm.nih.gov/17638198/)
-103. Bitton Y, Diav-Citrin O. Cutaneous Leishmaniasis: Case Series on Pregnancy Outcome. Open Forum Infect Dis. 2020;7(11):ofaa479. doi:10.1093/ofid/ofaa479. PMID: 33209957. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652095/)
-104. MesVaccins. Les recommandations sanitaires aux voyageurs en 2026 : partie II (synthèse des recommandations du HCSP sur la protection personnelle antivectorielle) [consulté le 22 décembre 2026]. [Lien](https://www.mesvaccins.net/web/news/24335-les-recommandations-sanitaires-aux-voyageurs-en-2026-partie-ii)
-105. Courtenay O, Bazmani A, Parvizi P, Ready PD, Cameron MM. Insecticide-impregnated dog collars reduce infantile clinical visceral leishmaniasis under operational conditions in NW Iran: A community-wide cluster randomised trial. PLoS Negl Trop Dis. 2019;13(3):e0007193. doi:10.1371/journal.pntd.0007193. PMID: 30830929. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417739/)
-106. Santé publique France. Liste des maladies à signalement obligatoire [consulté le 22 décembre 2026]. [Lien](https://www.santepubliquefrance.fr/liste-des-maladies-a-signalement-obligatoire)
+81. Sacks DL, Kenney RT, Kreutzer RD, Jaffe CL, Gupta AK, Sharma MC, et al. Indian kala-azar caused by Leishmania tropica. Lancet. 1995;345(8955):959-61. doi:10.1016/s0140-6736(95)90703-3. PMID: 7715298. [Lien](https://pubmed.ncbi.nlm.nih.gov/7715298/)
+82. Mebrahtu Y, Lawyer P, Githure J, Were JB, Muigai R, Hendricks L, et al. Visceral leishmaniasis unresponsive to pentostam caused by Leishmania tropica in Kenya. Am J Trop Med Hyg. 1989;41(3):289-94. doi:10.4269/ajtmh.1989.41.289. PMID: 2552850. [Lien](https://pubmed.ncbi.nlm.nih.gov/2552850/)
+83. Özbilgin A, Tunalı V, Çavuş İ, Tetik AV, Dinç M, Yalçın T, et al. Visceral Leishmaniasis Caused by Leishmania Tropica. Acta Parasitol. 2023;68(3):699-704. doi:10.1007/s11686-023-00695-w. PMID: 37351773. [Lien](https://pubmed.ncbi.nlm.nih.gov/37351773/)
+84. Magill AJ, Grögl M, Gasser RA Jr, Sun W, Oster CN. Visceral infection caused by Leishmania tropica in veterans of Operation Desert Storm. N Engl J Med. 1993;328(19):1383-7. doi:10.1056/NEJM199305133281904. PMID: 8292114. [Lien](https://pubmed.ncbi.nlm.nih.gov/8292114/)
+85. Srivarasat S, Brownell N, Siriyasatien P, Noppakun N, Asawanonda P, Rattanakorn K, et al. Case Report: Autochthonous Disseminated Cutaneous, Mucocutaneous, and Visceral Leishmaniasis Caused by Leishmania martiniquensis in a Patient with HIV/AIDS from Northern Thailand and Literature Review. Am J Trop Med Hyg. 2022;107(6):1196-1202. doi:10.4269/ajtmh.22-0108. PMID: 36375453. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9768252/)
+86. Liautaud B, Vignier N, Miossec C, Plumelle Y, Kone M, Delta D, et al. First case of visceral leishmaniasis caused by Leishmania martiniquensis. Am J Trop Med Hyg. 2015;92(2):317-9. doi:10.4269/ajtmh.14-0205. PMID: 25404076. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4347334/)
+87. Polley SD, Watson J, Chiodini PL, Lockwood DNJ. Visceral Leishmaniasis in Traveler to Guyana Caused by Leishmania siamensis, London, UK. Emerg Infect Dis. 2018;24(1):155-156. doi:10.3201/eid2401.161428. PMID: 29260661. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5749450/)
+88. Barral A, Pedral-Sampaio D, Grimaldi Júnior G, Momen H, McMahon-Pratt D, Ribeiro de Jesus A, et al. Leishmaniasis in Bahia, Brazil: evidence that Leishmania amazonensis produces a wide spectrum of clinical disease. Am J Trop Med Hyg. 1991;44(5):536-46. doi:10.4269/ajtmh.1991.44.536. PMID: 2063957. [Lien](https://pubmed.ncbi.nlm.nih.gov/2063957/)
+89. Aleixo JA, Nascimento ET, Monteiro GR, Fernandes MZ, Ramos AM, Wilson ME, et al. Atypical American visceral leishmaniasis caused by disseminated Leishmania amazonensis infection presenting with hepatitis and adenopathy. Trans R Soc Trop Med Hyg. 2006;100(1):79-82. doi:10.1016/j.trstmh.2005.06.025. PMID: 16198385. [Lien](https://pubmed.ncbi.nlm.nih.gov/16198385/)
+90. Porto VBG, Carvalho LB, Buzo BF, Litvoc MN, Santos ACS, Rocci RA, et al. Visceral leishmaniasis caused by Leishmania (Leishmania) amazonensis associated with Hodgkin's lymphoma. Rev Inst Med Trop Sao Paulo. 2022;64:e51. doi:10.1590/S1678-9946202264051. PMID: 36074446. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9448255/)
+91. Ramos-Santos C, Hernandez-Montes O, Sanchez-Tejeda G, Monroy-Ostria A. Visceral leishmaniosis caused by Leishmania (L.) mexicana in a Mexican patient with human immunodeficiency virus infection. Mem Inst Oswaldo Cruz. 2000;95(5):733-7. doi:10.1590/s0074-02762000000500022. PMID: 10998226. [Lien](https://pubmed.ncbi.nlm.nih.gov/10998226/)
+92. Mitchell KL, Smithhart MC, Covington BR, Byrd TM, Sullivan SJ, Dixon MK. Visceral leishmaniasis (kala-azar) caused by L. mexicana in a patient with AIDS. Proc (Bayl Univ Med Cent). 2023;36(1):70-72. doi:10.1080/08998280.2022.2134695. PMID: 36578599. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9762839/)
+93. Mestra L, Lopez L, Robledo SM, Muskus CE, Nicholls RS, Vélez ID. Transfusion-transmitted visceral leishmaniasis caused by Leishmania (Leishmania) mexicana in an immunocompromised patient: a case report. Transfusion. 2011;51(9):1919-23. doi:10.1111/j.1537-2995.2011.03092.x. PMID: 21392021. [Lien](https://pubmed.ncbi.nlm.nih.gov/21392021/)
+94. Hernández D, Rodríguez N, Martínez C, García L, Convit J. Leishmania braziliensis causing visceral leishmaniasis in a patient with human immunodeficiency virus infection, identified with the aid of the polymerase chain reaction. Trans R Soc Trop Med Hyg. 1993;87(6):627-8. doi:10.1016/0035-9203(93)90264-q. PMID: 8296358. [Lien](https://pubmed.ncbi.nlm.nih.gov/8296358/)
+95. Silva ES, Pacheco RS, Gontijo CM, Carvalho IR, Brazil RP. Visceral leishmaniasis caused by Leishmania (Viannia) braziliensis in a patient infected with human immunodeficiency virus. Rev Inst Med Trop Sao Paulo. 2002;44(3):145-9. doi:10.1590/s0036-46652002000300006. PMID: 12163907. [Lien](https://pubmed.ncbi.nlm.nih.gov/12163907/)
+96. Gontijo CM, Pacheco RS, Orefice F, Lasmar E, Silva ES, Melo MN. Concurrent cutaneous, visceral and ocular leishmaniasis caused by Leishmania (Viannia) braziliensis in a kidney transplant patient. Mem Inst Oswaldo Cruz. 2002;97(5):751-3. doi:10.1590/s0074-02762002000500029. PMID: 12219147. [Lien](https://pubmed.ncbi.nlm.nih.gov/12219147/)
+97. Karamian M, Motazedian MH, Mehrabani D, Gholami K. Leishmania major infection in a patient with visceral leishmaniasis: treatment with Amphotericin B. Parasitol Res. 2007;101(5):1431-4. doi:10.1007/s00436-007-0649-x. PMID: 17659388. [Lien](https://pubmed.ncbi.nlm.nih.gov/17659388/)
+98. Shafiei R, Azimian A, Mohebali M, Badiei Z, Firouzeh N, Raeghi S. Are There Atypical Leishmania Species Responsible for the Kala-Azar Persistence in Northeast Iran? Acta Parasitol. 2025;70(2):77. doi:10.1007/s11686-025-01015-0. PMID: 40140175. [Lien](https://pubmed.ncbi.nlm.nih.gov/40140175/)
+99. Zait H, Kernif T, Khardine FA, Sekkai A, Boutellis A, Hachid A, et al. Genetic Profiling of Leishmania Species Causing Human Visceral Leishmaniasis in Algeria. Acta Parasitol. 2026;71(4):186. doi:10.1007/s11686-026-01355-5. PMID: 42565895. [Lien](https://pubmed.ncbi.nlm.nih.gov/42565895/)
+100. Mebrahtu YB, Lawyer PG, Hendricks LD, Muigai R, Oster CN, Perkins PV, et al. Concurrent infection with Leishmania donovani and Leishmania major in a Kenyan patient: clinical description and parasite characterization. Am J Trop Med Hyg. 1991;45(3):290-6. doi:10.4269/ajtmh.1991.45.290. PMID: 1928563. [Lien](https://pubmed.ncbi.nlm.nih.gov/1928563/)
+101. Posch C, Walochnik J, Gschnait A, Feichtinger H, Rappersberger K. [Kala azar - Lethal course of visceral leishmaniasis. Synchronous infection with Leishmania donovani/infantum complex and Leishmania major in a patient after Mediterranean vacation]. Hautarzt. 2012;63(12):947-51. doi:10.1007/s00105-012-2446-4. PMID: 23064668. [Lien](https://pubmed.ncbi.nlm.nih.gov/23064668/)
+102. Ibrahim ME, Smyth AJ, Ali MH, Barker DC, Kharazmi A. The polymerase chain reaction can reveal the occurrence of naturally mixed infections with Leishmania parasites. Acta Trop. 1994;57(4):327-32. doi:10.1016/0001-706x(94)90078-7. PMID: 7810388. [Lien](https://pubmed.ncbi.nlm.nih.gov/7810388/)
+103. Rodriguez-Bonfante C, Bonfante-Garrido R, Grimaldi G Jr, Momen H, Cupolillo E. Genotypically distinct Leishmania colombiensis isolates from Venezuela cause both cutaneous and visceral leishmaniasis in humans. Infect Genet Evol. 2003;3(2):119-24. doi:10.1016/s1567-1348(03)00012-1. PMID: 12809806. [Lien](https://pubmed.ncbi.nlm.nih.gov/12809806/)
+104. Akhoundi M, Kuhls K, Cannet A, Votýpka J, Marty P, Delaunay P, et al. A Historical Overview of the Classification, Evolution, and Dispersion of Leishmania Parasites and Sandflies. PLoS Negl Trop Dis. 2016;10(3):e0004349. doi:10.1371/journal.pntd.0004349. PMID: 26937644. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777430/)
+105. Rajagopala S, Dutta U, Chandra KS, Bhatia P, Varma N, Kochhar R. Visceral leishmaniasis associated hemophagocytic lymphohistiocytosis--case report and systematic review. J Infect. 2008;56(5):381-8. doi:10.1016/j.jinf.2008.02.013. PMID: 18405976. [Lien](https://pubmed.ncbi.nlm.nih.gov/18405976/)
+106. González-Beato MJ, Moyano B, Sánchez C, González-Beato MT, Pérez-Molina JA, Miralles P, et al. Kaposi's sarcoma-like lesions and other nodules as cutaneous involvement in AIDS-related visceral leishmaniasis. Br J Dermatol. 2000;143(6):1316-8. doi:10.1046/j.1365-2133.2000.03909.x. PMID: 11122042. [Lien](https://pubmed.ncbi.nlm.nih.gov/11122042/)
+107. Bosch RJ, Rodrigo AB, Sánchez P, de Gálvez MV, Herrera E. Presence of Leishmania organisms in specific and non-specific skin lesions in HIV-infected individuals with visceral leishmaniasis. Int J Dermatol. 2002;41(10):670-5. doi:10.1046/j.1365-4362.2002.01610.x. PMID: 12390190. [Lien](https://pubmed.ncbi.nlm.nih.gov/12390190/)
+108. Centre national de référence des leishmanioses. Diagnostic biologique (prélèvements et envoi) et Conseil thérapeutique (formulaire « leishmaniose viscérale ») [consultés le 28 décembre 2026]. [Diagnostic](https://cnr-leish.edu.umontpellier.fr/diagnostic-biologique/) ; [Conseil](https://cnr-leish.edu.umontpellier.fr/conseil-therapeutique/)
+109. Ramos JM, León R, Merino E, Montero M, Aljibe A, Blanes M, et al. Is Visceral Leishmaniasis Different in Immunocompromised Patients Without Human Immunodeficiency Virus? A Comparative, Multicenter Retrospective Cohort Analysis. Am J Trop Med Hyg. 2017;97(4):1127-1133. doi:10.4269/ajtmh.16-0940. PMID: 29016284. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5637592/)
+110. Organisation mondiale de la santé. WHO guideline for the treatment of visceral leishmaniasis in HIV co-infected patients in East Africa and South-East Asia. Genève : OMS ; 2022. PMID: 35763584 [consulté le 28 décembre 2026]. [Lien](https://www.who.int/publications/i/item/9789240048294)
+111. Minodier P, Robert S, Noël G, Blanc P, Retornaz K, Garnier JM. [First-line liposomal amphotericin B for pediatric visceral leishmaniasis in southern France]. Arch Pediatr. 2005;12(7):1102-8. doi:10.1016/j.arcped.2005.01.009. PMID: 15964525. [Lien](https://pubmed.ncbi.nlm.nih.gov/15964525/)
+112. Solomon M, Schwartz E, Pavlotsky F, Sakka N, Barzilai A, Greenberger S. Leishmania tropica in children: a retrospective study. J Am Acad Dermatol. 2014;71(2):271-7. doi:10.1016/j.jaad.2013.12.047. PMID: 24775403. [Lien](https://pubmed.ncbi.nlm.nih.gov/24775403/)
+113. Rubiano LC, Miranda MC, Muvdi Arenas S, Montero LM, Rodríguez-Barraquer I, Garcerant D, et al. Noninferiority of miltefosine versus meglumine antimoniate for cutaneous leishmaniasis in children. J Infect Dis. 2012;205(4):684-92. doi:10.1093/infdis/jir816. PMID: 22238470. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266136/)
+114. Heleine M, Elenga N, Njuieyon F, Martin E, Piat C, Pansart C, et al. Using pentamidine to treat cutaneous leishmaniasis in children: a 10-year study in French Guiana. Clin Exp Dermatol. 2023;48(8):913-915. doi:10.1093/ced/llad146. PMID: 37075241. [Lien](https://pubmed.ncbi.nlm.nih.gov/37075241/)
+115. Morgan DJ, Guimaraes LH, Machado PR, D'Oliveira A Jr, Almeida RP, Lago EL, et al. Cutaneous leishmaniasis during pregnancy: exuberant lesions and potential fetal complications. Clin Infect Dis. 2007;45(4):478-82. doi:10.1086/520017. PMID: 17638198. [Lien](https://pubmed.ncbi.nlm.nih.gov/17638198/)
+116. Bitton Y, Diav-Citrin O. Cutaneous Leishmaniasis: Case Series on Pregnancy Outcome. Open Forum Infect Dis. 2020;7(11):ofaa479. doi:10.1093/ofid/ofaa479. PMID: 33209957. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652095/)
+117. MesVaccins. Les recommandations sanitaires aux voyageurs en 2026 : partie II (synthèse des recommandations du HCSP sur la protection personnelle antivectorielle) [consulté le 22 décembre 2026]. [Lien](https://www.mesvaccins.net/web/news/24335-les-recommandations-sanitaires-aux-voyageurs-en-2026-partie-ii)
+118. Courtenay O, Bazmani A, Parvizi P, Ready PD, Cameron MM. Insecticide-impregnated dog collars reduce infantile clinical visceral leishmaniasis under operational conditions in NW Iran: A community-wide cluster randomised trial. PLoS Negl Trop Dis. 2019;13(3):e0007193. doi:10.1371/journal.pntd.0007193. PMID: 30830929. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417739/)
+119. Santé publique France. Liste des maladies à signalement obligatoire [consulté le 22 décembre 2026]. [Lien](https://www.santepubliquefrance.fr/liste-des-maladies-a-signalement-obligatoire)
