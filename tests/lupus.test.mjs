@@ -230,7 +230,7 @@ test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
   const vus = [];
   const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
   await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
-  assert.equal(vus.length, 3); // choix, urgences, réécriture
+  assert.equal(vus.length, 4); // choix, urgences, réécriture, fiches à ouvrir
   for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
 });
 
@@ -626,6 +626,41 @@ test('choix : le modèle voit l’endroit du passage qui parle de la question, p
   assert.match(vus[1].split('\n').find((x) => x.includes('> Chez la femme]')), /contraception efficace/);
   assert.ok(vus.every((m) => m.split('\n').every((x) => x.split(' ').length < 110)));
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question: 'isotrétinoïne contraception' })).voie, 'fiche');
+});
+
+test('patient décrit : le modèle nomme des maladies, le site ouvre ses fiches', async () => {
+  // Question de Thomas, 28/12/2026 : Lupus répondait « Je n'ai pas de fiche de situation clinique pour ce cas ».
+  const question = 'alopécie femme 61 ans avec bordure frontale';
+  const avec = (pistes, grave = 0) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'recul de la lisière frontale', partie: '' };
+    if (c.system.startsWith('Un professionnel')) {
+      const numero = (titre) => Number(c.messages[0].content.match(new RegExp(`(\\d+)\\. ${titre}`))?.[1] ?? 0);
+      return { pistes: pistes.map(([nom, titre]) => ({ nom, fiche: titre ? numero(titre) : 0 })), grave };
+    }
+    return { genre: 'cas', choix: [0, 0, 0], sur: true };
+  }) });
+  const r = await avec([['alopécie frontale fibrosante', 'Alopécie frontale fibrosante'], ['alopécie de traction', 'Alopécie de traction'], ['pseudopelade de Brocq', '']]).repond({ question });
+  assert.equal(r.voie, 'pistes');
+  assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['alopecie-frontale-fibrosante', 'alopecie-traction']);
+  assert.ok(r.pistes.fiches.every((p) => p.h2 === 'Clinique' && !p.precis && !p.grave));
+  assert.deepEqual(r.pistes.sansFiche, ['pseudopelade de Brocq']); // dit, pas caché
+  assert.match(r.montre, /^Fiches à comparer : Alopécie frontale fibrosante/);
+  // Le nom précis reste écrit quand la fiche est plus large ; la maladie à ne pas manquer est signalée.
+  const l = await avec([['syndrome de Lyell', 'Toxidermies'], ['nécrolyse épidermique toxique', 'Toxidermies']], 2).repond({ question: 'plaques rouges du tronc chez une femme de 40 ans depuis 3 jours' });
+  assert.deepEqual(l.pistes.fiches.map((p) => [p.fiche, p.precis, p.grave]), [['toxidermies', 'syndrome de Lyell', true]]);
+  // Rien d'utile, un numéro inventé ou une panne : le contexte à copier, comme avant.
+  assert.equal((await avec([]).repond({ question })).voie, 'contexte');
+  assert.equal((await new Lupus(donnees, { essai: true }).repond({ question })).voie, 'contexte');
+});
+
+test('urgences : un nom de maladie ou de médicament n’alerte pas parce qu’il contient un signe', () => {
+  // Thomas, 28/12/2026 : « Graham-Little-Piccardi-Lassueur » était lu « sueur », avec appel au SAMU.
+  const l = new Lupus(donnees, { essai: true });
+  const noms = ['Graham-Little-Piccardi-Lassueur', ...l.reperage.maladies.keys(), ...donnees.doses.map((d) => d.molecule)];
+  const alertes = [...new Set(noms.filter((n) => lireUrgence(n)))];
+  assert.deepEqual(alertes.filter((n) => !/^(anaphylaxie|erythrodermie|exanthemes et erythrodermies)$/.test(n)), []);
+  assert.ok(lireUrgence('sueurs froides'));
 });
 
 test('nettoyage : « Dose MTX » n’est pas un nom, « Lucie MARTIN » en est un', () => {

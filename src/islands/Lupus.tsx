@@ -17,7 +17,7 @@ type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; do
 type Ecartee = { n: string; s: string[]; f?: string[]; douce?: boolean };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
 type Reponse = {
-  voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'situation' | 'contexte' | 'rien';
+  voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'pistes' | 'situation' | 'contexte' | 'rien';
   patient?: string; titre?: string; montre?: string;
   rappel?: Ecartee | null;
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
@@ -31,6 +31,8 @@ type Reponse = {
   passages?: Passage[];
   incertain?: boolean;
   situation?: { nom: string; passage: Passage | null };
+  /** Un patient décrit : les fiches des maladies nommées par le modèle, et les noms qui n'ont pas de fiche. */
+  pistes?: { fiches: (Passage & { grave: boolean; precis: string })[]; sansFiche: string[] };
   contexte?: Contexte;
   sansFiche?: string | null;
   horsTableau?: { ecrit: string; molecule: string } | null;
@@ -252,7 +254,8 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
   }
 
   const montreContexte = r.voie === 'contexte' || contexte;
-  const unPatient = r.contexte?.diag || r.voie === 'situation';
+  const unPatient = r.contexte?.diag || r.voie === 'situation' || r.voie === 'pistes';
+  const pistes = r.pistes?.fiches ?? [];
   return (
     <>
       {entete}
@@ -277,6 +280,16 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
           {r.situation.passage && <><TexteDeFiche p={r.situation.passage} /><Sources titre="À ouvrir" sources={[source(r.situation.passage)]} /></>}
         </>
       )}
+      {r.voie === 'pistes' && pistes[0] && (
+        <>
+          <p>À comparer avec ton patient. Ce sont des fiches à lire, pas un diagnostic.</p>
+          <h3>{pistes[0].nom}{pistes[0].precis && ` (${minuscule(pistes[0].precis)})`}</h3>
+          {pistes[0].grave && <p><strong>À ne pas manquer.</strong></p>}
+          <TexteDeFiche p={pistes[0]} />
+        </>
+      )}
+      {pistes.length > 0 && <Sources titre={r.voie === 'situation' ? 'Maladies à comparer' : 'Fiches à ouvrir'} sources={pistes.map((p) => ({ ...source(p), titre: `${p.nom}${p.precis && ` (${minuscule(p.precis)})`}${p.grave ? ' : à ne pas manquer' : ''}` }))} />}
+      {!!r.pistes?.sansFiche.length && <p className="aod-lupus-gris">Aussi proposé, sans fiche dans Atlas : {liste(r.pistes.sansFiche.map(minuscule))}.</p>}
       {r.voie === 'rien' && !r.horsTableau && <p>Je n’ai rien trouvé dans Atlas. Reformule, ou je prépare ta question pour un grand modèle.</p>}
       {r.voie === 'contexte' && !r.sansFiche && <p>Je n’ai pas de fiche de situation clinique pour ce cas.</p>}
 
@@ -286,8 +299,8 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
 
       {montreContexte ? <PourUnGrandModele r={r} onRetirer={onRetirer} /> : (
         <div className="aod-lupus-actions">
-          <Bouton variante={r.voie === 'situation' || r.voie === 'rien' ? 'secondaire' : 'discret'} onClick={() => setContexte(true)}>
-            {r.voie === 'situation' || r.voie === 'rien' ? 'Préparer un contexte pour un grand modèle' : 'Ce n’est pas ça'}
+          <Bouton variante={['situation', 'pistes', 'rien'].includes(r.voie) ? 'secondaire' : 'discret'} onClick={() => setContexte(true)}>
+            {['situation', 'pistes', 'rien'].includes(r.voie) ? 'Préparer un contexte pour un grand modèle' : 'Ce n’est pas ça'}
           </Bouton>
         </div>
       )}

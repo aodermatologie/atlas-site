@@ -8,7 +8,7 @@ import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
 import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
-import { choisit, configModele, reecrit, relieAuFil, relitUrgence } from './modele.mjs';
+import { choisit, proposePistes, configModele, reecrit, relieAuFil, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, mots, MotsCles, NB_CANDIDATS } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
@@ -356,6 +356,9 @@ export class Lupus {
     const { score, liste } = this.extraits(a, this.motsCles.scores(requete), sens);
     const montres = this.#montres(liste);
     const choix = modele ? this.#choisit(dehors, montres, requete) : null;
+    // Demandées d'avance pour un patient décrit sans diagnostic, pour ne pas faire attendre.
+    const decrit = (a.cas || a.lesion) && !a.maladies.fiches.length && !a.inconnue && !estQuestion(a.t);
+    const pistes = modele && decrit ? this.#demandePistes(dehors) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
@@ -384,7 +387,47 @@ export class Lupus {
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
     if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return { ...grave(doute, 'modele'), traces };
+    // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
+    const patientDecrit = decrit || (choisi?.genre === 'cas' && !a.inconnue);
+    if (patientDecrit && ['contexte', 'situation', 'rien'].includes(finale.voie)) {
+      const nommees = pistes ? await pistes : modele ? await this.#demandePistes(dehors) : null;
+      const p = nommees && this.#pistes(nommees);
+      if (p?.fiches.length) finale = { ...finale, voie: finale.voie === 'situation' ? 'situation' : 'pistes', pistes: p };
+    }
     return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
+  }
+
+  /** Pour un patient décrit : le modèle nomme des maladies et donne le numéro de leur fiche. */
+  #demandePistes(dehors) {
+    this.maladies ??= Object.keys(this.fiches).filter((f) => !this.fiches[f].traitement).sort();
+    return proposePistes(this.modele, dehors, this.maladies.map((f) => this.fiches[f].nom), this.options).catch(() => null);
+  }
+
+  /**
+   * Les fiches à ouvrir, là où elles décrivent la maladie. Une maladie sans fiche est dite, pas cachée : elle peut être la bonne.
+   * Sans modèle, pas de pistes : par mots-clés seuls, la bonne fiche n'est dans les trois premières que 4 fois sur 19.
+   */
+  #pistes({ pistes, grave }) {
+    const fiches = [];
+    const sansFiche = [];
+    pistes.forEach(({ nom, fiche }, i) => {
+      const f = this.maladies[fiche];
+      if (!f) { sansFiche.push(nom); return; }
+      const deja = fiches.find((x) => x.fiche === f);
+      if (deja) { deja.grave ||= i === grave; return; }
+      // « Toxidermies (syndrome de Lyell) » : le nom précis, si le titre de la fiche ne le dit pas.
+      const titre = jetons(this.fiches[f].nom);
+      const precis = nom && !jetons(nom).split(' ').every((m) => titre.includes(m.replace(/s$/, ''))) && !this.noms(nom).maladies.some((x) => titre.includes(jetons(x))) ? nom : '';
+      fiches.push({ ...this.#tableau(f), precis, grave: i === grave });
+    });
+    return { fiches, sansFiche };
+  }
+
+  /** Le tableau clinique d'une maladie, pour le comparer au patient ; à défaut, le résumé de la fiche. */
+  #tableau(f) {
+    const chapeaux = this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === f && !d.h3);
+    const d = [/^clinique$/, /^clinique|^presentation|^reconnaitre/, /^diagnostic(?! diff)/].map((r) => chapeaux.find((x) => r.test(nu(x.h2)))).find(Boolean);
+    return d ? this.passage(d) : this.passageDe(f, "L'essentiel");
   }
 
   /** De quoi parle la discussion, en quelques mots. */
@@ -398,6 +441,7 @@ export class Lupus {
   #montre(f) {
     if (f.voie === 'dose' && f.dose.lignes.length) return `Dose : ${f.dose.lignes[0].molecule}, ${f.dose.lignes[0].maladie}`;
     if (f.voie === 'fiche' && !f.incertain) return `Fiche ${f.passages[0].nom} > ${f.passages[0].h2}${f.passages[0].h3 ? ` > ${f.passages[0].h3}` : ''}`;
+    if (f.voie === 'pistes') return `Fiches à comparer : ${f.pistes.fiches.map((p) => p.nom).join(', ')}`;
     return f.voie === 'situation' ? `Situation : ${f.situation.nom}` : '';
   }
 
