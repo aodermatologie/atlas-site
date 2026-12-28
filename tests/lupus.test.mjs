@@ -654,6 +654,30 @@ test('patient décrit : le modèle nomme des maladies, le site ouvre ses fiches'
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question })).voie, 'contexte');
 });
 
+test('lésions décrites sans nom, « quel traitement ? » : les maladies possibles d’abord, ouvertes au traitement', async () => {
+  // Essai de Thomas, 28/12/2026 : Lupus ouvrait le traitement du pityriasis rosé, en disant ne pas être sûr.
+  const avec = (sur, pistes = ['Dermatite atopique', 'Gale']) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    const m = c.messages[0].content;
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'plaques prurigineuses des plis du coude chez le nourrisson, traitement', partie: 'traitement' };
+    if (c.system.includes('Voici des extraits')) return { fiches: [Number(m.match(/(\d+)\. \[Dermatite atopique\]/)[1])], grave: 0 };
+    if (c.system.startsWith('Un professionnel')) { if (!pistes) throw new Error('panne'); return { pistes: pistes.map((nom) => ({ nom, fiche: Number(m.match(new RegExp(`(\\d+)\\. ${nom}\\n`))[1]) })), grave: 0 }; }
+    return { genre: 'question', choix: [1, 2, 3], sur };
+  }) });
+  for (const question of ['plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?', 'plaques qui grattent aux plis des coudes chez un bébé, que faire']) {
+    const r = await avec(false).repond({ question });
+    assert.equal(r.voie, 'pistes');
+    assert.equal(r.pistes.soin, true);
+    assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['dermatite-atopique', 'gale']);
+    assert.ok(r.pistes.fiches.every((p) => /^Traitement/.test(p.h2)));
+  }
+  const question = 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?';
+  // Sûr de lui, ou modèle en panne : comme avant. Une maladie nommée n'est pas concernée.
+  assert.equal((await avec(true).repond({ question })).voie, 'fiche');
+  assert.equal((await avec(false, null).repond({ question })).voie, 'fiche');
+  assert.equal((await avec(false).repond({ question: 'plaques de psoriasis des coudes, quel traitement ?' })).voie, 'fiche');
+});
+
 test('patient décrit : les fiches s’affichent aussi sous une alerte des règles', async () => {
   const vus = [];
   const l = (panne) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {

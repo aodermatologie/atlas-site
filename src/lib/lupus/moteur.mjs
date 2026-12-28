@@ -29,6 +29,9 @@ const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decol
 /** Le nom médical des signes écrits autrement (« 39 », « cloques ») : les fiches, elles, écrivent « fièvre », « bulles ». */
 const enClair = (a) => a.signes.filter((x) => SIGNES[x.id].cherche !== false && !a.t.includes(nu(x.nom))).map((x) => x.nom).join(' ');
 
+/** « Quel traitement ? », « que faire ? » : on demande comment soigner. */
+const SOIGNER = /\btrait|therapeut|conduite|\bcat\b|(?:que|quoi) faire|prescri|soign|soulag|quelle creme|quel(?:le)? (?:pommade|local)/;
+const SECTION_SOIN = /^traitement|^prise en charge|^conduite|^strategie|therapeut/;
 const POLITESSE = /\b(?:(?:est-ce que )?(?:je|on) peu(?:x|t)|puis-je|peut-on|prescri\w*|donner|mettre|un patient|une patiente|le patient|la patiente)\b/g; // « puis-je prescrire » ramènerait les passages d'ordonnance
 const DEBUT = 45; // mots montrés au modèle pour chaque passage
 const FENETRE = 30; // et autour de ce qu'on cherche, si c'est plus loin
@@ -362,15 +365,19 @@ export class Lupus {
     const montres = this.#montres(liste);
     const choix = modele ? this.#choisit(dehors, montres) : null;
     // Demandées d'avance pour un patient décrit sans diagnostic, pour ne pas faire attendre.
-    const decrit = (a.cas || a.lesion) && !a.maladies.fiches.length && !a.inconnue && !estQuestion(a.t);
-    const pistes = modele && decrit ? this.#demandePistes(dehors) : null;
+    const sansNom = !a.maladies.fiches.length && !a.inconnue;
+    const decrit = (a.cas || a.lesion) && sansNom && !estQuestion(a.t);
+    // « Plaques aux plis des coudes chez un bébé, quel traitement ? » : des lésions, aucune maladie nommée. Il faut d'abord savoir de quoi on parle.
+    // La recherche seule ouvrait le traitement d'une autre maladie (pityriasis rosé, essai de Thomas du 28/12/2026).
+    const aSoigner = a.lesion && sansNom && !a.molecules.length && !a.autre && SOIGNER.test(a.t);
+    const pistes = modele && (decrit || aSoigner) ? this.#demandePistes(dehors) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     // Un patient décrit : l'alerte du modèle passe avant tout. Une question (« aciclovir IV, femme enceinte, zona ») garde sa réponse, avec l'alerte au-dessus.
     const doute = lecture.r && !sansSigne ? nommee(lecture.r) : null;
     // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
-    const patientDecrit = decrit || (choisi?.genre === 'cas' && !a.inconnue);
+    const patientDecrit = decrit || aSoigner || (choisi?.genre === 'cas' && !a.inconnue);
     const aComparer = async () => {
       if (!modele || !patientDecrit) return null;
       const nommees = await (pistes ?? this.#demandePistes(dehors));
@@ -402,7 +409,12 @@ export class Lupus {
       };
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
-    if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return alerte();
+    // Le modèle hésite sur des lésions sans nom : plutôt les fiches des maladies possibles, ouvertes au traitement, qu'un passage pris au hasard.
+    if (aSoigner && (finale.incertain || ['contexte', 'rien'].includes(finale.voie)) && !(doute && finale.voie !== 'fiche')) {
+      const p = await aComparer();
+      if (p) finale = { voie: 'pistes', pistes: { ...p, soin: true, fiches: p.fiches.map((x) => ({ ...x, ...this.#soin(x.fiche) })) } };
+    }
+    if (doute && !['fiche', 'dose', 'selon', 'pistes'].includes(finale.voie)) return alerte();
     if (['contexte', 'situation', 'rien'].includes(finale.voie)) {
       const p = await aComparer();
       if (p) finale = { ...finale, voie: finale.voie === 'situation' ? 'situation' : 'pistes', pistes: p };
@@ -518,6 +530,13 @@ export class Lupus {
     const chapeaux = this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === f && !d.h3);
     const d = [/^clinique$/, /^clinique|^presentation|^reconnaitre/, /^diagnostic(?! diff)/].map((r) => chapeaux.find((x) => r.test(nu(x.h2)))).find(Boolean);
     return d ? this.passage(d) : this.passageDe(f, "L'essentiel");
+  }
+
+  /** L'introduction du traitement dans la fiche ; rien si elle n'a pas cette partie. */
+  #soin(f) {
+    const de = this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === f && SECTION_SOIN.test(nu(d.h2)));
+    const d = de.find((x) => !x.h3) ?? de[0];
+    return d ? this.passage(d) : {};
   }
 
   /** De quoi parle la discussion, en quelques mots. */

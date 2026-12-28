@@ -32,7 +32,7 @@ type Reponse = {
   incertain?: boolean;
   situation?: { nom: string; passage: Passage | null };
   /** Un patient décrit : les fiches des maladies nommées par le modèle, et les noms qui n'ont pas de fiche. */
-  pistes?: { fiches: (Passage & { grave: boolean; precis: string })[]; sansFiche: string[] } | null;
+  pistes?: { fiches: (Passage & { grave: boolean; precis: string })[]; sansFiche: string[]; soin?: boolean } | null;
   contexte?: Contexte;
   sansFiche?: string | null;
   horsTableau?: { ecrit: string; molecule: string } | null;
@@ -286,9 +286,12 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
       )}
       {r.voie === 'pistes' && pistes[0] && (
         <>
-          <p>À comparer avec ton patient. Ce sont des fiches à lire, pas un diagnostic.</p>
+          <p>{r.pistes?.soin
+            ? 'Tu ne nommes pas de maladie : le traitement en dépend. Voici les fiches à comparer avec ton patient, ouvertes au traitement. Ce n’est pas un diagnostic.'
+            : 'À comparer avec ton patient. Ce sont des fiches à lire, pas un diagnostic.'}</p>
           <h3>{pistes[0].nom}{pistes[0].precis && ` (${minuscule(pistes[0].precis)})`}</h3>
           {pistes[0].grave && <p><strong>À ne pas manquer.</strong></p>}
+          {r.pistes?.soin && <p className="aod-lupus-gris">{section(pistes[0])}</p>}
           <TexteDeFiche p={pistes[0]} />
         </>
       )}
