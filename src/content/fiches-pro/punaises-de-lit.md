@@ -543,7 +543,7 @@ Les essais sont petits et presque tous américains. La réussite dépend surtout
 - **Vêtements d'occasion** : 60 °C, sèche-linge ou congélateur avant de les ranger.
 - **Transports en commun** : une contamination est possible, mais peu probable [12].
 
-Voyage tropical, fièvre ou lésion qui persiste plus d'un mois : ce n'est pas une punaise. Voir « Leishmanioses cutanées » et « Arboviroses : manifestations cutanées ».
+Voyage tropical, fièvre ou lésion qui persiste plus d'un mois : ce n'est pas une punaise. Voir « Leishmanioses » et « Arboviroses : manifestations cutanées ».
 
 ## Hôpital, EHPAD, école | Accueillir, isoler les effets, ne pas exclure
 

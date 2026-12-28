@@ -263,7 +263,7 @@ Les repères sans numéro viennent des fiches citées.
 | **Lymphogranulomatose vénérienne** | Aine, rapport à risque. **Lymphogranulomatose vénérienne** | PCR *Chlamydia* |
 | **Pasteurellose** | Douleur et rougeur **3 à 6 heures** après la morsure | Bactériologie |
 | **Orf** | Nodule pustuleux d'un doigt, mouton ou chèvre. **Orf (ecthyma contagieux)** | Clinique, PCR |
-| **Leishmaniose** | Ulcère croûteux de plusieurs mois, peu douloureux. **Leishmanioses cutanées** | PCR |
+| **Leishmaniose** | Ulcère croûteux de plusieurs mois, peu douloureux. **Leishmanioses** | PCR |
 | **Lymphome, métastase** | Ganglion dur, indolore, amaigrissement, sueurs | Biopsie-exérèse |
 
 ### Quatre combinaisons qui doivent faire demander la tularémie (avis de rédaction)

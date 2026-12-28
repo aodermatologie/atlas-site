@@ -335,7 +335,7 @@ Ne pas inciser ni exciser la lésion en attendant l'avis (avis rédactionnel).
 | **Tularémie** | Ulcère et gros ganglion, fièvre ; lièvre, tique, rongeur [57] | Sérologie, PCR ; déclaration obligatoire |
 | **Mycobactérie marine** | Aquarium, piscine ; nodule qui dure des mois | Culture à 30 °C ; « Mycobactérioses non tuberculeuses » |
 | **Sporotrichose** | Piqûre végétale, chat ; nodules en ligne pendant des mois | Culture ; « Sporotrichose » |
-| **Leishmaniose** | Séjour en zone d'endémie, ulcère indolore à bord surélevé, pendant des mois | Frottis, PCR ; « Leishmanioses cutanées » |
+| **Leishmaniose** | Séjour en zone d'endémie, ulcère indolore à bord surélevé, pendant des mois | Frottis, PCR ; « Leishmanioses » |
 | **Tuberculose d'inoculation** | Ulcère et ganglion chroniques | Culture ; « Tuberculoses cutanées » |
 | **Griffes du chat** | Papule discrète, puis gros ganglion | Sérologie, PCR ; « Griffes du chat (maladie des) » |
 | **Syphilis** | Chancre du doigt, induré, indolore | Sérologie ; « Syphilis » |

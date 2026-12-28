@@ -1,8 +1,8 @@
 ---
-titre: "Leishmanioses cutanées"
+titre: "Leishmanioses"
 famille: infections
 statut: brouillon
-chapo: "Infections de la peau par des protozoaires du genre Leishmania, transmis par la piqûre d'un phlébotome. Une papule devient en quelques semaines un nodule ou un ulcère croûteux, indolore, qui guérit souvent seul en laissant une cicatrice. L'espèce en cause, identifiée par PCR, décide du risque d'atteinte muqueuse et du traitement. En France, les cas viennent surtout de Guyane, du Maghreb et d'Afrique de l'Ouest ; quelques-uns sont contractés dans le Midi. Deux espèces, L. donovani et L. infantum, donnent aussi une forme viscérale, mortelle sans traitement."
+chapo: "Infections par des protozoaires du genre Leishmania, transmis par la piqûre d'un phlébotome. Sur la peau, une papule devient en quelques semaines un nodule ou un ulcère croûteux, indolore, qui guérit souvent seul en laissant une cicatrice. L'espèce en cause, identifiée par PCR, décide du risque d'atteinte muqueuse et du traitement. En France, les cas viennent surtout de Guyane, du Maghreb et d'Afrique de l'Ouest ; quelques-uns sont contractés dans le Midi. Deux espèces, L. donovani et L. infantum, donnent aussi une forme viscérale, mortelle sans traitement."
 essentiel: []
 sources:
   - titre: "Cutaneous leishmaniasis: 2026 guidelines for diagnosis and treatment"

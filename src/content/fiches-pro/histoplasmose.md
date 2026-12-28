@@ -210,7 +210,7 @@ Le diagnostic repose sur la mise en évidence du champignon ; l'interrogatoire (
 | Diagnostic | Éléments distinctifs |
 |---|---|
 | **Tuberculose** (disséminée, cutanée) | Premier diagnostic différentiel. Signes digestifs, hépatosplénomégalie, pancytopénie et transaminases élevées orientent vers l'histoplasmose. Les deux coexistent dans 9 à 38 % des cas en zone d'endémie [9] : rechercher systématiquement les mycobactéries. Voir la fiche « Tuberculoses cutanées » |
-| **Leishmaniose cutanée ou muqueuse** | Ulcération à bord infiltré, mêmes zones d'Amérique ; corps de Leishman au Giemsa, Grocott négatif [46], PCR *Leishmania*. Voir la fiche « Leishmanioses cutanées » |
+| **Leishmaniose cutanée ou muqueuse** | Ulcération à bord infiltré, mêmes zones d'Amérique ; corps de Leishman au Giemsa, Grocott négatif [46], PCR *Leishmania*. Voir la fiche « Leishmanioses » |
 | **Cryptococcose** | Papules ombiliquées semblables ; levures capsulées de 5 à 10 µm, de taille variable, bleu alcian positif (négatif dans l'histoplasmose) [46] ; antigène cryptococcique sanguin [1] |
 | **Talaromycose** | Séjour en Asie du Sud-Est, CD4 < 50/mm³ ; papules nécrotiques du visage, du tronc et des extrémités dans 44,5 à 83 % des cas [9] ; levures à cloison transversale [18] |
 | ***Molluscum contagiosum*** | Papules ombiliquées sans signe général. Lésions profuses chez un immunodéprimé fébrile : biopsier, car cryptococcose, histoplasmose et talaromycose y ressemblent [1]. Voir la fiche « Molluscum contagiosum » |

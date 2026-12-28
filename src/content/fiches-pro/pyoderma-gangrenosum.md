@@ -248,7 +248,7 @@ La biopsie sert à éliminer une autre cause. **Une histologie banale n'écarte 
 | Diagnostic | Ce qui le distingue | Examen qui tranche | Fiche |
 | --- | --- | --- | --- |
 | **Fasciite nécrosante** | Extension en quelques heures, anesthésie de la peau, crépitation, choc | Exploration chirurgicale, examen direct | Dermohypodermite bactérienne nécrosante et fasciite nécrosante |
-| **Autres infections** : ecthyma, mycobactéries, sporotrichose, leishmaniose, herpès chronique, syphilis | Voyage, immunodépression, trajet lymphatique, bord granuleux | Cultures et PCR sur biopsie profonde, sérologies | Mycobactérioses non tuberculeuses ; Tuberculoses cutanées ; Leishmanioses cutanées ; Sporotrichose ; Ecthyma gangrenosum |
+| **Autres infections** : ecthyma, mycobactéries, sporotrichose, leishmaniose, herpès chronique, syphilis | Voyage, immunodépression, trajet lymphatique, bord granuleux | Cultures et PCR sur biopsie profonde, sérologies | Mycobactérioses non tuberculeuses ; Tuberculoses cutanées ; Leishmanioses ; Sporotrichose ; Ecthyma gangrenosum |
 | **Ulcère veineux ou artériel** | Dermite ocre et œdème ; pouls absents, orteils froids | Index de pression systolique, écho-Doppler | Ulcères de jambe |
 | **Ulcère de Martorell, angiodermite nécrotique** | Hypertension ancienne, diabète, face latérale ou postérieure de jambe, bord noir en carte de géographie | Biopsie profonde en fuseau : artérioles épaissies | Angiodermite nécrotique |
 | **Calciphylaxie** | Dialyse, antivitamine K, plaques livédoïdes dures, escarre noire | Contexte, biopsie profonde si doute | Calciphylaxie |
