@@ -230,7 +230,7 @@ test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
   const vus = [];
   const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
   await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
-  assert.equal(vus.length, 4); // choix, urgences, réécriture, fiches à ouvrir
+  assert.equal(vus.length, 4); // choix, urgences, réécriture, fiches à ouvrir ; pas de relecture sans piste
   for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
 });
 
@@ -652,6 +652,49 @@ test('patient décrit : le modèle nomme des maladies, le site ouvre ses fiches'
   // Rien d'utile, un numéro inventé ou une panne : le contexte à copier, comme avant.
   assert.equal((await avec([]).repond({ question })).voie, 'contexte');
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question })).voie, 'contexte');
+});
+
+test('patient décrit : les fiches s’affichent aussi sous une alerte des règles', async () => {
+  const vus = [];
+  const l = (panne) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    if (panne) throw new Error('panne');
+    vus.push(c.messages[0].content);
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'érosions buccales, bulles flasques', partie: '' };
+    if (c.system.includes('Voici des extraits')) return { fiches: [Number(c.messages[0].content.match(/(\d+)\. \[Pemphigus\]/)[1])], grave: 0 };
+    return { pistes: [{ nom: 'pemphigus vulgaire', fiche: Number(c.messages[0].content.match(/(\d+)\. Pemphigus\n/)[1]) }], grave: 0 };
+  }) });
+  const question = 'homme 58 ans, érosions de la bouche depuis 3 mois puis bulles flasques du tronc';
+  const r = await l(false).repond({ question });
+  assert.equal(r.voie, 'urgence');
+  assert.equal(r.urgence.source, 'regles');
+  assert.equal(r.pistes.fiches[0].fiche, 'pemphigus');
+  assert.ok(vus.length && vus.every((m) => !/58 ans/.test(m)));
+  // L'alerte ne dépend jamais du modèle ; un signe seul ne demande aucune fiche.
+  assert.equal((await l(true).repond({ question })).voie, 'urgence');
+  vus.length = 0;
+  assert.equal((await l(false).repond({ question: 'TA 7/4' })).voie, 'urgence');
+  assert.equal(vus.length, 0);
+});
+
+test('patient décrit : le modèle relit les fiches avant de les classer', async () => {
+  const vus = [];
+  const avec = (relue) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    const m = c.messages[0].content;
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'recul de la lisière frontotemporale', partie: '' };
+    if (c.system.includes('Voici des extraits')) { vus.push(m); if (!relue) throw new Error('panne'); return { fiches: [Number(m.match(/(\d+)\. \[Alopécie frontale fibrosante\]/)[1])], grave: 0 }; }
+    if (c.system.startsWith('Un professionnel')) return { pistes: [{ nom: 'pelade', fiche: Number(m.match(/(\d+)\. Alopécie areata/)[1]) }, { nom: 'pseudopelade de Brocq', fiche: 0 }], grave: 0 };
+    return { genre: 'cas', choix: [0, 0, 0], sur: true };
+  }) });
+  const question = 'alopécie femme 61 ans avec bordure frontale';
+  const r = await avec(true).repond({ question });
+  // La recherche a ajouté la fiche que le modèle n'avait pas nommée ; il l'a gardée après lecture.
+  assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['alopecie-frontale-fibrosante']);
+  assert.deepEqual(r.pistes.sansFiche, ['pseudopelade de Brocq']);
+  assert.match(vus[0], /lisière frontotemporale/); // le contenu des fiches, pas seulement leur titre
+  assert.ok(!/61 ans/.test(vus[0]));
+  // En panne, les premières idées du modèle restent.
+  assert.deepEqual((await avec(false).repond({ question })).pistes.fiches.map((p) => p.fiche), ['alopecie-areata']);
 });
 
 test('patient décrit : une alerte du modèle reste en premier et ne cache pas les fiches', async () => {

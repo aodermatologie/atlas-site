@@ -8,7 +8,7 @@ import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
 import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
-import { choisit, proposePistes, configModele, reecrit, relieAuFil, relitUrgence } from './modele.mjs';
+import { choisit, proposePistes, configModele, reecrit, relieAuFil, relitPistes, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, mots, MotsCles, NB_CANDIDATS } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
@@ -35,6 +35,7 @@ const FENETRE = 30; // et autour de ce qu'on cherche, si c'est plus loin
 const AVANT = 8;
 const RARE = 2.5;
 const RESUME = /^(?:l.essentiel|messages? |information du patient|a ne pas faire|erreurs a eviter|education|conseils )/; // parlent de tout : un second extrait les ferait préférer au passage précis
+const TROUVEES = 8; // fiches ajoutées par la recherche à celles que le modèle a nommées : la bonne est dans les dix premières 54 fois sur 60
 const PROCHES = 4; // deux maladies qui se citent dans quatre passages de leurs fiches se discutent ensemble (zona et varicelle : 29 ; psoriasis et gale : 2)
 
 const premiersMots = (t, n) => { const m = t.split(' '); return m.length > n ? `${m.slice(0, n).join(' ')}…` : t; };
@@ -294,17 +295,20 @@ export class Lupus {
       return { ...base, rappel: null, voie: 'urgence', patient, sujet: patient, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
     };
 
-    // 1. Urgences, par règles : réponse immédiate, sans rien envoyer. Le message seul, puis avec le patient déjà décrit.
+    const modele = avecModele && this.modele.pret;
+    // 1. Urgences, par règles : le navigateur a déjà affiché l'alerte. Le message seul, puis avec le patient déjà décrit.
     const regle = alerteDuFil(message, nouveau ? [] : fil, ecartees, (x) => this.ecriture.lit(x).t);
     if (regle?.type === 'detresse') return { ...base, voie: 'detresse' };
-    if (regle) return grave(regle, 'regles');
+    if (regle) {
+      const alerte = grave(regle, 'regles');
+      return { ...alerte, pistes: modele ? await this.#sousAlerte(alerte.patient) : null };
+    }
 
     // 2. Second nettoyage. Un sigle à plusieurs sens se demande avant tout le reste.
     const pseudo = await this.#pseudonymise(message);
     message = pseudo.t;
     base.sujet = message;
     base.ote = [...new Set([...base.ote, ...pseudo.ote])];
-    const modele = avecModele && this.modele.pret;
     const precision = this.ecriture.aPreciser(message);
     // Le sens le plus grave d'abord : chez un patient, « EP » peut être une embolie pulmonaire.
     const pire = precision && precision.sens.map((x) => lireUrgence(remplace(suite && patientDe(fil) ? accroche(patientDe(fil), message) : message, precision.ecrit, x), ecartees)).find((u) => u?.type === 'urgence');
@@ -370,7 +374,8 @@ export class Lupus {
     const aComparer = async () => {
       if (!modele || !patientDecrit) return null;
       const nommees = await (pistes ?? this.#demandePistes(dehors));
-      const p = nommees && this.#pistes(nommees);
+      // De mémoire d'abord, puis avec les fiches sous les yeux (Thomas, 28/12/2026).
+      const p = nommees && this.#pistes(await this.#relitFiches(nommees, dehors, `${a.lu} ${(await reecriture)?.recherche ?? ''}`) ?? nommees);
       return p?.fiches.length ? p : null;
     };
     // L'alerte reste entière et en premier ; elle ne cache plus les fiches. Deux ou trois mots (« marbrures ») ne décrivent pas un patient.
@@ -405,10 +410,86 @@ export class Lupus {
     return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
   }
 
+  /** Les fiches à comparer sous une alerte des règles. L'alerte n'attend pas : elle est déjà à l'écran. Rien après huit secondes. */
+  async #sousAlerte(patient) {
+    const a = this.analyse(patient);
+    if (a.t.split(' ').length <= 3 || !(a.cas || a.lesion) || a.maladies.noms.length || a.inconnue || estQuestion(a.t)) return null;
+    const cherche = async () => {
+      const dehors = sansDoute(nettoie((await this.#pseudonymise(patient)).t));
+      const [nommees, ecrit] = await Promise.all([this.#demandePistes(dehors), reecrit(this.modele, dehors, this.options).catch(() => null)]);
+      if (!nommees) return null;
+      const p = this.#pistes(await this.#relitFiches(nommees, dehors, `${a.lu} ${ecrit?.recherche ?? ''}`) ?? nommees);
+      return p.fiches.length ? p : null;
+    };
+    let minuteur;
+    const tard = new Promise((fini) => { minuteur = setTimeout(() => fini(null), 8000); });
+    return Promise.race([cherche().catch(() => null), tard]).finally(() => clearTimeout(minuteur));
+  }
+
   /** Pour un patient décrit : le modèle nomme des maladies et donne le numéro de leur fiche. */
   #demandePistes(dehors) {
     this.maladies ??= Object.keys(this.fiches).filter((f) => !this.fiches[f].traitement).sort();
     return proposePistes(this.modele, dehors, this.maladies.map((f) => this.fiches[f].nom), this.options).catch(() => null);
+  }
+
+  /** Ce que chaque fiche dit de la maladie elle-même : aspect, siège, terrain, diagnostic. Construit au premier patient décrit. */
+  #clinique() {
+    if (this.cliniques) return this.cliniques;
+    const passages = new Map(this.maladies.map((f) => [f, []]));
+    for (const d of this.documents.slice(0, this.nbPassages)) {
+      const titre = nu(`${d.h2} ${d.h3 ?? ''}`);
+      if (/clinique|diagnos|essentiel|forme|signe|definition|terrain/.test(titre) && !/differentiel/.test(titre)) passages.get(d.fiche)?.push(d);
+    }
+    const index = new MotsCles(this.maladies.map((f) => ({ titre: this.fiches[f].nom, texte: passages.get(f).map((d) => `${d.h3 ?? ''} ${d.texte}`).join(' ') })));
+    return (this.cliniques = { passages, index });
+  }
+
+  /** L'endroit d'un texte, long de n mots, qui contient le plus de mots cherchés. */
+  #fenetre(texte, poids, n) {
+    const m = texte.split(' ');
+    const vus = m.map((x) => mots(x).filter((y) => poids.has(y)));
+    let place = 0;
+    let mieux = 0;
+    for (let i = 0; i < m.length; i++) {
+      if (!vus[i].length) continue;
+      const total = [...new Set(vus.slice(i, i + n - 5).flat())].reduce((t, x) => t + poids.get(x), 0);
+      if (total > mieux) { mieux = total; place = i; }
+    }
+    const de = m.length <= n ? 0 : Math.max(0, Math.min(place - 5, m.length - n));
+    return { texte: `${de ? '… ' : ''}${m.slice(de, de + n).join(' ')}`, note: mieux };
+  }
+
+  /** Le début du tableau clinique, puis les deux endroits de la fiche qui ressemblent le plus au patient. */
+  #carte(f, poids) {
+    const { passages } = this.#clinique();
+    const de = passages.get(f);
+    const tete = de.find((d) => !d.h3 && /^clinique/.test(nu(d.h2))) ?? de.find((d) => !/essentiel/.test(nu(d.h2))) ?? de[0];
+    if (!tete) return '';
+    const autres = de.filter((d) => d !== tete).map((d) => ({ d, ...this.#fenetre(d.texte, poids, 32) })).filter((x) => x.note > 0).sort((x, y) => y.note - x.note).slice(0, 2);
+    return [this.#fenetre(tete.texte, poids, 45).texte, ...autres.map((x) => `${x.d.h3 || x.d.h2} : ${x.texte}`)].join(' | ');
+  }
+
+  /**
+   * Le modèle relit les fiches qu'il a nommées, plus celles que la recherche a trouvées, et les reclasse.
+   * Rien ne se perd : une maladie sans fiche et celle à ne pas manquer restent, même s'il les a écartées.
+   * @param {string} requete la description, avec sa version en termes médicaux si elle existe
+   */
+  async #relitFiches({ pistes, grave }, dehors, requete) {
+    if (!pistes.length) return null; // aucun signe décrit : la recherche seule proposerait n'importe quoi
+    const { index } = this.#clinique();
+    const score = index.scores(requete);
+    const trouvees = [...score.keys()].filter((i) => score[i] > 0).sort((x, y) => score[y] - score[x]).slice(0, TROUVEES);
+    const ordre = [...new Set([...pistes.map((p) => p.fiche).filter((i) => i >= 0), ...trouvees])];
+    if (ordre.length < 2) return null;
+    const poids = new Map(mots(requete).map((x) => [x, index.poids(x)]));
+    const r = await relitPistes(this.modele, dehors, ordre.map((i) => ({ nom: this.fiches[this.maladies[i]].nom, texte: this.#carte(this.maladies[i], poids) })), this.options).catch(() => null);
+    if (!r?.fiches.length) return null;
+    const nom = (i) => pistes.find((p) => p.fiche === i)?.nom ?? '';
+    const lues = r.fiches.map((k) => ({ nom: nom(ordre[k]), fiche: ordre[k] }));
+    const aGarder = [r.grave >= 0 ? ordre[r.grave] : -1, pistes[grave]?.fiche ?? -1].filter((i) => i >= 0 && !lues.some((p) => p.fiche === i)).slice(0, 1).map((i) => ({ nom: nom(i), fiche: i }));
+    const toutes = [...lues, ...aGarder, ...pistes.filter((p) => p.fiche < 0)];
+    const danger = r.grave >= 0 ? ordre[r.grave] : pistes[grave]?.fiche ?? -1;
+    return { pistes: toutes, grave: danger < 0 ? -1 : toutes.findIndex((p) => p.fiche === danger) };
   }
 
   /**
