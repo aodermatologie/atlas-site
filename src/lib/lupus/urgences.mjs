@@ -262,7 +262,8 @@ const nie = (texte, m) => {
 
 /** Premier passage du texte qui correspond, sauf s'il est nié (« pas de fièvre ») ou passé (« purpura guéri »). */
 export function present(texte, regle) {
-  for (const m of texte.matchAll(new RegExp(regle.source, 'g'))) if (!nie(texte, m)) return m[0];
+  // Un signe commence avec un mot : le syndrome de Graham-Little-Lassueur n'est pas une sueur (Thomas, 28/12/2026).
+  for (const m of texte.matchAll(new RegExp(`(?:(?<![a-z])(?=[a-z])|(?=[^a-z]))(?:${regle.source})`, 'g'))) if (!nie(texte, m)) return m[0];
   return '';
 }
 
