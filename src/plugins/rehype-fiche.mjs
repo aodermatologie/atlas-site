@@ -1,10 +1,12 @@
 // Transforme le Markdown d'une fiche :
 // 1. « > [!ALERTE] … », « > [!PRECAUTION] … », « > [!RETENIR] … » deviennent les trois encadrés du design system ;
+//    « > [!IMPORTANT] … » reprend l'encadré d'alerte avec l'étiquette « Important » (erreur à ne pas commettre) ;
 // 2. chaque titre « ## Titre | sous-titre » ouvre une section repliable, fermée par défaut (<details>) ;
 // 3. une ligne « [[photos]] » marque l'endroit où la page insère les photos de la pathologie
 //    (le nombre de photos s'ajoute au sous-titre de la section : « Lésions… · 3 photos »).
 const ENCADRES = {
   ALERTE: ['alerte', 'Signe d’alerte'],
+  IMPORTANT: ['alerte', 'Important'],
   PRECAUTION: ['precaution', 'Précaution'],
   RETENIR: ['retenir', 'À retenir'],
 };
@@ -26,7 +28,7 @@ function encadre(node) {
   const premier = enfants[0];
   if (!premier || premier.tagName !== 'p') return node;
   const debut = premier.children[0];
-  const m = debut?.type === 'text' && debut.value.match(/^\s*\[!(ALERTE|PRECAUTION|RETENIR)\]\s*/);
+  const m = debut?.type === 'text' && debut.value.match(/^\s*\[!(ALERTE|IMPORTANT|PRECAUTION|RETENIR)\]\s*/);
   if (!m) return node;
   const [type, etiquette] = ENCADRES[m[1]];
   debut.value = debut.value.slice(m[0].length);
