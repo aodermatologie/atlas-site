@@ -634,6 +634,8 @@ Le parasite se dissémine dans les macrophages de la rate, du foie et de la moel
 
 L'amphotéricine B liposomale est le traitement de première intention en France, avec ou sans immunodépression [20]. Le RCP la réserve encore aux formes viscérales résistantes, ou probablement résistantes, aux antimoniés [19] ; l'Afssaps, devenue ANSM, a rendu un avis favorable à son usage d'emblée [20]. Commencer dès le diagnostic établi : les formes avancées répondent moins bien [20].
 
+> [!IMPORTANT] **AmBisome et Fungizone injectable ne sont pas interchangeables** [19, 70, 110]. Écrire « liposomale » en toutes lettres : à 3 ou 4 mg/kg, Fungizone expose à un surdosage potentiellement mortel (maximum 1,5 mg/kg par jour) [70, 110].
+
 | Situation | Dose d'amphotéricine B **liposomale** |
 |---|---|
 | **Adulte ou enfant immunocompétent** | 18 à 24 mg/kg **au total**, en 6 perfusions : J1 à J5, puis J10 (soit 3 à 4 mg/kg par perfusion) [19] |
@@ -642,11 +644,11 @@ L'amphotéricine B liposomale est le traitement de première intention en France
 | **Autre immunodépression** | Même schéma de 40 mg/kg **au total** pour l'IDSA ; diminuer l'immunosuppresseur chaque fois que possible [2]. Données limitées selon le RCP [19] |
 | ***L. donovani* d'Afrique de l'Est** | 3 à 5 mg/kg par jour, 6 à 10 jours, jusqu'à 30 mg/kg **au total** [18]. L'OMS y propose d'abord paromomycine injectable et miltéfosine, 14 jours [18] : avis du CNR |
 | ***L. donovani* du sous-continent indien** | 10 mg/kg **au total**, en 1 à 3 perfusions [1] |
-| **VIH, *L. donovani*** | 30 mg/kg **au total** (5 mg/kg à J1, J3, J5, J7, J9 et J11) avec miltéfosine 100 mg **par jour** : 28 jours pour l'Afrique de l'Est, 14 jours pour l'Asie du Sud-Est [80, 110] |
+| **VIH, *L. donovani*** | 30 mg/kg **au total** (5 mg/kg à J1, J3, J5, J7, J9 et J11) avec miltéfosine 100 mg **par jour** : 28 jours pour l'Afrique de l'Est, 14 jours pour l'Asie du Sud-Est [80, 111] |
 
-- **Miltéfosine avec le VIH : 100 mg par jour, pas par kilo.** L'argumentaire de la HAS imprime « 100 mg/kg » [80] : erreur probable, l'OMS écrit 100 mg par jour [110].
-- **Administration et surveillance** : voir « Amphotéricine B » et « Bilan et surveillance ». Ne jamais remplacer AmBisome par Fungizone à la même dose [70].
-- **Enfant.** Dans le Midi, 97 % de succès avec 18 à 24 mg/kg au total (32 enfants, une rechute) [111].
+- **Miltéfosine avec le VIH : 100 mg par jour, pas par kilo.** L'argumentaire de la HAS imprime « 100 mg/kg » [80] : erreur probable, l'OMS écrit 100 mg par jour [111].
+- **Administration et surveillance** : voir « Amphotéricine B » et « Bilan et surveillance ».
+- **Enfant.** Dans le Midi, 97 % de succès avec 18 à 24 mg/kg au total (32 enfants, une rechute) [112].
 - **Antimoniate de méglumine** : AMM, 20 mg/kg/j d'antimoine sans dépasser 850 mg, au moins 20 jours [14]. Solution de recours, à cause de sa toxicité [20] ; avec le VIH, toxicité cardiaque et mortalité plus élevées [80].
 - **Miltéfosine** : accès compassionnel après échec, intolérance ou contre-indication de l'amphotéricine B, de l'antimoniate et de la pentamidine [16]. Tératogène : voir « Miltéfosine ».
 - **Grossesse.** La forme viscérale se traite sans attendre l'accouchement [2] : amphotéricine B liposomale. Antimoniate, pentamidine et miltéfosine sont contre-indiqués [20].
@@ -670,18 +672,18 @@ L'amphotéricine B liposomale est le traitement de première intention en France
 
 ### Enfant
 
-- **Particularité.** Les lésions siègent souvent au visage : 76 % des enfants israéliens infectés par *L. tropica* [112]. Les gestes locaux sont douloureux : prémédication, anesthésie locale en crème, parfois sédation [2, 26].
+- **Particularité.** Les lésions siègent souvent au visage : 76 % des enfants israéliens infectés par *L. tropica* [113]. Les gestes locaux sont douloureux : prémédication, anesthésie locale en crème, parfois sédation [2, 26].
 - **Petit nodule du visage à *L. infantum*** : surveillance ou cryothérapie seule. Lésions nombreuses ou grandes : miltéfosine, 2,5 à 3 mg/kg/j, ou fluconazole (dose pédiatrique non précisée) selon LeishMan [15]. Les deux sont hors AMM.
-- **Miltéfosine.** 1,5 à 2,5 mg/kg/j pendant 28 jours pour l'OPS [52]. Chez 116 enfants colombiens de 2 à 12 ans, 17 % d'échecs contre 31 % avec l'antimoniate [113]. La notice américaine s'arrête à 12 ans et 30 kg [17]. Contraception chez l'adolescente.
-- **Pentamidine.** En Guyane, 84 % de guérison après une ou deux cures chez 55 enfants, sans effet grave [114].
+- **Miltéfosine.** 1,5 à 2,5 mg/kg/j pendant 28 jours pour l'OPS [52]. Chez 116 enfants colombiens de 2 à 12 ans, 17 % d'échecs contre 31 % avec l'antimoniate [114]. La notice américaine s'arrête à 12 ans et 30 kg [17]. Contraception chez l'adolescente.
+- **Pentamidine.** En Guyane, 84 % de guérison après une ou deux cures chez 55 enfants, sans effet grave [115].
 - **Antimoniate.** 20 mg/kg/j d'antimoine, en dernier choix pour l'OPS [52]. Le jeune enfant l'élimine plus vite et y répond moins bien [2].
-- **Amphotéricine B liposomale.** 3 à 5 mg/kg/j dans la série israélienne : réponse chez 83 % en 3 mois [112].
+- **Amphotéricine B liposomale.** 3 à 5 mg/kg/j dans la série israélienne : réponse chez 83 % en 3 mois [113].
 
 ### Grossesse et allaitement
 
-- **Tableau.** Lésions plus grandes, parfois bourgeonnantes ; 10,5 % de prématurité et 10,5 % de mort fœtale dans une petite série rétrospective brésilienne (26 grossesses), sans lien prouvé [115].
+- **Tableau.** Lésions plus grandes, parfois bourgeonnantes ; 10,5 % de prématurité et 10,5 % de mort fœtale dans une petite série rétrospective brésilienne (26 grossesses), sans lien prouvé [116].
 - **Conduite.** Différer le traitement général après l'accouchement si possible. Soins locaux, cryothérapie ou thermothérapie en premier [2, 15, 52].
-- **Injection locale d'antimoine et paromomycine** : innocuité non établie [15]. Cinq femmes traitées localement ont eu une grossesse sans malformation [116]. Le RCP réserve Glucantime aux situations vitales [14].
+- **Injection locale d'antimoine et paromomycine** : innocuité non établie [15]. Cinq femmes traitées localement ont eu une grossesse sans malformation [117]. Le RCP réserve Glucantime aux situations vitales [14].
 - **Si un traitement général est indispensable** : amphotéricine B liposomale, 2 à 3 mg/kg/j, 20 à 40 mg/kg au total [52].
 - **Contre-indiqués** : miltéfosine, antimoine général et pentamidine selon l'OPS [52]. Ne pas considérer les azolés oraux comme une solution sûre [2].
 - **Allaitement.** Thermothérapie ou, selon l'OPS, antimoine local [52] ; le RCP français déconseille l'allaitement sous Glucantime [14].
@@ -714,26 +716,26 @@ Il n'existe ni vaccin humain ni médicament préventif : la prévention repose s
 ### En voyage et dans le Midi
 
 - **Quand.** Du coucher au lever du soleil ; aussi le jour en forêt tropicale. Ne pas marcher la nuit avec une lampe frontale [27]. En France, de juin à octobre [8].
-- **Moustiquaire imprégnée de pyréthrinoïdes** : fortement recommandée contre les phlébotomes, surtout si une moustiquaire à mailles très fines est mal acceptée [117].
-- **Vêtements longs et couvrants** le soir. **Ne plus imprégner les vêtements de perméthrine** : le Haut Conseil de la santé publique juge le rapport bénéfice-risque défavorable [117]. Des textes plus anciens la conseillent encore [1, 2].
-- **Répulsifs cutanés.** DEET 20 à 50 % ou IR3535 10 à 30 %, efficaces contre les phlébotomes, avec une AMM en France [117].
+- **Moustiquaire imprégnée de pyréthrinoïdes** : fortement recommandée contre les phlébotomes, surtout si une moustiquaire à mailles très fines est mal acceptée [118].
+- **Vêtements longs et couvrants** le soir. **Ne plus imprégner les vêtements de perméthrine** : le Haut Conseil de la santé publique juge le rapport bénéfice-risque défavorable [118]. Des textes plus anciens la conseillent encore [1, 2].
+- **Répulsifs cutanés.** DEET 20 à 50 % ou IR3535 10 à 30 %, efficaces contre les phlébotomes, avec une AMM en France [118].
 
 | Répulsif | Enfant | Grossesse |
 |---|---|---|
 | **DEET** | 20 % à partir de 2 ans ; 30 % à partir de 12 ans | 30 % au plus, en zone à risque élevé |
 | **IR3535** | 10 % de 0 à 1 an ; 20 % à partir de 2 ans ; 30 % à partir de 12 ans | 20 % au plus |
 
-Source du tableau : [117]. L'icaridine n'y est pas indiquée contre les phlébotomes.
+Source du tableau : [118]. L'icaridine n'y est pas indiquée contre les phlébotomes.
 
 ### Le chien
 
 - Il est le réservoir de *L. infantum*. Dans les Cévennes, 12 à 20 % des chiens testés en 2024 avaient une sérologie positive, selon la technique [5].
-- **Colliers insecticides** : ils ont réduit de moitié les leishmanioses viscérales de l'enfant dans un essai iranien par villages [118]. Conseiller au propriétaire un avis vétérinaire sur le collier et le vaccin.
+- **Colliers insecticides** : ils ont réduit de moitié les leishmanioses viscérales de l'enfant dans un essai iranien par villages [119]. Conseiller au propriétaire un avis vétérinaire sur le collier et le vaccin.
 - Le contact avec le chien ne transmet pas la maladie : il faut un phlébotome.
 
 ### Déclaration
 
-- **Pas de signalement obligatoire** : les leishmanioses ne figurent pas sur la liste de Santé publique France [119].
+- **Pas de signalement obligatoire** : les leishmanioses ne figurent pas sur la liste de Santé publique France [120].
 - **Déclarer au CNR**, sur la base du volontariat. Le système repose sur ces notifications ; les cas soignés en ville échappent souvent au recensement [5, 8].
 - **Ni isolement ni éviction** scolaire ou professionnelle.
 
@@ -746,7 +748,7 @@ Source du tableau : [117]. L'icaridine n'y est pas indiquée contre les phlébot
 - Signaler cet antécédent avant un don du sang, une greffe ou un traitement immunosuppresseur [2].
 - Une nouvelle infection reste possible : continuer à se protéger [2].
 
-## Références | 119 références
+## Références | 120 références
 
 1. Collège des universitaires de maladies infectieuses et tropicales (CMIT). Leishmanioses (chapitre 110), avec les chapitres « Infections de la peau, des tissus mous et des muscles », « Mycoses profondes tropicales » et « Tuberculose ». Dans : ePILLY trop 2022 - Maladies infectieuses tropicales. 2022 [consulté le 22 décembre 2026]. [Lien](https://www.infectiologie.com/UserFiles/File/formation/epilly-trop/livre-epillytrop2022.pdf)
 2. Aronson N, Herwaldt BL, Libman M, Pearson R, Lopez-Velez R, Weina P, et al. Diagnosis and treatment of leishmaniasis: clinical practice guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Clin Infect Dis. 2016;63(12):e202-e264. doi:10.1093/cid/ciw670. PMID: 27941151. [Lien](https://www.idsociety.org/practice-guideline/leishmaniasis/)
@@ -857,13 +859,14 @@ Source du tableau : [117]. L'icaridine n'y est pas indiquée contre les phlébot
 107. Bosch RJ, Rodrigo AB, Sánchez P, de Gálvez MV, Herrera E. Presence of Leishmania organisms in specific and non-specific skin lesions in HIV-infected individuals with visceral leishmaniasis. Int J Dermatol. 2002;41(10):670-5. doi:10.1046/j.1365-4362.2002.01610.x. PMID: 12390190. [Lien](https://pubmed.ncbi.nlm.nih.gov/12390190/)
 108. Centre national de référence des leishmanioses. Diagnostic biologique (prélèvements et envoi) et Conseil thérapeutique (formulaire « leishmaniose viscérale ») [consultés le 28 décembre 2026]. [Diagnostic](https://cnr-leish.edu.umontpellier.fr/diagnostic-biologique/) ; [Conseil](https://cnr-leish.edu.umontpellier.fr/conseil-therapeutique/)
 109. Ramos JM, León R, Merino E, Montero M, Aljibe A, Blanes M, et al. Is Visceral Leishmaniasis Different in Immunocompromised Patients Without Human Immunodeficiency Virus? A Comparative, Multicenter Retrospective Cohort Analysis. Am J Trop Med Hyg. 2017;97(4):1127-1133. doi:10.4269/ajtmh.16-0940. PMID: 29016284. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5637592/)
-110. Organisation mondiale de la santé. WHO guideline for the treatment of visceral leishmaniasis in HIV co-infected patients in East Africa and South-East Asia. Genève : OMS ; 2022. PMID: 35763584 [consulté le 28 décembre 2026]. [Lien](https://www.who.int/publications/i/item/9789240048294)
-111. Minodier P, Robert S, Noël G, Blanc P, Retornaz K, Garnier JM. [First-line liposomal amphotericin B for pediatric visceral leishmaniasis in southern France]. Arch Pediatr. 2005;12(7):1102-8. doi:10.1016/j.arcped.2005.01.009. PMID: 15964525. [Lien](https://pubmed.ncbi.nlm.nih.gov/15964525/)
-112. Solomon M, Schwartz E, Pavlotsky F, Sakka N, Barzilai A, Greenberger S. Leishmania tropica in children: a retrospective study. J Am Acad Dermatol. 2014;71(2):271-7. doi:10.1016/j.jaad.2013.12.047. PMID: 24775403. [Lien](https://pubmed.ncbi.nlm.nih.gov/24775403/)
-113. Rubiano LC, Miranda MC, Muvdi Arenas S, Montero LM, Rodríguez-Barraquer I, Garcerant D, et al. Noninferiority of miltefosine versus meglumine antimoniate for cutaneous leishmaniasis in children. J Infect Dis. 2012;205(4):684-92. doi:10.1093/infdis/jir816. PMID: 22238470. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266136/)
-114. Heleine M, Elenga N, Njuieyon F, Martin E, Piat C, Pansart C, et al. Using pentamidine to treat cutaneous leishmaniasis in children: a 10-year study in French Guiana. Clin Exp Dermatol. 2023;48(8):913-915. doi:10.1093/ced/llad146. PMID: 37075241. [Lien](https://pubmed.ncbi.nlm.nih.gov/37075241/)
-115. Morgan DJ, Guimaraes LH, Machado PR, D'Oliveira A Jr, Almeida RP, Lago EL, et al. Cutaneous leishmaniasis during pregnancy: exuberant lesions and potential fetal complications. Clin Infect Dis. 2007;45(4):478-82. doi:10.1086/520017. PMID: 17638198. [Lien](https://pubmed.ncbi.nlm.nih.gov/17638198/)
-116. Bitton Y, Diav-Citrin O. Cutaneous Leishmaniasis: Case Series on Pregnancy Outcome. Open Forum Infect Dis. 2020;7(11):ofaa479. doi:10.1093/ofid/ofaa479. PMID: 33209957. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652095/)
-117. MesVaccins. Les recommandations sanitaires aux voyageurs en 2026 : partie II (synthèse des recommandations du HCSP sur la protection personnelle antivectorielle) [consulté le 22 décembre 2026]. [Lien](https://www.mesvaccins.net/web/news/24335-les-recommandations-sanitaires-aux-voyageurs-en-2026-partie-ii)
-118. Courtenay O, Bazmani A, Parvizi P, Ready PD, Cameron MM. Insecticide-impregnated dog collars reduce infantile clinical visceral leishmaniasis under operational conditions in NW Iran: A community-wide cluster randomised trial. PLoS Negl Trop Dis. 2019;13(3):e0007193. doi:10.1371/journal.pntd.0007193. PMID: 30830929. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417739/)
-119. Santé publique France. Liste des maladies à signalement obligatoire [consulté le 22 décembre 2026]. [Lien](https://www.santepubliquefrance.fr/liste-des-maladies-a-signalement-obligatoire)
+110. ANSM. Fungizone 50 mg, poudre pour solution injectable (amphotéricine B) : résumé des caractéristiques du produit, mis à jour le 15 mai 2025. Base de données publique des médicaments [consulté le 28 décembre 2026]. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/63709997/extrait)
+111. Organisation mondiale de la santé. WHO guideline for the treatment of visceral leishmaniasis in HIV co-infected patients in East Africa and South-East Asia. Genève : OMS ; 2022. PMID: 35763584 [consulté le 28 décembre 2026]. [Lien](https://www.who.int/publications/i/item/9789240048294)
+112. Minodier P, Robert S, Noël G, Blanc P, Retornaz K, Garnier JM. [First-line liposomal amphotericin B for pediatric visceral leishmaniasis in southern France]. Arch Pediatr. 2005;12(7):1102-8. doi:10.1016/j.arcped.2005.01.009. PMID: 15964525. [Lien](https://pubmed.ncbi.nlm.nih.gov/15964525/)
+113. Solomon M, Schwartz E, Pavlotsky F, Sakka N, Barzilai A, Greenberger S. Leishmania tropica in children: a retrospective study. J Am Acad Dermatol. 2014;71(2):271-7. doi:10.1016/j.jaad.2013.12.047. PMID: 24775403. [Lien](https://pubmed.ncbi.nlm.nih.gov/24775403/)
+114. Rubiano LC, Miranda MC, Muvdi Arenas S, Montero LM, Rodríguez-Barraquer I, Garcerant D, et al. Noninferiority of miltefosine versus meglumine antimoniate for cutaneous leishmaniasis in children. J Infect Dis. 2012;205(4):684-92. doi:10.1093/infdis/jir816. PMID: 22238470. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266136/)
+115. Heleine M, Elenga N, Njuieyon F, Martin E, Piat C, Pansart C, et al. Using pentamidine to treat cutaneous leishmaniasis in children: a 10-year study in French Guiana. Clin Exp Dermatol. 2023;48(8):913-915. doi:10.1093/ced/llad146. PMID: 37075241. [Lien](https://pubmed.ncbi.nlm.nih.gov/37075241/)
+116. Morgan DJ, Guimaraes LH, Machado PR, D'Oliveira A Jr, Almeida RP, Lago EL, et al. Cutaneous leishmaniasis during pregnancy: exuberant lesions and potential fetal complications. Clin Infect Dis. 2007;45(4):478-82. doi:10.1086/520017. PMID: 17638198. [Lien](https://pubmed.ncbi.nlm.nih.gov/17638198/)
+117. Bitton Y, Diav-Citrin O. Cutaneous Leishmaniasis: Case Series on Pregnancy Outcome. Open Forum Infect Dis. 2020;7(11):ofaa479. doi:10.1093/ofid/ofaa479. PMID: 33209957. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652095/)
+118. MesVaccins. Les recommandations sanitaires aux voyageurs en 2026 : partie II (synthèse des recommandations du HCSP sur la protection personnelle antivectorielle) [consulté le 22 décembre 2026]. [Lien](https://www.mesvaccins.net/web/news/24335-les-recommandations-sanitaires-aux-voyageurs-en-2026-partie-ii)
+119. Courtenay O, Bazmani A, Parvizi P, Ready PD, Cameron MM. Insecticide-impregnated dog collars reduce infantile clinical visceral leishmaniasis under operational conditions in NW Iran: A community-wide cluster randomised trial. PLoS Negl Trop Dis. 2019;13(3):e0007193. doi:10.1371/journal.pntd.0007193. PMID: 30830929. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417739/)
+120. Santé publique France. Liste des maladies à signalement obligatoire [consulté le 22 décembre 2026]. [Lien](https://www.santepubliquefrance.fr/liste-des-maladies-a-signalement-obligatoire)

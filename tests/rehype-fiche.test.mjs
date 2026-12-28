@@ -25,6 +25,14 @@ test('« ## Titre | sous-titre » devient une section repliable fermée', () => 
   assert.equal(s2.children[0].children[0].children.length, 1, 'pas de sous-titre');
 });
 
+test('« > [!IMPORTANT] » reprend l’encadré d’alerte, étiqueté « Important »', () => {
+  const arbre = { type: 'root', children: [el('blockquote', [t('\n'), el('p', [t('[!IMPORTANT]\nNe pas échanger.')]), t('\n')])] };
+  rehypeFiche()(arbre);
+  const e = arbre.children[0];
+  assert.deepEqual(e.properties.className, ['aod-encadre', 'aod-encadre--alerte']);
+  assert.equal(e.children[0].children[0].value, 'Important');
+});
+
 test('« > [!ALERTE] » devient un encadré d’alerte', () => {
   const arbre = { type: 'root', children: [el('blockquote', [t('\n'), el('p', [t('[!ALERTE]\nAcné fulminans.')]), t('\n')])] };
   rehypeFiche()(arbre);
