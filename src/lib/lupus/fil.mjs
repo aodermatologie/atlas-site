@@ -31,6 +31,23 @@ export const accroche = (debut, suite) => `${debut.replace(/[\s.?!,]+$/, '')}, $
 /** La description du patient, telle qu'elle a été écrite, message après message. */
 export const patientDe = (fil) => fil.at(-1)?.patient ?? '';
 
+const DEMANDE = "(?:quel(?:le)?s?|que|quoi|comment|faut-il|dois-je|peut-on|on fait|conduite|cat|traitement|diagnostic|bilan)";
+const DEMANDE_FIN = new RegExp(`[\\s,.;:]+(?:et\\s+|donc\\s+)?${DEMANDE}(?![\\p{L}])[^,.;]*$`, 'iu');
+const DEMANDE_DEBUT = /^(?:quel(?:le)?s? [^,.;]{0,30}?|que faire|conduite à tenir|cat|traitement|diagnostic) (?:pour|devant|chez|si|en cas de) /iu;
+
+/** « Plaques des coudes chez un bébé, quel traitement ? » : la description, sans ce qui est demandé. */
+export function sansDemande(texte) {
+  const net = texte.replace(/[\s?!.,]+$/, '');
+  const reste = net.replace(DEMANDE_DEBUT, '').replace(DEMANDE_FIN, '');
+  return LESION.test(nu(reste)) ? reste.replace(/^./u, (c) => c.toUpperCase()) : net;
+}
+
+/** Ce qui a déjà été dit et auquel un nouveau message se rattache : le patient, sinon la dernière question. Vide si c'est un autre patient. */
+export function dejaDit(message, fil) {
+  if (!fil.length || repartDeZero(message, patientDe(fil))) return '';
+  return patientDe(fil) || (fil.at(-1).sujet ?? '').replace(/[\s?!.,]+$/, '');
+}
+
 /** Vrai quand les mots suffisent à dire que c'est un autre patient : « autre patient », ou une seconde personne décrite. */
 export function repartDeZero(message, patient = '') {
   const t = nu(message);

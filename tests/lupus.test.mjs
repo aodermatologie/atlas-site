@@ -9,6 +9,7 @@ import { adaptees, lignesPour } from '../src/lib/lupus/doses.mjs';
 import { cle, Ecriture, remplace } from '../src/lib/lupus/ecriture.mjs';
 import { choisit, configModele, relitUrgence } from '../src/lib/lupus/modele.mjs';
 import { Lupus, lireDonnees } from '../src/lib/lupus/moteur.mjs';
+import { sansDemande } from '../src/lib/lupus/fil.mjs';
 import { appliquePseudo, nettoie, sansDoute } from '../src/lib/lupus/nettoyage.mjs';
 import { decoupeFiche, lireFiches } from '../src/lib/lupus/passages.mjs';
 import { candidats } from '../src/lib/lupus/recherche.mjs';
@@ -108,7 +109,9 @@ const CLAUDE = { ...configModele({ ANTHROPIC_API_KEY: 'cle-de-test' }) };
 const faux = (reponse, vus = []) => async (url, init) => {
   const corps = JSON.parse(init.body);
   vus.push({ url: String(url), init, corps });
-  const r = typeof reponse === 'function' ? reponse(corps) : reponse;
+  // Un faux modèle qui ne prévoit pas l'aiguilleur : il se tait, les règles prennent le relais.
+  const muet = corps.system.startsWith('Tu accueilles') && !String(reponse).includes('Tu accueilles');
+  const r = muet ? new Error('aiguilleur muet') : typeof reponse === 'function' ? reponse(corps) : reponse;
   if (r instanceof Error) throw r;
   return { ok: true, status: 200, json: async () => ({ stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: JSON.stringify(r) }] }) };
 };
@@ -230,7 +233,7 @@ test('chaîne : rien de ce qui identifie ne part vers le modèle', async () => {
   const vus = [];
   const l = new Lupus(donnees, { modele: CLAUDE, fetch: faux((c) => (c.system.startsWith('Tu relis') ? { urgence: false, signes: [], nom: '' } : { genre: 'cas', choix: [0], sur: false }), vus) });
   await l.repond({ question: 'Mme Durand, 54 ans, nodules du bras depuis 2 mois, habite à Rennes' });
-  assert.equal(vus.length, 4); // choix, urgences, réécriture, fiches à ouvrir ; pas de relecture sans piste
+  assert.equal(vus.length, 5); // aiguilleur, choix, urgences, réécriture, fiches à ouvrir ; pas de relecture sans piste
   for (const v of vus) assert.ok(!/Durand|54 ans|Rennes/.test(v.init.body));
 });
 
@@ -546,7 +549,7 @@ test('fil : après une alerte, on peut poser une question ; un signe nouveau ale
 
 test('fil : la question complète du modèle est refusée au moindre ajout ou oubli', async () => {
   const relie = (r) => faux((c) => {
-    if (c.system.startsWith('Tu suis')) return r;
+    if (c.system.startsWith('Tu accueilles')) return r;
     if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
     if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
     return { genre: 'question', choix: [1, 0, 0], sur: true };
@@ -572,7 +575,7 @@ test('fil : même patient, nouvelle maladie : la réponse porte sur la nouvelle,
   const vus = [];
   const complet = 'Puis-je prescrire le traitement de la gale à un patient avec insuffisance rénale traité par méthotrexate pour psoriasis ?';
   const reseau = faux((c) => {
-    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet };
+    if (c.system.startsWith('Tu accueilles')) return { lien: 'question', complet };
     if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
     if (c.system.startsWith('Tu réécris')) return { recherche: `${complet} interactions et adaptation posologique`, partie: 'traitement' };
     vus.push(c.messages[0].content);
@@ -593,7 +596,7 @@ test('fil : même patient, nouvelle maladie : la réponse porte sur la nouvelle,
   }
   // Une ligne de dose choisie par le modèle suit le rein du patient, même si le médicament n'était pas nommé.
   const zona = faux((c) => {
-    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet: 'Traitement du zona chez un patient avec insuffisance rénale sous méthotrexate pour psoriasis' };
+    if (c.system.startsWith('Tu accueilles')) return { lien: 'question', complet: 'Traitement du zona chez un patient avec insuffisance rénale sous méthotrexate pour psoriasis' };
     if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
     if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
     const n = c.messages[0].content.match(/(\d+)\D{0,4}Tableau des doses : Valaciclovir/)?.[1];
@@ -652,6 +655,97 @@ test('patient décrit : le modèle nomme des maladies, le site ouvre ses fiches'
   // Rien d'utile, un numéro inventé ou une panne : le contexte à copier, comme avant.
   assert.equal((await avec([]).repond({ question })).voie, 'contexte');
   assert.equal((await new Lupus(donnees, { essai: true }).repond({ question })).voie, 'contexte');
+});
+
+test('lésions décrites sans nom, « quel traitement ? » : les maladies possibles d’abord, ouvertes au traitement', async () => {
+  // Essai de Thomas, 28/12/2026 : Lupus ouvrait le traitement du pityriasis rosé, en disant ne pas être sûr.
+  const avec = (sur, pistes = ['Dermatite atopique', 'Gale']) => new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    const m = c.messages[0].content;
+    if (c.system.startsWith('Tu relis')) return { urgence: false, signes: [], nom: '' };
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'plaques prurigineuses des plis du coude chez le nourrisson, traitement', partie: 'traitement' };
+    if (c.system.includes('Voici des extraits')) return { fiches: [Number(m.match(/(\d+)\. \[Dermatite atopique\]/)[1])], grave: 0 };
+    if (c.system.startsWith('Un professionnel')) { if (!pistes) throw new Error('panne'); return { pistes: pistes.map((nom) => ({ nom, fiche: Number(m.match(new RegExp(`(\\d+)\\. ${nom}\\n`))[1]) })), grave: 0 }; }
+    return { genre: 'question', choix: [1, 2, 3], sur };
+  }) });
+  for (const question of ['plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?', 'plaques qui grattent aux plis des coudes chez un bébé, que faire']) {
+    const r = await avec(false).repond({ question });
+    assert.equal(r.voie, 'pistes');
+    assert.equal(r.pistes.soin, true);
+    assert.deepEqual(r.pistes.fiches.map((p) => p.fiche), ['dermatite-atopique', 'gale']);
+    assert.ok(r.pistes.fiches.every((p) => /^Traitement/.test(p.h2)));
+  }
+  const question = 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?';
+  // Sûr de lui, ou modèle en panne : comme avant. Une maladie nommée n'est pas concernée.
+  assert.equal((await avec(true).repond({ question })).voie, 'fiche');
+  assert.equal((await avec(false, null).repond({ question })).voie, 'fiche');
+  assert.equal((await avec(false).repond({ question: 'plaques de psoriasis des coudes, quel traitement ?' })).voie, 'fiche');
+});
+
+test('aiguilleur : Haiku en tête dit ce que la personne veut, sa phrase part avant la réponse', async () => {
+  // Idée de Thomas, 29/12/2026.
+  let tete;
+  let urgence;
+  const l = new Lupus(donnees, { essai: true, modele: CLAUDE, fetch: faux((c) => {
+    const m = c.messages[0].content;
+    if (c.system.startsWith('Tu accueilles')) return { lien: 'premier', diagnostic: false, precis: '', hors: false, complet: '', phrase: '', ...tete };
+    if (c.system.startsWith('Tu relis')) return urgence;
+    if (c.system.startsWith('Tu réécris')) return { recherche: 'plaques prurigineuses des plis', partie: '' };
+    if (c.system.includes('Voici des extraits')) throw new Error('panne');
+    if (c.system.startsWith('Un professionnel')) return { pistes: ['Dermatite atopique', 'Gale'].map((nom) => ({ nom, fiche: Number(m.match(new RegExp(`(\\d+)\\. ${nom}\\n`))[1]) })), grave: 0 };
+    return { genre: 'question', choix: [1, 2, 3], sur: true };
+  }) });
+  const avec = (t, u = { urgence: false, signes: [], nom: '' }) => { tete = t; urgence = u; return l; };
+  const dits = [];
+  const question = 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?';
+  // Les deux cases cochées : les maladies possibles, ouvertes au traitement, même si le choix du passage se disait sûr.
+  const r = await avec({ diagnostic: true, precis: 'traitement', phrase: 'Bébé, plaques des plis des coudes : je cherche.' }).repond({ question }, { dit: (x) => dits.push(x) });
+  assert.equal(r.voie, 'pistes');
+  assert.equal(r.pistes.soin, true);
+  assert.equal(r.patient, 'Plaques qui grattent aux plis des coudes chez un bébé');
+  assert.deepEqual(dits, ['Bébé, plaques des plis des coudes : je cherche.']);
+  assert.equal(r.phrase, dits[0]);
+  // Une demande de bilan garde son passage, avec les fiches à comparer en dessous.
+  const bilan = await avec({ diagnostic: true, precis: 'autre' }).repond({ question: 'éruption rose du tronc chez un ado, c’est contagieux ?' });
+  assert.equal(bilan.voie, 'fiche');
+  assert.equal(bilan.pistes.fiches.length, 2);
+  // La phrase ne peut ajouter ni maladie, ni médicament, ni chiffre.
+  for (const phrase of ['C’est une dermatite atopique du bébé.', 'Bébé à traiter par bétaméthasone.', 'Bébé de 18 mois, plaques des plis.']) assert.equal((await avec({ diagnostic: true, phrase }).repond({ question })).phrase, '');
+  // Hors sujet : une phrase, et la discussion garde son patient.
+  const tour = { sujet: r.sujet, voie: r.voie, montre: r.montre, patient: r.patient };
+  const merci = await avec({ lien: 'precision', hors: true, phrase: 'Avec plaisir !' }).repond({ question: 'merci', fil: [tour] });
+  assert.equal(merci.voie, 'echange');
+  assert.equal(merci.phrase, 'Avec plaisir !');
+  assert.equal(merci.patient, r.patient);
+  assert.equal(merci.sujet, r.sujet);
+  tete = null;
+  const panne = await new Lupus(donnees, { essai: true }).repond({ question: 'ok merci', fil: [tour] });
+  assert.equal(panne.voie, 'echange');
+  assert.equal(panne.patient, r.patient);
+  // Les règles gardent la main : un médicament reconnu n'est jamais « hors sujet », une maladie nommée n'est pas à chercher, une urgence passe devant.
+  assert.equal((await avec({ hors: true }).repond({ question: 'lyrica dpz' })).voie, 'dose');
+  assert.equal((await avec({ diagnostic: true }).repond({ question: 'psoriasis unguéal' })).voie, 'fiche');
+  assert.equal((await avec({ hors: true }).repond({ question: 'TA 7/4' })).voie, 'urgence');
+  assert.equal((await avec({ hors: true }, { urgence: true, signes: ['malaise'], nom: 'malaise' }).repond({ question: 'il ne répond plus' })).voie === 'echange', false);
+});
+
+test('discussion : le patient décrit dans une question reste celui des messages suivants, alerte comprise', async () => {
+  // Essai de Thomas, 29/12/2026 : après « … chez un bébé, quel traitement ? », « hypotension » semblait ouvrir une autre discussion.
+  const l = new Lupus(donnees, { essai: true });
+  const tour = (r) => ({ sujet: r.sujet, voie: r.voie, montre: r.montre, patient: r.patient, alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes } : null });
+  const un = await l.repond({ question: 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?' });
+  assert.equal(un.patient, 'Plaques qui grattent aux plis des coudes chez un bébé');
+  const deux = await l.repond({ question: 'hypotension', fil: [tour(un)] });
+  assert.equal(deux.voie, 'urgence');
+  assert.equal(deux.avant, un.patient);
+  assert.equal(deux.patient, 'Plaques qui grattent aux plis des coudes chez un bébé, hypotension');
+  // Une précision garde ce qui était demandé.
+  assert.equal((await l.repond({ question: 'il a 8 mois', fil: [tour(un)] })).sujet, 'Plaques qui grattent aux plis des coudes chez un bébé, il a 8 mois, quel traitement ?');
+  // Un autre patient, ou une première phrase : rien à relier. Après une maladie nommée, l'alerte cite la question d'avant.
+  assert.equal((await l.repond({ question: 'autre patient, hypotension', fil: [tour(un)] })).avant, '');
+  assert.equal((await l.repond({ question: 'hypotension' })).avant, '');
+  assert.equal((await l.repond({ question: 'hypotension', fil: [tour(await l.repond({ question: 'traitement du psoriasis' }))] })).avant, 'Traitement du psoriasis');
+  assert.equal(sansDemande('quel traitement pour des plaques qui grattent chez un bébé ?'), 'Des plaques qui grattent chez un bébé');
+  assert.equal(sansDemande('combien de temps ?'), 'combien de temps');
 });
 
 test('patient décrit : les fiches s’affichent aussi sous une alerte des règles', async () => {
@@ -755,7 +849,7 @@ test('signes : chaque règle d’urgence cite des blocs qui existent, et une né
 test('alerte du modèle : elle bloque pour un patient décrit, et s’affiche au-dessus de la réponse pour une question', async () => {
   const f = (genre) => faux((c) => {
     if (c.system.startsWith('Tu relis')) return { urgence: true, signes: ['enceinte'], nom: 'Zona chez une femme enceinte' };
-    if (c.system.startsWith('Tu suis')) return { lien: 'question', complet: 'Quel antiviral dans le zona ophtalmique' };
+    if (c.system.startsWith('Tu accueilles')) return { lien: 'question', complet: 'Quel antiviral dans le zona ophtalmique' };
     if (c.system.startsWith('Tu réécris')) return { recherche: 'x', partie: '' };
     return { genre, choix: [genre === 'question' ? 1 : 0, 0, 0], sur: true };
   });

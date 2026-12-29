@@ -1,5 +1,5 @@
 // La chaîne de Lupus, côté serveur :
-//   nettoyage → urgences (règles) → lien avec la discussion (fil.mjs) → recherche (mots-clés + sens, verrou sur les médicaments) → 15 candidats
+//   nettoyage → urgences (règles) → Haiku en tête : que veut la personne, est-ce le même problème, première phrase → recherche (mots-clés + sens, verrou sur les médicaments) → 15 candidats
 //   → le modèle choisit un numéro, et relit le message pour les urgences → le site affiche le texte exact.
 // Sans modèle ou sans service de recherche, elle continue par règles et mots-clés.
 import fs from 'node:fs';
@@ -7,8 +7,8 @@ import path from 'node:path';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
-import { accroche, alerteDuFil, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansTerrain, seSuffit } from './fil.mjs';
-import { choisit, proposePistes, configModele, reecrit, relieAuFil, relitPistes, relitUrgence } from './modele.mjs';
+import { accroche, alerteDuFil, dejaDit, estQuestion, faitsOublies, parleDuPatient, patientDe, rappelDuFil, repartDeZero, sansDemande, sansTerrain, seSuffit } from './fil.mjs';
+import { aiguille, choisit, proposePistes, configModele, reecrit, relitPistes, relitUrgence } from './modele.mjs';
 import { appliquePseudo, nettoie, nu, sansDoute } from './nettoyage.mjs';
 import { candidats, fusionne, mots, MotsCles, NB_CANDIDATS } from './recherche.mjs';
 import { jetons, Reperage } from './reperage.mjs';
@@ -29,6 +29,11 @@ const DE_LA_PEAU = new Set(['eruption', 'purpura', 'bulles', 'vesicules', 'decol
 /** Le nom médical des signes écrits autrement (« 39 », « cloques ») : les fiches, elles, écrivent « fièvre », « bulles ». */
 const enClair = (a) => a.signes.filter((x) => SIGNES[x.id].cherche !== false && !a.t.includes(nu(x.nom))).map((x) => x.nom).join(' ');
 
+/** « Merci », « ok super » : reconnu même quand le modèle se tait. */
+const POLI = /^(?:(?:ok|d'accord|super|parfait|top|merci|bonjour|bonsoir|salut|coucou|beaucoup|bien|tres|compris|encore|lupus)[\s,.!]*)+$/;
+/** « Quel traitement ? », « que faire ? » : on demande comment soigner. */
+const SOIGNER = /\btrait|therapeut|conduite|\bcat\b|(?:que|quoi) faire|prescri|soign|soulag|quelle creme|quel(?:le)? (?:pommade|local)/;
+const SECTION_SOIN = /^traitement|^prise en charge|^conduite|^strategie|therapeut/;
 const POLITESSE = /\b(?:(?:est-ce que )?(?:je|on) peu(?:x|t)|puis-je|peut-on|prescri\w*|donner|mettre|un patient|une patiente|le patient|la patiente)\b/g; // « puis-je prescrire » ramènerait les passages d'ordonnance
 const DEBUT = 45; // mots montrés au modèle pour chaque passage
 const FENETRE = 30; // et autour de ce qu'on cherche, si c'est plus loin
@@ -100,10 +105,11 @@ export class Lupus {
    * @param {string} message
    * @param {import('./fil.mjs').Tour[]} fil
    * @param {boolean} force la personne a dit « c'est le même problème »
+   * @param {Awaited<ReturnType<typeof aiguille>> | null} propose ce que l'aiguilleur a compris ; null s'il se tait
    * @returns {Promise<{ lien: 'question' | 'precision' | 'autre', sujet: string, patient: string, dose?: boolean, cible?: string[], fond?: string[], seul?: boolean }>}
    *   dose : le message en demande une ; cible : la maladie dont parle ce message ; fond : celles dont on parlait avant ; seul : il se comprend sans la suite
    */
-  async relie(message, fil, force, avecModele) {
+  async relie(message, fil, force, propose = null) {
     const t = nu(this.ecriture.lit(message).t);
     const m = this.noms(message);
     const tours = fil.map((x) => ({ ...x, noms: this.noms(x.sujet), vus: this.noms(x.montre ?? '') }));
@@ -114,7 +120,6 @@ export class Lupus {
     const nomme = m.maladies.length > 0 || m.molecules.length > 0 || m.autre;
     const dejaNomme = m.fiches.some((f) => connus.fiches.has(f)) || [...m.molecules, m.autre].some((x) => connus.molecules.has(x));
     const tenu = force || dejaNomme || (!nomme && (t.split(' ').length <= 3 || /^(?:et|mais|si|chez|pour|avec|sans|pas|oui|non|il|elle|son|sa|ses|aucun|depuis|apres)\b/.test(t)));
-    const propose = avecModele ? await relieAuFil(this.modele, sansDoute(nettoie(message)), tours.map((x) => ({ dit: sansDoute(nettoie(x.sujet)), montre: x.montre })), this.options).catch(() => null) : null;
 
     if (!tenu && (propose ? propose.lien === 'autre' : this.#sansRapport(m, connus, patient, t))) return { lien: 'autre', sujet: message, patient: '' };
     const lien = propose && propose.lien !== 'autre' ? propose.lien : estQuestion(t) ? 'question' : 'precision';
@@ -125,7 +130,12 @@ export class Lupus {
     const nouvelles = m.fiches.filter((f) => maladie(f) && !connus.fiches.has(f));
     const cible = nouvelles.length && !nouvelles.some((f) => [...connus.fiches].some((g) => maladie(g) && this.#proches(f, g))) && !/\b(?:versus|vs|diff|differences?|distinguer|ou)\b/.test(t) ? { cible: m.fiches.filter(maladie), fond: [...connus.fiches].filter((f) => maladie(f) && !m.fiches.includes(f)), seul: seSuffit(t) && !m.molecules.length && !dose } : {};
     // Le patient se complète mot pour mot : rien de ce que la personne a écrit ne doit se perdre.
-    if (lien === 'precision' && patient) { const p = accroche(patient, message); return { lien, sujet: p, patient: p, dose, ...cible }; }
+    if (lien === 'precision' && patient) {
+      const p = accroche(patient, message);
+      // « …, quel traitement ? », puis « il a 8 mois » : on demande toujours le traitement.
+      const reste = tours.at(-1).sujet.startsWith(patient) ? tours.at(-1).sujet.slice(patient.length) : '';
+      return { lien, sujet: `${p}${reste}`, patient: p, dose, ...cible };
+    }
     const complet = propose && propose.lien !== 'autre' ? this.#verifieComplet(propose.complet, message, tours, m) : null;
     let sujet = complet ?? this.#compose(message, m, tours, patient);
     const s = this.noms(sujet);
@@ -277,9 +287,9 @@ export class Lupus {
   /**
    * @param {{ question: string, fil?: import('./fil.mjs').Tour[], ecartees?: { n: string, s: string[] }[], nouveau?: boolean, lie?: boolean }} m
    *   nouveau : la question est déjà complète, ne pas la relier ; lie : c'est le même problème, dit par la personne
-   * @param {{ avecModele?: boolean }} o avecModele : false quand le plafond du jour est atteint
+   * @param {{ avecModele?: boolean, dit?: (phrase: string) => void }} o avecModele : false quand le plafond du jour est atteint ; dit : reçoit la première phrase, avant la recherche
    */
-  async repond({ question, fil = [], ecartees = [], nouveau = false, lie = false }, { avecModele = true } = {}) {
+  async repond({ question, fil = [], ecartees = [], nouveau = false, lie = false }, { avecModele = true, dit = () => {} } = {}) {
     const propre = nettoie(question);
     let message = propre.t;
     // « embolie pulmonaire », tapé en réponse à « EP, dans quel sens ? », complète la question d'avant.
@@ -292,7 +302,9 @@ export class Lupus {
     const base = { suite: false, propre: propre.t, ote: propre.ote, doute: propre.doute, sujet: message, patient: '', titre: '', montre: '', rappel: rappelDuFil(fil, ecartees) };
     const grave = (u, source) => {
       const patient = suite && patientDe(fil) && !repartDeZero(message, patientDe(fil)) ? accroche(patientDe(fil), message) : nouveau && patientDe(fil) ? patientDe(fil) : message;
-      return { ...base, rappel: null, voie: 'urgence', patient, sujet: patient, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
+      // L'alerte dit à quoi elle est reliée : sans cela, « hypotension » semblait ouvrir une autre discussion (Thomas, 29/12/2026).
+      const avant = suite ? dejaDit(message, fil) : '';
+      return { ...base, rappel: null, voie: 'urgence', patient, sujet: avant && patient === message ? accroche(avant, message) : patient, avant, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
     };
 
     const modele = avecModele && this.modele.pret;
@@ -325,14 +337,32 @@ export class Lupus {
       return { ...base, patient: suite ? patientDe(fil) : '', corrections: [], voie: 'precision', precision: { ...precision, urgence: pire?.nom ?? null } };
     }
 
-    // 4. Une discussion, un seul problème : le message est relié à ce qui a été dit, ou part dans une autre discussion.
+    // 4. Haiku en tête (idée de Thomas, 29/12/2026) : que veut la personne, et parle-t-elle du même problème ? Sa phrase s'affiche tout de suite.
     const lu = this.ecriture.lit(message);
+    const tete = modele
+      ? aiguille(this.modele, sansDoute(nettoie(message)), suite ? fil.map((x) => ({ dit: sansDoute(nettoie(x.sujet)), montre: x.montre })) : [], this.options)
+        .then((x) => { const vu = { ...x, phrase: this.#phrase(x, message, suite ? fil : []) }; if (vu.phrase) dit(vu.phrase); return vu; }, () => null)
+      : Promise.resolve(null);
+    // « Merci », « bonjour », une autre spécialité : une phrase suffit. Un signe, une maladie ou un médicament reconnus par les règles l'interdisent.
+    const horsSujet = async (dit) => {
+      const poli = nu(message).trim();
+      const vu = dit ?? (POLI.test(poli) ? { hors: true, phrase: /bonjour|bonsoir|salut|coucou/.test(poli) ? 'Bonjour, pose-moi ta question de dermatologie.' : 'Avec plaisir.' } : null);
+      const m = this.noms(message);
+      if (!vu?.hors || m.maladies.length || m.molecules.length || m.autre || LESION.test(nu(lu.t)) || signesLus(message).length) return null;
+      const lecture = await relecture;
+      if (lecture.r) return null;
+      return { ...base, voie: 'echange', phrase: vu.phrase || 'Je ne couvre que la dermatologie : pose-moi une question sur la peau.', corrections: [], ...(suite ? { sujet: fil.at(-1).sujet, patient: patientDe(fil), montre: fil.at(-1).montre ?? '' } : { sujet: '' }) };
+    };
+    // Une discussion, un seul problème : le message est relié à ce qui a été dit, ou part dans une autre discussion.
     let texte = message;
     let doseDite;
     let sujetDit = {};
     let sansSigne = false;
     if (suite) {
-      const lien = await this.relie(message, fil, lie, modele);
+      const vu = await tete;
+      const bref = await horsSujet(vu);
+      if (bref) return bref;
+      const lien = await this.relie(message, fil, lie, vu);
       if (lien.lien === 'autre') {
         const lecture = await relecture;
         // Les signes écartés l'ont été pour l'autre patient : on relit sans eux.
@@ -351,7 +381,7 @@ export class Lupus {
     const a = { ...this.analyse(texte, sujetDit), dose: doseDite };
     // « 39 » : fièvre. On montre comment un chiffre a été compris.
     base.corrections = [...lu.corrections, ...signesLus(message).filter((x) => x.chiffre).map((x) => ({ ecrit: x.ecrit, lu: x.nom }))];
-    if (!suite && (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t)) base.patient = texte;
+    const sansNom = !a.maladies.fiches.length && !a.inconnue;
     if (nouveau && patientDe(fil)) base.patient = patientDe(fil);
     const dehors = sansDoute(nettoie(texte)); // ce qui part vers le modèle
     const requete = `${a.lu} ${a.molecules.join(' ')} ${a.autre?.molecule ?? ''} ${enClair(a)}`.trim();
@@ -362,15 +392,31 @@ export class Lupus {
     const montres = this.#montres(liste);
     const choix = modele ? this.#choisit(dehors, montres) : null;
     // Demandées d'avance pour un patient décrit sans diagnostic, pour ne pas faire attendre.
-    const decrit = (a.cas || a.lesion) && !a.maladies.fiches.length && !a.inconnue && !estQuestion(a.t);
-    const pistes = modele && decrit ? this.#demandePistes(dehors) : null;
+    const vu = await tete; // la recherche et le choix sont déjà partis
+    const lesionSansNom = a.lesion && sansNom && !a.molecules.length && !a.autre;
+    // « Plaques aux plis des coudes chez un bébé, quel traitement ? » : des lésions sans nom ET une demande précise. L'aiguilleur peut cocher les deux.
+    // Les règles ouvraient le traitement d'une autre maladie (pityriasis rosé, essai de Thomas du 28/12/2026) ; elles ne servent plus que s'il se tait.
+    const parRegles = { decrit: (a.cas || a.lesion) && sansNom && !estQuestion(a.t), soigner: lesionSansNom && SOIGNER.test(a.t), diag: lesionSansNom && a.cherche };
+    const tranche = typeof vu?.diagnostic === 'boolean';
+    const cherche = tranche ? vu.diagnostic && sansNom : parRegles.decrit || parRegles.soigner || parRegles.diag;
+    const aSoigner = tranche ? cherche && vu.precis === 'traitement' : parRegles.soigner;
+    // Ce patient reste celui de la discussion, même s'il a été décrit dans une question.
+    if (!suite && !base.patient) {
+      const enClairPatient = (a.cas ? a.lesion || !a.maladies.fiches.length : a.lesion && !a.maladies.fiches.length) && !estQuestion(a.t);
+      if (tranche ? cherche && (a.cas || a.lesion) : enClairPatient) base.patient = estQuestion(a.t) ? sansDemande(texte) : texte;
+      else if (enClairPatient) base.patient = texte;
+      else if (!tranche && lesionSansNom && (a.cas || a.cherche || aSoigner)) base.patient = sansDemande(texte);
+    }
+    const pistes = modele && cherche ? this.#demandePistes(dehors) : null;
     const [lecture, choisi] = await Promise.all([relecture, choix]);
+    // Premier message : deux lectures doivent être d'accord pour dire « hors sujet » (« transpiration la nuit » a une fiche).
+    if (!suite && (!choisi || choisi.genre === 'hors')) { const bref = await horsSujet(vu); if (bref) return bref; }
 
     const traces = { recherche: sens ? 'sens' : 'mots', choix: choisi ? 'modele' : 'regles', urgences: lecture.lue ? 'deux' : 'une' };
     // Un patient décrit : l'alerte du modèle passe avant tout. Une question (« aciclovir IV, femme enceinte, zona ») garde sa réponse, avec l'alerte au-dessus.
     const doute = lecture.r && !sansSigne ? nommee(lecture.r) : null;
     // Un patient décrit : le modèle nomme des maladies, le site ouvre ses fiches (idée de Thomas, 28/12/2026).
-    const patientDecrit = decrit || (choisi?.genre === 'cas' && !a.inconnue);
+    const patientDecrit = cherche || (choisi?.genre === 'cas' && !a.inconnue);
     const aComparer = async () => {
       if (!modele || !patientDecrit) return null;
       const nommees = await (pistes ?? this.#demandePistes(dehors));
@@ -402,12 +448,23 @@ export class Lupus {
       };
       finale = { voie: 'selon', passages: proposees.map((f) => this.passage(this.documents[meilleur(f)])) };
     }
-    if (doute && !['fiche', 'dose', 'selon'].includes(finale.voie)) return alerte();
+    // Le modèle hésite sur des lésions sans nom : plutôt les fiches des maladies possibles, ouvertes au traitement, qu'un passage pris au hasard.
+    // Une demande d'une autre sorte (bilan, contagion) qui a trouvé son passage le garde ; les fiches à comparer viennent en dessous.
+    if (tranche && cherche && finale.voie === 'fiche' && !finale.incertain && ['autre', 'maladie'].includes(vu.precis)) {
+      const p = await aComparer();
+      if (p) finale = { ...finale, pistes: p };
+    } else if (cherche && ((finale.voie === 'fiche' && (finale.incertain || tranche)) || (aSoigner && !doute && ['contexte', 'rien'].includes(finale.voie)))) {
+      const p = await aComparer();
+      // Le passage qu'il avait choisi dans une de ces fiches est plus précis que l'introduction du traitement : on le garde.
+      const choisie = (f) => finale.passages?.find((x) => x.fiche === f) ?? (aSoigner ? this.#soin(f) : {});
+      if (p) finale = { voie: 'pistes', pistes: { ...p, soin: aSoigner, fiches: p.fiches.map((x) => ({ ...x, ...choisie(x.fiche) })) } };
+    }
+    if (doute && !['fiche', 'dose', 'selon', 'pistes'].includes(finale.voie)) return alerte();
     if (['contexte', 'situation', 'rien'].includes(finale.voie)) {
       const p = await aComparer();
       if (p) finale = { ...finale, voie: finale.voie === 'situation' ? 'situation' : 'pistes', pistes: p };
     }
-    return { ...base, traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
+    return { ...base, phrase: vu?.phrase ?? '', traces, ...finale, ...this.#contexte(a, finale), titre: this.#titre(a, finale, base.patient), montre: this.#montre(finale), ...(doute ? { vigilance: this.#urgence(doute, 'modele').urgence } : {}) };
   }
 
   /** Les fiches à comparer sous une alerte des règles. L'alerte n'attend pas : elle est déjà à l'écran. Rien après huit secondes. */
@@ -518,6 +575,24 @@ export class Lupus {
     const chapeaux = this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === f && !d.h3);
     const d = [/^clinique$/, /^clinique|^presentation|^reconnaitre/, /^diagnostic(?! diff)/].map((r) => chapeaux.find((x) => r.test(nu(x.h2)))).find(Boolean);
     return d ? this.passage(d) : this.passageDe(f, "L'essentiel");
+  }
+
+  /** La première phrase, refusée si elle nomme une maladie, un médicament ou un chiffre que personne n'a écrit. */
+  #phrase({ phrase, hors }, message, fil) {
+    if (!phrase) return '';
+    const n = this.noms(phrase);
+    const dits = hors ? [] : [this.noms(message), ...fil.flatMap((x) => [this.noms(x.sujet), this.noms(x.montre ?? '')])];
+    const connu = (cle, x) => dits.some((d) => [d[cle]].flat().includes(x));
+    if (n.fiches.some((f) => !connu('fiches', f)) || n.molecules.some((x) => !connu('molecules', x)) || (n.autre && !connu('autre', n.autre))) return '';
+    const avant = [message, ...fil.map((x) => `${x.sujet} ${x.patient ?? ''}`)].flatMap((x) => `${x} ${nettoie(x).t}`.match(/\d+/g) ?? []);
+    return (phrase.match(/\d+/g) ?? []).every((x) => avant.includes(x)) ? phrase : '';
+  }
+
+  /** L'introduction du traitement dans la fiche ; rien si elle n'a pas cette partie. */
+  #soin(f) {
+    const de = this.documents.slice(0, this.nbPassages).filter((d) => d.fiche === f && SECTION_SOIN.test(nu(d.h2)));
+    const d = de.find((x) => !x.h3) ?? de[0];
+    return d ? this.passage(d) : {};
   }
 
   /** De quoi parle la discussion, en quelques mots. */
