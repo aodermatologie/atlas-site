@@ -25,7 +25,7 @@ sources:
     organisme: "Société française de mycologie médicale"
     annee: 2026
     url: "https://pubmed.ncbi.nlm.nih.gov/42617539/"
-misAJour: 2026-12-23
+misAJour: 2026-12-29
 ---
 
 ## L'essentiel | Prouver, choisir la voie, suivre la pousse
@@ -36,6 +36,7 @@ misAJour: 2026-12-23
 - **On peut ne pas traiter** un patient en bonne santé, sans facteur de risque et sans demande [1, 6]. En cas de diabète ou d'artérite, la SFD demande de traiter [1].
 - **Forme distale limitée** (moins de la moitié de l'ongle, matrice saine, 3 ongles au plus) : retirer l'ongle malade, puis vernis à l'amorolfine ou au ciclopirox pendant 6 à 12 mois [7-9].
 - **Forme étendue, proximale ou matricielle** : terbinafine 250 mg/j, 6 semaines aux mains, 12 semaines aux pieds, après un bilan hépatique [10].
+- **Une matrice atteinte n'oblige pas à la voie générale** : chez un malade fragile, polymédiqué ou peu gêné, on peut s'en tenir aux pieds traités et à l'ongle réduit régulièrement, sans promettre la guérison [1, 71].
 - **Itraconazole et ongles : hors AMM en France** [11]. **Fluconazole : AMM seulement si les autres traitements sont impossibles** [12]. La griséofulvine n'est plus vendue [13].
 - **Annoncer le délai** : l'ongle du pied pousse de 1,6 mm par mois [14]. La repousse complète demande 6 à 18 mois [2], et la guérison complète ne concerne qu'environ quatre malades sur dix sous terbinafine [15].
 - **Échec** : revoir d'abord le diagnostic, l'hyperkératose, l'observance et les pieds ; chercher ensuite une résistance à la terbinafine [1, 16].
@@ -278,8 +279,8 @@ La décision se prend à deux : le bénéfice est réel mais incomplet, et le tr
 | **Érysipèle à répétition** | Traiter l'ongle et les espaces interorteils [27] |
 | **Douleur, gêne à la marche ou au travail** | Traiter [57] |
 | **Demande esthétique** | Traiter après information sur les chances de succès [57] |
-| **Sujet sain, pas de gêne, pas de demande** | L'abstention est licite [1, 6] |
-| **Polymédication, maladie grave, ongle déjà détruit par une autre cause** | Abstention ou soins de confort si le risque dépasse le bénéfice [1, 6] |
+| **Sujet sain, pas de gêne, pas de demande** | L'abstention est licite [1, 6, 71] |
+| **Polymédication, maladie grave, ongle déjà détruit par une autre cause** | Abstention ou soins de confort si le risque dépasse le bénéfice [1, 6, 71] |
 
 S'abstenir ne dispense pas de traiter la mycose des pieds, ni de faire couper et amincir l'ongle.
 
@@ -306,6 +307,50 @@ Les textes ne tracent pas la même limite. La matrice saine est leur seul point 
 | **RCP Mycoster 8 %** | Traitement oral à envisager au-delà de 5 ongles ou des deux tiers [59] |
 | **RCP Onytec** | Traitement oral à envisager au-delà de 3 ongles ou de la moitié [9] |
 | **RCP Locérylpro** (sans ordonnance) | 2 ongles au plus, chez l'adulte [60] |
+
+### Voie générale : la balance
+
+Le traitement local seul est réservé aux formes sans atteinte de la matrice [1, 56]. Une matrice atteinte ne rend pas pour autant la voie générale obligatoire. La SFD juge légitime de poser la question de l'abstention [1]. Les recommandations britanniques de 2026 demandent de l'envisager, après discussion, chez tout malade immunocompétent sans risque de complication, et chez celui dont le traitement serait plus risqué qu'utile [71].
+
+<figure class="aod-schema"><div class="aod-schema__cadre" tabindex="0" role="region" aria-label="Schéma, défilable horizontalement"><svg viewBox="0 0 760 460" role="img" aria-label="Balance des critères pour et contre le traitement par voie générale d&#x27;une onychomycose" font-size="13"><text x="24" y="32" font-size="15" font-weight="600" fill="var(--aod-texte)">Voie générale : ce qui pèse pour, ce qui pèse contre</text><text x="24" y="52" font-size="11.5" fill="var(--aod-texte-2)">Onychomycose prouvée, quand le traitement local seul ne suffit pas</text><g fill="none" stroke="var(--aod-case-bordure)" stroke-linecap="round"><path d="M190 84H570" stroke-width="3"></path><path d="M190 84V112M570 84V112" stroke-width="1.5"></path><path d="M380 92V388" stroke-width="3"></path></g><circle cx="380" cy="84" r="7" fill="var(--aod-case-bordure)"></circle><g><rect x="24" y="112" width="332" height="252" rx="8" fill="var(--aod-action)" fill-opacity="0.12" stroke="var(--aod-action)" stroke-width="2"></rect><text x="40" y="138" font-weight="600" fill="var(--aod-texte)">Pèse pour la voie générale</text><text x="40" y="164" font-size="11.5" fill="var(--aod-texte)">• Matrice atteinte, forme proximale ou totale</text><text x="40" y="188" font-size="11.5" fill="var(--aod-texte)">• Plus de la moitié à deux tiers de l&#x27;ongle</text><text x="40" y="212" font-size="11.5" fill="var(--aod-texte)">• Plus de 3 à 5 ongles, selon les textes</text><text x="40" y="236" font-size="11.5" fill="var(--aod-texte)">• Diabète, artérite, immunodépression</text><text x="40" y="260" font-size="11.5" fill="var(--aod-texte)">• Érysipèle à répétition</text><text x="40" y="284" font-size="11.5" fill="var(--aod-texte)">• Douleur, gêne à la marche ou au travail</text><text x="40" y="308" font-size="11.5" fill="var(--aod-texte)">• Demande du malade, une fois informé</text><text x="40" y="332" font-size="11.5" fill="var(--aod-texte)">• Échec du traitement local à 3 mois</text></g><g><rect x="404" y="112" width="332" height="252" rx="8" fill="var(--aod-precaution)" fill-opacity="0.12" stroke="var(--aod-precaution)" stroke-width="2"></rect><text x="420" y="138" font-weight="600" fill="var(--aod-texte)">Pèse contre</text><rect x="416" y="150" width="308" height="70" rx="6" fill="var(--aod-alerte)" fill-opacity="0.10" stroke="var(--aod-alerte)" stroke-width="1.25"></rect><text x="428" y="170" font-size="11.5" font-weight="600" fill="var(--aod-texte)">Terbinafine contre-indiquée</text><text x="428" y="190" font-size="11.5" fill="var(--aod-texte)">• Maladie du foie, chronique ou active</text><text x="428" y="208" font-size="11.5" fill="var(--aod-texte)">• Clairance de la créatinine sous 30 mL/min</text><text x="420" y="242" font-size="11.5" fill="var(--aod-texte)">• Clairance entre 30 et 50 mL/min</text><text x="420" y="263" font-size="11.5" fill="var(--aod-texte)">• Tamoxifène, tramadol, codéine, méquitazine</text><text x="420" y="284" font-size="11.5" fill="var(--aod-texte)">• Lupus, anticorps anti-Ro/SSA</text><text x="420" y="305" font-size="11.5" fill="var(--aod-texte)">• Grossesse, allaitement</text><text x="420" y="326" font-size="11.5" fill="var(--aod-texte)">• Maladie grave, polymédication</text><text x="420" y="347" font-size="11.5" fill="var(--aod-texte)">• Ni gêne, ni demande, ni terrain à risque</text></g><g><rect x="150" y="388" width="460" height="48" rx="8" fill="none" stroke="var(--aod-case-bordure)" stroke-width="1.25"></rect><text x="380" y="408" text-anchor="middle" font-weight="600" fill="var(--aod-texte)">Préalable : mycose prouvée par le prélèvement</text><text x="380" y="425" text-anchor="middle" font-size="11.5" fill="var(--aod-texte-2)">L&#x27;âge seul ne pèse pas : même dose, après contrôle du foie et du rein</text></g></svg></div></figure>
+
+*D'après [1, 7, 10, 27, 57, 71]. La balance ne se lit qu'une fois la mycose prouvée [1].*
+
+| Pèse pour la voie générale | Source |
+| --- | --- |
+| **Matrice atteinte**, forme proximale, dystrophie totale | [1, 56] |
+| **Étendue** : plus des deux tiers de l'ongle (SFD), plus de la moitié (article français de 2026, Irlande) | [1, 7, 56] |
+| **Nombre** : plus de 3 ongles (article français, RCP Onytec), plus de 5 (RCP Mycoster 8 %) | [7, 9, 59] |
+| **Diabète, artérite, immunodépression** | [1, 8] |
+| **Érysipèle à répétition** | [27] |
+| **Douleur, gêne à la marche ou au travail** | [57] |
+| **Demande du malade**, informé des chances de succès | [57] |
+| **Échec d'un traitement local** bien conduit, jugé à 3 mois | [7] |
+
+| Pèse contre la voie générale | Portée | Source |
+| --- | --- | --- |
+| **Maladie hépatique chronique ou active** | Terbinafine contre-indiquée | [10] |
+| **Clairance de la créatinine inférieure à 30 mL/min** | Terbinafine contre-indiquée | [10] |
+| **Clairance de 30 à 50 mL/min** | Terbinafine non recommandée | [10] |
+| **Tamoxifène, tramadol, codéine, méquitazine** sur l'ordonnance | Associations déconseillées avec la terbinafine | [10] |
+| **Lupus, anticorps anti-Ro/SSA** | Préférer une autre option que la terbinafine | [78, 79] |
+| **Grossesse, allaitement** | Reporter la voie orale | [1, 10] |
+| **Maladie grave, polymédication** | Abstention à envisager si le risque dépasse le bénéfice | [1, 71] |
+| **Ni gêne, ni demande, ni risque de complication** | Abstention licite | [1, 71] |
+
+- **L'âge seul ne pèse pas** : même dose de terbinafine, après contrôle du foie et du rein [10]. Chez le sujet âgé, peser aussi l'épaisseur de l'ongle, sa pousse plus lente, la polymédication et la capacité à atteindre ses ongles pour un traitement local [71].
+- **Une contre-indication de la terbinafine ne ferme pas toute voie générale** : le fluconazole et l'itraconazole (hors AMM) se discutent selon le foie, le cœur et l'ordonnance ; voir « Interactions » et « Foie et rein ».
+- **Annoncer le bénéfice attendu** avant de décider : guérison complète chez environ quatre malades sur dix sous terbinafine [15], et rechutes fréquentes (voir « Rechute »).
+
+### Matrice atteinte, voie générale non retenue
+
+Contre-indication, refus ou balance défavorable : l'objectif n'est plus la guérison, mais le confort, la marche et la prévention des plaies.
+
+- **Traiter la mycose des pieds** : l'intertrigo interorteils pèse plus que l'ongle dans le risque d'érysipèle (risque multiplié par 3,2, contre 2,2 pour l'onychomycose) [27]. Voir **Dermatophytoses**.
+- **Réduire l'ongle, et recommencer** : découpe, meulage par le pédicure-podologue, urée à 40 % [7, 63]. Quand la voie générale est contre-indiquée, retirer le plus possible de tablette malade peut freiner l'extension à l'ongle sain et à la peau voisine [71].
+- **Vernis** : en complément de la réduction de l'ongle. Les AMM le réservent aux formes sans atteinte de la matrice [8, 9, 59] : il est ici hors AMM, et ne promet pas la guérison.
+- **Dire au malade** que l'ongle ne guérira pas seul, que l'atteinte s'étendra lentement et qu'elle peut se transmettre à l'entourage [1].
+- **Revoir la décision** si le terrain change : diabète, artérite, immunodépression, premier érysipèle, douleur (proposition de rédaction).
 
 ### Quand adresser
 
@@ -472,6 +517,7 @@ La résistance vient de mutations du gène *SQLE*, qui code la cible de la terbi
 | **Proximale, matrice atteinte, dystrophie totale** | Terbinafine et vernis, avec réduction répétée [1, 80] | Prolonger, ou itraconazole |
 | **Dermatophytome** | Ouvrir, cureter, puis terbinafine et vernis [38] | Avis spécialisé |
 | **Terbinafine contre-indiquée** | Urée 40 % et vernis ; débridement répété | Fluconazole ou itraconazole selon le foie, le cœur et les médicaments |
+| **Matrice atteinte, voie générale non retenue** | Traiter les pieds, réduire l'ongle régulièrement ; vernis en complément, hors AMM [8, 71] | Revoir la décision si le terrain change ; voir « Décider de traiter » |
 
 Dans tous les cas : traiter les pieds en même temps, avec une crème antifongique (voir **Dermatophytoses**).
 
@@ -548,7 +594,7 @@ Une onychomycose peut attendre : limer, couper, traiter les pieds, et reporter l
 ### Sujet âgé
 
 - **Même dose de terbinafine**, après contrôle du foie et du rein [10]. Relire l'ordonnance : métoprolol, antiarythmiques, tamoxifène, tramadol.
-- **Objectif réaliste** : confort, marche, prévention des plaies. La pédicurie régulière est parfois le seul traitement utile.
+- **Objectif réaliste** : confort, marche, prévention des plaies. La pédicurie régulière est parfois le seul traitement utile ; voir « Voie générale : la balance » et « Matrice atteinte, voie générale non retenue ».
 - **Hépatites mortelles** des antifongiques oraux : rares, liées à l'âge et au fluconazole dans la base taïwanaise [76].
 
 ### Diabète et artérite
@@ -696,7 +742,7 @@ Renvois : fiches Dermatophytoses, Candidoses cutanéo-muqueuses, Teignes, Ongles
 68. Moberg Pharma. Moberg Pharma and Karo Healthcare enter into an exclusive license agreement for MOB-015/Terclara in Europe [communiqué de l'entreprise] ; 5 novembre 2025. [Lien](https://tools.prnewswire.com/en-us/live/20813/release/20251105EN16267)
 69. Gupta AK, Surprenant MS, Kempers SE, Pariser DM, Rensfeldt K, Tavakkol A. Efficacy and safety of topical terbinafine 10% solution (MOB-015) in the treatment of mild to moderate distal subungual onychomycosis: A randomized, multicenter, double-blind, vehicle-controlled phase 3 study. J Am Acad Dermatol. 2021;85(1):95-104. doi:10.1016/j.jaad.2020.06.055. PMID: 32585278. [Lien](https://pubmed.ncbi.nlm.nih.gov/32585278/)
 70. Kreijkamp-Kaspers S, Hawke K, Guo L, Kerin G, Bell-Syer SE, Magin P, et al. Oral antifungal medication for toenail onychomycosis. Cochrane Database Syst Rev. 2017;7(7):CD010031. doi:10.1002/14651858.CD010031.pub2. PMID: 28707751. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6483327/)
-71. Ameen M, Alband N, Bhatti K, de Berker D, Bristow I, Lear JT, et al. British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026. Br J Dermatol. 2026;195(6):920-929. doi:10.1093/bjd/ljag318. PMID: 42910426. [Lien](https://pubmed.ncbi.nlm.nih.gov/42910426/)
+71. Ameen M, Alband N, Bhatti K, de Berker D, Bristow I, Lear JT, et al. British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026. Br J Dermatol. 2026;195(6):920-929. doi:10.1093/bjd/ljag318. PMID: 42910426. [Lien](https://pubmed.ncbi.nlm.nih.gov/42910426/) Manuscrit accepté, en accès libre : [Lien](https://orca.cardiff.ac.uk/id/eprint/188659/1/Fungal_nail_infection_guideline_MANUSCRIPT_CLEAN_AA.pdf)
 72. European Medicines Agency. European Medicines Agency recommends suspension of marketing authorisations for oral ketoconazole [Internet] ; juillet 2013 [consulté le 23 décembre 2026]. [Lien](https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-suspension-marketing-authorisations-oral-ketoconazole)
 73. Gupta AK, Venkataraman M, Bamimore MA. Relative impact of traditional vs. newer oral antifungals for dermatophyte toenail onychomycosis: a network meta-analysis study. Br J Dermatol. 2023;189(1):12-22. doi:10.1093/bjd/ljad070. PMID: 37253047. [Lien](https://pubmed.ncbi.nlm.nih.gov/37253047/)
 74. Gupta AK, Stec N, Bamimore MA, Foley KA, Shear NH, Piguet V. The efficacy and safety of pulse vs. continuous therapy for dermatophyte toenail onychomycosis. J Eur Acad Dermatol Venereol. 2020;34(3):580-588. doi:10.1111/jdv.16101. PMID: 31746067. [Lien](https://pubmed.ncbi.nlm.nih.gov/31746067/)
