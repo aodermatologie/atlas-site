@@ -417,7 +417,7 @@ Le traitement local est à privilégier chaque fois qu'il est possible : le prin
 > [!PRECAUTION] **Disponibilité en France au 29 décembre 2026.** Aucune crème à la paromomycine n'a d'AMM.
 >
 > - **Leshcutan n'est plus vendu.** Teva a cessé de le vendre en Israël à la mi-juin 2022, puis a annoncé l'arrêt définitif en mai 2023, pour raison commerciale, sans autre détail [60]. L'ANSM a clos l'accès compassionnel le 6 mars 2026 et n'a trouvé aucun équivalent à l'étranger [12].
-> - **Reste la crème préparée par la pharmacie de l'hôpital Necker**, à Paris [13]. Le CHU de Toulouse, par exemple, la lui commande [61]. Aucun autre lieu de préparation en France n'a été retrouvé.
+> - **Reste la préparation magistrale de la pharmacie de l'hôpital Necker**, à Paris [13], la seule à la faire en France (vérifié par la rédaction en décembre 2026). Le CHU de Toulouse, par exemple, la lui commande [61].
 > - **Avant de prescrire** : vérifier auprès de la pharmacie de Necker ou du CNR qu'elle est encore délivrée.
 
 ### Autres traitements locaux
