@@ -17,6 +17,7 @@ import { SensApi } from '../src/lib/lupus/sensApi.mjs';
 import { nomsCourants, Reperage } from '../src/lib/lupus/reperage.mjs';
 import { acces, lireMessage, Plafond } from '../src/lib/lupus/serveur.mjs';
 import { lireUrgence, signesLus } from '../src/lib/lupus/urgences.mjs';
+import { CAUSES_DE_CHOC, causesDeChoc } from '../src/lib/lupus/chocs.mjs';
 import { un } from '../src/lib/lupus/signes.mjs';
 import { lireCsv, reporter } from '../scripts/lupus-doses.mjs';
 
@@ -217,7 +218,7 @@ test('chaîne : aucune dose non relue en accès public', async () => {
 });
 
 /** Les tours tels que le navigateur les renvoie. */
-const fil = (...r) => r.map((x) => ({ sujet: x.sujet, voie: x.voie, montre: x.montre ?? '', patient: x.patient ?? '', alerte: x.urgence ? { n: x.urgence.nom, s: x.urgence.signes, f: [x.urgence.fiche, ...(x.urgence.selon ?? [])].filter(Boolean).map((p) => p.fiche) } : null }));
+const fil = (...r) => r.map((x) => ({ sujet: x.sujet, voie: x.voie, montre: x.montre ?? '', patient: x.patient ?? '', alerte: x.urgence ? { n: x.urgence.nom, s: x.urgence.signes, f: [x.urgence.fiche, ...(x.urgence.causes ?? []).filter((c, i) => c.vu || i < 4).flatMap((c) => c.fiches)].filter(Boolean).map((p) => p.fiche) } : null }));
 
 test('chaîne : discussion, puis nouveau patient', async () => {
   const l = new Lupus(donnees, { essai: true });
@@ -679,6 +680,29 @@ test('lésions décrites sans nom, « quel traitement ? » : les maladies possib
   assert.equal((await avec(true).repond({ question })).voie, 'fiche');
   assert.equal((await avec(false, null).repond({ question })).voie, 'fiche');
   assert.equal((await avec(false).repond({ question: 'plaques de psoriasis des coudes, quel traitement ?' })).voie, 'fiche');
+});
+
+test('hypotension : les causes de choc, celles que le patient évoque d’abord, l’urticaire avec l’anaphylaxie', async () => {
+  // Remarque de Thomas, 29/12/2026.
+  const l = new Lupus(donnees, { essai: true });
+  const un = await l.repond({ question: 'plaques qui grattent aux plis des coudes chez un bébé, quel traitement ?' });
+  const deux = await l.repond({ question: 'hypotension', fil: fil(un) });
+  const vues = deux.urgence.causes.filter((c) => c.vu);
+  assert.deepEqual(vues.map((c) => c.fiches.map((p) => p.fiche)), [['anaphylaxie', 'urticaire-aigue']]);
+  assert.equal(deux.urgence.causes[0].vu, true);
+  assert.equal(vues[0].fiches[0].h2, 'Conduite immédiate');
+  // Toutes les causes restent proposées, et chaque fiche et chaque partie citées existent.
+  assert.equal(deux.urgence.causes.length, CAUSES_DE_CHOC.length);
+  for (const { fiches } of CAUSES_DE_CHOC) for (const [f, titre] of fiches) {
+    const p = l.passageDe(f, titre);
+    assert.ok(p && (p.h3 || p.h2) === titre, `${f} : ${titre}`);
+  }
+  const devant = (q) => causesDeChoc(q)?.filter((c) => c.vu).map((c) => c.fiches[0][0]) ?? null;
+  assert.deepEqual(devant('plaques, pas d’urticaire, hypotension'), []);
+  assert.deepEqual(devant('a arrêté sa cortisone il y a 3 jours, TA 7/4'), ['corticoides-systemiques']);
+  assert.deepEqual(devant('eczéma, vésicules, hypotension'), ['syndrome-de-kaposi-juliusberg']);
+  assert.ok(devant('purpura et fièvre à 39, en choc').includes('purpura-fulminans'));
+  assert.equal(devant('plaques qui grattent'), null);
 });
 
 test('aiguilleur : Haiku en tête dit ce que la personne veut, sa phrase part avant la réponse', async () => {
