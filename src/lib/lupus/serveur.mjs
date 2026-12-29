@@ -59,7 +59,7 @@ export function lupus(env = process.env) {
   return instance;
 }
 
-const VOIES = new Set(['urgence', 'selon', 'precision', 'dose', 'fiche', 'pistes', 'situation', 'contexte', 'rien']);
+const VOIES = new Set(['urgence', 'selon', 'precision', 'dose', 'fiche', 'pistes', 'situation', 'contexte', 'rien', 'echange']);
 const TOURS = 6; // le premier message, qui pose le problème, et les cinq derniers
 const texte = (x, max) => (typeof x === 'string' ? x.trim().slice(0, max) : '');
 

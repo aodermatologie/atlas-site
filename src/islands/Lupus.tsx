@@ -17,11 +17,11 @@ type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; do
 type Ecartee = { n: string; s: string[]; f?: string[]; douce?: boolean };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
 type Reponse = {
-  voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'pistes' | 'situation' | 'contexte' | 'rien';
+  voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'pistes' | 'situation' | 'contexte' | 'rien' | 'echange';
   patient?: string; titre?: string; montre?: string;
   rappel?: Ecartee | null;
   precision?: { ecrit: string; sens: string[]; urgence: string | null };
-  suite: boolean; avant?: string; propre: string; sujet: string; ote: string[]; doute: [string, string][];
+  suite: boolean; avant?: string; phrase?: string; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
   reformule?: string;
   urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
@@ -39,10 +39,29 @@ type Reponse = {
   sansLigne?: string[];
   traces?: { recherche: 'sens' | 'mots'; choix: 'modele' | 'regles'; urgences: 'une' | 'deux' };
 };
-type Tour = { id: number; dit: string; envoi: { question: string; nouveau: boolean; lie?: boolean; ecartees: Ecartee[] }; r?: Reponse; erreur?: string };
+type Tour = { id: number; dit: string; envoi: { question: string; nouveau: boolean; lie?: boolean; ecartees: Ecartee[] }; r?: Reponse; phrase?: string; erreur?: string };
 
 const EXEMPLES = ['mtx pso clairance 45', 'éviction scolaire teigne', 'homme, purpura des jambes et fièvre depuis ce matin', 'nodules du bras depuis 2 mois, il a un chien'];
 const VERS = [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']] as const;
+
+/** La réponse arrive en deux lignes : la première phrase de Lupus, puis tout le reste. */
+async function lireFlux(r: Response, dit: (phrase: string) => void) {
+  const lecteur = r.body!.getReader();
+  const code = new TextDecoder();
+  let reste = '';
+  let derniere: Record<string, unknown> & { erreur?: string } = { erreur: 'indisponible' };
+  for (;;) {
+    const { done, value } = await lecteur.read();
+    reste += code.decode(value, { stream: !done });
+    const lignes = reste.split('\n');
+    reste = done ? '' : lignes.pop()!;
+    for (const l of lignes.filter(Boolean)) {
+      const o = JSON.parse(l);
+      if (Object.keys(o).length === 1 && o.phrase) dit(o.phrase); else derniere = o;
+    }
+    if (done) return derniere;
+  }
+}
 
 const minuscule = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 /** Remplacés plutôt que supprimés : l'âge et l'origine aident au diagnostic. */
@@ -191,8 +210,9 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
       {r.reformule && <p className="aod-lupus-gris">J’ai cherché : {r.reformule}</p>}
       {!!r.corrections?.length && <p className="aod-lupus-gris">J’ai lu {liste(r.corrections.map((c) => `« ${c.ecrit} » : ${c.lu}`))}. Si ce n’est pas ça, écris le mot en entier.</p>}
       {r.rappel && <p className="aod-lupus-rappel"><strong>Alerte toujours valable :</strong> {r.rappel.n}{r.rappel.s.length > 0 && ` (${r.rappel.s.join(', ')})`}.</p>}
+      {r.phrase && r.voie !== 'echange' && <p>{r.phrase}</p>}
       {r.suite && (
-        <p className="aod-lupus-gris">J’ai compris : {r.sujet}{' '}
+        <p className="aod-lupus-gris">{r.phrase ? '' : <>J’ai compris : {r.sujet} </>}
           <button type="button" className="aod-lupus-lien" onClick={onNouvelle}>C’est un autre sujet</button>
         </p>
       )}
@@ -235,6 +255,8 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
       </>
     );
   }
+
+  if (r.voie === 'echange') return <p>{r.phrase}</p>;
 
   if (r.voie === 'autre') {
     return (
@@ -352,15 +374,15 @@ export default function Lupus() {
       ...(u.type === 'urgence' ? { urgence: { nom: u.nom, signes: u.signes, source: 'regles', fiche: null, manquante: false } } : {}),
     } : undefined;
     if (remplace === undefined) setTours((l) => [...l, { id, dit, envoi, r: local }]);
-    else changer(id, { dit, envoi, r: local, erreur: undefined });
+    else changer(id, { dit, envoi, r: local, phrase: undefined, erreur: undefined });
     setOccupe(true);
     try {
       const r = await fetch('/api/lupus', {
-        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', Accept: 'application/x-ndjson' },
         body: JSON.stringify({ ...envoi, question: net.t, fil }),
       });
-      const d = await r.json().catch(() => ({}));
-      if (r.ok) changer(id, { r: { ...d, ote: [...new Set([...net.ote, ...d.ote])] } });
+      const d = r.headers.get('content-type')?.includes('ndjson') ? await lireFlux(r, (phrase) => changer(id, { phrase })) : await r.json().catch(() => ({}));
+      if (r.ok && !d.erreur) changer(id, { r: { ...d, ote: [...new Set([...net.ote, ...d.ote])] } });
       else if (!local) {
         changer(id, { erreur: r.status === 429 ? 'Beaucoup de questions en peu de temps. Réessaie dans quelques minutes.' : r.status === 401 ? 'Ta session est fermée. Saisis à nouveau le code du coffre-fort.' : 'Je ne réponds pas pour le moment. Réessaie, ou cherche dans la bibliothèque.' });
       }
@@ -425,7 +447,7 @@ export default function Lupus() {
                     onEcarter={() => ecarter(t)}
                     onRetirer={(mot) => { const q = t.r!.sujet.replace(new RegExp(`\\s*(?:(?:à|de|en|au|habite)\\s+)*${mot.replace(/[^\p{L}]/gu, '.')}(?!\\p{L})`, 'iu'), ''); poser(q, { question: q, nouveau: true, ecartees: t.envoi.ecartees }, t.id); }} />
                 </ReponseLupus>
-              ) : t.erreur ? <ReponseLupus><p role="alert">{t.erreur}</p></ReponseLupus> : <Chargement texte="Je cherche dans les fiches" />}
+              ) : t.erreur ? <ReponseLupus><p role="alert">{t.erreur}</p></ReponseLupus> : <>{t.phrase && <ReponseLupus><p>{t.phrase}</p></ReponseLupus>}<Chargement texte="Je cherche dans les fiches" /></>}
             </div>
           ))}
         </div>

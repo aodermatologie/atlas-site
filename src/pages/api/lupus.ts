@@ -1,5 +1,6 @@
 // GET  /api/lupus → { acces: 'ouvert' | 'code' | 'ferme' }
 // POST /api/lupus { question, fil?, ecartees?, nouveau?, lie? } → la réponse de Lupus (voir src/lib/lupus/moteur.mjs)
+// Avec « Accept: application/x-ndjson », la première phrase part dès qu'elle est prête : {phrase}, puis la réponse complète, une ligne chacune.
 // Rien n'est conservé : ni la question, ni la réponse, ni l'adresse (hors compteur en mémoire).
 import type { APIRoute } from 'astro';
 import { adresseClient } from '../../lib/coffre.mjs';
@@ -36,14 +37,26 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   const message = lireMessage(await request.json().catch(() => null));
   if (!message) return json({ erreur: 'requete' }, 400);
 
-  try {
-    const r = await moteur.repond(message, { avecModele: moteur.modele.pret && plafond.prendre() });
+  const repond = async (dit?: (phrase: string) => void) => {
+    const r = await moteur.repond(message, { avecModele: moteur.modele.pret && plafond.prendre(), dit });
     // Seule trace : le nom de liste d'une maladie sans fiche ou d'un médicament sans ligne, jamais la question.
     if ('sansFiche' in r && r.sansFiche) console.log(`[lupus] sans fiche : ${r.sansFiche}`);
     if ('horsTableau' in r && r.horsTableau) console.log(`[lupus] sans ligne de dose : ${r.horsTableau.molecule}`);
-    return json(r);
-  } catch (e) {
-    console.error('[lupus] erreur', e instanceof Error ? e.name : '');
-    return json({ erreur: 'indisponible' }, 500);
+    return r;
+  };
+  const panne = (e: unknown) => { console.error('[lupus] erreur', e instanceof Error ? e.name : ''); return { erreur: 'indisponible' }; };
+
+  if (request.headers.get('accept')?.includes('application/x-ndjson')) {
+    const code = new TextEncoder();
+    const flux = new ReadableStream({
+      async start(c) {
+        // La personne a pu fermer la page entre-temps.
+        const envoie = (o: unknown) => { try { c.enqueue(code.encode(`${JSON.stringify(o)}\n`)); } catch { /* page fermée */ } };
+        envoie(await repond((phrase) => envoie({ phrase })).catch(panne));
+        try { c.close(); } catch { /* page fermée */ }
+      },
+    });
+    return new Response(flux, { headers: { 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no' } });
   }
+  try { return json(await repond()); } catch (e) { return json(panne(e), 500); }
 };
