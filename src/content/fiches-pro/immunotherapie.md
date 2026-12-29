@@ -25,7 +25,7 @@ sources:
     organisme: "European Society of Endocrinology (ESE)"
     annee: 2022
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9641795/"
-misAJour: 2026-12-25
+misAJour: 2026-12-29
 ---
 
 ## L'essentiel | Reconnaître, grader, traiter, préserver l'immunothérapie
@@ -913,7 +913,7 @@ Ces délais sont une proposition pratique ; les recommandations demandent un avi
 
 ### Myocardite
 
-- **Quand y penser** : dyspnée, douleur, palpitations, syncope, œdèmes, fatigue isolée, trouble de conduction (PR ou QRS allongé), ou simple hausse de la troponine [1]. Surtout dans les 3 premiers mois.
+- **Quand y penser** : dyspnée, douleur, palpitations, syncope, œdèmes, fatigue isolée, trouble de conduction (PR ou QRS allongé), ou simple hausse de la troponine [1]. Surtout dans les 3 premiers mois. Douleur thoracique pendant une perfusion : voir « Réactions à la perfusion et fatigue ».
 - **Bilan** : ECG et troponine comparés à la référence, NT-proBNP, CPK, échographie, IRM cardiaque, coronaires [1]. La troponine T peut venir du muscle ; la troponine I est cardiaque [72]. Une hausse isolée n'est pas toujours une myocardite, mais impose une évaluation et une surveillance rapprochées [31].
 - **Traitement** : soins intensifs, méthylprednisolone 500 à 1 000 mg/j pendant 3 à 5 jours si la myocardite est confirmée, ou d'emblée si le patient est instable ; puis prednisone 1 mg/kg/j (80 mg/j au plus), moins 10 mg par semaine selon la troponine [1]. Le RCP du nivolumab indique 1 à 2 mg/kg/j dès la suspicion [26] ; suivre l'INCa, dont la dose est aussi celle de la SITC [5].
 - **Recours** : abatacept et ruxolitinib avec ventilation précoce : 3,4 % de décès chez 30 patients, contre 60 % chez les 10 précédents, sans randomisation [73]. Mortalité de 38 % dans une revue de 2024 [24].
@@ -991,15 +991,63 @@ Sur 428 cas publiés, 75 % touchaient le nerf, le muscle ou la jonction neuromus
 - **Activation macrophagique** : fièvre, cytopénies, ferritine et triglycérides élevés [1]. **Microangiopathie** : schizocytes, hémolyse, insuffisance rénale ; pas de plaquettes [1].
 - **Purpura** : NFS avant de conclure à une toxicité cutanée ; saignement : corticoïdes, voire immunoglobulines, sans attendre [1].
 
-## Réactions à la perfusion et fatigue | Banales, sauf signes associés
+## Réactions à la perfusion et fatigue | Banales, sauf douleur thoracique ou signes associés
 
 > [!RESUME]
-> Réaction : débit réduit de moitié au grade 1, interruption au grade 2, arrêt définitif de la molécule au grade 3 ou 4 ; prémédication avant les 4 premières perfusions d'avélumab [1]. Fatigue inhabituelle : chercher d'abord une atteinte endocrine, cardiaque, musculaire, hépatique ou rénale, ou une anémie [1].
+> - **Douleur thoracique pendant la perfusion ou dans les heures qui suivent : arrêter la perfusion, ECG et troponine tout de suite**, puis répéter la troponine. Ne pas conclure à une simple réaction avant d'avoir écarté une cause cardiaque, même si la douleur cède à l'arrêt.
+> - **Anaphylaxie : adrénaline intramusculaire dans la cuisse**, 0,01 mg/kg, 0,5 mg au plus.
+> - Réaction à la perfusion : débit réduit de moitié au grade 1, suspension puis reprise à demi-débit au grade 2, arrêt définitif de la molécule au grade 3 ou 4. Chercher une bactériémie.
+> - Lombalgie aiguë isolée : arrêter la perfusion et donner un antalgique ; elle cède en quelques minutes.
+> - Avélumab : antihistaminique et paracétamol avant les 4 premières perfusions.
+> - Moment : surtout la 1re perfusion avec l'avélumab, la 2e avec le nivolumab ou le pembrolizumab. Une première perfusion bien tolérée ne protège pas.
+> - Fatigue inhabituelle : chercher d'abord une atteinte endocrine, cardiaque, musculaire, hépatique ou rénale, ou une anémie.
 
-- **Signes** : fièvre, frissons, céphalées, nausées ; plus graves : urticaire, angiœdème, bronchospasme, malaise. Chercher une bactériémie [1]. Anaphylaxie : voir la fiche [Anaphylaxie](/pathologies/anaphylaxie#detaillee).
-- **Conduite** : débit réduit de moitié au grade 1, interruption au grade 2, arrêt définitif de la molécule au grade 3 ou 4 [1].
-- **Avélumab** : antihistaminique et paracétamol avant les 4 premières perfusions [1]. Après une réaction de grade 1 ou 2 à une autre molécule : prémédication et débit réduit, ou changement de molécule [1].
-- **Fatigue** : 31 % des patients sous pembrolizumab [14]. Avant de l'attribuer au cancer : NFS, ionogramme, glycémie, foie, rein, TSH, cortisol, CPK, troponine, ECG. Sans cause retrouvée : activité physique adaptée, sans corticoïde d'épreuve ; suspension à discuter au grade 3 [1].
+### Réactions immédiates : les reconnaître
+
+| Tableau | Quand | Signes | Premier geste |
+| --- | --- | --- | --- |
+| **Réaction à la perfusion** | Pendant, ou dans l'heure [1] | Fièvre légère, frissons, céphalées, nausées. Haut grade : tachycardie, tension modifiée, oppression ou douleur thoracique, hypoxémie, sifflements, bouffées vasomotrices, urticaire, angiœdème, malaise [1] | Selon le grade, ci-dessous. Chercher une bactériémie [1] |
+| **Anaphylaxie** | En quelques minutes | Rare [1]. Atteinte respiratoire, circulatoire ou digestive sévère, le plus souvent avec des signes cutanés | Arrêt, adrénaline IM dans la cuisse, 0,01 mg/kg, 0,5 mg au plus [103] : voir la fiche [Anaphylaxie](/pathologies/anaphylaxie#detaillee) |
+| **Lombalgie aiguë** | 15 à 60 minutes après le début, 25 en médiane [94] | Douleur lombaire brutale, parfois abdominale [94] | Arrêt et antalgique : soulagement en quelques minutes chez 10 patients sur 10, sans corticoïde ni antihistaminique [94] |
+| **Spasme coronaire** | Peu après le début de la perfusion [96], ou 3 h 30 après [97] | Douleur thoracique, sueurs, syncope, sus-décalage de ST transitoire ; cas isolés [96, 97] | Arrêt, ECG, troponine répétée, cardiologue |
+| **Poussée douloureuse transitoire** | De la fin de la perfusion à 3 heures après [95] | Douleur dans la région de la tumeur, parfois thoracique ; cède le plus souvent dans la journée [95] | Antalgique, une fois le cœur mis hors de cause (avis de rédaction) |
+| **Relargage des cytokines** | De la fin de la perfusion à 1 mois, 9 jours en médiane, lymphohistiocytoses comprises [100] | Fièvre, hypotension, tachycardie, polypnée [100] | Hospitalisation ; corticoïdes ou tocilizumab, sur avis spécialisé [100] |
+
+Sous tébentafusp, le relargage des cytokines est au contraire la règle : voir « Autres immunothérapies utiles au dermatologue ».
+
+**Fréquence** des réactions attribuées au traitement, dans 61 essais : anti-PD-1 2,3 %, anti-CTLA-4 1,8 %, anti-PD-1 et anti-CTLA-4 5,6 %, anti-PD-1 et anti-LAG-3 5,7 %, avélumab 13,5 %, autres anti-PD-L1 1,8 % [91]. Les chiffres montent si l'on compte tous les symptômes apparentés : 25 % sous avélumab [93].
+
+### Douleur thoracique pendant ou après la perfusion
+
+> [!ALERTE]
+> Arrêter la perfusion, ECG et troponine tout de suite. Une douleur qui cède à l'arrêt n'est pas forcément bénigne : c'est ce qui s'est passé dans un spasme coronaire avec sus-décalage de ST, qui a récidivé à la perfusion suivante [96].
+
+- **Fréquence** : rare pendant la perfusion ; dans une série de 1 968 patients, un cas est rapporté, à la reprise de la perfusion après une réaction [92]. Sur toute la durée du traitement, toutes causes confondues : 6,1 % sous nivolumab, 4,2 % sous ipilimumab, 3,8 % sous leur association (événements non graves) [102].
+- **Causes selon le délai** : dans les minutes ou les heures, réaction de haut grade, anaphylaxie, spasme coronaire, poussée douloureuse ; dans les jours ou les semaines, myocardite, péricardite, syndrome coronarien, pneumopathie. À tout moment : embolie pulmonaire, douleur tumorale (synthèse de rédaction).
+- **Myocardite** : 34 jours en médiane après la première perfusion, dans les 3 mois chez 81 % des patients [98]. Au rythme d'une perfusion toutes les 3 semaines, la 2e et la 3e tombent dans cette période. La douleur manque souvent : elle est notée chez 134 patients sur 701 (19 %) [99].
+- **Bilan** : ECG comparé à la référence, troponine à répéter (pic vers la 18e heure dans un spasme [96]), CPK, SpO₂, échographie et avis cardiologique ; angioscanner selon le contexte. Dans la myocardite, l'ECG est anormal dans 89 % des cas et la troponine élevée dans 94 %, mais la fraction d'éjection est normale une fois sur deux [98].
+- **Suite** : pas de reprise de la perfusion avant un bilan cardiaque normal (avis de rédaction). Réaction de grade 3 ou 4 : arrêt définitif de la molécule [1]. Myocardite : voir « Cœur, muscle et myasthénie ».
+
+### Conduite selon le grade
+
+- **Grade 1** : débit réduit de moitié ; envisager paracétamol et antihistaminique avant les perfusions suivantes [1].
+- **Grade 2** : suspendre jusqu'au retour au grade 0 ou 1, puis reprendre à demi-débit ; hors avélumab, réduire le débit peut suffire. Prémédication avant les suivantes [1].
+- **Grade 3 ou 4** : arrêt de la perfusion et arrêt définitif de la molécule [1].
+- **Avélumab** : antihistaminique et paracétamol avant les 4 premières perfusions, puis selon la tolérance [1].
+- **Nouvelle réaction de grade 1 ou 2** : poursuite possible sous surveillance étroite, avec prémédication et débit réduit, ou changement de molécule. Avis d'allergologie pour une réintroduction progressive [1].
+- **Lombalgie** : reprise à débit réduit, sans récidive chez 5 patients sur 10 ; la récidive reste possible malgré cette précaution (3 cas) [94].
+
+### Première perfusion ou suivantes
+
+- **Avélumab** : 79,5 % des patients qui réagissent le font dès la 1re perfusion, 98,6 % dans les 4 premières [93].
+- **Nivolumab, pembrolizumab** : première réaction à la 2e dose chez 12 patients sur 17 (71 %) [92].
+- **Après une réaction** : récidive chez 5 patients sur 14 malgré les précautions ; 4 d'entre eux ont ensuite toléré toutes les doses [92].
+- **Sensibilisation** : elle n'est pas démontrée. Des anticorps anti-nivolumab apparaissent chez 12,7 % des patients, sans lien avec les réactions à la perfusion [101].
+
+### Fatigue
+
+- **Fréquence** : 31 % des patients sous pembrolizumab [14].
+- **Avant de l'attribuer au cancer** : NFS, ionogramme, glycémie, foie, rein, TSH, cortisol, CPK, troponine, ECG. Sans cause retrouvée : activité physique adaptée, sans corticoïde d'épreuve ; suspension à discuter au grade 3 [1].
 
 ## Dermatose ou maladie auto-immune préexistante | Rarement une contre-indication, toujours une surveillance
 
@@ -1094,7 +1142,7 @@ L'éruption précoce sous tébentafusp a été associée à une meilleure survie
 - **À expliquer** : des effets peuvent apparaître des mois après l'arrêt, certains sont définitifs [1] ; une toxicité n'est ni un échec, ni une garantie d'efficacité.
 - **Déclaration** : soignants et patients peuvent déclarer un effet indésirable en ligne ou au centre régional de pharmacovigilance [1].
 
-## Références | 90 références
+## Références | 103 références
 
 1. Institut national du cancer (INCa). Prévention et gestion des effets indésirables des anticancéreux. Immunothérapies : inhibiteurs de points de contrôle immunitaire. Référentiel. Novembre 2024, publié en janvier 2025. Consulté le 25/12/2026. [PDF](https://en-www.cancer.fr/content/download/106512/file/REFEIANTIK24_Immunotherapies_Inhibiteurs.pdf?version=1)
 2. Durbin SM, Zubiri L, Perlman K, Wu CY, Lim T, Grealish K, et al. Late-Onset Immune-Related Adverse Events After Immune Checkpoint Inhibitor Therapy. JAMA Netw Open. 2025;8(3):e252668. doi:10.1001/jamanetworkopen.2025.2668. PMID: 40146104. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC11950896/)
@@ -1186,3 +1234,16 @@ L'éruption précoce sous tébentafusp a été associée à une meilleure survie
 88. Andtbacka RH, Kaufman HL, Collichio F, Amatruda T, Senzer N, Chesney J, et al. Talimogene Laherparepvec Improves Durable Response Rate in Patients With Advanced Melanoma. J Clin Oncol. 2015;33(25):2780-8. doi:10.1200/JCO.2014.58.3377. PMID: 26014293. [Lien](https://pubmed.ncbi.nlm.nih.gov/26014293/)
 89. Said JT, Li Y, Sadeghi N, Sullivan R, Lawrence D, Haugh A, et al. Cutaneous Eruptions and Lifileucel/Interleukin 2 in Individuals With Metastatic Melanoma. JAMA Dermatol. 2026;162(6):607-612. doi:10.1001/jamadermatol.2026.0605. PMID: 41984455. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC13084548/)
 90. Nikolaou V, Koumaki D, Perrot A, Kastritis E, Beylot-Barry M, Sibaud V. Cutaneous Toxicities of T-Cell-Redirecting Therapies in Multiple Myeloma: An EADV Task Force Position Paper and Practical Recommendations. Clin Lymphoma Myeloma Leuk. 2026;26(11):e1317-e1328. doi:10.1016/j.clml.2026.08.010. PMID: 42716840. [Lien](https://pubmed.ncbi.nlm.nih.gov/42716840/)
+91. Fujiwara Y, Takahashi T, Tsuchiya K, Koseki M, Markus A, Elias E, et al. Infusion-Related Reactions from Immune Checkpoint Inhibitors in Solid Tumors: A Proportional and Network Meta-Analysis. Target Oncol. 2026;21(3):327-336. doi:10.1007/s11523-026-01212-5. PMID: 41996022. Lu sur résumé. [Lien](https://pubmed.ncbi.nlm.nih.gov/41996022/)
+92. Tran JH, Brunk KM, Martin GA. Infusion-Related Reactions Associated With Nivolumab and Pembrolizumab: A Case Series Analysis. J Hematol Oncol Pharm. 2026;16(3):89-95. [Lien](https://www.jhoponline.com/issue-archive/2026-issues/june-2026-vol-16-no-3/infusion-related-reactions-associated-with-nivolumab-and-pembrolizumab)
+93. Kelly K, Infante JR, Taylor MH, Patel MR, Wong DJ, Iannotti N, et al. Safety profile of avelumab in patients with advanced solid tumors: A pooled analysis of data from the phase 1 JAVELIN solid tumor and phase 2 JAVELIN Merkel 200 clinical trials. Cancer. 2018;124(9):2010-2017. doi:10.1002/cncr.31293. PMID: 29469949. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5947549/)
+94. Majenka P, Loquai C, Schöning T, Enk A, Hassel J. Acute low back pain as infusion-related reaction to monoclonal antibodies. Front Oncol. 2023;13:1161818. doi:10.3389/fonc.2023.1161818. PMID: 37941549. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10627944/)
+95. Saito Y, Sato J, Takeshima T, Kase H. Transient Worsening of Pain After Administration of Immune Checkpoint Inhibitors - A Case Series. In Vivo. 2024;38(2):944-948. doi:10.21873/invivo.13524. PMID: 38418122. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC10905449/)
+96. Huang B, Chen S, Zhang H, Han X. Myocardial infarction with nonobstructive coronary arteries due to acute coronary vasospasm induced by toripalimab: a case report and review of literature. Front Cardiovasc Med. 2025;12:1646968. doi:10.3389/fcvm.2025.1646968. PMID: 40959495. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC12434049/)
+97. Nykl R, Fischer O, Vykoupil K, Taborsky M. A unique reason for coronary spasm causing temporary ST elevation myocardial infarction (inferior STEMI) - systemic inflammatory response syndrome after use of pembrolizumab. Arch Med Sci Atheroscler Dis. 2017;2:e100-e102. doi:10.5114/amsad.2017.72531. PMID: 29379889. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777475/)
+98. Mahmood SS, Fradley MG, Cohen JV, Nohria A, Reynolds KL, Heinzerling LM, et al. Myocarditis in Patients Treated With Immune Checkpoint Inhibitors. J Am Coll Cardiol. 2018;71(16):1755-1764. doi:10.1016/j.jacc.2018.02.037. PMID: 29567210. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC6196725/)
+99. Chen YC, Dolladille C, Rao A, Palaskas NL, Deswal A, Lehmann L, et al. Immune Checkpoint Inhibitor Myocarditis and Left Ventricular Systolic Dysfunction. JACC CardioOncol. 2025;7(3):234-248. doi:10.1016/j.jaccao.2025.01.020. PMID: 40246381. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC12046861/)
+100. Liu LL, Skribek M, Harmenberg U, Gerling M. Systemic inflammatory syndromes as life-threatening side effects of immune checkpoint inhibitors: case report and systematic review of the literature. J Immunother Cancer. 2023;11(3). doi:10.1136/jitc-2022-005841. PMID: 36878533. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC9990684/)
+101. Agrawal S, Statkevich P, Bajaj G, Feng Y, Saeger S, Desai DD, et al. Evaluation of Immunogenicity of Nivolumab Monotherapy and Its Clinical Relevance in Patients With Metastatic Solid Tumors. J Clin Pharmacol. 2017;57(3):394-400. doi:10.1002/jcph.818. PMID: 27557786. Lu sur résumé. [Lien](https://pubmed.ncbi.nlm.nih.gov/27557786/)
+102. ClinicalTrials.gov. Phase 3 Study of Nivolumab or Nivolumab Plus Ipilimumab Versus Ipilimumab Alone in Previously Untreated Advanced Melanoma (CheckMate 067). NCT01844505. Résultats publiés sur le registre, mise à jour du 21 mai 2025. Consulté le 29/12/2026. [Lien](https://clinicaltrials.gov/study/NCT01844505?tab=results)
+103. Gloaguen A, Cesareo E, Vaux J, Valdenaire G, Ganansia O, Renolleau S, et al. Prise en charge de l'anaphylaxie en médecine d'urgence. Recommandations de la Société française de médecine d'urgence (SFMU) en partenariat avec la SFA, le GFRUP et la SP2A. Ann Fr Med Urgence. 2016;6:342-64. doi:10.1007/s13341-016-0668-2. [PDF](https://afpa.org/content/uploads/2017/07/anaphylaxie_sfmu_2016.pdf)
