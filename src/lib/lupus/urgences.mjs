@@ -24,7 +24,6 @@ const SUICIDE = /idees? (?:suicid|noires)|envie (?:de |d')(?:mourir|en finir)|en
 
 // Tous les groupes d'une urgence doivent être présents, hors négation.
 // fiche : la fiche idéale, ouverte dès qu'elle existe ; repli : [fiche, titre de section] en attendant.
-// selon : plusieurs causes possibles, aucune n'est affirmée ; les fiches sont proposées ensemble.
 export const URGENCES_LUPUS = [
   {
     // Pas de fiche : hors dermatologie. Un antécédent ancien ne doit pas alerter.
@@ -164,8 +163,8 @@ export const URGENCES_LUPUS = [
     ],
   },
   {
-    // Plusieurs causes possibles : on nomme ce qu'on voit, et on propose les fiches.
-    nom: 'Éruption avec signe de choc', selon: ['anaphylaxie', 'chocs-toxiques', 'purpura-fulminans', 'toxidermies'],
+    // Plusieurs causes possibles : on nomme ce qu'on voit ; chocs.mjs propose les fiches.
+    nom: 'Éruption avec signe de choc',
     groupes: [
       un('eruption'),
       un('hypotension', 'choc', 'conscience', 'malaise', /\bchoc\b/),
@@ -235,7 +234,7 @@ export const URGENCES_LUPUS = [
     ],
   },
   {
-    nom: 'Hypotension : état de choc possible', selon: ['anaphylaxie', 'purpura-fulminans', 'fasciite-necrosante', 'chocs-toxiques'],
+    nom: 'Hypotension : état de choc possible',
     groupes: [
       un('hypotension', /collapsus|(?:etat de|en) choc/),
     ],
@@ -352,10 +351,16 @@ export function signesLus(texte) {
   });
 }
 
+/** Le texte tel que les règles le lisent : sans accents, et les constantes chiffrées traduites en mots après « ¶ ». */
+export function texteLu(texte) {
+  const t = nu(texte);
+  return `${t} . ¶ ${constantes(t, texte).map((c) => c.mot).join(' ')}`;
+}
+
 /**
  * @param {string} texte message déjà nettoyé
  * @param {{ n: string, s: string[] }[]} ecartees urgences déjà écartées par le médecin, avec leurs signes
- * @returns {{ type: 'detresse' } | { type: 'urgence', nom: string, signes: string[], fiche?: string, repli?: [string, string], selon?: string[] } | null}
+ * @returns {{ type: 'detresse' } | { type: 'urgence', nom: string, signes: string[], fiche?: string, repli?: [string, string] } | null}
  */
 export function lireUrgence(texte, ecartees = []) {
   const t = nu(texte);
@@ -375,7 +380,7 @@ export function lireUrgence(texte, ecartees = []) {
     // Une urgence écartée ne se tait que si TOUS ses signes ont déjà été écartés. L'alerte générale ne répète pas les signes écartés sous un autre nom.
     const connus = ecartees.filter((e) => generale || e.n === u.nom).flatMap((e) => e.s.map(nu));
     if (connus.length && signes.every((s) => connus.includes(nu(s)))) continue;
-    return { type: 'urgence', nom: u.nom, signes, fiche: u.fiche, repli: u.repli, selon: u.selon };
+    return { type: 'urgence', nom: u.nom, signes, fiche: u.fiche, repli: u.repli };
   }
   return null;
 }

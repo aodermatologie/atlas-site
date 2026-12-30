@@ -57,3 +57,11 @@
   .aod-lupus-tour { animation: aod-lupus-entre 0.25s var(--aod-ease) both; }
   @keyframes aod-lupus-entre { from { opacity: 0; transform: translateY(8px); } }
 }
+
+/* Alerte de choc : ce qui fait penser à la cause, puis la ou les fiches à ouvrir. */
+.aod-lupus-causes { display: grid; gap: 10px; }
+.aod-lupus-causes ul { margin: 0; padding: 0; list-style: none; }
+.aod-lupus-causes li { padding: 10px 0; border-top: 1px solid var(--aod-bordure); font-size: 15px; }
+.aod-lupus-causes li span { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 4px; }
+.aod-lupus-causes li a { padding: 4px 0; font-weight: 600; }
+.aod-lupus-causes summary { padding: 8px 0; color: var(--aod-action); font-size: 14px; cursor: pointer; }

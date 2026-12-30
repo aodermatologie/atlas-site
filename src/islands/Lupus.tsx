@@ -9,6 +9,7 @@ import { Lupus3D } from '../kit/Lupus';
 import { composeContexte } from '../lib/lupus/cas.mjs';
 import { nettoie } from '../lib/lupus/nettoyage.mjs';
 import { remplace } from '../lib/lupus/ecriture.mjs';
+import { CHOC_HORS_PEAU } from '../lib/lupus/chocs.mjs';
 import { accroche, alerteDuFil, dejaDit, patientDe, rappelDuFil } from '../lib/lupus/fil.mjs';
 import { texteDeFiche } from './lupusFiche';
 
@@ -16,6 +17,8 @@ type Passage = { fiche: string; nom: string; relue: boolean; h2: string; h3: str
 type Ligne = { molecule: string; fiche: string; maladie: string; qui: string; dose: string; note: string; rcp: string; decision: string };
 type Ecartee = { n: string; s: string[]; f?: string[]; douce?: boolean };
 type Contexte = { cas: boolean; diag: boolean; manque: string[]; questions: string[]; extraits: string[] };
+type Cause = { si: string; vu: boolean; fiches: Passage[] };
+type Alerte = { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; causes?: Cause[] | null };
 type Reponse = {
   voie: 'detresse' | 'urgence' | 'selon' | 'precision' | 'autre' | 'dose' | 'fiche' | 'pistes' | 'situation' | 'contexte' | 'rien' | 'echange';
   patient?: string; titre?: string; montre?: string;
@@ -24,9 +27,9 @@ type Reponse = {
   suite: boolean; avant?: string; phrase?: string; propre: string; sujet: string; ote: string[]; doute: [string, string][];
   corrections?: { ecrit: string; lu: string }[];
   reformule?: string;
-  urgence?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
+  urgence?: Alerte;
   /** Doute du modèle sur une question : l'alerte s'affiche au-dessus de la réponse, sans la bloquer. */
-  vigilance?: { nom: string; signes: string[]; source: 'regles' | 'modele'; fiche: Passage | null; manquante: boolean; selon?: Passage[] };
+  vigilance?: Alerte;
   dose?: { lignes: Ligne[]; autres: Ligne[]; aucune: boolean };
   passages?: Passage[];
   incertain?: boolean;
@@ -61,6 +64,26 @@ async function lireFlux(r: Response, dit: (phrase: string) => void) {
     }
     if (done) return derniere;
   }
+}
+
+/** Devant un choc : les causes dont le patient a un signe d'abord, puis les plus classiques, le reste replié. */
+function CausesDeChoc({ causes }: { causes: Cause[] }) {
+  const vues = causes.filter((c) => c.vu);
+  const visibles = causes.filter((c) => !c.vu).slice(0, Math.max(0, 4 - vues.length));
+  const reste = causes.filter((c) => !c.vu).slice(visibles.length);
+  const lignes = (l: Cause[]) => (
+    <ul>{l.map((c) => (
+      <li key={c.si}>{c.si}<span>{c.fiches.map((p) => <a key={p.fiche} href={lien(p)}>{p.nom}</a>)}</span></li>
+    ))}</ul>
+  );
+  return (
+    <div className="aod-lupus-causes">
+      {vues.length > 0 && <><span className="aod-etiquette">D’après ce que tu as décrit</span>{lignes(vues)}</>}
+      {visibles.length > 0 && <><span className="aod-etiquette">{vues.length ? 'Autres causes de choc à chercher' : 'Causes de choc à chercher'}</span>{lignes(visibles)}</>}
+      {reste.length > 0 && <details><summary>Voir {reste.length} autres causes</summary>{lignes(reste)}</details>}
+      <p className="aod-lupus-gris">{CHOC_HORS_PEAU}</p>
+    </div>
+  );
 }
 
 const minuscule = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
@@ -190,7 +213,7 @@ function PourUnGrandModele({ r, onRetirer }: { r: Reponse; onRetirer: (mot: stri
 
 /** Les tours déjà passés, renvoyés avec chaque message : le serveur ne garde rien. */
 const filDe = (tours: Tour[]) => tours.flatMap(({ r }) => (!r || r.voie === 'autre' || r.voie === 'detresse' ? [] : [{
-  sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.selon ?? [])].flatMap((p) => (p ? [p.fiche] : [])) } : r.vigilance ? { n: r.vigilance.nom, s: r.vigilance.signes, douce: true } : null,
+  sujet: r.sujet, voie: r.voie, montre: r.montre ?? '', patient: r.patient ?? '', alerte: r.urgence ? { n: r.urgence.nom, s: r.urgence.signes, f: [r.urgence.fiche, ...(r.urgence.causes ?? []).filter((c, i) => c.vu || i < 4).flatMap((c) => c.fiches)].flatMap((p) => (p ? [p.fiche] : [])) } : r.vigilance ? { n: r.vigilance.nom, s: r.vigilance.signes, douce: true } : null,
 }]));
 
 /** Les fiches à comparer au patient, celle à ne pas manquer signalée. */
@@ -248,7 +271,7 @@ function Corps({ t, r, titre, onNouvelle, onLier, onPreciser, onEcarter, onRetir
           </Encadre>
         </div>
         {u.fiche && <Sources titre="À ouvrir" sources={[source(u.fiche)]} />}
-        {!!u.selon?.length && <Sources titre="Selon les signes associés" sources={u.selon.map(source)} />}
+        {!!u.causes?.length && <CausesDeChoc causes={u.causes} />}
         {!!r.pistes && <><p>{r.avant ? 'Fiches à comparer avec tout ce que tu as décrit.' : 'Fiches à comparer avec ton patient.'} Ce n’est pas un diagnostic.</p><Sources titre="Fiches à comparer" sources={pistesEnSources(r.pistes)} /></>}
         {u.manquante && <p className="aod-lupus-gris">Cette fiche n’est pas encore rédigée.</p>}
         <div className="aod-lupus-actions"><Bouton variante="secondaire" onClick={onEcarter}>Urgence écartée, continuer</Bouton></div>

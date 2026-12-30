@@ -4,6 +4,7 @@
 // Sans modèle ou sans service de recherche, elle continue par règles et mots-clés.
 import fs from 'node:fs';
 import path from 'node:path';
+import { causesDeChoc } from './chocs.mjs';
 import { CAS, LESION, lacunes, situationsPossibles, SITUATIONS } from './cas.mjs';
 import { adaptees, estRelue, lignesPour } from './doses.mjs';
 import { Ecriture, remplace } from './ecriture.mjs';
@@ -304,7 +305,7 @@ export class Lupus {
       const patient = suite && patientDe(fil) && !repartDeZero(message, patientDe(fil)) ? accroche(patientDe(fil), message) : nouveau && patientDe(fil) ? patientDe(fil) : message;
       // L'alerte dit à quoi elle est reliée : sans cela, « hypotension » semblait ouvrir une autre discussion (Thomas, 29/12/2026).
       const avant = suite ? dejaDit(message, fil) : '';
-      return { ...base, rappel: null, voie: 'urgence', patient, sujet: avant && patient === message ? accroche(avant, message) : patient, avant, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source) };
+      return { ...base, rappel: null, voie: 'urgence', patient, sujet: avant && patient === message ? accroche(avant, message) : patient, avant, titre: this.#titre(null, null, patient), montre: `Alerte : ${u.nom}`, ...this.#urgence(u, source, patient) };
     };
 
     const modele = avecModele && this.modele.pret;
@@ -671,9 +672,10 @@ export class Lupus {
   /** Une urgence nommée par le modèle ouvre une fiche seulement si son nom y mène. */
   #ficheUrgence(nom) { const f = this.reperage.maladiesDe(jetons(nom)).fiches[0]; return f ? { fiche: f } : {}; }
 
-  #urgence({ nom, signes, fiche, repli, selon }, source) {
+  #urgence({ nom, signes, fiche, repli }, source, patient = '') {
     const p = fiche && this.fiches[fiche] ? this.passageDe(fiche, repli?.[0] === fiche ? repli[1] : '') : repli ? this.passageDe(repli[0], repli[1]) : null;
-    return { urgence: { nom, signes, source, fiche: p, manquante: Boolean(fiche) && !p, selon: (selon ?? []).map((f) => (this.fiches[f] ? this.passageDe(f) : null)).filter(Boolean) } };
+    const causes = causesDeChoc(patient)?.map(({ si, vu, fiches }) => ({ si, vu, fiches: fiches.filter(([f]) => this.fiches[f]).map(([f, titre]) => this.passageDe(f, titre)) })).filter((c) => c.fiches.length) ?? null;
+    return { urgence: { nom, signes, source, fiche: p, manquante: Boolean(fiche) && !p, causes } };
   }
 
   #lignesAffichees(a, premiere = null) {
