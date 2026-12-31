@@ -5,6 +5,22 @@ import * as React from 'react';
 import { IconeCadenas, IconeChevronDroite, IconeChevronGauche, IconeFermer, IconeOeil } from './icones';
 import { BoutonIcone, BoutonLien } from './Boutons';
 
+export type Credit = { citation: string; doi?: string; licence?: string; licenceUrl?: string; modifications?: string };
+
+/** Référence de l'article, lien vers lui et vers la licence, et modification éventuelle de l'image. */
+export function SourcePhoto({ source, credit }: { source?: string; credit?: Credit }) {
+  if (!credit) return <>{source}</>;
+  const lien = { target: '_blank', rel: 'noopener' };
+  return (
+    <>
+      {credit.citation}
+      {credit.doi && <> · <a href={`https://doi.org/${credit.doi}`} {...lien}>Article</a></>}
+      {credit.licence && <> · {credit.licenceUrl ? <a href={credit.licenceUrl} {...lien} rel="license noopener">{credit.licence}</a> : credit.licence}</>}
+      {credit.modifications && <> · {credit.modifications}</>}
+    </>
+  );
+}
+
 export type Photo = {
   id: string;
   src?: string;              // absent pour une photo verrouillée
@@ -14,6 +30,7 @@ export type Photo = {
   lesions?: string[];
   legende?: string;
   source?: string;           // référence de la publication d'origine, à citer
+  credit?: Credit;           // la même référence, avec les liens vers l'article et la licence
   hrefFiche?: string;
   etat: 'libre' | 'verrouillee' | 'floutee';
 };
@@ -49,7 +66,7 @@ export function Vignette({ photo, onOuvrir, hrefCoffre, devoilee, onDevoiler }:
   }
   return (
     <button type="button" className="aod-vignette" onClick={onOuvrir} aria-label={`Agrandir : ${photo.pathologie}, ${photo.localisation.toLowerCase()}`}>
-      <span className="aod-vignette__image">{photo.src && <img src={photo.src} alt={photo.alt} />}</span>
+      <span className={`aod-vignette__image${photo.credit ? ' aod-vignette__image--entiere' : ''}`}>{photo.src && <img src={photo.src} alt={photo.alt} />}</span>
       {legende}
     </button>
   );
@@ -110,7 +127,7 @@ export function Visionneuse({ photos, index, onChanger, onFermer, devoilees = []
         <dl>
           <dt>Localisation</dt><dd>{p.localisation}</dd>
           <dt>Lésions</dt><dd>{p.lesions?.length ? p.lesions.join(', ') : '—'}</dd>
-          {p.source && <><dt>Source</dt><dd>{p.source}</dd></>}
+          {p.source && <><dt>Source</dt><dd><SourcePhoto source={p.source} credit={p.credit} /></dd></>}
         </dl>
         {p.hrefFiche && <BoutonLien variante="sur-sombre" href={p.hrefFiche} style={{ marginTop: 'auto' }}>Voir la fiche</BoutonLien>}
       </aside>

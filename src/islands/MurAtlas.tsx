@@ -53,7 +53,7 @@ export default function MurAtlas({ photos, localisations, lesions }: { photos: P
   const enPhoto = (p: PhotoAffichee, grande = false): Photo => {
     const ouverte = p.etat === 'verrouillee' && deverrouille;
     return {
-      id: p.id, alt: details[p.id]?.alt ?? p.alt, pathologie: p.pathologie, localisation: p.localisation, lesions: p.lesions, legende: details[p.id]?.legende ?? p.legende, source: details[p.id]?.source ?? p.source, hrefFiche: p.hrefFiche,
+      id: p.id, alt: details[p.id]?.alt ?? p.alt, pathologie: p.pathologie, localisation: p.localisation, lesions: p.lesions, legende: details[p.id]?.legende ?? p.legende, source: details[p.id]?.source ?? p.source, credit: p.credit, hrefFiche: p.hrefFiche,
       etat: ouverte ? 'libre' : p.etat,
       src: ouverte ? `/api/photos/${p.id}?taille=${grande ? 1600 : 480}` : grande ? p.srcGrande : p.src,
     };

@@ -58,6 +58,14 @@ export function famillesOrdonnees() {
   return Object.entries(FAMILLES).map(([id, titre]) => ({ id, titre }));
 }
 
+export type CreditPhoto = { citation: string; doi?: string; licence?: string; licenceUrl?: string; modifications?: string };
+
+/** « CC BY-NC 4.0 » → adresse de la licence, que Creative Commons demande d'indiquer. */
+export function adresseLicence(licence?: string): string | undefined {
+  const m = /^CC (BY(?:-NC)?(?:-ND|-SA)?) (\d\.\d)$/i.exec(licence ?? '');
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : undefined;
+}
+
 export type PhotoAffichee = {
   id: string;
   pathologie: string;
@@ -69,6 +77,8 @@ export type PhotoAffichee = {
   alt: string;
   /** Pour une photo issue d'une publication : la référence à citer (et la licence). */
   source?: string;
+  /** La même référence en morceaux, pour les liens vers l'article et la licence. */
+  credit?: CreditPhoto;
   etat: 'libre' | 'verrouillee' | 'floutee';
   src?: string;
   srcGrande?: string;
@@ -79,7 +89,13 @@ export type PhotoAffichee = {
 export function sourcePhoto(p: CollectionEntry<'photos'>): string | undefined {
   const pub = p.data.publication;
   if (p.data.origine !== 'publication' || !pub) return undefined;
-  return [pub.citation, pub.doi ? `doi:${pub.doi}` : null, pub.licence ?? null].filter(Boolean).join(' · ');
+  return [pub.citation, pub.doi ? `doi:${pub.doi}` : null, pub.licence ?? null, pub.modifications ?? null].filter(Boolean).join(' · ');
+}
+
+export function creditPhoto(p: CollectionEntry<'photos'>): CreditPhoto | undefined {
+  const pub = p.data.publication;
+  if (p.data.origine !== 'publication' || !pub) return undefined;
+  return { citation: pub.citation, doi: pub.doi, licence: pub.licence, licenceUrl: adresseLicence(pub.licence), modifications: pub.modifications };
 }
 
 export async function photosAffichees(filtre?: (p: CollectionEntry<'photos'>) => boolean): Promise<PhotoAffichee[]> {
@@ -88,6 +104,7 @@ export async function photosAffichees(filtre?: (p: CollectionEntry<'photos'>) =>
   return photos.filter((p) => (filtre ? filtre(p) : true)).map((p) => {
     const fiche = fichesParId.get(p.data.pathologie.id);
     const verrouillee = p.data.acces === 'verrouillee';
+    const dossier = p.data.hebergement === 'site' ? '/publications' : MEDIA;
     const etat = verrouillee ? 'verrouillee' : p.data.localisation === 'Organes génitaux' ? 'floutee' : 'libre';
     return {
       id: p.id,
@@ -98,9 +115,9 @@ export async function photosAffichees(filtre?: (p: CollectionEntry<'photos'>) =>
       lesions: p.data.lesions,
       legende: verrouillee ? '' : p.data.legende,
       alt: verrouillee ? '' : p.data.alt,
-      ...(verrouillee ? {} : { source: sourcePhoto(p) }),
+      ...(verrouillee ? {} : { source: sourcePhoto(p), credit: creditPhoto(p) }),
       etat,
-      ...(verrouillee ? {} : { src: `${MEDIA}/${p.data.fichier}-480.webp`, srcGrande: `${MEDIA}/${p.data.fichier}-1600.webp` }),
+      ...(verrouillee ? {} : { src: `${dossier}/${p.data.fichier}-480.webp`, srcGrande: `${dossier}/${p.data.fichier}-1600.webp` }),
     };
   });
 }

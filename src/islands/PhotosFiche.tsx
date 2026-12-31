@@ -2,7 +2,7 @@
 // Verrouillées : cadenas vers le coffre-fort, puis chargées depuis /api/photos une fois le coffre ouvert.
 // Organes génitaux : floutées, affichables d'un clic.
 import * as React from 'react';
-import { Vignette, Visionneuse, type Photo } from '../kit/Photos';
+import { SourcePhoto, Vignette, Visionneuse, type Photo } from '../kit/Photos';
 import type { PhotoAffichee } from '../lib/site';
 import { useCoffre } from './useCoffre';
 
@@ -14,7 +14,7 @@ export default function PhotosFiche({ photos }: { photos: PhotoAffichee[] }) {
   const enPhoto = (p: PhotoAffichee, grande = false): Photo => {
     const deverrouillee = p.etat === 'verrouillee' && ouvert;
     return {
-      id: p.id, alt: details[p.id]?.alt ?? p.alt, pathologie: p.pathologie, localisation: p.localisation, lesions: p.lesions, legende: details[p.id]?.legende ?? p.legende, source: details[p.id]?.source ?? p.source,
+      id: p.id, alt: details[p.id]?.alt ?? p.alt, pathologie: p.pathologie, localisation: p.localisation, lesions: p.lesions, legende: details[p.id]?.legende ?? p.legende, source: details[p.id]?.source ?? p.source, credit: p.credit,
       etat: deverrouillee ? 'libre' : p.etat,
       src: deverrouillee ? `/api/photos/${p.id}?taille=${grande ? 1600 : 480}` : grande ? p.srcGrande : p.src,
     };
@@ -32,7 +32,7 @@ export default function PhotosFiche({ photos }: { photos: PhotoAffichee[] }) {
             {(p.etat !== 'verrouillee' || ouvert) && (
               <figcaption>
                 {details[p.id]?.legende ?? p.legende}
-                {(details[p.id]?.source ?? p.source) && <small>Source : {details[p.id]?.source ?? p.source}</small>}
+                {(details[p.id]?.source ?? p.source) && <small>Source : <SourcePhoto source={details[p.id]?.source ?? p.source} credit={p.credit} /></small>}
               </figcaption>
             )}
           </figure>

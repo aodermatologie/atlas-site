@@ -142,7 +142,8 @@ Si une règle n'est pas respectée, la construction du site s'arrête et dit pou
      publication:
        citation: "Dupont A, et al. Titre court. Ann Dermatol Venereol. 2025;152:12-18."
        doi: 10.1016/…
-       # licence: CC BY 4.0
+       # licence: CC BY 4.0                 # donne aussi le lien vers la licence
+       # modifications: recadrée             # à signaler ; interdit avec une licence ND
        # autorisation: { reference: ACCORD-EDITEUR-01, date: 2027-01-15 }
    ```
 
@@ -151,6 +152,8 @@ Si une règle n'est pas respectée, la construction du site s'arrête et dit pou
    - redresse et redimensionne la photo en 480 et 1600 px, au format WebP ;
    - **supprime toutes les métadonnées** (date, appareil, position GPS…), puis vérifie qu'il n'en reste aucune ;
    - envoie une photo `libre` dans le bucket public et une photo `verrouillee` dans le bucket privé.
+
+**Figure sous licence Creative Commons, sans bucket** : ajoutez `hebergement: site`. Le script écrit alors les versions web dans `public/publications/`, à mettre dans Git : elles sont livrées avec le site. C'est refusé pour une photo de patient du service ou une figure sans licence `CC BY…`. La licence ne règle pas le droit à l'image : vérifiez que l'article mentionne le consentement du patient, et recadrez ou masquez le regard si le visage est reconnaissable.
 
 Règles d'affichage :
 

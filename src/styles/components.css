@@ -268,6 +268,8 @@
 .aod-vignette:hover { box-shadow: 0 0 0 2px var(--aod-action); }
 .aod-vignette__image { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; border-radius: var(--aod-r-s); overflow: hidden; background: var(--aod-photo-verrou); }
 .aod-vignette__image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Figure de publication : montrée entière (planches à plusieurs vues, licences sans modification). */
+.aod-vignette__image--entiere img { object-fit: contain; }
 .aod-vignette__nom { font-size: 14px; font-weight: 500; line-height: 1.35; }
 .aod-vignette__lieu { font-size: 12px; line-height: 1.4; color: var(--aod-photo-legende); }
 .aod-vignette--floutee { cursor: default; }
@@ -301,6 +303,7 @@
 .aod-visionneuse__panneau dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; padding-top: 14px; border-top: 1px solid #4A3E37; font-size: 14px; }
 .aod-visionneuse__panneau dt { color: #A99C90; }
 .aod-visionneuse__panneau dd { margin: 0; }
+.aod-visionneuse__panneau dd a { color: inherit; text-decoration: underline; }
 .aod-visionneuse__panneau p { margin: 0; font-size: var(--aod-t-ui); line-height: 1.55; color: #CBBFB2; }
 
 @media (max-width: 760px) {

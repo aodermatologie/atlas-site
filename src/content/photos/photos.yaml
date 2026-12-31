@@ -24,4 +24,112 @@
 #     citation: "Auteur A, Auteur B. Titre court. Revue. 2025;12:34-40."
 #     doi: 10.xxxx/xxxxx
 
-[]
+# Figures sous licence Creative Commons, consentement du patient mentionné dans l'article (vérifié le 31/12/2026).
+
+- id: dermatite-atopique-oedeme-01
+  fichier: dermatite-atopique-oedeme-01
+  pathologie: dermatite-atopique
+  localisation: Visage
+  lesions: [Plaque]
+  legende: "Poussée de dermatite atopique avec œdème majeur des paupières et des lèvres, érythème et suintement. Femme de 43 ans, 15 heures après la première prise d'abrocitinib ; le test de réintroduction était négatif."
+  alt: "Visage de face et de profil : paupières et lèvres très gonflées, plaques rouges du front et des joues, regard masqué."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Chen S, Yang C, Lu Y. Severe exacerbation of facial dermatitis with swelling following introduction of abrocitinib. Allergy Asthma Clin Immunol. 2024;20:49."
+    doi: 10.1186/s13223-024-00911-w
+    licence: CC BY 4.0
+
+- id: dermatite-atopique-oedeme-02
+  fichier: dermatite-atopique-oedeme-02
+  pathologie: dermatite-atopique
+  localisation: Visage
+  lesions: []
+  legende: "Eczéma aigu du visage sur terrain atopique, avec érythème et œdème diffus : au diagnostic, à J10 et à J31 du traitement. Femme de 35 ans. Une allergie de contact n'était pas formellement exclue (tests épicutanés non faits)."
+  alt: "Trois vues du même visage, regard masqué : rouge et gonflé au départ, puis nettement amélioré à J10 et J31."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Zhu Y, Chen J, Wang P. Rapid improvement of acute eczematous facial dermatitis during pregnancy following stapokibart therapy. Clin Cosmet Investig Dermatol. 2026;19:616321."
+    doi: 10.2147/CCID.S616321
+    licence: CC BY-NC 4.0
+
+- id: dermatite-atopique-paupieres-01
+  fichier: dermatite-atopique-paupieres-01
+  pathologie: dermatite-atopique
+  localisation: Visage
+  lesions: []
+  legende: "Dermatite atopique sévère : œdème, érythème et lichénification des paupières, avec hyperpigmentation périorbitaire (à gauche) ; après un mois d'upadacitinib (à droite). Homme de 36 ans."
+  alt: "Deux vues des yeux fermés : paupières rouges et gonflées à gauche, presque normales à droite."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Grieco T, Caviglia M, Cusano G, et al. Atopic dermatitis and ulcerative colitis successfully treated with upadacitinib. Medicina (Kaunas). 2023;59(3):542."
+    doi: 10.3390/medicina59030542
+    licence: CC BY 4.0
+    modifications: recadrée sur le regard
+
+- id: dermatite-atopique-perioculaire-01
+  fichier: dermatite-atopique-perioculaire-01
+  pathologie: dermatite-atopique
+  localisation: Visage
+  lesions: []
+  legende: "Dermatite atopique du sujet âgé : atteinte symétrique, plus marquée autour des yeux. Quatre patientes de 82 à 94 ans."
+  alt: "Quatre vues du pourtour des yeux de femmes âgées : paupières rouges et plissées."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Maurelli M, Chiricozzi A, Peris K, et al. Atopic dermatitis in the elderly population. Acta Derm Venereol. 2023;103:13363."
+    doi: 10.2340/actadv.v103.13363
+    licence: CC BY-NC 4.0
+    modifications: recadrée sur le regard
+
+- id: dermatite-atopique-surinfectee-01
+  fichier: dermatite-atopique-surinfectee-01
+  pathologie: dermatite-atopique
+  localisation: Visage
+  lesions: [Croûte, Papule, Vésicule]
+  legende: "Dermatite atopique sévère surinfectée par le virus mpox : œdème marqué du visage, croûtes jaunes confluentes, papulo-vésicules ombiliquées. Culture positive à S. aureus sensible à la méticilline et à streptocoque A. Homme de 26 ans."
+  alt: "Visage gonflé, couvert de croûtes jaunes, avec des papulo-vésicules ombiliquées sur le nez et les lèvres, regard masqué."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Gangal A, Raef H, Stoff BK, Cheeley J. Eczema mpoxicum. JAAD Case Rep. 2026;75:9-11."
+    doi: 10.1016/j.jdcr.2026.05.022
+    licence: CC BY 4.0
+    modifications: bandeau ajouté sur les yeux
+
+- id: eczema-de-contact-acrylates-01
+  fichier: eczema-de-contact-acrylates-01
+  pathologie: eczema-de-contact
+  localisation: Visage
+  lesions: []
+  legende: "Eczéma de contact aux acrylates, d'origine professionnelle, évoquant un angiœdème : œdème et érythème du visage après l'exposition (à gauche), puis 4 à 5 jours plus tard (à droite). Homme de 56 ans."
+  alt: "Deux vues du même visage, regard masqué : rouge et gonflé sous les yeux à gauche, nettement amélioré à droite."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Szumniak J, Dahlin J, Antelmi A. Occupational allergic contact dermatitis resembling angioedema induced by acrylates. Contact Dermatitis. 2025;93(5):427-429."
+    doi: 10.1111/cod.70023
+    licence: CC BY-NC-ND 4.0
+
+- id: eczema-de-contact-paupieres-01
+  fichier: eczema-de-contact-paupieres-01
+  pathologie: eczema-de-contact
+  localisation: Visage
+  lesions: []
+  legende: "Eczéma de contact des deux paupières à un collyre antiallergique (alcaftadine) : œdème et érythème. Femme de 51 ans."
+  alt: "Gros plan des deux yeux : paupières gonflées et rouges, peau plissée."
+  acces: libre
+  origine: publication
+  hebergement: site
+  publication:
+    citation: "Kim JH, Kim HJ, Kim SW. Allergic contact dermatitis of both eyes caused by alcaftadine 0.25%. BMC Ophthalmol. 2019;19:158."
+    doi: 10.1186/s12886-019-1166-2
+    licence: CC BY 4.0
