@@ -25,15 +25,15 @@ sources:
     organisme: Santé publique France
     annee: 2026
     url: "https://invs.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006746.pdf"
-misAJour: 2026-12-22
+misAJour: 2026-12-31
 ---
 
 ## L'essentiel | Antibiotique injectable immédiat, 15, réanimation
 
-> [!ALERTE] Signes infectieux et purpura ne s'effaçant pas à la vitropression, avec au moins un élément nécrotique ou ecchymotique d'au moins 3 mm : injecter tout de suite **ceftriaxone 1 g chez l'adulte, 50 mg/kg (maximum 1 g) chez le nourrisson et l'enfant**, par voie intraveineuse ou à défaut intramusculaire, quel que soit l'état hémodynamique et sans attendre de prélèvement, et appeler le 15 [1-3].
+> [!ALERTE] Signes infectieux et purpura ne s'effaçant pas à la vitropression, avec au moins un élément nécrotique ou ecchymotique d'au moins 3 mm : injecter tout de suite **ceftriaxone 1 à 2 g chez l'adulte, 50 à 100 mg/kg (maximum 1 g) chez le nourrisson et l'enfant**, par voie intraveineuse ou à défaut intramusculaire, quel que soit l'état hémodynamique et sans attendre de prélèvement, et appeler le 15 [1-3].
 
 - **Reconnaître** : examiner entièrement dévêtu tout malade fébrile ; le purpura s'étend en taille et en nombre en quelques heures. Aucun examen complémentaire n'est nécessaire pour poser le diagnostic [1, 4].
-- **À défaut de ceftriaxone** : céfotaxime aux mêmes doses [2]. **L'amoxicilline n'est plus recommandée** avant l'hôpital en France depuis juillet 2018 [2].
+- **À défaut de ceftriaxone** : céfotaxime, 1 g chez l'adulte, 50 mg/kg (maximum 1 g) chez le nourrisson et l'enfant [2]. **L'amoxicilline n'est plus recommandée** avant l'hôpital en France depuis juillet 2018 [2].
 - **À l'hôpital** : réanimation, hémocultures, céphalosporine de 3e génération à dose méningée, traitement du choc septique. La ponction lombaire est contre-indiquée devant un purpura extensif [5, 6].
 - **Biopsie d'une lésion purpurique** (culture et PCR) : contributive chez 88 % des malades, même après le début de l'antibiotique et malgré les troubles de l'hémostase [4, 7].
 - **Causes chez l'adulte** : méningocoque dans 64 % des cas, pneumocoque dans 22 %. La moitié des formes pneumococciques touchent des malades aspléniques ou hypospléniques [8, 9].
@@ -43,6 +43,36 @@ misAJour: 2026-12-22
 - **Enfant sans choc, environ une semaine après une varicelle, nécroses « en chaussette »** : penser au déficit acquis en protéine S ; plasma frais congelé et héparine sans attendre le dosage [12, 13].
 - **Nouveau-né** : penser au déficit homozygote en protéine C ou S ; doser les deux en urgence, puis concentré de protéine C, ou plasma en l'attendant [14, 15].
 - **Santé publique** : isolement « gouttelettes » 24 heures, signalement téléphonique immédiat à l'agence régionale de santé (ARS), rifampicine 2 jours pour les contacts proches, au mieux dans les 24 à 48 heures [2].
+
+## Arbre d'urgence | De la suspicion aux doses, étape par étape
+
+<div class="aod-arbre">
+<div class="aod-arbre__depart"><strong>Suspicion de purpura fulminans</strong><span>Signes infectieux et purpura qui persiste sous un verre, avec au moins un élément nécrotique ou ecchymotique d'au moins 3 mm.</span></div>
+<div class="aod-arbre__carte aod-arbre__carte--precaution"><strong>Allergie grave aux bêta-lactamines, ou nouveau-né ?</strong><span>Avis immédiat du 15 ou du réanimateur avant la ceftriaxone.</span></div>
+<div class="aod-arbre__etape"><strong>1. Avant l'hôpital</strong><span>Appeler le 15 et injecter en même temps.</span></div>
+<div class="aod-arbre__rangee">
+<div class="aod-arbre__carte aod-arbre__carte--dose"><strong>Ceftriaxone, une injection</strong><ul><li>Adulte : <b>2 g</b> (HAS : 1 à 2 g ; DGS : 1 g).</li><li>Nourrisson et enfant : <b>50 à 100 mg/kg, maximum 1 g</b>.</li><li>IV lente en 5 minutes ; chez l'enfant jusqu'à 12 ans, perfusion à partir de 50 mg/kg (RCP).</li><li>À défaut IM, 1 g au plus par site.</li><li>Jamais le solvant à la lidocaïne en IV.</li></ul></div>
+<div class="aod-arbre__carte"><strong>Support habituel</strong><ul><li>Oxygène, surveillance continue.</li><li>Voie veineuse, intra-osseuse si échec.</li><li>Choc : cristalloïdes, puis noradrénaline.</li><li>Ringer : jamais en même temps que la ceftriaxone sur la même tubulure (calcium).</li><li>Prévenir la réanimation ; noter dose, voie et heure.</li></ul></div>
+</div>
+<div class="aod-arbre__etape"><strong>2. Aux urgences</strong><span>Ceftriaxone déjà reçue avant l'arrivée ?</span></div>
+<div class="aod-arbre__rangee">
+<div class="aod-arbre__carte aod-arbre__carte--dose"><em class="aod-arbre__reponse">Oui</em><strong>Adulte : compléter jusqu'à 50 mg/kg</strong><ul><li>En perfusion, 30 minutes au moins.</li><li>70 kg, 2 g déjà reçus : 1,5 g.</li><li>Refaire la dose entière si la dose reçue est inconnue, ancienne de plusieurs heures, ou faite en IM chez un malade en choc.</li></ul></div>
+<div class="aod-arbre__carte aod-arbre__carte--dose"><em class="aod-arbre__reponse">Non</em><strong>Adulte : dose entière, 50 mg/kg</strong><ul><li>Tout de suite : 2 g en IV lente, 5 minutes.</li><li>À la suite : le reste en perfusion, 30 minutes au moins.</li><li>70 kg : 2 g, puis 1,5 g.</li></ul></div>
+</div>
+<table class="aod-arbre__table"><caption>Ceftriaxone à l'arrivée, adulte</caption><thead><tr><th scope="col">Poids</th><th scope="col">2 g déjà reçus</th><th scope="col">1 g déjà reçu</th><th scope="col">Rien reçu</th></tr></thead><tbody><tr><th scope="row">50 kg</th><td>0,5 g</td><td>1,5 g</td><td>2,5 g</td></tr><tr><th scope="row">70 kg</th><td>1,5 g</td><td>2,5 g</td><td>3,5 g</td></tr><tr><th scope="row">100 kg</th><td>3 g</td><td>4 g</td><td>5 g</td></tr></tbody></table>
+<div class="aod-arbre__etape"><strong>3. La suite</strong><span>12 heures après la dose de l'arrivée.</span></div>
+<div class="aod-arbre__rangee">
+<div class="aod-arbre__carte aod-arbre__carte--dose"><strong>Adulte : 50 mg/kg toutes les 12 h</strong><ul><li>Perfusion de 30 à 60 minutes.</li><li>50 kg : 2,5 g ; 70 kg : 3,5 g ; 100 kg : 5 g, avec prudence.</li><li>Au-dessus des 4 g par jour de l'AMM : accord du réanimateur ou de l'infectiologue. Sinon, 2 g toutes les 12 h.</li></ul></div>
+<div class="aod-arbre__carte"><strong>Enfant, dès l'arrivée : 100 mg/kg par jour</strong><ul><li>1 ou 2 perfusions, maximum 4 g par jour.</li><li>Dose déjà reçue : calcul et horaire avec le réanimateur pédiatrique.</li></ul></div>
+</div>
+<div class="aod-arbre__etape"><strong>4. Bactérie connue</strong><span>Adapter la ceftriaxone.</span></div>
+<div class="aod-arbre__rangee">
+<div class="aod-arbre__carte"><strong>Méningocoque</strong><ul><li>75 mg/kg par jour.</li><li>4 jours si l'évolution est favorable à 48 heures, sinon 7 jours.</li></ul></div>
+<div class="aod-arbre__carte"><strong>Pneumocoque</strong><ul><li>75 ou 100 mg/kg par jour selon la CMI.</li><li>10 ou 14 jours selon la CMI et l'évolution.</li></ul></div>
+</div>
+</div>
+
+**Avis de rédaction** : le choix de 2 g avant l'hôpital, le complément à l'arrivée et la première dose en deux temps. Aucun texte lu ne fixe ces calculs. Les doses et les durées à l'hôpital sont celles des méningites. Sources : [1-3, 20, 62, 63].
 
 ## Conduite immédiate | Étape par étape, du domicile à la réanimation
 
@@ -61,13 +91,15 @@ L'antibiotique se fait là où le diagnostic est évoqué, par tout médecin, en
 
 | Antibiotique | Adulte | Nourrisson et enfant | Voie et précautions |
 |---|---|---|---|
-| **Ceftriaxone** (1er choix) | **1 g** | **50 mg/kg, sans dépasser 1 g** | IV sans lidocaïne ; à défaut IM |
+| **Ceftriaxone** (1er choix) | **1 à 2 g** | **50 à 100 mg/kg, sans dépasser 1 g** | IV sans lidocaïne ; à défaut IM |
 | **Céfotaxime** (ceftriaxone indisponible) | **1 g** | **50 mg/kg, sans dépasser 1 g** | IV sans lidocaïne ; à défaut IM |
 
-Source du tableau : instruction de la DGS du 27 juillet 2018, fiche 6 [2].
+Sources du tableau : instruction de la DGS du 27 juillet 2018, fiche 6 [2] ; pour la ceftriaxone, fourchette citée par la HAS en 2025 [1, 3].
 
 - **Repères à 50 mg/kg** : 5 kg, 250 mg ; 10 kg, 500 mg ; 15 kg, 750 mg ; 20 kg et plus, 1 g.
-- **Amoxicilline supprimée** : l'instruction de 2018, en vigueur, réserve la première dose aux céphalosporines de troisième génération [2]. L'avis de 2006 et l'instruction de 2014 admettaient l'amoxicilline à défaut ; ces textes sont remplacés. L'avis de 2006 donnait aussi une fourchette plus large pour la ceftriaxone (1 à 2 g chez l'adulte, 50 à 100 mg/kg chez l'enfant, avec le même plafond de 1 g) [1].
+- **Ceftriaxone, 1 ou 2 g chez l'adulte ?** L'instruction de 2018 retient 1 g, et 50 mg/kg chez l'enfant [2]. L'argumentaire de la HAS de 2025 reprend la fourchette de l'avis de 2006 : 1 à 2 g, et 50 à 100 mg/kg chez l'enfant, avec le même plafond de 1 g [1, 3]. Dans les états septiques graves de l'adulte, un texte commun à la SFAR, à la SRLF et à la SPILF commence par 2 g [63].
+- **Une dose d'urgence, pas la dose du jour** : la DGS a choisi une dose simple, parce qu'il ne s'agit que de la première [2]. Elle ne dispense pas de la dose méningée dès l'arrivée à l'hôpital.
+- **Amoxicilline supprimée** : l'instruction de 2018 réserve la première dose aux céphalosporines de troisième génération [2]. L'avis de 2006 l'admettait à défaut, et l'argumentaire de la HAS de 2025 cite encore ce passage [1, 3].
 - **Solvant contenant de la lidocaïne** : voie intramusculaire exclusivement, jamais intraveineuse [18].
 - **Aucun prélèvement ne doit retarder l'injection**, hémoculture comprise [2].
 - **Antécédent d'anaphylaxie ou d'œdème de Quincke aux bêta-lactamines** : ne pas réintroduire de bêta-lactamine ; une fluoroquinolone (ciprofloxacine ou lévofloxacine) est le recours cité par la DGS, sans dose précisée [2].
@@ -332,6 +364,8 @@ Le traitement repose sur l'antibiotique et la réanimation, comme pour tout choc
 - **Pourquoi une céphalosporine plutôt que l'amoxicilline** : 56 % des souches de méningocoque caractérisées en 2025 ont une sensibilité diminuée à la pénicilline G (80 % des souches B). Aucune ne produisait de bêta-lactamase [10].
 - **Allergie grave aux bêta-lactamines** : avis infectiologique ; la SPILF cite, chez l'adulte, vancomycine et rifampicine, ou méropénème 6 g/j en 3 perfusions ; si le méningocoque est suspecté à l'examen direct, ciprofloxacine ou rifampicine [5, 20].
 - **Signes de choc toxique** : ajouter un antibiotique antitoxinique, clindamycine ou linézolide [3].
+- **Au-dessus de l'AMM chez l'adulte** : 100 mg/kg/j de ceftriaxone dépassent 4 g dès 40 kg, alors que le RCP prévoit 2 à 4 g par jour dans la méningite [62]. La SPILF ne fixe de maximum que chez l'enfant [20]. À décider avec le réanimateur ou l'infectiologue.
+- **Ceftriaxone déjà reçue avant l'hôpital** : la DGS demande de tenir compte de la molécule et de l'heure, sans donner de calcul [2]. Proposition de l'arbre d'urgence : compléter jusqu'à 50 mg/kg, puis 50 mg/kg toutes les 12 heures (avis de rédaction).
 - **Insuffisance rénale** : pas de réduction de dose pendant les 24 premières heures [20].
 
 ### Réanimation
@@ -554,7 +588,7 @@ Synthèse des sections précédentes : [1, 3, 11, 13, 15].
 - **Contacts** : consulter sans délai devant une fièvre, des taches ou un malaise, même après l'antibioprophylaxie [2].
 - **Patients à risque** (asplénie, déficit ou inhibiteur du complément) : porter une carte ou un document mentionnant le risque, connaître la conduite à tenir devant une fièvre ou une morsure [4, 31].
 
-## Références | 60 références
+## Références | 63 références
 
 1. Conseil supérieur d'hygiène publique de France, section des maladies transmissibles. Avis relatif à la conduite à tenir immédiate en cas de suspicion clinique de purpura fulminans. Séance du 22 septembre 2006. Paris : ministère de la Santé et des Solidarités ; 2006. 2 p. [Lien](https://www.hcsp.fr/Explore.cgi/Telecharger?NomFichier=a_mt_220906_catpurpura.pdf)
 2. Direction générale de la santé. Instruction n° DGS/SP/2018/163 du 27 juillet 2018 relative à la prophylaxie des infections invasives à méningocoque, et guide pratique annexé. Paris : ministère des Solidarités et de la Santé ; 2018. [Lien](https://www.infectiologie.com/UserFiles/File/spilf/recos/1-iim-instruction-dgs-07-2018.pdf)
@@ -617,3 +651,5 @@ Synthèse des sections précédentes : [1, 3, 11, 13, 15].
 59. Purcell B, Samuelsson S, Hahné SJ, Ehrhard I, Heuberger S, Camaroni I, et al. Effectiveness of antibiotics in preventing meningococcal disease after a case: systematic review. BMJ. 2004;328(7452):1339. doi:10.1136/bmj.328.7452.1339. PMID: 15178612. [Lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC420283/)
 60. Santé publique France. Repères pour votre pratique : vaccination contre les infections à méningocoque. Saint-Maurice : Santé publique France ; mai 2026. 4 p. [Lien](https://invs.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006746.pdf)
 61. Haute Autorité de santé. Vaccination des personnes vivant avec le VIH. Recommandation, validée par le Collège le 10 juillet 2025. [Lien](https://has-sante.fr/upload/docs/application/pdf/2025-07/vaccination_des_personnes_vivant_avec_le_vih_-_recommandations.pdf)
+62. Base de données publique des médicaments. Résumé des caractéristiques du produit : ROCEPHINE 1 g/10 mL, poudre et solvant pour solution injectable (IV). Mis à jour le 15 avril 2025 [consulté le 31 décembre 2026]. [Lien](https://base-donnees-publique.medicaments.gouv.fr/medicament/68732658/extrait)
+63. Groupe transversal Sepsis (ADARPEF, GFRUP, SAMU de France, SFAR, SFMU, SPILF, SRLF). Prise en charge initiale des états septiques graves de l'adulte et de l'enfant. Version 8, octobre 2006. [Lien](https://www.infectiologie.com/UserFiles/File/spilf/recos/2006-sepsis.pdf)
