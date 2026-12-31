@@ -79,8 +79,12 @@ const photos = defineCollection({
           doi: z.string().optional(),
           licence: z.string().optional(), // ex. « CC BY 4.0 », si l'article est en accès libre
           autorisation: referenceDatee.optional(), // accord écrit de l'éditeur ou de l'auteur
+          modifications: z.string().optional(), // ex. « recadrée » : les licences Creative Commons demandent de le signaler
         })
         .optional(),
+      // bucket : stockage de l'hébergeur · site : fichier public livré avec le site (public/publications/),
+      // réservé aux figures de publication sous licence Creative Commons, déjà publiques.
+      hebergement: z.enum(['bucket', 'site']).default('bucket'),
     })
     .superRefine((p, ctx) => {
       if (p.origine === 'patient' && !p.consentement) {
@@ -96,6 +100,16 @@ const photos = defineCollection({
             message: 'photo de publication en accès libre : il faut l’autorisation de l’éditeur (publication.autorisation) ou une licence CC BY',
           });
         }
+        if (p.publication?.modifications && /-ND/i.test(p.publication.licence ?? '')) {
+          ctx.addIssue({ code: 'custom', path: ['publication', 'modifications'], message: 'licence ND : aucune modification autorisée' });
+        }
+      }
+      if (p.hebergement === 'site' && (p.origine !== 'publication' || p.acces !== 'libre' || !/^CC BY/i.test(p.publication?.licence ?? ''))) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['hebergement'],
+          message: 'hébergement « site » : réservé aux figures de publication libres sous licence CC BY (jamais une photo de patient du service)',
+        });
       }
     }),
 });

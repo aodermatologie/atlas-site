@@ -123,6 +123,9 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-photos-fiche figure { margin: 0; }
 .aod-photos-fiche figure { display: flex; flex-direction: column; }
 .aod-photos-fiche .aod-vignette { width: 100%; }
+/* Dans une fiche, une figure de publication garde ses proportions : pas de bandes autour. */
+.aod-photos-fiche .aod-vignette__image--entiere { aspect-ratio: auto; }
+.aod-photos-fiche .aod-vignette__image--entiere img { height: auto; }
 .aod-photos-fiche figcaption { margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--aod-photo-legende); }
 .aod-photos-fiche figcaption small { display: block; margin-top: 2px; font-size: 12px; color: var(--aod-texte-3); }
 
