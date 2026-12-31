@@ -37,8 +37,8 @@ function version(id: string, libelle: string, entree: CollectionEntry<'fiches'> 
   const html = htmlFiche(entree)
     .replace(/<span data-aod-nb-photos=""><\/span>/g, photos.length ? ` · ${nbPhotos}` : '')
     // Chaque tableau dans un cadre arrondi qui défile horizontalement (.aod-tableau) : la page garde sa largeur.
-    .replace(/<table>/g, '<div class="aod-tableau" tabindex="0" role="region" aria-label="Tableau, défilable horizontalement"><table>')
-    .replace(/<\/table>/g, '</table></div>');
+    // Un tableau qui a déjà sa classe (celui d'un arbre d'urgence) n'est pas touché.
+    .replace(/<table>[\s\S]*?<\/table>/g, '<div class="aod-tableau" tabindex="0" role="region" aria-label="Tableau, défilable horizontalement">$&</div>');
   const [avant, ...reste] = html.split(/<div data-aod-photos=""><\/div>/);
   return { id, libelle, data: entree.data, avant, apres: reste.join(''), photosDansLeTexte: reste.length > 0 };
 }

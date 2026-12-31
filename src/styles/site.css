@@ -189,6 +189,30 @@ a.aod-famille__lien:hover { border-color: var(--aod-action); color: var(--aod-ac
 .aod-schema__cadre { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; border: 1px solid var(--aod-bordure); border-radius: 14px; background: var(--aod-surface); }
 .aod-schema svg { display: block; width: 100%; min-width: 680px; height: auto; font-family: var(--aod-font-texte); }
 .aod-schema figcaption { font-size: var(--aod-t-legende); color: var(--aod-texte-3); }
+/* Arbre d'urgence (HTML dans le Markdown, <div class="aod-arbre">) : une colonne sur téléphone, deux côte à côte ensuite.
+   Il vit dans une section repliable, donc fermé à l'ouverture de la fiche. */
+.aod-arbre { display: flex; flex-direction: column; gap: 26px; font-size: var(--aod-t-ui); line-height: 1.5; }
+.aod-arbre > * { position: relative; }
+.aod-section__contenu > .aod-arbre + p { margin-top: 20px; }
+.aod-section__contenu .aod-arbre ul { margin: 0; padding-left: 18px; gap: 4px; }
+.aod-arbre > * + *::before {
+  content: ""; position: absolute; top: -19px; left: 50%; width: 9px; height: 9px; margin-left: -5px;
+  border: solid var(--aod-texte-3); border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.aod-arbre__depart, .aod-arbre__etape, .aod-arbre__carte { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: var(--aod-r-photo); }
+.aod-arbre__depart { background: var(--aod-alerte); color: var(--aod-sur-alerte); text-align: center; }
+.aod-arbre__depart strong { font-size: 18px; }
+.aod-arbre__etape { background: var(--aod-action-clair); border: 1px solid var(--aod-action-clair-bordure); color: var(--aod-action); text-align: center; }
+.aod-arbre__carte { border: 1px solid var(--aod-bordure); background: var(--aod-surface); }
+.aod-arbre__carte--dose { border: 1.5px solid var(--aod-alerte); }
+.aod-arbre__carte--precaution { border: 1.5px solid var(--aod-precaution); text-align: center; }
+.aod-arbre__reponse { align-self: flex-start; padding: 1px 10px; border-radius: var(--aod-r-pilule); background: var(--aod-alerte); color: var(--aod-sur-alerte); font-size: var(--aod-t-legende); font-style: normal; font-weight: 700; }
+.aod-arbre__rangee { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 640px) { .aod-arbre__rangee { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.aod-arbre__table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.aod-arbre__table caption { padding-bottom: 6px; font-weight: 600; }
+.aod-arbre__table th, .aod-arbre__table td { padding: 8px 4px; border: 1px solid var(--aod-bordure); text-align: center; font-size: 14px; }
+.aod-arbre__table th { background: var(--aod-surface-beige); font-weight: 600; }
 /* Les longues adresses des références ne doivent pas non plus élargir la page. */
 .aod-section__contenu a { overflow-wrap: anywhere; }
 @media (max-width: 600px) {
